@@ -1,0 +1,937 @@
+{
+ "id": "l2",
+ "number": 2,
+ "module": 1,
+ "title": "Investing, Trading and Permanent Loss",
+ "video": "https://youtu.be/VetqxBSQ_Rk",
+ "hook": "Two telecom companies, Bharti Airtel and Vodafone Idea, were hit by the same storm: data suddenly became very cheap, then a big bill of years-old government dues arrived, and both share prices fell. One business stood back up and its earnings came back; the other kept issuing new shares until, by March 2026, the government was its largest shareholder.",
+ "bigIdea": "A falling price (volatility) is not the same as money lost for good (permanent loss), which happens only when the business breaks, you overpay, or new shares keep shrinking your slice; and you must know which game you are playing.",
+ "rule": {
+  "en": "Swinging is not sinking.",
+  "hi": "Hilna alag hai, doobna alag."
+ },
+ "recapOfL1": {
+  "challenge": "What are the three ways money is lost forever?",
+  "answer": "Money is lost for good when the three return engines run backwards: the business breaks and earnings never come back; you pay so much that the multiple never comes back; or the company issues so many new shares that your slice keeps shrinking. 'The share price fell' was not the answer, because a price can come back."
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "chapter": "One Storm, Two Endings",
+   "scriptStart": "0:00",
+   "summary": "Bharti Airtel and Vodafone Idea faced one storm: a tariff war that made data very cheap, then a big bill of years-old government dues. Both shares fell and both sets of shareholders felt the money was gone. Then the stories split: one business recovered, the other kept creating new shares.",
+   "concepts": [
+    {
+     "term": "The myth",
+     "full": "Price fell, so the money is gone",
+     "plain": "The most common belief: a falling price means the money is lost, and a rising price means the investment was right. This lesson tests that belief.",
+     "hi": "Price gira, matlab paisa doob gaya. Price badha, matlab investment sahi tha. Lekin kya sach mein aisa hai?",
+     "formula": ""
+    }
+   ],
+   "cases": [],
+   "notes": [
+    "Every company in this lesson is only an example, not a recommendation.",
+    "By the end you should be able to tell a price that swings from money that is really lost, and know which game you are playing in the market."
+   ],
+   "watch": 0
+  },
+  {
+   "id": "s2",
+   "chapter": "Welcome",
+   "scriptStart": "1:40",
+   "summary": "Lesson 1's challenge is answered with the three return engines: earnings per share, the multiple, and cash returned. Viewers' answers are sorted into three roads to permanent loss. Bharti Airtel and Vodafone Idea join the company wall.",
+   "concepts": [
+    {
+     "term": "Earnings",
+     "full": "Earnings (profit after all costs and tax)",
+     "plain": "The company's profit after all expenses and tax.",
+     "hi": "Earnings, yaani company ka profit, saare expenses aur tax ke baad.",
+     "formula": ""
+    },
+    {
+     "term": "Three return engines",
+     "full": "Earnings per share, multiple, cash returned",
+     "plain": "Every share's return comes from three places: the company's earnings per share, the multiple the market pays for each ₹1 of those earnings, and the cash the company returns to you.",
+     "hi": "Kisi bhi share ka return teen jagah se aata hai.",
+     "formula": ""
+    },
+    {
+     "term": "De-rating",
+     "full": "De-rating",
+     "plain": "The market starts paying a lower multiple for the same earnings.",
+     "hi": "Mehenga P/E, phir de-rating, yaani market ka multiple gir jaana.",
+     "formula": ""
+    },
+    {
+     "term": "A dividend is not a loss",
+     "full": "Dividend and the share price",
+     "plain": "When a dividend is paid, the share price falls by about the dividend, because that cash has moved out of the company and into your account.",
+     "hi": "Paisa dooba nahi. Bas jeb badli.",
+     "formula": ""
+    }
+   ],
+   "cases": [],
+   "notes": [
+    "Road 1, the business breaks: fraud, scams and heavy debt are three reasons but one road; earnings never come back.",
+    "Road 2, you overpay: a high P/E followed by de-rating. Road 3, your slice shrinks: new shares (dilution), the one nobody wrote in the comments.",
+    "'The price fell' is not a road to permanent loss, because the price can come back."
+   ],
+   "watch": 75
+  },
+  {
+   "id": "s3",
+   "chapter": "Chapter 1 · Swinging vs Sinking",
+   "scriptStart": "4:40",
+   "summary": "Two ships rock in the same storm, but only one has a hole. Price swings are volatility; a business whose value is gone is permanent loss of capital. The filings of Bharti Airtel and Vodafone Idea show the difference, and Valiant Organics shows how to ask the swinging-or-sinking question.",
+   "concepts": [
+    {
+     "term": "Volatility",
+     "full": "Volatility",
+     "plain": "The share price moving up and down day to day: the ship rocking.",
+     "hi": "Share price ka roz upar-neeche hona, isi ko kehte hain volatility. Yeh jahaaz ka hilna hai.",
+     "formula": ""
+    },
+    {
+     "term": "Permanent loss of capital",
+     "full": "Permanent loss of capital",
+     "plain": "The business's value is gone and the price never comes back: the hole in the ship.",
+     "hi": "Aur jab business ki value hi khatam ho jaaye, aur price kabhi wapas na aaye, use kehte hain permanent loss of capital. Yeh jahaaz ka hole hai.",
+     "formula": ""
+    },
+    {
+     "term": "Shares outstanding",
+     "full": "Shares outstanding",
+     "plain": "The company's total number of shares.",
+     "hi": "Screen par dono ke shares outstanding hain, yaani company ke total shares.",
+     "formula": ""
+    },
+    {
+     "term": "AGR dues",
+     "full": "Adjusted gross revenue dues",
+     "plain": "Licence fee and spectrum charges that telecom companies owe the government, calculated on adjusted gross revenue.",
+     "hi": "AGR, yaani adjusted gross revenue: is par telecom companies government ko license fee aur spectrum charges deti hain.",
+     "formula": ""
+    },
+    {
+     "term": "Rights issue",
+     "full": "Rights issue",
+     "plain": "New shares offered to existing shareholders at a fixed price.",
+     "hi": "Phir rights issue, yaani existing shareholders ko naye shares, ek fixed price par.",
+     "formula": ""
+    },
+    {
+     "term": "FPO",
+     "full": "Follow-on public offer",
+     "plain": "A listed company's new share issue to the public.",
+     "hi": "Phir FPO, yaani follow-on public offer: ek listed company ka public ke liye naya share issue.",
+     "formula": ""
+    },
+    {
+     "term": "Dilution",
+     "full": "Dilution",
+     "plain": "Every new share makes each old share's slice of the company a little smaller.",
+     "hi": "Har baar naye shares. Aur har baar, har purane share ka hissa thoda aur chhota. Isi ko kehte hain dilution.",
+     "formula": ""
+    },
+    {
+     "term": "Bonus shares",
+     "full": "Bonus shares",
+     "plain": "New shares given to existing shareholders, for example one new share for each share held; the price adjusts down.",
+     "hi": "Us time company ne bonus shares bhi diye, yaani har share ke saath ek naya share.",
+     "formula": ""
+    },
+    {
+     "term": "Concall",
+     "full": "Concall (earnings call)",
+     "plain": "The company's call with investors, where management explains the results.",
+     "hi": "Company ne apne concall mein, yaani investors ke saath call mein, khud bataya.",
+     "formula": ""
+    }
+   ],
+   "cases": [
+    {
+     "company": "Vodafone Idea Limited",
+     "question": "In the same storm, what happened to its share count, its results and its ownership?",
+     "found": "The tariff war, then AGR dues after the Supreme Court judgment of 24 October 2019 (an AGR liability of ₹45,961 Cr booked in FY20). Shares outstanding rose from 3,600,509,378 at the end of FY16 (report filed as Idea Cellular Ltd) to 1,08,34,30,35,001 at the end of FY26, about 30X, through a merger, a 2019 rights issue at ₹12.50, shares issued to the Government against dues (at ₹10, Feb 2023 and Apr 2025) and an FPO at ₹11 (Apr 2024). It reported large losses in each of the seven years FY19 to FY25, about ₹2.49 lakh crore combined. On 31 March 2026 the Government of India held 49.00%.",
+     "numbers": [
+      {
+       "label": "Shares outstanding",
+       "value": "3,600,509,378",
+       "period": "31 Mar 2016 (FY16)",
+       "source": "Idea Cellular Ltd, Annual Report FY2015-16, Note 3 Share Capital, p. 107"
+      },
+      {
+       "label": "Shares outstanding",
+       "value": "1,08,34,30,35,001 (about 30X FY16)",
+       "period": "31 Mar 2026 (FY26)",
+       "source": "Vodafone Idea Ltd, Annual Report FY2025-26, Note 21 Share Capital, p. 195"
+      },
+      {
+       "label": "Shares issued on the merger (amalgamation)",
+       "value": "4,375,199,464",
+       "period": "FY19",
+       "source": "Vodafone Idea Ltd, Annual Report FY2018-19, Note 22, p. 153"
+      },
+      {
+       "label": "Shares issued to the Government of India",
+       "value": "16,133,184,899",
+       "period": "FY23",
+       "source": "Vodafone Idea Ltd, Annual Report FY2022-23, Note 20, p. 189"
+      },
+      {
+       "label": "Shares issued to DoT on conversion of spectrum dues",
+       "value": "36,95,00,00,000",
+       "period": "FY26",
+       "source": "Vodafone Idea Ltd, Annual Report FY2025-26, Note 21, p. 195"
+      },
+      {
+       "label": "Government of India holding",
+       "value": "49.00%",
+       "period": "31 Mar 2026",
+       "source": "Vodafone Idea Ltd, Annual Report FY2025-26, shareholding pattern, p. 83"
+      },
+      {
+       "label": "Combined loss after tax",
+       "value": "about ₹2.49 lakh crore (said as about ₹2.5 lakh crore)",
+       "period": "FY19 to FY25",
+       "source": "Vodafone Idea Ltd, Annual Reports FY2018-19 to FY2024-25, Directors' Reports"
+      },
+      {
+       "label": "FY26 profit (from a one-off ₹58,607 Cr AGR reassessment gain; a loss of ₹24,059 Cr before it)",
+       "value": "₹34,552 Cr",
+       "period": "FY26",
+       "source": "Vodafone Idea Ltd, Annual Report FY2025-26"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L02-EVD-02a zoom.png",
+       "caption": "Equity shares of ₹10 each fully paid-up: 3,600,509,378 at 31 March 2016.",
+       "source": "Idea Cellular Ltd, Annual Report 2015-16, Note 3 Share Capital, p. 107",
+       "link": "https://www.bseindia.com/bseplus/AnnualReport/532822/5328220316.pdf",
+       "img": "img/l2/evd-02a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L02-EVD-02b zoom.png",
+       "caption": "Equity shares of ₹10 each fully paid up: 1,08,34,30,35,001 at 31 March 2026, about 30X FY16.",
+       "source": "Vodafone Idea Ltd, Annual Report 2025-26, Note 21 Share Capital, p. 195",
+       "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/516471f1-18a0-44e7-9726-f8366bebceb4.pdf",
+       "img": "img/l2/evd-02b.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L02-EVD-03a zoom.png",
+       "caption": "4,375,199,464 equity shares issued on the amalgamation (merger) in FY19.",
+       "source": "Vodafone Idea Ltd, Annual Report 2018-19, Note 22, p. 153",
+       "link": "https://www.bseindia.com/bseplus/AnnualReport/532822/5328220319.pdf",
+       "img": "img/l2/evd-03a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L02-EVD-03c1 zoom.png",
+       "caption": "16,133,184,899 shares issued to the Government of India in FY23.",
+       "source": "Vodafone Idea Ltd, Annual Report 2022-23, Note 20, p. 189",
+       "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/2e057298-108a-4137-ad3d-78d9130ad130.pdf",
+       "img": "img/l2/evd-03c1.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L02-EVD-03c2 zoom.png",
+       "caption": "36,95,00,00,000 shares issued to DoT on conversion of spectrum dues in FY26.",
+       "source": "Vodafone Idea Ltd, Annual Report 2025-26, Note 21, p. 195",
+       "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/516471f1-18a0-44e7-9726-f8366bebceb4.pdf",
+       "img": "img/l2/evd-03c2.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L02-EVD-04 zoom.png",
+       "caption": "Shareholding at 31 March 2026: Government of India 49.00%.",
+       "source": "Vodafone Idea Ltd, Annual Report 2025-26, Report on Corporate Governance, shareholding pattern, p. 83",
+       "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/516471f1-18a0-44e7-9726-f8366bebceb4.pdf",
+       "img": "img/l2/evd-04.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L02-EVD-01b zoom.png",
+       "caption": "After the AGR judgment, DoT's statement of preliminary assessed AGR dues: ₹582,540 Mn.",
+       "source": "Vodafone Idea Ltd, Annual Report 2019-20, AGR note, p. 173",
+       "link": "https://www.bseindia.com/bseplus/AnnualReport/532822/66740532822.pdf",
+       "img": "img/l2/evd-01b.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "Shares grew about 30X and losses ran for seven straight years, so the old shareholder's slice kept shrinking while the shop did not grow. In the lesson's words: 'Hissa chhota, aur dukaan bhi nahi badhi.'",
+     "watch": 303
+    },
+    {
+     "company": "Bharti Airtel Limited",
+     "question": "Same industry, same storm: did its business come back, and how much did its share count grow?",
+     "found": "Its own FY2019-20 report records the Supreme Court's AGR judgment of 24 October 2019. It also raised money through rights issues, in 2019 (at ₹220) and 2021 (at ₹535, partly paid). Shares outstanding went from 3,997,400,102 (FY16) to 6,093,282,313 fully paid (FY26), about 1.5X. Its profit was back from FY22.",
+     "numbers": [
+      {
+       "label": "Shares outstanding",
+       "value": "3,997,400,102",
+       "period": "FY16",
+       "source": "Bharti Airtel Ltd, Annual Report FY2015-16, PDF p. 51"
+      },
+      {
+       "label": "Shares outstanding (fully paid)",
+       "value": "6,093,282,313 (about 1.5X FY16)",
+       "period": "FY26",
+       "source": "Bharti Airtel Ltd, Annual Report FY2025-26, PDF p. 123"
+      },
+      {
+       "label": "Rights issue prices",
+       "value": "₹220 (2019); ₹535, partly paid (2021)",
+       "period": "2019, 2021",
+       "source": "Bharti Airtel Ltd, Annual Reports"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L02-EVD-01a zoom.png",
+       "caption": "Note 4(i): 'On October 24, 2019, the Hon'ble Supreme Court of India' delivered the AGR judgment.",
+       "source": "Bharti Airtel Ltd, Integrated Report and Annual Financial Statements 2019-20, Note 4(i), PDF p. 246",
+       "link": "https://assets.airtel.in/teams/simplycms/web/docs/Airtel-Integrated_Report_and_Annual_Financial_Statements_2019-20.pdf",
+       "img": "img/l2/evd-01a.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "New shares made the old slice smaller here too, but the business stood back up and earnings came back, so the shop grew bigger. New shares are not always bad: the question is whether the shop grows with the number of slices.",
+     "watch": 303
+    },
+    {
+     "company": "Valiant Organics Limited",
+     "question": "A chemicals company whose share fell about 90% from its peak (named by a viewer): is the ship swinging, or does it have a hole?",
+     "found": "The share peaked in late 2020; after the 1:1 bonus, that peak is about ₹1,900. On 30 March 2026 it closed near ₹200, about 90% lower. All three engines turned down together: EPS went from ₹44.68 (FY21) to losses in FY24 and FY25 and ₹11.86 in FY26, less than a third of the peak; the multiple fell considerably; and no dividend was paid from FY24. In its Q1 FY24 concall, management itself blamed cheap Chinese supply and price cuts of 25-30% on several products.",
+     "numbers": [
+      {
+       "label": "Peak price, bonus-adjusted",
+       "value": "about ₹1,900 (highest close ₹3,731.95 on 5 Nov 2020, before the 1:1 bonus)",
+       "period": "late 2020",
+       "source": "NSE bhavcopies; bonus EGM notice"
+      },
+      {
+       "label": "Closing price",
+       "value": "₹202.07 (about 89% below the peak)",
+       "period": "30 Mar 2026",
+       "source": "NSE bhavcopies"
+      },
+      {
+       "label": "Basic EPS (consolidated)",
+       "value": "₹44.68",
+       "period": "FY21",
+       "source": "Valiant Organics Ltd, Annual Report FY2020-21, p. 26"
+      },
+      {
+       "label": "Basic EPS (consolidated)",
+       "value": "−₹3.07 (FY24), −₹1.24 (FY25)",
+       "period": "FY24, FY25",
+       "source": "Valiant Organics Ltd, Annual Report FY2024-25, p. 173"
+      },
+      {
+       "label": "Basic EPS (consolidated; includes a ₹5.72 Cr exceptional gain)",
+       "value": "₹11.86",
+       "period": "FY26",
+       "source": "Valiant Organics Ltd, Annual Report FY2025-26, p. 38"
+      },
+      {
+       "label": "P/E on the earnings known on each date",
+       "value": "about 37x at the peak vs about 26x on 30 Mar 2026",
+       "period": "Nov 2020 vs 30 Mar 2026",
+       "source": "NSE closes and Valiant Organics annual reports (lesson's facts table)"
+      },
+      {
+       "label": "Dividend",
+       "value": "none (last: FY23 interim ₹1)",
+       "period": "FY24, FY25, FY26",
+       "source": "Valiant Organics Ltd, Annual Reports FY2023-24 p. 33, FY2024-25 p. 35, FY2025-26 p. 39"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L02-EVD-06a zoom.png",
+       "caption": "Management's opening remarks: 'declining prices and heightened competition especially from China'.",
+       "source": "Valiant Organics Ltd, Q1 FY24 earnings call transcript (call of 11 Aug 2023), PDF p. 4",
+       "link": "https://nsearchives.nseindia.com/corporate/VALIANTORG_16082023115314_voltranscript.pdf",
+       "img": "img/l2/evd-06a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L02-EVD-06b zoom.png",
+       "caption": "Management in Q&A: 'a price correction of 25-30% across', in PAP, chlorophenols and dyes.",
+       "source": "Valiant Organics Ltd, Q1 FY24 earnings call transcript (call of 11 Aug 2023), PDF p. 17",
+       "link": "https://nsearchives.nseindia.com/corporate/VALIANTORG_16082023115314_voltranscript.pdf",
+       "img": "img/l2/evd-06b.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "All three engines reversed at once, which is a reason to look harder, not a verdict. Whether it is a swing or a hole is a detailed research job of its own and is not decided in this lesson; Valiant is only an example of how to ask the question.",
+     "watch": 416
+    }
+   ],
+   "notes": [
+    "Yaad rakhiye, darr volatility se lagta hai. Lekin asli damage permanent loss se hota hai. (Fear comes from volatility; the real damage comes from permanent loss.)",
+    "When a price falls, the first question is not 'how much did it fall?' but 'is the ship rocking, or does it have a hole?' Earnings came back: swinging. They did not: a hole.",
+    "Three checks after a big fall: is demand coming back, are prices steady, is EPS growing again? The answers are in the quarterly results and the concall, not in any tip."
+   ],
+   "watch": 226
+  },
+  {
+   "id": "s4",
+   "chapter": "Chapter 2 · A Great Business at Too High a Price",
+   "scriptStart": "10:40",
+   "summary": "Money can also be lost quietly: a great business bought at too high a price. A chai stall earning ₹1 lakh a year, bought for ₹1.25 crore in a bidding crowd, costs 125 years of today's earnings. DMart shows the same thing with real numbers: the business grew, the early buyer's money did not.",
+   "concepts": [
+    {
+     "term": "Multiple (P/E)",
+     "full": "Price-to-earnings multiple",
+     "plain": "How many rupees the market pays for each ₹1 of yearly earnings. If no other buyer comes along, it is roughly how many years of today's earnings you need to recover your cost.",
+     "hi": "₹1.25 crore ka price, ₹1 lakh ki earnings. P/E 125, yaani 125 saal.",
+     "formula": "P/E = price ÷ yearly earnings (illustration: ₹1.25 crore ÷ ₹1 lakh = 125)"
+    }
+   ],
+   "cases": [
+    {
+     "company": "Avenue Supermarts Limited (DMart)",
+     "question": "If the business grew strongly, why was an October 2021 buyer still down in March 2026?",
+     "found": "Consolidated profit rose from ₹1,099.43 crore in FY21 to ₹2,969.86 crore in FY26, about 2.7X. But on 14 October 2021 the market paid about ₹300 for each ₹1 of FY21 earnings (P/E about 314). As earnings grew, the multiple fell, to about 87 at the 30 March 2026 close. A buyer at the 14 October 2021 close was still about 25% down 4.5 years later.",
+     "numbers": [
+      {
+       "label": "Consolidated net profit",
+       "value": "₹1,099.43 crore",
+       "period": "FY21",
+       "source": "Avenue Supermarts Ltd, Annual Report FY2020-21, Directors' Report, p. 24"
+      },
+      {
+       "label": "Consolidated net profit (about 2.7X FY21)",
+       "value": "₹2,969.86 crore",
+       "period": "FY26",
+       "source": "Avenue Supermarts Ltd, Annual Report FY2025-26, Directors' Report, p. 42"
+      },
+      {
+       "label": "P/E (close ₹5,323.75 ÷ FY21 basic EPS ₹16.97)",
+       "value": "about 314 (said as about 300)",
+       "period": "14 Oct 2021",
+       "source": "NSE close; Annual Report FY2020-21"
+      },
+      {
+       "label": "P/E (close ₹3,956.80 ÷ FY26 basic EPS ₹45.65)",
+       "value": "about 87",
+       "period": "30 Mar 2026",
+       "source": "NSE close; Annual Report FY2025-26"
+      },
+      {
+       "label": "Below the 14 Oct 2021 close",
+       "value": "about 25% (25.7%)",
+       "period": "30 Mar 2026",
+       "source": "NSE closes"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L02-EVD-05a zoom.png",
+       "caption": "Consolidated net profit after tax for FY 2021: ₹1,099.43 crore.",
+       "source": "Avenue Supermarts Ltd, Annual Report 2020-21, Directors' Report, p. 24",
+       "link": "https://www.bseindia.com/bseplus/AnnualReport/540376/69056540376.pdf",
+       "img": "img/l2/evd-05a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L02-EVD-05b zoom.png",
+       "caption": "Consolidated net profit after tax for FY 2026: ₹2,969.86 crore, about 2.7X FY21.",
+       "source": "Avenue Supermarts Ltd, Annual Report 2025-26, Directors' Report, p. 42",
+       "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b496eda6-102e-4914-9a09-ce1e7f66c8b9.pdf",
+       "img": "img/l2/evd-05b.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "The business did its job; the price paid was the problem. The question was the price, not the business, and the crowd's price was not value.",
+     "watch": 604
+    }
+   ],
+   "notes": [
+    "Aur dhyaan dijiye. Iska matlab yeh nahi ki DMart buri company hai. Sawaal business ka nahi, price ka tha. (This does not mean DMart is a bad company.)",
+    "Such a loss is not always permanent; it becomes permanent only if the high multiple never comes back. Years of waiting are also a financial and psychological cost.",
+    "How to judge whether a multiple is too high comes in Module 5: Lesson 23 (multiples) and Lesson 26 (what the price assumes)."
+   ],
+   "watch": 538
+  },
+  {
+   "id": "s5",
+   "chapter": "Chapter 3 · Your Time Horizon",
+   "scriptStart": "14:15",
+   "summary": "How long the ship rocks, and how much you can bear, depends on when you need the money. The same price line looks scary on a 1-year chart and calm on a 10-year chart. Money needed next year, or money that is borrowed, can turn a swing into a locked-in loss.",
+   "concepts": [
+    {
+     "term": "Time horizon",
+     "full": "Time horizon",
+     "plain": "When you will need this money. A mango tree is not judged in three months; a vegetable patch is ready in three. Both are fine: only the time frame differs.",
+     "hi": "Yeh decide karta hai aapka time horizon. Yaani yeh paisa aapko kab chahiye.",
+     "formula": ""
+    },
+    {
+     "term": "Margin",
+     "full": "Margin (money lent by the broker)",
+     "plain": "Buying shares with a loan or broker margin means paying interest every day. If the price falls, the broker asks for more money; if you cannot add it, the broker can sell your shares, even at a price where selling makes no sense.",
+     "hi": "Udhaar par har din interest lagta hai. Price gira, toh broker aur paisa maangta hai.",
+     "formula": ""
+    }
+   ],
+   "cases": [],
+   "notes": [
+    "If you need the money next year (fees, a household expense), it cannot ride out volatility.",
+    "With borrowed money, time is not in your hands: 'Jahaaz sirf hil raha tha. Lekin aapka loss pakka ho gaya.' Many people chose the right company and did the right research, yet lost their capital because they could not manage their cash flow.",
+    "A money-safety rule, not stock advice. Before every investment ask: 'Yeh paisa mujhe kab chahiye? Aur kya yeh paisa sach mein mera hai?' (When do I need this money? Is it really mine?)"
+   ],
+   "watch": 710
+  },
+  {
+   "id": "s6",
+   "chapter": "Chapter 4 · Four Games on One App",
+   "scriptStart": "16:30",
+   "summary": "One cricket ground, four games: Test, T20, betting on the toss, and betting from outside. The same app hosts investing, trading, speculation and gambling, each with its own rules and risks. This course plays only one: investing.",
+   "concepts": [
+    {
+     "term": "Investing",
+     "full": "Investing",
+     "plain": "Buying a slice of a business for what it earns, for years.",
+     "hi": "Aap ek business ka hissa khareedte hain, uski earnings ke liye, saalon ke liye.",
+     "formula": ""
+    },
+    {
+     "term": "Trading",
+     "full": "Trading",
+     "plain": "Trying to catch short price moves, over days or weeks, rather than owning the business.",
+     "hi": "Aap business nahi, price ke chhote moves pakadne ki koshish karte hain, dinon ya weeks mein.",
+     "formula": ""
+    },
+    {
+     "term": "Speculation",
+     "full": "Speculation",
+     "plain": "A bet on a story without proof: 'this share will fly'.",
+     "hi": "Ek kahani par bet, bina proof ke.",
+     "formula": ""
+    },
+    {
+     "term": "Gambling",
+     "full": "Gambling",
+     "plain": "A bet where you have no edge at all: only luck.",
+     "hi": "Jahan aapke paas koi edge hi nahi. Bas luck.",
+     "formula": ""
+    },
+    {
+     "term": "F&O",
+     "full": "Futures and options",
+     "plain": "Contracts where a little money places a big bet, and the outcome is settled within days.",
+     "hi": "F&O, yaani futures and options: aise contracts jinmein thode paise se badi bet lagti hai, aur faisla kuch hi dinon mein ho jaata hai.",
+     "formula": ""
+    },
+    {
+     "term": "FY",
+     "full": "Financial year",
+     "plain": "April to March: FY24 is April 2023 to March 2024.",
+     "hi": "FY, yaani financial year: April se March.",
+     "formula": ""
+    }
+   ],
+   "cases": [
+    {
+     "company": "Securities and Exchange Board of India (SEBI): study of individual F&O traders",
+     "question": "What happened to people who played the fastest game?",
+     "found": "SEBI studied individual F&O traders over three years, FY22 to FY24: 93 in every 100 lost money, with an average loss of about ₹2 lakh per trader (including transaction costs). This is the regulator's own data, not an opinion.",
+     "numbers": [
+      {
+       "label": "Individual F&O traders who incurred losses",
+       "value": "93% (of over 1 crore traders)",
+       "period": "FY22 to FY24",
+       "source": "SEBI PR No. 22/2024, 23 Sep 2024, p. 1"
+      },
+      {
+       "label": "Average loss per trader (inclusive of transaction costs)",
+       "value": "about ₹2 lakh",
+       "period": "FY22 to FY24",
+       "source": "SEBI PR No. 22/2024, 23 Sep 2024, p. 1"
+      }
+     ],
+     "evidence": [],
+     "inference": "The fastest game had the worst outcome for most individual players. People who want a fixed monthly income often pick exactly this game.",
+     "watch": 892
+    }
+   ],
+   "notes": [
+    "The biggest mistake: playing T20 while thinking it is a Test match.",
+    "Ise note kar lijiye. Share market mein jo bhi aapko har mahine pakka return ka promise kare, wahin ruk jaiye. (Stop right there if anyone promises a fixed monthly return.)",
+    "SEBI itself wrote: 'there can be no guarantees of assured returns in the securities market' (SEBI PR No. 02/2024, 13 Feb 2024). A business grows over years, not months."
+   ],
+   "watch": 821
+  },
+  {
+   "id": "s7",
+   "chapter": "The Cheap-Share Trap",
+   "scriptStart": "19:45",
+   "summary": "Vodafone Idea's new shares were issued at prices like ₹10, ₹11 and ₹12.50, which look cheap. But a share price alone says nothing: the company's size is price times total shares, and its share count grew about 30X from FY16 to FY26. Then the myth meets reality.",
+   "concepts": [
+    {
+     "term": "Market cap",
+     "full": "Market capitalisation",
+     "plain": "The size of the whole company at a given price: the share price multiplied by the total number of shares.",
+     "hi": "Company ka size, yaani market cap, hota hai price into total shares.",
+     "formula": "Market cap = share price × total shares"
+    }
+   ],
+   "cases": [
+    {
+     "company": "Vodafone Idea Limited",
+     "question": "Did the low issue prices make the shares cheap?",
+     "found": "Its own filings record new shares at ₹12.50 (rights issue, 2019), ₹10 (Government dues conversions, Feb 2023 and Apr 2025) and ₹11 (FPO, Apr 2024). Over FY16 to FY26 its total shares grew about 30X, so each share became a much smaller piece of the company.",
+     "numbers": [
+      {
+       "label": "Rights issue price",
+       "value": "₹12.50",
+       "period": "May 2019",
+       "source": "Vodafone Idea Ltd, Annual Report FY2019-20, p. 167"
+      },
+      {
+       "label": "Dues conversion price",
+       "value": "₹10",
+       "period": "Feb 2023; Apr 2025",
+       "source": "Vodafone Idea Ltd, Annual Reports"
+      },
+      {
+       "label": "FPO issue price",
+       "value": "₹11",
+       "period": "23 Apr 2024",
+       "source": "Vodafone Idea Ltd, Annual Report FY2024-25, p. 211"
+      },
+      {
+       "label": "Growth in total shares",
+       "value": "about 30X",
+       "period": "FY16 to FY26",
+       "source": "Share-capital notes, FY2015-16 p. 107 and FY2025-26 p. 195"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L02-EVD-03b zoom.png",
+       "caption": "Shares allotted on 4 May 2019 under a rights issue at ₹12.50 per share.",
+       "source": "Vodafone Idea Ltd, Annual Report 2019-20, p. 167",
+       "link": "https://www.bseindia.com/bseplus/AnnualReport/532822/66740532822.pdf",
+       "img": "img/l2/evd-03b.webp",
+       "w": 1600,
+       "h": 901
+      },
+      {
+       "file": "L02-EVD-03d zoom.png",
+       "caption": "On 23 April 2024, 16,363,636,363 shares allotted in the FPO at an issue price of ₹11.",
+       "source": "Vodafone Idea Ltd, Annual Report 2024-25, p. 211",
+       "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/fec0083d-97dd-49f6-9650-f10706e1b947.pdf",
+       "img": "img/l2/evd-03d.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "A ₹10 price is the price of one very small piece of the company. A cheap price and a cheap business are two different things.",
+     "watch": 974
+    }
+   ],
+   "notes": [
+    "Lekin yaad rakhiye. Share ka price akela kuch nahi batata. (A share price alone tells you nothing.)",
+    "Reality: a price swing is volatility. Money is lost for good when the business breaks, you overpay, or new shares shrink your slice."
+   ],
+   "watch": 974
+  },
+  {
+   "id": "s8",
+   "chapter": "Your Turn: Check It with AI",
+   "scriptStart": "21:15",
+   "summary": "Next time a share falls 20%, or a friend says 'it has fallen so much, it is cheap now', pause and ask: is the ship rocking, or does it have a hole? Then check it yourself in AI Workbench 2: count Vodafone Idea's shares from its own annual reports, with page numbers, and verify every page.",
+   "concepts": [],
+   "cases": [],
+   "notes": [
+    "Dhyaan dijiye, aapko pata hi nahi chalta ki AI kaunsa document padh raha hai. (You cannot tell which document the AI is reading.) Upload the right report in the same chat every time, and check the page yourself.",
+    "Any question about this lesson? Ask in the comments; the host answers every question himself.",
+    "Every number has a source. Find it. (Har number ka source hota hai. Dhoondhiye.)"
+   ],
+   "watch": 1048
+  }
+ ],
+ "takeaways": [
+  "Swinging is not sinking: volatility is the price moving; permanent loss is when the business's value is gone.",
+  "Money is lost for good in three ways: the business breaks, you overpay, or new shares shrink your slice.",
+  "A great business can still be a bad price: DMart's profit grew about 2.7X from FY21 to FY26, yet an October 2021 buyer was about 25% down in March 2026.",
+  "A low share price is not cheap: market cap = price × total shares, and Vodafone Idea's shares grew about 30X from FY16 to FY26.",
+  "Know your game and your clock: this course plays investing, and money you need soon, or money that is borrowed, can force a sale.",
+  "Check every AI answer on the page it names, in a chat where you uploaded the right report."
+ ],
+ "aiWorkbench": {
+  "title": "AI Workbench 2",
+  "steps": [
+   "Take two Vodafone Idea annual reports, one old and one new: for example FY2015-16 (filed as Idea Cellular) and FY2025-26, from BSE.",
+   "Upload both, in the same chat, to any AI tool that can read PDFs, and paste the prompt.",
+   "Open each page the AI names and match both numbers with your own eyes.",
+   "Divide the new number by the old one: that is how many times smaller an old shareholder's slice became."
+  ],
+  "prompt": "From these annual reports, give me the number of equity shares outstanding at the end of each financial year. For each, quote the exact line and give the page number. If something is not in the documents, write \"not available\". Do not give any recommendation.",
+  "ourResult": "With both reports uploaded (our run of 16 Nov 2026), the AI gave both counts correctly with pages: FY16 3,600,509,378 (p. 12, Directors' Report) and FY26 1,08,34,30,35,001 (p. 195, Note 21). Then we asked the same question in a new chat with nothing attached. It still answered both counts with full confidence, saying the line was 'available in the extracted report', meaning the reports uploaded in the earlier chat; the FY26 page came back 'not available'. Lesson: upload the right report in that same chat, and check the page yourself."
+ },
+ "homework": [
+  "Pick any company you know. Find its shares outstanding 5 years ago and today. How many times did they grow?",
+  "Find one line in each of Bharti Airtel's and Vodafone Idea's annual reports that shows the AGR dues. Which page?",
+  "Find DMart's basic EPS for FY21 and FY26 in its annual reports. By how many times did it grow?",
+  "Pick a share that fell more than 30% from its high. Run the three-engine check (EPS, multiple, cash returned). Swinging or sinking? Write one line, with pages.",
+  "Open the concall transcript of any company you track. What reason did management give for a weak quarter, in their own words?",
+  "Ask your AI the same question with and without uploading the report. Did the answers differ? Which one gave a page?",
+  "Did your AI ever give a right number with a wrong page? Note it, with the correct page."
+ ],
+ "challenge": {
+  "question": "Was the hole in Vodafone Idea's ship visible in a document before the news? If yes, which document? ('It was in the news' is not an answer.) Open the company's own annual reports and comment what you found.",
+  "answerLesson": 3
+ },
+ "quiz": [
+  {
+   "q": "A share you hold falls 40%. According to this lesson, what should you ask first?",
+   "options": [
+    "How much more can it fall?",
+    "Is the ship rocking, or does it have a hole: are the business's earnings coming back?",
+    "Should I buy more now that it is cheaper?"
+   ],
+   "answer": 1,
+   "why": "Airtel and Vodafone Idea both fell in the same storm; the difference was whether earnings came back."
+  },
+  {
+   "q": "From FY16 to FY26, Vodafone Idea's shares grew about 30X and Airtel's about 1.5X. What does the 30X mainly tell an old Vodafone Idea shareholder?",
+   "options": [
+    "Their slice of the company became much smaller (dilution).",
+    "The company became about 30 times bigger.",
+    "The share price rose about 30 times."
+   ],
+   "answer": 0,
+   "why": "Every new share shrank each old share's slice, while the business did not grow with it: 'Hissa chhota, aur dukaan bhi nahi badhi.'"
+  },
+  {
+   "q": "A chai stall earns ₹1 lakh a year and you pay ₹1.25 crore for it. What is its P/E, and what does it mean?",
+   "options": [
+    "12.5: you recover your cost in about 12 years.",
+    "1.25: the price is fair.",
+    "125: with no other buyer, about 125 years of today's earnings to recover your cost."
+   ],
+   "answer": 2,
+   "why": "P/E = price ÷ yearly earnings: ₹1.25 crore ÷ ₹1 lakh = 125, so 'P/E 125, yaani 125 saal'."
+  },
+  {
+   "q": "DMart's profit grew about 2.7X from FY21 to FY26, yet a buyer at the 14 October 2021 close was still about 25% down on 30 March 2026. Why?",
+   "options": [
+    "The business shrank.",
+    "The multiple fell, from about 300 times earnings to about 87.",
+    "DMart issued a large number of new shares."
+   ],
+   "answer": 1,
+   "why": "The question was the price, not the business: the crowd's price was not value."
+  },
+  {
+   "q": "A company pays a dividend and its share price drops by about the same amount. Has money been permanently lost?",
+   "options": [
+    "Yes, the price fell, so it is a permanent loss.",
+    "Only if you sell that day.",
+    "No: the cash moved out of the company and into your account."
+   ],
+   "answer": 2,
+   "why": "The lesson corrects the 'high dividend' answer: 'Paisa dooba nahi. Bas jeb badli.'"
+  },
+  {
+   "q": "Vodafone Idea issued new shares at ₹10, ₹11 and ₹12.50. What does a ₹10 price tell you on its own?",
+   "options": [
+    "Very little: market cap is price × total shares, and its shares grew about 30X.",
+    "That the company is cheap.",
+    "That it cannot fall much further."
+   ],
+   "answer": 0,
+   "why": "A ₹10 share is the price of one very small piece of the company; a cheap price and a cheap business are different things."
+  }
+ ],
+ "sources": [
+  {
+   "doc": "SEBI, press release PR No. 22/2024: Updated SEBI Study on individual F&O traders",
+   "period": "23 Sep 2024 (study period FY22-FY24)",
+   "pages": "p. 1",
+   "link": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2024/1727086965496.pdf"
+  },
+  {
+   "doc": "SEBI, press release PR No. 02/2024: SEBI cautions public against dealing with unregistered entities",
+   "period": "13 Feb 2024",
+   "pages": "",
+   "link": ""
+  },
+  {
+   "doc": "Idea Cellular Ltd, Annual Report",
+   "period": "FY2015-16",
+   "pages": "Note 3 Share Capital, p. 107",
+   "link": "https://www.bseindia.com/bseplus/AnnualReport/532822/5328220316.pdf"
+  },
+  {
+   "doc": "Vodafone Idea Ltd, Annual Report",
+   "period": "FY2018-19",
+   "pages": "Note 22, p. 153 (shares issued on the merger)",
+   "link": "https://www.bseindia.com/bseplus/AnnualReport/532822/5328220319.pdf"
+  },
+  {
+   "doc": "Vodafone Idea Ltd, Annual Report",
+   "period": "FY2019-20",
+   "pages": "p. 167 (rights issue at ₹12.50); p. 173 (AGR note)",
+   "link": "https://www.bseindia.com/bseplus/AnnualReport/532822/66740532822.pdf"
+  },
+  {
+   "doc": "Vodafone Idea Ltd, Annual Report",
+   "period": "FY2022-23",
+   "pages": "Note 20, p. 189 (shares issued to the Government)",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/2e057298-108a-4137-ad3d-78d9130ad130.pdf"
+  },
+  {
+   "doc": "Vodafone Idea Ltd, Annual Report",
+   "period": "FY2024-25",
+   "pages": "p. 211 (FPO at ₹11)",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/fec0083d-97dd-49f6-9650-f10706e1b947.pdf"
+  },
+  {
+   "doc": "Vodafone Idea Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Note 21, p. 195 (shares; conversion of dues); shareholding pattern, p. 83 (Government of India 49.00%)",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/516471f1-18a0-44e7-9726-f8366bebceb4.pdf"
+  },
+  {
+   "doc": "Vodafone Idea Ltd, Annual Reports (Directors' Reports)",
+   "period": "FY2018-19 to FY2024-25",
+   "pages": "Consolidated loss after tax each year",
+   "link": ""
+  },
+  {
+   "doc": "Bharti Airtel Ltd, Integrated Report and Annual Financial Statements",
+   "period": "FY2019-20",
+   "pages": "Note 4(i), PDF p. 246 (AGR judgment)",
+   "link": "https://assets.airtel.in/teams/simplycms/web/docs/Airtel-Integrated_Report_and_Annual_Financial_Statements_2019-20.pdf"
+  },
+  {
+   "doc": "Bharti Airtel Ltd, Annual Reports",
+   "period": "FY2015-16 and FY2025-26",
+   "pages": "Shares outstanding: PDF p. 51 and PDF p. 123",
+   "link": ""
+  },
+  {
+   "doc": "Avenue Supermarts Ltd (DMart), Annual Report",
+   "period": "FY2020-21",
+   "pages": "Directors' Report, p. 24",
+   "link": "https://www.bseindia.com/bseplus/AnnualReport/540376/69056540376.pdf"
+  },
+  {
+   "doc": "Avenue Supermarts Ltd (DMart), Annual Report",
+   "period": "FY2025-26",
+   "pages": "Directors' Report, p. 42",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/b496eda6-102e-4914-9a09-ce1e7f66c8b9.pdf"
+  },
+  {
+   "doc": "NSE closing prices, DMart (P/E on basic EPS ₹16.97 for FY21 and ₹45.65 for FY26)",
+   "period": "14 Oct 2021; 30 Mar 2026",
+   "pages": "",
+   "link": ""
+  },
+  {
+   "doc": "Valiant Organics Ltd, Annual Reports",
+   "period": "FY2020-21 to FY2025-26",
+   "pages": "EPS: FY21 p. 26, FY25 p. 173, FY26 p. 38; dividends: FY24 p. 33, FY25 p. 35, FY26 p. 39",
+   "link": ""
+  },
+  {
+   "doc": "Valiant Organics Ltd, Q1 FY24 earnings call transcript (call of 11 Aug 2023, filed 16 Aug 2023)",
+   "period": "Q1 FY24",
+   "pages": "PDF pp. 4, 7, 17",
+   "link": "https://nsearchives.nseindia.com/corporate/VALIANTORG_16082023115314_voltranscript.pdf"
+  },
+  {
+   "doc": "NSE bhavcopies, Valiant Organics (bonus-adjusted peak and 30 Mar 2026 close)",
+   "period": "5 Nov 2020; 30 Mar 2026",
+   "pages": "",
+   "link": ""
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0,
+   "label": "One Storm, Two Endings"
+  },
+  {
+   "t": 75,
+   "label": "Welcome to Lesson 2"
+  },
+  {
+   "t": 150,
+   "label": "Your Answers, Sorted into Three Roads"
+  },
+  {
+   "t": 226,
+   "label": "Swinging vs Sinking"
+  },
+  {
+   "t": 303,
+   "label": "Airtel vs Vodafone Idea in the Filings"
+  },
+  {
+   "t": 416,
+   "label": "Valiant Organics: Swinging or Sinking?"
+  },
+  {
+   "t": 538,
+   "label": "A Great Business at Too High a Price"
+  },
+  {
+   "t": 604,
+   "label": "DMart: 300 Years of Earnings"
+  },
+  {
+   "t": 710,
+   "label": "Your Time Horizon"
+  },
+  {
+   "t": 754,
+   "label": "Borrowed Money and Your Clock"
+  },
+  {
+   "t": 821,
+   "label": "Four Games on One App"
+  },
+  {
+   "t": 892,
+   "label": "SEBI's F&O Study: 93 in 100 Lost"
+  },
+  {
+   "t": 931,
+   "label": "A Fixed Monthly Return?"
+  },
+  {
+   "t": 974,
+   "label": "The Cheap-Share Trap"
+  },
+  {
+   "t": 1048,
+   "label": "Your Turn: Check It with AI"
+  },
+  {
+   "t": 1169,
+   "label": "Today's Challenge and What's Next"
+  }
+ ]
+}

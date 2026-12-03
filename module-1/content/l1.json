@@ -1,0 +1,819 @@
+{
+ "id": "l1",
+ "number": 1,
+ "module": 1,
+ "title": "What You Own, and Where Your Return Comes From",
+ "video": "https://youtu.be/yPJM1zuvWTk",
+ "hook": "From FY21 to FY26, Company A's earnings per share more than doubled, yet its share ended about where it started. Company B's earnings per share barely moved, and its share rose more than 1.5X. How?",
+ "bigIdea": "A share is a small, equal slice of a business, and any share's return comes from three engines: earnings per share, the multiple the market pays, and cash returned to you.",
+ "rule": {
+  "en": "Did earnings grow, or did the price change?",
+  "hi": "Earnings badhi, ya price badla?"
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "chapter": "Two Companies, One Puzzle",
+   "scriptStart": "0:00",
+   "summary": "Two listed companies, FY21 to FY26, with no new shares and no buyback. A's EPS rose from ₹305 to ₹685; B's stayed near ₹9.5 to ₹10. Yet from March 2021 to March 2026, A's share stayed about flat and B's rose more than 1.5X. The common belief 'a good company means a good return' does not explain it.",
+   "concepts": [
+    {
+     "term": "FY",
+     "full": "Financial year",
+     "plain": "The company's accounting year, April to March. FY26 is April 2025 to March 2026.",
+     "hi": "FY, yaani financial year: April se March.",
+     "formula": ""
+    },
+    {
+     "term": "Earnings",
+     "full": "Earnings (profit)",
+     "plain": "The company's profit after all expenses and tax.",
+     "hi": "Earnings, yaani company ka profit, saare expenses aur tax ke baad.",
+     "formula": ""
+    }
+   ],
+   "cases": [],
+   "notes": [
+    "The myth: 'A good company means a good return.' This lesson tests it.",
+    "Company B's 'flat' figure is consolidated EPS (company plus subsidiaries).",
+    "Every company in this lesson is an example only, not a recommendation."
+   ],
+   "watch": 0
+  },
+  {
+   "id": "s2",
+   "chapter": "Chapter 1: What Is a Share, Really?",
+   "scriptStart": "3:25",
+   "summary": "A share is a small, equal slice of a business: buy one of a chai stall's 100 equal parts and 1% of the stall and its earnings is yours. A share's price is not the company's size; market cap is. Asian Paints' FY26 annual report shows where the share count, EPS, face value and market cap live, and Screener and the stock exchange are two more places to look.",
+   "concepts": [
+    {
+     "term": "Share",
+     "full": "Equity share",
+     "plain": "A small, equal slice of ownership in a business. You become a small owner, not the holder of a lottery ticket.",
+     "hi": "Share bas yahi hai: ek business ka ek chhota, barabar hissa.",
+     "formula": ""
+    },
+    {
+     "term": "Market cap",
+     "full": "Market capitalisation",
+     "plain": "The value of the whole company: price of one share times the total number of shares.",
+     "hi": "Isi ko kehte hain market cap. Price ek share ka. Market cap poori company ka.",
+     "formula": "Market cap = share price × total shares"
+    },
+    {
+     "term": "Annual report",
+     "full": "Annual report",
+     "plain": "The company's own yearly document, with accounts checked by an auditor. The direct source, not a forward or a headline.",
+     "hi": "Yeh company ka apna document hai, jiske accounts auditor check karta hai.",
+     "formula": ""
+    },
+    {
+     "term": "Shares outstanding",
+     "full": "Shares outstanding",
+     "plain": "The company's total number of shares. If you own one share, your slice is one out of this many.",
+     "hi": "Isi number ko shares outstanding kehte hain.",
+     "formula": ""
+    },
+    {
+     "term": "EPS",
+     "full": "Earnings per share",
+     "plain": "Your one share's earnings for the year: the year's profit divided by the total number of shares.",
+     "hi": "EPS, yaani earnings per share: aapke ek share ki saal bhar ki earnings.",
+     "formula": "EPS = profit for the year ÷ total shares"
+    },
+    {
+     "term": "Diluted EPS",
+     "full": "Diluted earnings per share",
+     "plain": "What each share would earn if more shares were created later. Basic EPS uses today's share count.",
+     "hi": "Diluted ka matlab hai: agar aage chal kar kuch aur shares ban jaayein, toh har share ki earnings kitni hogi.",
+     "formula": ""
+    },
+    {
+     "term": "Face value",
+     "full": "Face value",
+     "plain": "The number printed on a share (₹1 for Asian Paints). An accounting label, not the market price.",
+     "hi": "Yeh face value hai, ek accounting label. Share ka market price nahi.",
+     "formula": ""
+    },
+    {
+     "term": "Standalone vs consolidated",
+     "full": "Standalone and consolidated accounts",
+     "plain": "Standalone is the company alone. Consolidated is the company plus its subsidiaries together. Both are correct; they measure different things.",
+     "hi": "Standalone matlab sirf company khud. Consolidated matlab company aur uski subsidiaries, yaani uski apni doosri companies, sab milakar.",
+     "formula": ""
+    }
+   ],
+   "cases": [
+    {
+     "company": "MRF Ltd and Yes Bank Ltd",
+     "question": "One share cost about ₹1.28 lakh, the other about ₹17. Which company is bigger?",
+     "found": "Multiply each price by its total shares: both companies were worth roughly ₹54 thousand crore on 30 March 2026.",
+     "numbers": [
+      {
+       "label": "MRF share price",
+       "value": "₹1,28,495",
+       "period": "NSE close, 30 Mar 2026",
+       "source": "NSE closing prices"
+      },
+      {
+       "label": "MRF total shares",
+       "value": "42,41,143",
+       "period": "FY26",
+       "source": "MRF Ltd, Annual Report FY2025-26, p. 74"
+      },
+      {
+       "label": "MRF market cap",
+       "value": "₹54,497 crore",
+       "period": "30 Mar 2026",
+       "source": "Price × shares, from the two lines above"
+      },
+      {
+       "label": "Yes Bank share price",
+       "value": "₹17.25",
+       "period": "NSE close, 30 Mar 2026",
+       "source": "NSE closing prices"
+      },
+      {
+       "label": "Yes Bank total shares",
+       "value": "31,37,97,57,057",
+       "period": "FY26",
+       "source": "Yes Bank Ltd, Annual Report FY2025-26, Schedule 1, p. 434"
+      },
+      {
+       "label": "Yes Bank market cap",
+       "value": "₹54,130 crore",
+       "period": "30 Mar 2026",
+       "source": "Price × shares, from the two lines above"
+      }
+     ],
+     "evidence": [],
+     "inference": "An expensive share is not a big company, and a cheap share is not a small one. With about ₹1.3 lakh you could buy one MRF share or about 7,400 Yes Bank shares, and your slice of a same-size company is the same either way.",
+     "watch": 138
+    },
+    {
+     "company": "Asian Paints Ltd",
+     "question": "Where does the company itself state its share count, EPS, face value and market cap?",
+     "found": "In its FY26 Integrated Annual Report. Note 12 gives 95,91,97,790 equity shares of ₹1 each. FY26 basic EPS is ₹44.27 standalone and ₹45.12 consolidated. The Financial review states market cap at FY26's end as ₹2,07,618 crore, about ₹2,165 a share.",
+     "numbers": [
+      {
+       "label": "Equity shares",
+       "value": "95,91,97,790 of ₹1 each",
+       "period": "FY26",
+       "source": "Asian Paints, Integrated Annual Report FY2025-26, Note 12, p. 395"
+      },
+      {
+       "label": "Basic EPS, standalone",
+       "value": "₹44.27",
+       "period": "FY26",
+       "source": "Asian Paints, Integrated Annual Report FY2025-26, p. 365 (also the Financial review table, p. 60)"
+      },
+      {
+       "label": "Basic EPS, consolidated",
+       "value": "₹45.12",
+       "period": "FY26",
+       "source": "Asian Paints, Integrated Annual Report FY2025-26, Consolidated Statement of Profit and Loss (PDF p. 233)"
+      },
+      {
+       "label": "Market cap",
+       "value": "₹2,07,618 crore",
+       "period": "End of FY26",
+       "source": "Asian Paints, Integrated Annual Report FY2025-26, p. 61"
+      },
+      {
+       "label": "Market cap ÷ shares",
+       "value": "about ₹2,165 a share",
+       "period": "End of FY26 (NSE close 30 Mar 2026: ₹2,165.20)",
+       "source": "Derived from the lines above; NSE closing prices"
+      }
+     ],
+     "evidence": [],
+     "inference": "The company's own report gives the same answer as the formula: price × shares = market cap. The contents page is the report's map: Financial review (from p. 60), Statutory Reports, then Financial Statements, standalone from p. 354 and consolidated from p. 452.",
+     "watch": 283
+    }
+   ],
+   "notes": [
+    "Note this: to judge a company's size, look at market cap, not the share price.",
+    "Remember: the market decides the price, not the face value.",
+    "Watch out: compare standalone EPS with standalone and consolidated with consolidated. Screener is a quick look; for any number your decision rests on, the filing has the final word."
+   ],
+   "watch": 138
+  },
+  {
+   "id": "s3",
+   "chapter": "Chapter 2: How Your Slice Changes",
+   "scriptStart": "12:55",
+   "summary": "Your slice does not always stay the same. If the chai stall sells 25 new parts to a partner, 100 parts become 125 and your 1% falls to 0.8%, though you sold nothing. Companies change your slice in three ways: dilution, buyback, and split or bonus. So the real question is not how much the company's profit grew, but how much your one share's profit grew.",
+   "concepts": [
+    {
+     "term": "Dilution",
+     "full": "Dilution",
+     "plain": "The company issues new shares. Same business, more slices, so each old slice gets smaller.",
+     "hi": "Company naye shares issue kare. Business wahi, hisse zyada. Aapka slice chhota.",
+     "formula": ""
+    },
+    {
+     "term": "Buyback",
+     "full": "Share buyback",
+     "plain": "The company uses its own cash to buy its shares back from the market and cancels them, so each remaining shareholder's slice grows a little.",
+     "hi": "Buyback mein company apne hi cash se market se shares khareedti hai, aur unhe cancel kar deti hai.",
+     "formula": ""
+    },
+    {
+     "term": "Split / bonus",
+     "full": "Stock split or bonus issue",
+     "plain": "Each slice is cut into smaller pieces. The share count rises, but your ownership stays the same.",
+     "hi": "Har slice ke do tukde. Share count badha, lekin aapka hissa utna hi.",
+     "formula": ""
+    },
+    {
+     "term": "QIP / Preferential issue",
+     "full": "Qualified Institutions Placement / preferential issue",
+     "plain": "Ways of issuing new shares to chosen investors (a QIP places them with large institutional investors). News of such issues is filed on the exchange.",
+     "hi": "QIP aur preferential issue, yaani chune hue investors ko naye shares.",
+     "formula": ""
+    }
+   ],
+   "cases": [
+    {
+     "company": "IDFC FIRST Bank Ltd",
+     "question": "Profit grew fast. Did each share's earnings grow as fast?",
+     "found": "From FY21 to FY26, profit grew on average about 30% a year, but EPS only about 19% a year. The gap went into new shares: the share count rose from about 568 crore to about 860 crore, through QIPs and preferential issues.",
+     "numbers": [
+      {
+       "label": "Net profit",
+       "value": "₹452 crore → ₹1,636 crore (29.3% a year on average; it fell in FY22 and FY25)",
+       "period": "FY21 to FY26",
+       "source": "IDFC FIRST Bank annual reports: FY2020-21 P&L p. 167; FY2025-26 P&L p. 215"
+      },
+      {
+       "label": "Basic EPS",
+       "value": "₹0.82 → ₹1.93 (18.7% a year)",
+       "period": "FY21 to FY26",
+       "source": "IDFC FIRST Bank annual reports: FY2020-21 p. 221; FY2025-26 p. 303"
+      },
+      {
+       "label": "Equity shares",
+       "value": "567.6 crore → 860.2 crore (+51.5%)",
+       "period": "FY21 to FY26",
+       "source": "IDFC FIRST Bank annual reports: FY2020-21 Schedule 1, p. 170; FY2025-26 Schedule 1, p. 218"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L01-EVD-01a zoom.png",
+       "caption": "Schedule 1, Capital: 5,675,849,855 equity shares of ₹10 each, fully paid up (about 568 crore).",
+       "source": "IDFC FIRST Bank Annual Report 2020-21, Schedule 1 (standalone), p. 170",
+       "link": "https://www.idfcfirstbank.com/content/dam/idfcfirstbank/pdf/annual-report/new-doc-28-08.pdf",
+       "img": "img/l1/evd-01a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L01-EVD-01b zoom.png",
+       "caption": "Schedule 1, Capital: 8,601,699,248 equity shares of ₹10 each, fully paid up (about 860 crore).",
+       "source": "IDFC FIRST Bank Integrated Annual Report 2025-26, Schedule 1 (standalone), p. 218",
+       "link": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/annual-report/Integrated-Annual-Report-FY-2025-2026.pdf",
+       "img": "img/l1/evd-01b.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L01-EVD-02a zoom.png",
+       "caption": "The bank raised equity capital of about ₹3,000 crore through a QIP on 6 April 2021.",
+       "source": "IDFC FIRST Bank Annual Report 2020-21, Directors' Report, p. 83",
+       "link": "https://www.idfcfirstbank.com/content/dam/idfcfirstbank/pdf/annual-report/new-doc-28-08.pdf",
+       "img": "img/l1/evd-02a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L01-EVD-02b zoom.png",
+       "caption": "During FY 2023-24, the bank raised about ₹3,000 crore through a QIP on 6 October 2023.",
+       "source": "IDFC FIRST Bank Integrated Annual Report 2023-24, General Shareholder Information, p. 229",
+       "link": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/annual-report/IDFC-FIRST-Bank-Limited-Integrated-Annual-Report-FY-2023-2024.pdf",
+       "img": "img/l1/evd-02b.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L01-EVD-02c zoom.png",
+       "caption": "In the year ended 31 March 2025, the bank raised ₹3,200 crore by issuing 396,874,600 shares on a preferential basis at ₹80.63 each.",
+       "source": "IDFC FIRST Bank Integrated Annual Report 2025-26, Schedule 1, p. 245",
+       "link": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/annual-report/Integrated-Annual-Report-FY-2025-2026.pdf",
+       "img": "img/l1/evd-02c.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "This is dilution. Profit grew, but the slices became about 1.5X as many, so every old shareholder's slice shrank. What reaches your pocket is the per-share number, not the total profit.",
+     "watch": 618
+    },
+    {
+     "company": "Infosys Ltd",
+     "question": "What happens to EPS when a company buys back its own shares?",
+     "found": "Infosys bought back shares several times (2021, 2022-23 and 2025) and its share count fell 4.8%. From FY21 to FY26, consolidated EPS grew about 9.4% a year while profit grew about 8.8%.",
+     "numbers": [
+      {
+       "label": "Consolidated EPS",
+       "value": "₹45.61 → ₹71.58 (about 9.4% a year)",
+       "period": "FY21 to FY26",
+       "source": "Infosys annual reports FY2020-21 (pp. 223-224) and FY2025-26 (p. 319), consolidated"
+      },
+      {
+       "label": "Profit",
+       "value": "₹19,351 crore → ₹29,440 crore (about 8.8% a year)",
+       "period": "FY21 to FY26",
+       "source": "Infosys annual reports FY2020-21 (pp. 223-224) and FY2025-26 (p. 319), consolidated"
+      },
+      {
+       "label": "Share count",
+       "value": "−4.8%",
+       "period": "FY21 to FY26",
+       "source": "Infosys annual reports and buyback filings"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L01-EVD-03a zoom.png",
+       "caption": "Completion of extinguishment of 100,000,000 (ten crore) equity shares after the 2025 buyback: the bought-back shares are cancelled.",
+       "source": "Infosys Ltd, Buyback 2025: completion of extinguishment, exchange filing dated 11 Dec 2025, PDF p. 1",
+       "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9a70da64-3483-42fb-91ac-4357dca61564.pdf",
+       "img": "img/l1/evd-03a.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "The reverse of dilution: fewer shares made EPS grow a little faster than profit. A small difference, but it lands straight in your slice.",
+     "watch": 618
+    }
+   ],
+   "notes": [
+    "Remember: the company's profit belongs to the company. Your part is hidden in the per-share number.",
+    "When a headline says 'profit up 30%', ask: how much did it grow per share?",
+    "New shares are not always bad: if the new money lifts earnings per share, a smaller slice can be of a bigger shop."
+   ],
+   "watch": 618
+  },
+  {
+   "id": "s4",
+   "chapter": "Chapter 3: Where Returns Come From",
+   "scriptStart": "16:50",
+   "summary": "The chai stall earns ₹1 lakh a year; if buyers pay 20 years of earnings, it is priced at ₹20 lakh. Earnings can double while the price stays put (₹2 lakh × 10), or the price can double with no earnings growth (₹1 lakh × 40). Price is EPS times the multiple, and with cash returned that makes three engines of return.",
+   "concepts": [
+    {
+     "term": "Multiple (P/E)",
+     "full": "Price-to-earnings multiple",
+     "plain": "How many rupees the market pays for each ₹1 of yearly earnings, that is, how many years of earnings buyers will pay for.",
+     "hi": "Doosra: market kitne saal ki earnings dene ko tayaar hai. Isi ko kehte hain multiple.",
+     "formula": "Price = EPS × multiple (P/E)"
+    },
+    {
+     "term": "Dividend",
+     "full": "Dividend",
+     "plain": "Cash the company pays out to shareholders. With buybacks, it forms the cash engine.",
+     "hi": "Dividend seedha aapke bank account mein aata hai.",
+     "formula": ""
+    },
+    {
+     "term": "Three engines",
+     "full": "The three engines of return",
+     "plain": "Any share's return comes from earnings per share, the multiple, and cash returned to you. Only these three.",
+     "hi": "Yeh teen engines hain. Earnings. Multiple. Cash. Kisi bhi share ka return inhi teen se aata hai.",
+     "formula": ""
+    }
+   ],
+   "cases": [
+    {
+     "company": "NIFTY BANK index (from EP23, 'India's Next 10 Years')",
+     "question": "How powerful can the multiple engine be?",
+     "found": "Between 2003 and 2007, much of the banks' return came from the multiple, not from profit. The market paid about ₹6.5 for each ₹1 of bank profit in September 2003 and about ₹25 by December 2007.",
+     "numbers": [
+      {
+       "label": "NIFTY BANK trailing P/E",
+       "value": "6.57 → 25.37",
+       "period": "15 Sep 2003 → 31 Dec 2007",
+       "source": "niftyindices.com Historical Data, P/E, P/B & Div. Yield, NIFTY BANK; EP23"
+      }
+     ],
+     "evidence": [],
+     "inference": "A rising multiple can drive most of a return, but this engine does not always run.",
+     "watch": 831
+    },
+    {
+     "company": "Nifty 50 index (method from EP20, 'Indian Markets Falling')",
+     "question": "Does a growing economy guarantee a market return?",
+     "found": "The Nifty closed near 22,300 on the last trading day of March 2024 and again near 22,300 on the last trading day of March 2026: two full years, flat. In the same years, bank loans, factory output and company sales all grew.",
+     "numbers": [
+      {
+       "label": "Nifty 50 close",
+       "value": "22,327 → 22,331.40",
+       "period": "28 Mar 2024 → 30 Mar 2026",
+       "source": "NSE index closes"
+      }
+     ],
+     "evidence": [],
+     "inference": "A good economy and a good return are two different things. Over months, price mostly moves with mood; business growth shows over years.",
+     "watch": 831
+    }
+   ],
+   "notes": [
+    "Write down this lesson's rule: Did earnings grow, or did the price change? Earnings grew means the business did the work; price changed means the market's mood changed.",
+    "A share can fall 5% in a day; the company's earnings probably did not. That was mood.",
+    "Course map: the multiple (P/E) is taught in full in Module 5, Lesson 23. Modules 2-4 (Lessons 4-22) open the earnings engine; Module 6 joins all three."
+   ],
+   "watch": 831
+  },
+  {
+   "id": "s5",
+   "chapter": "The Puzzle, Solved",
+   "scriptStart": "23:25",
+   "summary": "Company A is Page Industries, which makes and sells the Jockey brand in India; Company B is Exide Industries, the battery company. Apply the three engines: at Page, EPS rose 2.2 times but the multiple roughly halved; at Exide, consolidated EPS stayed almost flat while the multiple rose about 1.5X. Neither is called good or bad.",
+   "concepts": [
+    {
+     "term": "De-rating",
+     "full": "De-rating",
+     "plain": "The market starts paying less for each ₹1 of earnings, so the multiple falls.",
+     "hi": "Market ki language mein ise de-rating kehte hain.",
+     "formula": ""
+    },
+    {
+     "term": "Re-rating",
+     "full": "Re-rating",
+     "plain": "The market starts paying more for each ₹1 of earnings, so the multiple rises.",
+     "hi": "Ise kehte hain re-rating: market ab har ₹1 ki earnings ke liye pehle se zyada de raha hai.",
+     "formula": ""
+    }
+   ],
+   "cases": [
+    {
+     "company": "Page Industries Ltd",
+     "question": "EPS more than doubled. Why did the share stay about flat?",
+     "found": "Basic EPS rose from ₹305.35 (FY21) to ₹684.81 (FY26), 2.24 times, with the same 1,11,53,874 shares in both years. The share moved only from ₹30,317 to ₹31,775 (+4.8%), because the P/E fell from 99.3× to 46.4×, about half. Dividends of ₹2,290 a share were paid over FY22-FY26.",
+     "numbers": [
+      {
+       "label": "Basic EPS",
+       "value": "₹305.35 → ₹684.81 (2.24×)",
+       "period": "FY21 → FY26",
+       "source": "Page Industries Annual Reports FY2020-21, p. 78; FY2025-26, p. 147"
+      },
+      {
+       "label": "Share price",
+       "value": "₹30,317 → ₹31,775 (+4.8%)",
+       "period": "NSE closes, 31 Mar 2021 → 30 Mar 2026",
+       "source": "NSE closing prices"
+      },
+      {
+       "label": "P/E (price ÷ EPS)",
+       "value": "99.3× → 46.4× (−53%, about half)",
+       "period": "31 Mar 2021 → 30 Mar 2026",
+       "source": "Derived: price ÷ EPS at both ends"
+      },
+      {
+       "label": "Dividends paid",
+       "value": "₹2,290 a share (about 7.6% of the 2021 price)",
+       "period": "FY22-FY26",
+       "source": "Page Industries Annual Reports FY2022-23 to FY2025-26, statements of changes in equity (pp. 122, 156, 156, 175)"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L01-EVD-04a zoom.png",
+       "caption": "Statement of Profit and Loss: basic EPS ₹305.35 for FY21.",
+       "source": "Page Industries Annual Report 2020-21, Statement of Profit and Loss, p. 78",
+       "link": "https://pageind.com/cdn/shop/files/Annual_Report_2020-21.pdf?v=3896650530711853663",
+       "img": "img/l1/evd-04a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L01-EVD-04b zoom.png",
+       "caption": "Statement of Profit and Loss: basic EPS ₹684.81 for FY26.",
+       "source": "Page Industries Annual Report 2025-26, Statement of Profit and Loss, p. 147",
+       "link": "https://pageind.com/cdn/shop/files/Annual_Report_2025-26.pdf?v=365751880793815736",
+       "img": "img/l1/evd-04b.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "The earnings engine worked; the multiple engine worked in reverse (de-rating), taking back about as much as the business earned. The cash engine added a little. At the start the market was already pricing in very high expectations.",
+     "watch": 1140
+    },
+    {
+     "company": "Exide Industries Ltd",
+     "question": "Consolidated EPS stayed almost flat. Why did the share rise more than 1.5X?",
+     "found": "Consolidated basic EPS moved from ₹9.53 (FY21) to ₹10.05 (FY26), almost flat, while the share rose from ₹183.60 to ₹287.90 (×1.57). The P/E rose from 19.3× to 28.6×, about 1.5X. (Standalone EPS rose 47%, from ₹8.92 to ₹13.07, so 'flat' applies to consolidated only.)",
+     "numbers": [
+      {
+       "label": "Consolidated basic EPS",
+       "value": "₹9.53 → ₹10.05 (almost flat)",
+       "period": "FY21 → FY26",
+       "source": "Exide Industries Annual Report FY2020-21, consolidated, p. 229; Integrated Annual Report FY2025-26, consolidated, p. 355"
+      },
+      {
+       "label": "Standalone basic EPS",
+       "value": "₹8.92 → ₹13.07 (+47%)",
+       "period": "FY21 → FY26",
+       "source": "Exide Industries FY21 and FY26 annual reports"
+      },
+      {
+       "label": "Share price",
+       "value": "₹183.60 → ₹287.90 (×1.57)",
+       "period": "NSE closes, 31 Mar 2021 → 30 Mar 2026",
+       "source": "NSE closing prices"
+      },
+      {
+       "label": "P/E (price ÷ consolidated EPS)",
+       "value": "19.3× → 28.6× (+49%, about 1.5X)",
+       "period": "31 Mar 2021 → 30 Mar 2026",
+       "source": "Derived: price ÷ EPS at both ends"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L01-EVD-05a zoom.png",
+       "caption": "Consolidated Statement of Profit and Loss: EPS, basic and diluted, ₹9.53 for FY21.",
+       "source": "Exide Industries Annual Report 2020-21, Consolidated Statement of Profit and Loss, p. 229",
+       "link": "https://docs.exideindustries.com/AnnualReport/43411a9c-feea-408b-9ca1-fa9bd6ff135e.pdf",
+       "img": "img/l1/evd-05a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L01-EVD-05b zoom.png",
+       "caption": "Consolidated Statement of Profit and Loss: EPS, basic and diluted, ₹10.05 for FY26.",
+       "source": "Exide Industries Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, p. 355",
+       "link": "https://docs.exideindustries.com/AnnualReport/13ffbe98-aae4-4dca-ba22-aaab9a9c8c1b.pdf",
+       "img": "img/l1/evd-05b.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L01-EVD-06a zoom.png",
+       "caption": "Board's Report: subsidiary EESL is commissioning a greenfield lithium-ion cell plant in Bengaluru, planned capacity 12 GWh in two phases of 6 GWh.",
+       "source": "Exide Industries Integrated Annual Report 2025-26, Board's Report, p. 143",
+       "link": "https://docs.exideindustries.com/AnnualReport/13ffbe98-aae4-4dca-ba22-aaab9a9c8c1b.pdf",
+       "img": "img/l1/evd-06a.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "Most of this share's return came from the multiple engine (re-rating), that is, from the market's mood, not from the business's earnings. The filings show a lithium-ion cell plant being built through a subsidiary; we do not guess why the market raised the multiple. And mood can change in both directions.",
+     "watch": 1140
+    }
+   ],
+   "notes": [
+    "Watch out: this does not mean A is a bad company or B a good one. Whether those multiples were right is a Module 5 question (Lessons 23 and 26).",
+    "Myth: a good company means a good return. Reality: a good company is necessary, not enough.",
+    "Exide's 'flat' EPS is consolidated; its standalone EPS rose."
+   ],
+   "watch": 1140
+  },
+  {
+   "id": "s6",
+   "chapter": "Your Turn: Check It with AI",
+   "scriptStart": "27:45",
+   "summary": "Next time a forward says a share doubled, or a friend says 'good company, buy it', ask one question: did earnings grow, or did the price change? Then check numbers yourself: AI Workbench 1 asks an AI tool for three numbers from Asian Paints' FY26 report and matches each against the page it names.",
+   "concepts": [],
+   "cases": [],
+   "notes": [
+    "If only the price moved, you are paying for mood, and mood changes.",
+    "Remember: the page an AI gives you is a claim too. Check it. The filing wins, always.",
+    "The whole route: get the report from the company website or the exchange; quick look on Screener; quick search with any AI tool; final word from the report's page and its exact line."
+   ],
+   "watch": 1373
+  }
+ ],
+ "takeaways": [
+  "A share is a small, equal slice of a business; you are a small owner, not a lottery-ticket holder.",
+  "Size is market cap (price × total shares), not the share price: MRF and Yes Bank were both about ₹54 thousand crore on 30 Mar 2026.",
+  "Your slice can change: dilution shrinks it, a buyback grows it, a split or bonus leaves it the same. Track the per-share number.",
+  "Every return comes from three engines: earnings per share, the multiple (Price = EPS × P/E), and cash returned.",
+  "Page Industries' EPS rose 2.24× FY21-FY26 while its multiple halved; Exide's consolidated EPS stayed flat while its multiple rose about 1.5X.",
+  "Use AI to find numbers, but check every number and page in the filing; the filing has the final word."
+ ],
+ "aiWorkbench": {
+  "title": "AI Workbench 1",
+  "steps": [
+   "Download Asian Paints' Integrated Annual Report 2025-26 (PDF) from the company's website.",
+   "Upload it to any AI tool that can read PDFs and paste the prompt below.",
+   "Open every page the AI names and match each number and line yourself.",
+   "If the AI says 'not available' or gives a wrong page, search the report yourself. The filing wins."
+  ],
+  "prompt": "From this annual report, give me: (1) the total number of equity shares, (2) FY26 standalone basic EPS, (3) the market capitalisation stated in the report. For each, quote the exact line and give the page number. If something is not in the document, write \"not available\". Do not give any recommendation.",
+  "ourResult": "In the recorded run, the AI found all three with the right pages: 95,91,97,790 shares (Note 12, p. 395), standalone basic EPS ₹44.27 (p. 60) and market cap ₹2,07,618 crore (p. 61). In our first run, with the same prompt and report, the share count was right but the AI gave the page as 394; the line is on p. 395. One page off, but trusting it blindly would send you to the wrong page."
+ },
+ "challenge": {
+  "question": "What are the three ways money is lost for good? ('The share price fell' is not an answer, because a price can come back.) Research it, find a real company example from its annual report if you can, and comment what you found.",
+  "answerLesson": 2
+ },
+ "quiz": [
+  {
+   "q": "On 30 Mar 2026, one MRF share cost about ₹1.28 lakh and one Yes Bank share about ₹17. What does that tell you about the two companies' size?",
+   "options": [
+    "MRF is far bigger, because its share costs more",
+    "Nothing on its own: size is price × total shares, and both were about ₹54 thousand crore",
+    "Yes Bank is bigger, because it has more shares"
+   ],
+   "answer": 1,
+   "why": "Market cap, not the share price, measures size; multiplied out, the two were roughly equal."
+  },
+  {
+   "q": "A chai stall has 100 equal parts and you own one. The owner sells 25 new parts to a partner. What happens to your stake?",
+   "options": [
+    "It stays at 1%, since you sold nothing",
+    "It falls to 0.8%: you still own one part, but out of 125",
+    "It rises, because the stall now has more money"
+   ],
+   "answer": 1,
+   "why": "This is dilution: same one part, more parts in total, so your slice gets smaller."
+  },
+  {
+   "q": "IDFC FIRST Bank's profit grew about 30% a year on average from FY21 to FY26, but EPS only about 19%. What explains the gap?",
+   "options": [
+    "The bank issued many new shares (about 568 crore to about 860 crore)",
+    "The bank bought back its shares",
+    "The share price fell"
+   ],
+   "answer": 0,
+   "why": "New shares from QIPs and preferential issues spread the profit over more slices."
+  },
+  {
+   "q": "The stall earns ₹1 lakh and buyers pay 20 years of earnings (₹20 lakh). Earnings double to ₹2 lakh, but buyers now pay only 10 years. What is the price?",
+   "options": [
+    "₹40 lakh",
+    "₹20 lakh",
+    "₹10 lakh"
+   ],
+   "answer": 1,
+   "why": "Price = earnings × multiple: ₹2 lakh × 10 = ₹20 lakh. Earnings doubled, price stayed put."
+  },
+  {
+   "q": "Page Industries' EPS rose 2.24× from FY21 to FY26, yet its share ended about flat. Which engine worked against it?",
+   "options": [
+    "The earnings engine",
+    "The cash engine",
+    "The multiple engine: its P/E roughly halved (de-rating)"
+   ],
+   "answer": 2,
+   "why": "The P/E fell from 99.3× to 46.4×, taking back about as much as earnings added."
+  },
+  {
+   "q": "An AI tool gives you a number from an annual report with a page reference. What should you do?",
+   "options": [
+    "Trust it if the number looks reasonable",
+    "Open that page and match the number and the exact line yourself",
+    "Ask a second AI tool and go with the majority"
+   ],
+   "answer": 1,
+   "why": "In our first run the AI gave p. 394 for a line on p. 395: the AI's page is a claim too, and the filing wins."
+  }
+ ],
+ "sources": [
+  {
+   "doc": "Asian Paints Ltd, Integrated Annual Report",
+   "period": "FY2025-26",
+   "pages": "Note 12, p. 395 (95,91,97,790 shares of ₹1 each); p. 60 and p. 365 (standalone basic EPS ₹44.27); p. 61 (market cap ₹2,07,618 crore)",
+   "link": "https://www.asianpaints.com/content/dam/asianpaints/website/secondary-navigation/investors/annual-reports/2025-2026/Integrated-Annual-Report-2025-26.pdf"
+  },
+  {
+   "doc": "Page Industries Ltd, Annual Report",
+   "period": "FY2020-21",
+   "pages": "Statement of Profit and Loss, p. 78 (basic EPS ₹305.35)",
+   "link": "https://pageind.com/cdn/shop/files/Annual_Report_2020-21.pdf?v=3896650530711853663"
+  },
+  {
+   "doc": "Page Industries Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Statement of Profit and Loss, p. 147 (basic EPS ₹684.81)",
+   "link": "https://pageind.com/cdn/shop/files/Annual_Report_2025-26.pdf?v=365751880793815736"
+  },
+  {
+   "doc": "Page Industries Ltd, Annual Reports",
+   "period": "FY2022-23 to FY2025-26",
+   "pages": "Statements of changes in equity: dividends paid FY22-FY26, ₹2,290 a share (pp. 122, 156, 156, 175)",
+   "link": ""
+  },
+  {
+   "doc": "Exide Industries Ltd, Annual Report",
+   "period": "FY2020-21",
+   "pages": "Consolidated Statement of Profit and Loss, p. 229 (basic EPS ₹9.53)",
+   "link": "https://docs.exideindustries.com/AnnualReport/43411a9c-feea-408b-9ca1-fa9bd6ff135e.pdf"
+  },
+  {
+   "doc": "Exide Industries Ltd, Integrated Annual Report",
+   "period": "FY2025-26",
+   "pages": "Consolidated Statement of Profit and Loss, p. 355 (basic EPS ₹10.05); Board's Report, p. 143 (lithium-ion cell plant)",
+   "link": "https://docs.exideindustries.com/AnnualReport/13ffbe98-aae4-4dca-ba22-aaab9a9c8c1b.pdf"
+  },
+  {
+   "doc": "IDFC FIRST Bank Ltd, Annual Report",
+   "period": "FY2020-21",
+   "pages": "Schedule 1, p. 170 (shares); Directors' Report, p. 83 (QIP, Apr 2021); P&L p. 167; EPS p. 221",
+   "link": "https://www.idfcfirstbank.com/content/dam/idfcfirstbank/pdf/annual-report/new-doc-28-08.pdf"
+  },
+  {
+   "doc": "IDFC FIRST Bank Ltd, Integrated Annual Report",
+   "period": "FY2023-24",
+   "pages": "p. 229 (QIP, Oct 2023)",
+   "link": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/annual-report/IDFC-FIRST-Bank-Limited-Integrated-Annual-Report-FY-2023-2024.pdf"
+  },
+  {
+   "doc": "IDFC FIRST Bank Ltd, Integrated Annual Report",
+   "period": "FY2025-26",
+   "pages": "Schedule 1, p. 218 (shares); p. 245 (preferential issue); P&L p. 215; EPS p. 303",
+   "link": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/annual-report/Integrated-Annual-Report-FY-2025-2026.pdf"
+  },
+  {
+   "doc": "Infosys Ltd, Annual Reports (consolidated)",
+   "period": "FY2020-21 and FY2025-26",
+   "pages": "Consolidated EPS and profit: pp. 223-224 (FY21); p. 319 (FY26)",
+   "link": ""
+  },
+  {
+   "doc": "Infosys Ltd, Buyback 2025: completion of extinguishment (exchange filing)",
+   "period": "11 Dec 2025",
+   "pages": "PDF p. 1",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/9a70da64-3483-42fb-91ac-4357dca61564.pdf"
+  },
+  {
+   "doc": "MRF Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "p. 74 (42,41,143 shares)",
+   "link": ""
+  },
+  {
+   "doc": "Yes Bank Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Schedule 1, p. 434 (31,37,97,57,057 shares)",
+   "link": ""
+  },
+  {
+   "doc": "NSE closing prices",
+   "period": "31 Mar 2021; 30 Mar 2026",
+   "pages": "Page, Exide, MRF, Yes Bank, Asian Paints; Nifty 50 closes 28 Mar 2024 (22,327) and 30 Mar 2026 (22,331.40)",
+   "link": ""
+  },
+  {
+   "doc": "niftyindices.com Historical Data, P/E, P/B & Div. Yield, NIFTY BANK",
+   "period": "15 Sep 2003; 31 Dec 2007",
+   "pages": "Trailing P/E 6.57 and 25.37",
+   "link": ""
+  },
+  {
+   "doc": "RBI 'Sectoral Deployment of Bank Credit'; MoSPI IIP Quick Estimate; RBI 'Performance of Private Corporate Business Sector'",
+   "period": "FY25 and FY26",
+   "pages": "Bank credit, factory output and company sales grew in both years",
+   "link": ""
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0,
+   "label": "Two Companies, One Puzzle"
+  },
+  {
+   "t": 100,
+   "label": "Welcome to Lesson 1"
+  },
+  {
+   "t": 138,
+   "label": "What Is a Share, Really?"
+  },
+  {
+   "t": 283,
+   "label": "Inside Asian Paints' Annual Report"
+  },
+  {
+   "t": 410,
+   "label": "Where to Find These Numbers"
+  },
+  {
+   "t": 618,
+   "label": "How Your Slice Changes"
+  },
+  {
+   "t": 831,
+   "label": "The Three Engines of Return"
+  },
+  {
+   "t": 987,
+   "label": "Three Engines at a Chai Shop"
+  },
+  {
+   "t": 1140,
+   "label": "The Puzzle, Solved: Page and Exide"
+  },
+  {
+   "t": 1326,
+   "label": "The Myth, and the Rule"
+  },
+  {
+   "t": 1373,
+   "label": "Your Turn: Check It with AI"
+  },
+  {
+   "t": 1481,
+   "label": "Your Challenge, and What's Next"
+  }
+ ]
+}
