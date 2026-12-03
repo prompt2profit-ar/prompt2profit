@@ -214,7 +214,7 @@
       app.innerHTML = h;
       wireLesson(d);
       window.scrollTo(0, 0);
-      if (anchor) [60, 450].forEach(function (ms) { setTimeout(function () { var el = document.getElementById(anchor); if (el) el.scrollIntoView({ behavior: "auto" }); }, ms); });
+      if (anchor) [60, 450].forEach(function (ms) { setTimeout(function () { var el = document.getElementById(anchor); if (el) el.scrollIntoView({ behavior: "instant" }); }, ms); });
     }).catch(fail);
   }
 
