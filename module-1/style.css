@@ -869,3 +869,37 @@ html[data-dir=out]::view-transition-new(root){animation-name:vt-rise}
 .ytm-v{position:relative;aspect-ratio:16/9;background:#000}
 .ytm-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 body.ytm-open{overflow:hidden}
+
+/* ---------- languages (lang.js) ---------- */
+html.i18n-wait body{opacity:0}
+body{transition:opacity .15s}
+.lpick{position:relative;flex:none;margin-left:2px}
+.lp-btn{display:flex;align-items:center;gap:6px;min-height:40px;padding:0 10px 0 9px;border:0;border-radius:999px;background:#1F2A23;box-shadow:inset 0 0 0 1.5px #3E5547;color:var(--ivory);font:600 14px/1 var(--sans);cursor:pointer}
+.lp-btn:hover,.lpick.open .lp-btn{box-shadow:inset 0 0 0 1.5px var(--green)}
+.lp-btn svg{width:18px;height:18px;flex:none;color:var(--mint)}
+.lp-btn .ch{width:14px;height:14px;color:#B9C7BD;transition:transform .2s}
+.lpick.open .ch{transform:rotate(180deg)}
+.lp-menu{position:absolute;right:0;top:calc(100% + 8px);z-index:60;list-style:none;margin:0;padding:6px;min-width:210px;background:#FFFEF9;border-radius:14px;box-shadow:0 14px 40px rgba(14,19,16,.28),inset 0 0 0 1.5px var(--line)}
+.lp-menu button{width:100%;display:flex;align-items:center;gap:10px;min-height:46px;padding:0 12px;border:0;border-radius:10px;background:none;color:var(--ink);font:600 16px/1.2 var(--sans);text-align:left;cursor:pointer}
+.lp-menu button:hover,.lp-menu button:focus-visible{background:#EEF6F0;outline:none}
+.lp-menu [aria-checked="true"]{background:#E3F1E8}
+.lp-e{font:500 12px/1 var(--sans);color:var(--soft)}
+.lp-t{margin-left:auto;color:var(--green);display:flex}.lp-t svg{width:18px;height:18px}
+.lstrip{background:#E3F1E8;border-bottom:1px solid #C9DFD1}
+.ls-in{max-width:1180px;margin:0 auto;padding:8px var(--pad);display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none}
+.ls-in::-webkit-scrollbar{display:none}
+.ls-k{display:flex;align-items:center;gap:6px;font:600 13.5px/1.2 var(--sans);color:var(--forest);white-space:nowrap;margin-right:4px}
+.ls-k svg{width:18px;height:18px}
+.lstrip button{flex:none;min-height:38px;padding:0 13px;border:0;border-radius:999px;background:#FFFEF9;box-shadow:inset 0 0 0 1.5px #B8D6C3;color:var(--ink);font:600 15px/1 var(--sans);cursor:pointer;white-space:nowrap}
+.lstrip button[aria-pressed="true"]{background:var(--forest);color:#fff;box-shadow:none}
+.lstrip .ls-x{margin-left:auto;background:none;box-shadow:none;font-size:22px;color:var(--forest);padding:0 8px}
+.lp-s{display:none}
+@media(max-width:560px){.lp-btn .lp-cur,.lp-btn .ch{display:none}.lp-s{display:inline;font:600 13px/1 var(--sans)}.lp-btn{padding:0 9px 0 8px;gap:5px}.top nav a{padding:0 7px;font-size:14px}.bn b{font-size:16.5px}.hd{gap:6px}.ls-k span{display:none}}
+/* Indian scripts: system fonts, no letter-spacing (it breaks joined letters), a little more line height */
+html:lang(gu),html:lang(mr),html:lang(bn){--ind:"Noto Sans Gujarati","Noto Sans Devanagari","Noto Sans Bengali","Nirmala UI","Gujarati Sangam MN","Kohinoor Devanagari","Kohinoor Bangla",sans-serif}
+html:lang(gu) body{--serif:Spectral,"Noto Serif Gujarati","Noto Sans Gujarati","Nirmala UI","Gujarati Sangam MN",serif;--sans:"IBM Plex Sans","Noto Sans Gujarati","Nirmala UI","Gujarati Sangam MN",system-ui,sans-serif;--mono:"IBM Plex Mono","Noto Sans Gujarati","Nirmala UI",monospace}
+html:lang(mr) body{--serif:Spectral,"Noto Serif Devanagari","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",serif;--sans:"IBM Plex Sans","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,sans-serif;--mono:"IBM Plex Mono","Noto Sans Devanagari","Nirmala UI",monospace}
+html:lang(bn) body{--serif:Spectral,"Noto Serif Bengali","Noto Sans Bengali","Nirmala UI","Kohinoor Bangla",serif;--sans:"IBM Plex Sans","Noto Sans Bengali","Nirmala UI","Kohinoor Bangla",system-ui,sans-serif;--mono:"IBM Plex Mono","Noto Sans Bengali","Nirmala UI",monospace}
+html:is(:lang(gu),:lang(mr),:lang(bn)) body *{letter-spacing:0!important}
+html:is(:lang(gu),:lang(mr),:lang(bn)) body{line-height:1.7}
+html:is(:lang(gu),:lang(mr),:lang(bn)) :is(h1,h2,h3){line-height:1.28}

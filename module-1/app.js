@@ -375,7 +375,7 @@
         '<div class="pzr">' + esc(c.priceLabel) + "</div></div>";
     }
     return aHead("See the puzzle", "Earnings went one way. The price went another.") +
-      '<div class="pzs">' + co(a.a, "a") + co(a.b, "b") + "</div>" + '<p class="anote">' + esc(a.period) + ". " + esc(a.note) + "</p>";
+      '<div class="pzs">' + co(a.a, "a") + co(a.b, "b") + "</div>" + '<p class="anote">' + "<span>" + esc(a.period) + ".</span> <span>" + esc(a.note) + "</span>" + "</p>";
   }
 
   function grid(total, mine) {
@@ -428,7 +428,7 @@
     }
     return aHead("See it split", "The three engines, applied") +
       '<div class="seg dark" role="group" aria-label="Choose a company">' + a.cos.map(function (c, i) { return '<button type="button" data-co="' + i + '"' + (i ? "" : ' class="on"') + ">" + esc(c.name) + "</button>"; }).join("") + "</div>" +
-      a.cos.map(pane).join("") + '<p class="anote">' + esc(a.period) + ". Bars show the change, from the start of the line: right for up, left for down.</p>";
+      a.cos.map(pane).join("") + '<p class="anote">' + "<span>" + esc(a.period) + ".</span> <span>Bars show the change, from the start of the line: right for up, left for down.</span></p>";
   }
 
   function aAicheck(d, a) {
@@ -457,7 +457,7 @@
           row("FY16", c.from, "") + row("FY26", c.to, "b26") +
           '<p class="ste">' + esc(c.ending) + '</p><p class="sts">Source: ' + esc(c.src) + "</p></div>";
       }).join("") + "</div>" +
-      '<p class="anote">' + esc(a.period) + ". " + esc(a.note) + " " + watch(d.video, a.t, "Watch", "sm light") + "</p>";
+      '<p class="anote">' + "<span>" + esc(a.period) + ".</span> <span>" + esc(a.note) + "</span>" + " " + watch(d.video, a.t, "Watch", "sm light") + "</p>";
   }
 
   /* three roads to money lost for good, and two things that are not */
@@ -503,7 +503,7 @@
     }).join("") + '<p class="svv">' + esc(a.verdict) + "</p></div>";
     return aHead("See it", "How many years of earnings did you pay for?") + yrs + '<p class="anote">' + watch(d.video, a.t, "The stall", "sm light") + " " + watch(d.video, a.tDmart, "DMart", "sm light") + "</p>" +
       '<h3 class="mt">Then the business grew, and the multiple fell</h3>' + rows +
-      '<p class="anote">' + esc(a.period) + " Bars show the change: right for up, left for down.</p>";
+      '<p class="anote">' + "<span>" + esc(a.period) + "</span> <span>Bars show the change: right for up, left for down.</span></p>";
   }
 
   /* the same price line, at two zooms (illustrative, seeded so it never changes) */
@@ -721,8 +721,8 @@
     MODULE.lessons.forEach(function (L) { var num = L.number || (DATA[L.id] && DATA[L.id].number); if (num === d.challenge.answerLesson) ans = L; });
     return vhead("Lesson " + d.number + " · After the lesson", "Your challenge", "", "mid") + sidePic(d, "challenge", xw.challenge) +
       '<div class="challenge spread"><div><div class="k">Think it through</div><p class="qq">' + esc(d.challenge.question) + "</p>" +
-      '<p style="margin:0">Write your answer in the comments under ' + ext(d.video, "the lesson on YouTube") + ". " +
-      (ans && ans.ready ? "The answer comes in " + link(ans.id, "Lesson " + d.challenge.answerLesson) + "." : "The answer comes in Lesson " + d.challenge.answerLesson + ".") + "</p></div></div>" + mini();
+      '<p style="margin:0"><span>Write your answer in the comments under the lesson on YouTube.</span> ' + ext(d.video, "Open the lesson") + "</p>" +
+      '<p style="margin:.5em 0 0"><span>The answer comes in Lesson ' + d.challenge.answerLesson + ".</span>" + (ans && ans.ready ? " " + link(ans.id, "Go to Lesson " + d.challenge.answerLesson) : "") + "</p></div></div>" + mini();
   }
 
   function vQuiz(n) {
@@ -1214,9 +1214,14 @@
   lbImg.addEventListener("click", function () { lbStage.classList.toggle("big"); });
   lb.addEventListener("click", function (e) { if (e.target === lb || e.target === lbStage) closeLb(); });
 
+  /* ---------- language picker (lang.js) ---------- */
+  if (window.P2PLANG) { P2PLANG.mount(document.querySelector(".top .hd")); P2PLANG.strip(document.querySelector(".top")); }
+
   /* ---------- start ---------- */
   Promise.all(MODULE.lessons.filter(function (l) { return l.ready; }).map(function (l) {
-    return fetch("content/" + l.id + ".json").then(function (r) { if (!r.ok) throw new Error("load " + l.id); return r.json(); }).then(function (d) { DATA[l.id] = d; });
+    var lc = window.P2PLANG && P2PLANG.code !== "en" ? P2PLANG.code + "/" : "";
+    function get(p) { return fetch(p).then(function (r) { if (!r.ok) throw new Error("load " + l.id); return r.json(); }); }
+    return get("content/" + lc + l.id + ".json").catch(function () { return get("content/" + l.id + ".json"); }).then(function (d) { DATA[l.id] = d; });
   })).then(function () { build(); go(); }).catch(function (e) {
     app.innerHTML = '<div class="wrap loading">Could not load this page. Please refresh.<br><small>' + esc(e && e.message) + "</small></div>";
   });
