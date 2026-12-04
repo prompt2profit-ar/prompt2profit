@@ -11,12 +11,14 @@
 </head>
 <body>
 <header class="top">
-  <div class="wrap">
+  <div class="wrap bar1">
     <a class="brand" href="#"><div class="logo">P2P</div><span><i class="long">Fundamental Analysis with AI</i><i class="short">FA with AI</i><small>Module 1 revision · Prompt 2 Profit</small></span></a>
     <nav><a href="#" data-nav="home">Lessons</a><a href="#glossary" data-nav="glossary">Glossary</a></nav>
   </div>
+  <div class="crumbs" id="crumbs" hidden><div class="wrap"><a class="back" id="back" href="#"></a><ol class="trail" id="trail"></ol></div></div>
 </header>
 <main id="app"><div class="loading">Loading…</div></main>
+<nav class="bbar" id="bbar" hidden aria-label="Previous and next"></nav>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Document screenshot">
   <div class="bar"><button class="nav" id="lbPrev">‹ Prev</button><button class="nav" id="lbNext">Next ›</button><span id="lbCount" style="font-size:13px;opacity:.8"></span><button class="x" id="lbClose" aria-label="Close">×</button></div>
   <div class="stage" id="lbStage"><img id="lbImg" alt=""></div>
