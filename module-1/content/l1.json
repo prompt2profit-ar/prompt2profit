@@ -22,14 +22,18 @@
      "full": "Financial year",
      "plain": "The company's accounting year, April to March. FY26 is April 2025 to March 2026.",
      "hi": "FY, yaani financial year: April se March.",
-     "formula": ""
+     "formula": "",
+     "pic": "fa19",
+     "watch": 10
     },
     {
      "term": "Earnings",
      "full": "Earnings (profit)",
      "plain": "The company's profit after all expenses and tax.",
      "hi": "Earnings, yaani company ka profit, saare expenses aur tax ke baad.",
-     "formula": ""
+     "formula": "",
+     "pic": "fa02",
+     "watch": 20
     }
    ],
    "cases": [],
@@ -38,7 +42,46 @@
     "Company B's 'flat' figure is consolidated EPS (company plus subsidiaries).",
     "Every company in this lesson is an example only, not a recommendation."
    ],
-   "watch": 0
+   "watch": 0,
+   "pic": "pic08",
+   "notesPic": "vwr09",
+   "anim": {
+    "type": "puzzle",
+    "period": "FY21 → FY26 · share price March 2021 → March 2026",
+    "a": {
+     "name": "Company A",
+     "eps": [
+      305,
+      685
+     ],
+     "epsLabel": [
+      "₹305",
+      "₹685"
+     ],
+     "price": [
+      100,
+      104.8
+     ],
+     "priceLabel": "about flat"
+    },
+    "b": {
+     "name": "Company B",
+     "eps": [
+      9.5,
+      10
+     ],
+     "epsLabel": [
+      "₹9.5",
+      "₹10"
+     ],
+     "price": [
+      100,
+      157
+     ],
+     "priceLabel": "more than 1.5X"
+    },
+    "note": "Same share count in both years, no new shares, no buyback. Each bar on its own scale. Names revealed in “The Puzzle, Solved”."
+   }
   },
   {
    "id": "s2",
@@ -51,56 +94,76 @@
      "full": "Equity share",
      "plain": "A small, equal slice of ownership in a business. You become a small owner, not the holder of a lottery ticket.",
      "hi": "Share bas yahi hai: ek business ka ek chhota, barabar hissa.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut09",
+     "watch": 166,
+     "notPic": "cut01"
     },
     {
      "term": "Market cap",
      "full": "Market capitalisation",
      "plain": "The value of the whole company: price of one share times the total number of shares.",
      "hi": "Isi ko kehte hain market cap. Price ek share ka. Market cap poori company ka.",
-     "formula": "Market cap = share price × total shares"
+     "formula": "Market cap = share price × total shares",
+     "pic": "fa33",
+     "watch": 224
     },
     {
      "term": "Annual report",
      "full": "Annual report",
      "plain": "The company's own yearly document, with accounts checked by an auditor. The direct source, not a forward or a headline.",
      "hi": "Yeh company ka apna document hai, jiske accounts auditor check karta hai.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut32",
+     "watch": 288
     },
     {
      "term": "Shares outstanding",
      "full": "Shares outstanding",
      "plain": "The company's total number of shares. If you own one share, your slice is one out of this many.",
      "hi": "Isi number ko shares outstanding kehte hain.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut03",
+     "watch": 320
     },
     {
      "term": "EPS",
      "full": "Earnings per share",
      "plain": "Your one share's earnings for the year: the year's profit divided by the total number of shares.",
      "hi": "EPS, yaani earnings per share: aapke ek share ki saal bhar ki earnings.",
-     "formula": "EPS = profit for the year ÷ total shares"
+     "formula": "EPS = profit for the year ÷ total shares",
+     "pic": "fa01",
+     "watch": 338
     },
     {
      "term": "Diluted EPS",
      "full": "Diluted earnings per share",
      "plain": "What each share would earn if more shares were created later. Basic EPS uses today's share count.",
      "hi": "Diluted ka matlab hai: agar aage chal kar kuch aur shares ban jaayein, toh har share ki earnings kitni hogi.",
-     "formula": ""
+     "formula": "",
+     "pic": "fa05",
+     "watch": 353
     },
     {
      "term": "Face value",
      "full": "Face value",
      "plain": "The number printed on a share (₹1 for Asian Paints). An accounting label, not the market price.",
      "hi": "Yeh face value hai, ek accounting label. Share ka market price nahi.",
-     "formula": ""
+     "formula": "",
+     "pic": "fa21",
+     "watch": 372
     },
     {
      "term": "Standalone vs consolidated",
      "full": "Standalone and consolidated accounts",
      "plain": "Standalone is the company alone. Consolidated is the company plus its subsidiaries together. Both are correct; they measure different things.",
      "hi": "Standalone matlab sirf company khud. Consolidated matlab company aur uski subsidiaries, yaani uski apni doosri companies, sab milakar.",
-     "formula": ""
+     "formula": "",
+     "pic": [
+      "cut23",
+      "cut19"
+     ],
+     "watch": 444
     }
    ],
    "cases": [
@@ -148,7 +211,45 @@
      ],
      "evidence": [],
      "inference": "An expensive share is not a big company, and a cheap share is not a small one. With about ₹1.3 lakh you could buy one MRF share or about 7,400 Yes Bank shares, and your slice of a same-size company is the same either way.",
-     "watch": 138
+     "watch": 194,
+     "pic": "fa20",
+     "anim": "mcap",
+     "sides": [
+      {
+       "name": "MRF",
+       "pic": "pic03",
+       "n": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "name": "Yes Bank",
+       "pic": "pic04",
+       "n": [
+        3,
+        4,
+        5
+       ]
+      }
+     ],
+     "stepPics": {
+      "found": {
+       "pic": "fa33",
+       "t": 220
+      },
+      "nums": {
+       "t": 224
+      },
+      "infer": {
+       "pic": [
+        "cut03",
+        "cut04"
+       ],
+       "t": 262
+      }
+     }
     },
     {
      "company": "Asian Paints Ltd",
@@ -188,7 +289,22 @@
      ],
      "evidence": [],
      "inference": "The company's own report gives the same answer as the formula: price × shares = market cap. The contents page is the report's map: Financial review (from p. 60), Statutory Reports, then Financial Statements, standalone from p. 354 and consolidated from p. 452.",
-     "watch": 283
+     "watch": 283,
+     "pic": "cut32",
+     "stepPics": {
+      "found": {
+       "pic": "cut23",
+       "t": 295
+      },
+      "nums": {
+       "pic": "fa09",
+       "t": 310
+      },
+      "infer": {
+       "pic": "cut20",
+       "t": 421
+      }
+     }
     }
    ],
    "notes": [
@@ -196,7 +312,16 @@
     "Remember: the market decides the price, not the face value.",
     "Watch out: compare standalone EPS with standalone and consolidated with consolidated. Screener is a quick look; for any number your decision rests on, the filing has the final word."
    ],
-   "watch": 138
+   "watch": 138,
+   "pic": "pic01",
+   "notesPic": "fa33",
+   "anim": {
+    "type": "slice",
+    "total": 100,
+    "mine": 1,
+    "label": "1 of 100 equal parts = 1% of the stall, and 1% of its earnings"
+   },
+   "thumb": "cut09"
   },
   {
    "id": "s3",
@@ -209,28 +334,36 @@
      "full": "Dilution",
      "plain": "The company issues new shares. Same business, more slices, so each old slice gets smaller.",
      "hi": "Company naye shares issue kare. Business wahi, hisse zyada. Aapka slice chhota.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut37",
+     "watch": 655
     },
     {
      "term": "Buyback",
      "full": "Share buyback",
      "plain": "The company uses its own cash to buy its shares back from the market and cancels them, so each remaining shareholder's slice grows a little.",
      "hi": "Buyback mein company apne hi cash se market se shares khareedti hai, aur unhe cancel kar deti hai.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut38",
+     "watch": 669
     },
     {
      "term": "Split / bonus",
      "full": "Stock split or bonus issue",
      "plain": "Each slice is cut into smaller pieces. The share count rises, but your ownership stays the same.",
      "hi": "Har slice ke do tukde. Share count badha, lekin aapka hissa utna hi.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut40",
+     "watch": 677
     },
     {
      "term": "QIP / Preferential issue",
      "full": "Qualified Institutions Placement / preferential issue",
      "plain": "Ways of issuing new shares to chosen investors (a QIP places them with large institutional investors). News of such issues is filed on the exchange.",
      "hi": "QIP aur preferential issue, yaani chune hue investors ko naye shares.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut44",
+     "watch": 752
     }
    ],
    "cases": [
@@ -306,7 +439,28 @@
       }
      ],
      "inference": "This is dilution. Profit grew, but the slices became about 1.5X as many, so every old shareholder's slice shrank. What reaches your pocket is the per-share number, not the total profit.",
-     "watch": 618
+     "watch": 706,
+     "pic": "fa08",
+     "stepPics": {
+      "found": {
+       "pic": "cut37",
+       "t": 720
+      },
+      "nums": {
+       "t": 706
+      },
+      "infer": {
+       "pic": "pic08",
+       "t": 760
+      },
+      "doc": [
+       736,
+       745,
+       727,
+       727,
+       727
+      ]
+     }
     },
     {
      "company": "Infosys Ltd",
@@ -344,7 +498,24 @@
       }
      ],
      "inference": "The reverse of dilution: fewer shares made EPS grow a little faster than profit. A small difference, but it lands straight in your slice.",
-     "watch": 618
+     "watch": 779,
+     "pic": "cut38",
+     "stepPics": {
+      "found": {
+       "pic": "cut09",
+       "t": 791
+      },
+      "nums": {
+       "t": 794
+      },
+      "infer": {
+       "pic": "fa27",
+       "t": 821
+      },
+      "doc": [
+       779
+      ]
+     }
     }
    ],
    "notes": [
@@ -352,7 +523,21 @@
     "When a headline says 'profit up 30%', ask: how much did it grow per share?",
     "New shares are not always bad: if the new money lifts earnings per share, a smaller slice can be of a bigger shop."
    ],
-   "watch": 618
+   "watch": 618,
+   "pic": "pic01",
+   "notesPic": "fa27",
+   "anim": {
+    "type": "slices",
+    "base": 100,
+    "newParts": 25,
+    "labels": {
+     "start": "You own 1 of 100 parts: 1%",
+     "dilution": "25 new parts sold to a partner: 1 of 125 = 0.8%. You sold nothing.",
+     "buyback": "The company buys parts back and cancels them: fewer parts, so your one part is a bigger slice.",
+     "split": "Every part cut in two: you now hold 2 of 200, still 1%."
+    }
+   },
+   "thumb": "cut81"
   },
   {
    "id": "s4",
@@ -365,21 +550,27 @@
      "full": "Price-to-earnings multiple",
      "plain": "How many rupees the market pays for each ₹1 of yearly earnings, that is, how many years of earnings buyers will pay for.",
      "hi": "Doosra: market kitne saal ki earnings dene ko tayaar hai. Isi ko kehte hain multiple.",
-     "formula": "Price = EPS × multiple (P/E)"
+     "formula": "Price = EPS × multiple (P/E)",
+     "pic": "fa19",
+     "watch": 896
     },
     {
      "term": "Dividend",
      "full": "Dividend",
      "plain": "Cash the company pays out to shareholders. With buybacks, it forms the cash engine.",
      "hi": "Dividend seedha aapke bank account mein aata hai.",
-     "formula": ""
+     "formula": "",
+     "pic": "fa11",
+     "watch": 914
     },
     {
      "term": "Three engines",
      "full": "The three engines of return",
      "plain": "Any share's return comes from earnings per share, the multiple, and cash returned to you. Only these three.",
      "hi": "Yeh teen engines hain. Earnings. Multiple. Cash. Kisi bhi share ka return inhi teen se aata hai.",
-     "formula": ""
+     "formula": "",
+     "pic": "fa25",
+     "watch": 921
     }
    ],
    "cases": [
@@ -397,7 +588,21 @@
      ],
      "evidence": [],
      "inference": "A rising multiple can drive most of a return, but this engine does not always run.",
-     "watch": 831
+     "watch": 959,
+     "pic": "ep23",
+     "stepPics": {
+      "found": {
+       "pic": "cut52",
+       "t": 976
+      },
+      "nums": {
+       "t": 976
+      },
+      "infer": {
+       "pic": "fa25",
+       "t": 983
+      }
+     }
     },
     {
      "company": "Nifty 50 index (method from EP20, 'Indian Markets Falling')",
@@ -413,7 +618,21 @@
      ],
      "evidence": [],
      "inference": "A good economy and a good return are two different things. Over months, price mostly moves with mood; business growth shows over years.",
-     "watch": 831
+     "watch": 1039,
+     "pic": "ep20",
+     "stepPics": {
+      "found": {
+       "pic": "pic17",
+       "t": 1062
+      },
+      "nums": {
+       "t": 1047
+      },
+      "infer": {
+       "pic": "cut69",
+       "t": 1067
+      }
+     }
     }
    ],
    "notes": [
@@ -421,7 +640,60 @@
     "A share can fall 5% in a day; the company's earnings probably did not. That was mood.",
     "Course map: the multiple (P/E) is taught in full in Module 5, Lesson 23. Modules 2-4 (Lessons 4-22) open the earnings engine; Module 6 joins all three."
    ],
-   "watch": 831
+   "watch": 831,
+   "pic": "pic22",
+   "notesPic": "cut69",
+   "anim": {
+    "type": "engines",
+    "ledger": [
+     {
+      "label": "Start",
+      "e": 1,
+      "y": 20,
+      "p": 20,
+      "note": ""
+     },
+     {
+      "label": "Some years later",
+      "e": 2,
+      "y": 10,
+      "p": 20,
+      "note": "Earnings doubled, price stayed put"
+     },
+     {
+      "label": "Another case",
+      "e": 1,
+      "y": 40,
+      "p": 40,
+      "note": "Earnings same, price doubled"
+     }
+    ],
+    "unit": "₹ lakh",
+    "formula": "Price = EPS × multiple (P/E)",
+    "engines": [
+     {
+      "k": "Earnings per share",
+      "sub": "what the business earns, per share",
+      "pic": "pic22",
+      "t": 995
+     },
+     {
+      "k": "Multiple",
+      "sub": "how many years of earnings the market pays",
+      "pic": "pic23",
+      "t": 998
+     },
+     {
+      "k": "Cash returned",
+      "sub": "dividends and buybacks",
+      "pic": "pic24",
+      "clip": "img/l1/veo04-cash",
+      "t": 1005
+     }
+    ],
+    "tEngines": 921
+   },
+   "thumb": "fa25"
   },
   {
    "id": "s5",
@@ -434,14 +706,18 @@
      "full": "De-rating",
      "plain": "The market starts paying less for each ₹1 of earnings, so the multiple falls.",
      "hi": "Market ki language mein ise de-rating kehte hain.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut61",
+     "watch": 1179
     },
     {
      "term": "Re-rating",
      "full": "Re-rating",
      "plain": "The market starts paying more for each ₹1 of earnings, so the multiple rises.",
      "hi": "Ise kehte hain re-rating: market ab har ₹1 ki earnings ke liye pehle se zyada de raha hai.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut52",
+     "watch": 1248
     }
    ],
    "cases": [
@@ -496,7 +772,26 @@
       }
      ],
      "inference": "The earnings engine worked; the multiple engine worked in reverse (de-rating), taking back about as much as the business earned. The cash engine added a little. At the start the market was already pricing in very high expectations.",
-     "watch": 1140
+     "watch": 1159,
+     "pic": "pic05",
+     "stepPics": {
+      "found": {
+       "pic": "cut07",
+       "t": 1165
+      },
+      "nums": {
+       "pic": "cut62",
+       "t": 1174
+      },
+      "infer": {
+       "pic": "pic07",
+       "t": 1200
+      },
+      "doc": [
+       1165,
+       1165
+      ]
+     }
     },
     {
      "company": "Exide Industries Ltd",
@@ -558,7 +853,27 @@
       }
      ],
      "inference": "Most of this share's return came from the multiple engine (re-rating), that is, from the market's mood, not from the business's earnings. The filings show a lithium-ion cell plant being built through a subsidiary; we do not guess why the market raised the multiple. And mood can change in both directions.",
-     "watch": 1140
+     "watch": 1233,
+     "pic": "pic06",
+     "stepPics": {
+      "found": {
+       "pic": "cut08",
+       "t": 1237
+      },
+      "nums": {
+       "pic": "cut52",
+       "t": 1245
+      },
+      "infer": {
+       "pic": "fa32",
+       "t": 1281
+      },
+      "doc": [
+       1237,
+       1237,
+       1284
+      ]
+     }
     }
    ],
    "notes": [
@@ -566,7 +881,71 @@
     "Myth: a good company means a good return. Reality: a good company is necessary, not enough.",
     "Exide's 'flat' EPS is consolidated; its standalone EPS rose."
    ],
-   "watch": 1140
+   "watch": 1140,
+   "pic": [
+    "pic05",
+    "pic06"
+   ],
+   "notesPic": "fa29",
+   "anim": {
+    "type": "solved",
+    "cos": [
+     {
+      "name": "Page Industries",
+      "pic": "pic05",
+      "rows": [
+       {
+        "k": "Earnings engine",
+        "v": "EPS ₹305.35 → ₹684.81",
+        "x": 2.24,
+        "tag": "2.24×"
+       },
+       {
+        "k": "Multiple engine",
+        "v": "P/E 99.3× → 46.4×",
+        "x": 0.467,
+        "tag": "about half"
+       },
+       {
+        "k": "Share price",
+        "v": "₹30,317 → ₹31,775",
+        "x": 1.048,
+        "tag": "+4.8%"
+       }
+      ],
+      "cash": "Plus dividends of ₹2,290 a share, FY22-FY26",
+      "verdict": "The multiple took back about as much as the business earned: de-rating."
+     },
+     {
+      "name": "Exide Industries",
+      "pic": "pic06",
+      "rows": [
+       {
+        "k": "Earnings engine",
+        "v": "Consolidated EPS ₹9.53 → ₹10.05",
+        "x": 1.055,
+        "tag": "almost flat"
+       },
+       {
+        "k": "Multiple engine",
+        "v": "P/E 19.3× → 28.6×",
+        "x": 1.49,
+        "tag": "about 1.5X"
+       },
+       {
+        "k": "Share price",
+        "v": "₹183.60 → ₹287.90",
+        "x": 1.57,
+        "tag": "×1.57"
+       }
+      ],
+      "cash": "Standalone EPS rose 47%; “flat” is consolidated only.",
+      "verdict": "Most of the return came from the multiple: re-rating, the market's mood."
+     }
+    ],
+    "period": "FY21 → FY26 · prices: NSE closes 31 Mar 2021 → 30 Mar 2026"
+   },
+   "thumb": "pic06"
   },
   {
    "id": "s6",
@@ -580,7 +959,13 @@
     "Remember: the page an AI gives you is a claim too. Check it. The filing wins, always.",
     "The whole route: get the report from the company website or the exchange; quick look on Screener; quick search with any AI tool; final word from the report's page and its exact line."
    ],
-   "watch": 1373
+   "watch": 1373,
+   "pic": "robot",
+   "notesPic": "cut36",
+   "anim": {
+    "type": "aicheck",
+    "t": 1423
+   }
   }
  ],
  "takeaways": [
@@ -615,7 +1000,8 @@
     "Yes Bank is bigger, because it has more shares"
    ],
    "answer": 1,
-   "why": "Market cap, not the share price, measures size; multiplied out, the two were roughly equal."
+   "why": "Market cap, not the share price, measures size; multiplied out, the two were roughly equal.",
+   "sec": "s2"
   },
   {
    "q": "A chai stall has 100 equal parts and you own one. The owner sells 25 new parts to a partner. What happens to your stake?",
@@ -625,7 +1011,8 @@
     "It rises, because the stall now has more money"
    ],
    "answer": 1,
-   "why": "This is dilution: same one part, more parts in total, so your slice gets smaller."
+   "why": "This is dilution: same one part, more parts in total, so your slice gets smaller.",
+   "sec": "s3"
   },
   {
    "q": "IDFC FIRST Bank's profit grew about 30% a year on average from FY21 to FY26, but EPS only about 19%. What explains the gap?",
@@ -635,7 +1022,8 @@
     "The share price fell"
    ],
    "answer": 0,
-   "why": "New shares from QIPs and preferential issues spread the profit over more slices."
+   "why": "New shares from QIPs and preferential issues spread the profit over more slices.",
+   "sec": "s3"
   },
   {
    "q": "The stall earns ₹1 lakh and buyers pay 20 years of earnings (₹20 lakh). Earnings double to ₹2 lakh, but buyers now pay only 10 years. What is the price?",
@@ -645,7 +1033,8 @@
     "₹10 lakh"
    ],
    "answer": 1,
-   "why": "Price = earnings × multiple: ₹2 lakh × 10 = ₹20 lakh. Earnings doubled, price stayed put."
+   "why": "Price = earnings × multiple: ₹2 lakh × 10 = ₹20 lakh. Earnings doubled, price stayed put.",
+   "sec": "s4"
   },
   {
    "q": "Page Industries' EPS rose 2.24× from FY21 to FY26, yet its share ended about flat. Which engine worked against it?",
@@ -655,7 +1044,8 @@
     "The multiple engine: its P/E roughly halved (de-rating)"
    ],
    "answer": 2,
-   "why": "The P/E fell from 99.3× to 46.4×, taking back about as much as earnings added."
+   "why": "The P/E fell from 99.3× to 46.4×, taking back about as much as earnings added.",
+   "sec": "s5"
   },
   {
    "q": "An AI tool gives you a number from an annual report with a page reference. What should you do?",
@@ -665,7 +1055,8 @@
     "Ask a second AI tool and go with the majority"
    ],
    "answer": 1,
-   "why": "In our first run the AI gave p. 394 for a line on p. 395: the AI's page is a claim too, and the filing wins."
+   "why": "In our first run the AI gave p. 394 for a line on p. 395: the AI's page is a claim too, and the filing wins.",
+   "sec": "s6"
   }
  ],
  "sources": [
@@ -769,51 +1160,480 @@
  "chapters": [
   {
    "t": 0,
-   "label": "Two Companies, One Puzzle"
+   "label": "Two Companies, One Puzzle",
+   "pic": "pic08"
   },
   {
    "t": 100,
-   "label": "Welcome to Lesson 1"
+   "label": "Welcome to Lesson 1",
+   "pic": "fa05"
   },
   {
    "t": 138,
-   "label": "What Is a Share, Really?"
+   "label": "What Is a Share, Really?",
+   "pic": "cut09"
   },
   {
    "t": 283,
-   "label": "Inside Asian Paints' Annual Report"
+   "label": "Inside Asian Paints' Annual Report",
+   "pic": "cut32"
   },
   {
    "t": 410,
-   "label": "Where to Find These Numbers"
+   "label": "Where to Find These Numbers",
+   "pic": "cut20"
   },
   {
    "t": 618,
-   "label": "How Your Slice Changes"
+   "label": "How Your Slice Changes",
+   "pic": "pic01"
   },
   {
    "t": 831,
-   "label": "The Three Engines of Return"
+   "label": "The Three Engines of Return",
+   "pic": "fa25"
   },
   {
    "t": 987,
-   "label": "Three Engines at a Chai Shop"
+   "label": "Three Engines at a Chai Shop",
+   "pic": "pic23"
   },
   {
    "t": 1140,
-   "label": "The Puzzle, Solved: Page and Exide"
+   "label": "The Puzzle, Solved: Page and Exide",
+   "pic": "pic05"
   },
   {
    "t": 1326,
-   "label": "The Myth, and the Rule"
+   "label": "The Myth, and the Rule",
+   "pic": "cut69"
   },
   {
    "t": 1373,
-   "label": "Your Turn: Check It with AI"
+   "label": "Your Turn: Check It with AI",
+   "pic": "robot"
   },
   {
    "t": 1481,
-   "label": "Your Challenge, and What's Next"
+   "label": "Your Challenge, and What's Next",
+   "pic": "cut76"
   }
- ]
+ ],
+ "pics": {
+  "pic01": {
+   "src": "img/l1/pic01.webp",
+   "small": "img/l1/pic01-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A roadside chai stall, the lesson's running example"
+  },
+  "pic03": {
+   "src": "img/l1/pic03.webp",
+   "small": "img/l1/pic03-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A stack of tyres in a showroom"
+  },
+  "pic04": {
+   "src": "img/l1/pic04.webp",
+   "small": "img/l1/pic04-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Customers at a bank branch counter"
+  },
+  "pic05": {
+   "src": "img/l1/pic05.webp",
+   "small": "img/l1/pic05-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Shelves of folded innerwear in a store"
+  },
+  "pic06": {
+   "src": "img/l1/pic06.webp",
+   "small": "img/l1/pic06-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Rows of batteries on a workshop shelf"
+  },
+  "pic07": {
+   "src": "img/l1/pic07.webp",
+   "small": "img/l1/pic07-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "An investor on a sofa at night, frowning at his phone"
+  },
+  "pic08": {
+   "src": "img/l1/pic08.webp",
+   "small": "img/l1/pic08-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A man reading the newspaper at a tea stall"
+  },
+  "pic17": {
+   "src": "img/l1/pic17.webp",
+   "small": "img/l1/pic17-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A busy highway under construction: the economy kept growing"
+  },
+  "pic22": {
+   "src": "img/l1/pic22.webp",
+   "small": "img/l1/pic22-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "The chai stall busy, more cups going out"
+  },
+  "pic23": {
+   "src": "img/l1/pic23.webp",
+   "small": "img/l1/pic23-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A buyer makes the chai-stall owner an offer"
+  },
+  "pic24": {
+   "src": "img/l1/pic24.webp",
+   "small": "img/l1/pic24-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Evening: the owner counts the day's cash at the stall"
+  },
+  "cut01": {
+   "src": "img/l1/cut01.webp",
+   "w": 600,
+   "h": 291,
+   "kind": "cutout",
+   "alt": "A lottery ticket"
+  },
+  "cut03": {
+   "src": "img/l1/cut03.webp",
+   "w": 600,
+   "h": 402,
+   "kind": "cutout",
+   "alt": "One share certificate"
+  },
+  "cut04": {
+   "src": "img/l1/cut04.webp",
+   "w": 385,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A tall stack of share certificates"
+  },
+  "cut05": {
+   "src": "img/l1/cut05.webp",
+   "w": 600,
+   "h": 551,
+   "kind": "cutout",
+   "alt": "A family home"
+  },
+  "cut07": {
+   "src": "img/l1/cut07.webp",
+   "w": 600,
+   "h": 541,
+   "kind": "cutout",
+   "alt": "A pack of vests"
+  },
+  "cut08": {
+   "src": "img/l1/cut08.webp",
+   "w": 600,
+   "h": 508,
+   "kind": "cutout",
+   "alt": "A car battery"
+  },
+  "cut09": {
+   "src": "img/l1/cut09.webp",
+   "w": 600,
+   "h": 553,
+   "kind": "cutout",
+   "alt": "The chai stall"
+  },
+  "cut19": {
+   "src": "img/l1/cut19.webp",
+   "w": 334,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A stacked tiffin: separate boxes carried as one"
+  },
+  "cut20": {
+   "src": "img/l1/cut20.webp",
+   "w": 600,
+   "h": 292,
+   "kind": "cutout",
+   "alt": "A folded road map"
+  },
+  "cut23": {
+   "src": "img/l1/cut23.webp",
+   "w": 600,
+   "h": 563,
+   "kind": "cutout",
+   "alt": "One paint tin"
+  },
+  "cut32": {
+   "src": "img/l1/cut32.webp",
+   "w": 600,
+   "h": 417,
+   "kind": "cutout",
+   "alt": "A report with reading glasses"
+  },
+  "cut36": {
+   "src": "img/l1/cut36.webp",
+   "w": 425,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A checklist on a clipboard"
+  },
+  "cut37": {
+   "src": "img/l1/cut37.webp",
+   "w": 600,
+   "h": 406,
+   "kind": "cutout",
+   "alt": "A printing press turning out new paper"
+  },
+  "cut38": {
+   "src": "img/l1/cut38.webp",
+   "w": 600,
+   "h": 317,
+   "kind": "cutout",
+   "alt": "A boomerang: shares coming back"
+  },
+  "cut40": {
+   "src": "img/l1/cut40.webp",
+   "w": 600,
+   "h": 285,
+   "kind": "cutout",
+   "alt": "A chocolate bar cut into pieces"
+  },
+  "cut44": {
+   "src": "img/l1/cut44.webp",
+   "w": 600,
+   "h": 192,
+   "kind": "cutout",
+   "alt": "A handshake"
+  },
+  "cut52": {
+   "src": "img/l1/cut52.webp",
+   "w": 277,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A blue balloon, inflated"
+  },
+  "cut61": {
+   "src": "img/l1/cut61.webp",
+   "w": 266,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A blue balloon losing air"
+  },
+  "cut62": {
+   "src": "img/l1/cut62.webp",
+   "w": 600,
+   "h": 287,
+   "kind": "cutout",
+   "alt": "A red envelope with cash"
+  },
+  "cut69": {
+   "src": "img/l1/cut69.webp",
+   "w": 600,
+   "h": 317,
+   "kind": "cutout",
+   "alt": "A chameleon: mood changes colour"
+  },
+  "cut73": {
+   "src": "img/l1/cut73.webp",
+   "w": 442,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A padlock with its key: a match"
+  },
+  "cut76": {
+   "src": "img/l1/cut76.webp",
+   "w": 548,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "An old stone well"
+  },
+  "cut81": {
+   "src": "img/l1/cut81.webp",
+   "w": 396,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A second, new chai counter"
+  },
+  "ep23": {
+   "src": "img/l1/ep23.webp",
+   "w": 600,
+   "h": 338,
+   "kind": "cutout",
+   "alt": "Thumbnail of our episode EP23, India's Next 10 Years"
+  },
+  "ep20": {
+   "src": "img/l1/ep20.webp",
+   "w": 600,
+   "h": 338,
+   "kind": "cutout",
+   "alt": "Thumbnail of our episode EP20, Indian Markets Falling"
+  },
+  "fa01": {
+   "src": "img/l1/fa01.webp",
+   "w": 600,
+   "h": 325,
+   "kind": "cutout",
+   "alt": "A bundle of rupee notes"
+  },
+  "fa02": {
+   "src": "img/l1/fa02.webp",
+   "w": 600,
+   "h": 403,
+   "kind": "cutout",
+   "alt": "A stack of gold coins"
+  },
+  "fa05": {
+   "src": "img/l1/fa05.webp",
+   "w": 600,
+   "h": 386,
+   "kind": "cutout",
+   "alt": "An open book"
+  },
+  "fa07": {
+   "src": "img/l1/fa07.webp",
+   "w": 600,
+   "h": 421,
+   "kind": "cutout",
+   "alt": "A laptop"
+  },
+  "fa08": {
+   "src": "img/l1/fa08.webp",
+   "w": 600,
+   "h": 334,
+   "kind": "cutout",
+   "alt": "A magnifying glass"
+  },
+  "fa09": {
+   "src": "img/l1/fa09.webp",
+   "w": 482,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A calculator"
+  },
+  "fa11": {
+   "src": "img/l1/fa11.webp",
+   "w": 488,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A clay money pot"
+  },
+  "fa19": {
+   "src": "img/l1/fa19.webp",
+   "w": 600,
+   "h": 407,
+   "kind": "cutout",
+   "alt": "A desk calendar"
+  },
+  "fa20": {
+   "src": "img/l1/fa20.webp",
+   "w": 600,
+   "h": 243,
+   "kind": "cutout",
+   "alt": "A blank price tag"
+  },
+  "fa21": {
+   "src": "img/l1/fa21.webp",
+   "w": 600,
+   "h": 586,
+   "kind": "cutout",
+   "alt": "A rubber stamp"
+  },
+  "fa25": {
+   "src": "img/l1/fa25.webp",
+   "w": 600,
+   "h": 415,
+   "kind": "cutout",
+   "alt": "Three brass gears: the three engines"
+  },
+  "fa27": {
+   "src": "img/l1/fa27.webp",
+   "w": 600,
+   "h": 304,
+   "kind": "cutout",
+   "alt": "A folded newspaper"
+  },
+  "fa29": {
+   "src": "img/l1/fa29.webp",
+   "w": 600,
+   "h": 309,
+   "kind": "cutout",
+   "alt": "A judge's gavel"
+  },
+  "fa30": {
+   "src": "img/l1/fa30.webp",
+   "w": 600,
+   "h": 424,
+   "kind": "cutout",
+   "alt": "A case-file folder tied with string"
+  },
+  "fa32": {
+   "src": "img/l1/fa32.webp",
+   "w": 593,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A dial gauge"
+  },
+  "fa33": {
+   "src": "img/l1/fa33.webp",
+   "w": 600,
+   "h": 428,
+   "kind": "cutout",
+   "alt": "A brass balance scale"
+  },
+  "robot": {
+   "src": "img/l1/robot.webp",
+   "w": 344,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A small friendly robot: the AI helper"
+  },
+  "vwr09": {
+   "src": "img/l1/vwr09.webp",
+   "w": 360,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "The viewer, thinking it over"
+  },
+  "vwr03": {
+   "src": "img/l1/vwr03.webp",
+   "w": 442,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "The viewer, puzzled, phone in hand"
+  }
+ },
+ "duration": 1569,
+ "hero": {
+  "pic": "pic01",
+  "t": 151
+ },
+ "extraPics": {
+  "takeaways": "fa25",
+  "workbench": "robot",
+  "homework": "fa08",
+  "challenge": "cut76",
+  "quiz": "vwr09",
+  "sources": "fa30",
+  "recap": "cut76"
+ },
+ "extraWatch": {
+  "workbench": 1371,
+  "challenge": 1481,
+  "takeaways": 1326
+ }
 }

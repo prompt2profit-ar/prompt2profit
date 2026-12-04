@@ -26,7 +26,9 @@
      "full": "Price fell, so the money is gone",
      "plain": "The most common belief: a falling price means the money is lost, and a rising price means the investment was right. This lesson tests that belief.",
      "hi": "Price gira, matlab paisa doob gaya. Price badha, matlab investment sahi tha. Lekin kya sach mein aisa hai?",
-     "formula": ""
+     "formula": "",
+     "pic": "cut09",
+     "watch": 52
     }
    ],
    "cases": [],
@@ -34,7 +36,39 @@
     "Every company in this lesson is only an example, not a recommendation.",
     "By the end you should be able to tell a price that swings from money that is really lost, and know which game you are playing in the market."
    ],
-   "watch": 0
+   "watch": 0,
+   "pic": "pic22",
+   "thumb": "cut67",
+   "notesPic": "vwr03",
+   "anim": {
+    "type": "storm",
+    "t": 4,
+    "tEnd": 20,
+    "period": "Shares outstanding, FY16 → FY26 (31 March 2016 → 31 March 2026)",
+    "cos": [
+     {
+      "name": "Bharti Airtel",
+      "pic": "cut31",
+      "from": "3,997,400,102",
+      "to": "6,093,282,313",
+      "x": 1.524,
+      "tag": "about 1.5X",
+      "ending": "The business stood back up: profit was back from FY22.",
+      "src": "Bharti Airtel annual reports FY2015-16 (PDF p. 51) and FY2025-26 (PDF p. 123)"
+     },
+     {
+      "name": "Vodafone Idea",
+      "pic": "cut26",
+      "from": "3,600,509,378",
+      "to": "1,08,34,30,35,001",
+      "x": 30.09,
+      "tag": "about 30X",
+      "ending": "New shares kept coming: on 31 March 2026 the Government of India held 49.00%.",
+      "src": "Idea Cellular annual report FY2015-16, Note 3, p. 107; Vodafone Idea annual report FY2025-26, Note 21, p. 195, and p. 83"
+     }
+    ],
+    "note": "Both were hit by the same storm: cheap data, then old government (AGR) dues, and both share prices fell. Bars are to scale: each starts from its FY16 count."
+   }
   },
   {
    "id": "s2",
@@ -47,28 +81,36 @@
      "full": "Earnings (profit after all costs and tax)",
      "plain": "The company's profit after all expenses and tax.",
      "hi": "Earnings, yaani company ka profit, saare expenses aur tax ke baad.",
-     "formula": ""
+     "formula": "",
+     "pic": "fa25",
+     "watch": 107
     },
     {
      "term": "Three return engines",
      "full": "Earnings per share, multiple, cash returned",
      "plain": "Every share's return comes from three places: the company's earnings per share, the multiple the market pays for each ₹1 of those earnings, and the cash the company returns to you.",
      "hi": "Kisi bhi share ka return teen jagah se aata hai.",
-     "formula": ""
+     "formula": "",
+     "pic": "fa25",
+     "watch": 102
     },
     {
      "term": "De-rating",
      "full": "De-rating",
      "plain": "The market starts paying a lower multiple for the same earnings.",
      "hi": "Mehenga P/E, phir de-rating, yaani market ka multiple gir jaana.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut37",
+     "watch": 179
     },
     {
      "term": "A dividend is not a loss",
      "full": "Dividend and the share price",
      "plain": "When a dividend is paid, the share price falls by about the dividend, because that cash has moved out of the company and into your account.",
      "hi": "Paisa dooba nahi. Bas jeb badli.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut13",
+     "watch": 188
     }
    ],
    "cases": [],
@@ -77,7 +119,55 @@
     "Road 2, you overpay: a high P/E followed by de-rating. Road 3, your slice shrinks: new shares (dilution), the one nobody wrote in the comments.",
     "'The price fell' is not a road to permanent loss, because the price can come back."
    ],
-   "watch": 75
+   "watch": 75,
+   "pic": [
+    "cut12",
+    "cut33",
+    "cut30"
+   ],
+   "thumb": "fa25",
+   "notesPic": "cut08",
+   "anim": {
+    "type": "roads",
+    "t": 130,
+    "roads": [
+     {
+      "k": "The business breaks",
+      "sub": "Earnings never come back",
+      "pic": "cut12",
+      "more": "Fraud, scams and heavy debt: three reasons, one road.",
+      "t": 132
+     },
+     {
+      "k": "You overpay",
+      "sub": "The multiple never comes back",
+      "pic": "cut33",
+      "more": "A high P/E, then de-rating. Chapter 2 shows it with DMart.",
+      "t": 179
+     },
+     {
+      "k": "Your slice shrinks",
+      "sub": "New shares, again and again",
+      "pic": "cut30",
+      "more": "The one nobody wrote in the comments. Vodafone Idea's shares grew about 30X, FY16 → FY26.",
+      "t": 200
+     }
+    ],
+    "nots": [
+     {
+      "k": "The price fell",
+      "sub": "Not a road: a price can come back",
+      "pic": "cut08",
+      "t": 143
+     },
+     {
+      "k": "A dividend was paid",
+      "sub": "Not a loss: 'Paisa dooba nahi. Bas jeb badli.'",
+      "pic": "cut13",
+      "t": 188
+     }
+    ]
+   }
   },
   {
    "id": "s3",
@@ -90,63 +180,87 @@
      "full": "Volatility",
      "plain": "The share price moving up and down day to day: the ship rocking.",
      "hi": "Share price ka roz upar-neeche hona, isi ko kehte hain volatility. Yeh jahaaz ka hilna hai.",
-     "formula": ""
+     "formula": "",
+     "pic": [
+      "cut57",
+      "cut23"
+     ],
+     "watch": 245
     },
     {
      "term": "Permanent loss of capital",
      "full": "Permanent loss of capital",
      "plain": "The business's value is gone and the price never comes back: the hole in the ship.",
      "hi": "Aur jab business ki value hi khatam ho jaaye, aur price kabhi wapas na aaye, use kehte hain permanent loss of capital. Yeh jahaaz ka hole hai.",
-     "formula": ""
+     "formula": "",
+     "pic": [
+      "cut58",
+      "cut24"
+     ],
+     "watch": 255
     },
     {
      "term": "Shares outstanding",
      "full": "Shares outstanding",
      "plain": "The company's total number of shares.",
      "hi": "Screen par dono ke shares outstanding hain, yaani company ke total shares.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut25",
+     "watch": 277
     },
     {
      "term": "AGR dues",
      "full": "Adjusted gross revenue dues",
      "plain": "Licence fee and spectrum charges that telecom companies owe the government, calculated on adjusted gross revenue.",
      "hi": "AGR, yaani adjusted gross revenue: is par telecom companies government ko license fee aur spectrum charges deti hain.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut27",
+     "watch": 313
     },
     {
      "term": "Rights issue",
      "full": "Rights issue",
      "plain": "New shares offered to existing shareholders at a fixed price.",
      "hi": "Phir rights issue, yaani existing shareholders ko naye shares, ek fixed price par.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut29",
+     "watch": 330
     },
     {
      "term": "FPO",
      "full": "Follow-on public offer",
      "plain": "A listed company's new share issue to the public.",
      "hi": "Phir FPO, yaani follow-on public offer: ek listed company ka public ke liye naya share issue.",
-     "formula": ""
+     "formula": "",
+     "pic": "pic17",
+     "watch": 338
     },
     {
      "term": "Dilution",
      "full": "Dilution",
      "plain": "Every new share makes each old share's slice of the company a little smaller.",
      "hi": "Har baar naye shares. Aur har baar, har purane share ka hissa thoda aur chhota. Isi ko kehte hain dilution.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut30",
+     "watch": 359
     },
     {
      "term": "Bonus shares",
      "full": "Bonus shares",
      "plain": "New shares given to existing shareholders, for example one new share for each share held; the price adjusts down.",
      "hi": "Us time company ne bonus shares bhi diye, yaani har share ke saath ek naya share.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut61",
+     "watch": 426
     },
     {
      "term": "Concall",
      "full": "Concall (earnings call)",
      "plain": "The company's call with investors, where management explains the results.",
      "hi": "Company ne apne concall mein, yaani investors ke saath call mein, khud bataya.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut62",
+     "watch": 476
     }
    ],
    "cases": [
@@ -270,7 +384,30 @@
       }
      ],
      "inference": "Shares grew about 30X and losses ran for seven straight years, so the old shareholder's slice kept shrinking while the shop did not grow. In the lesson's words: 'Hissa chhota, aur dukaan bhi nahi badhi.'",
-     "watch": 303
+     "watch": 303,
+     "pic": "cut26",
+     "stepPics": {
+      "found": {
+       "pic": "cut28",
+       "t": 13
+      },
+      "nums": {
+       "t": 297
+      },
+      "infer": {
+       "pic": "l1cut09",
+       "t": 386
+      },
+      "doc": [
+       325,
+       325,
+       329,
+       335,
+       344,
+       348,
+       320
+      ]
+     }
     },
     {
      "company": "Bharti Airtel Limited",
@@ -308,7 +445,25 @@
       }
      ],
      "inference": "New shares made the old slice smaller here too, but the business stood back up and earnings came back, so the shop grew bigger. New shares are not always bad: the question is whether the shop grows with the number of slices.",
-     "watch": 303
+     "watch": 303,
+     "pic": "cut31",
+     "stepPics": {
+      "found": {
+       "pic": "pic04",
+       "t": 304
+      },
+      "nums": {
+       "pic": "cut25",
+       "t": 292
+      },
+      "infer": {
+       "pic": "l1cut81",
+       "t": 378
+      },
+      "doc": [
+       320
+      ]
+     }
     },
     {
      "company": "Valiant Organics Limited",
@@ -379,7 +534,29 @@
       }
      ],
      "inference": "All three engines reversed at once, which is a reason to look harder, not a verdict. Whether it is a swing or a hole is a detailed research job of its own and is not decided in this lesson; Valiant is only an example of how to ask the question.",
-     "watch": 416
+     "watch": 416,
+     "pic": "pic27",
+     "stepPics": {
+      "found": {
+       "pic": "vwr16",
+       "t": 441
+      },
+      "nums": {
+       "pic": "fa25",
+       "t": 443
+      },
+      "infer": {
+       "pic": [
+        "cut57",
+        "cut58"
+       ],
+       "t": 487
+      },
+      "doc": [
+       476,
+       481
+      ]
+     }
     }
    ],
    "notes": [
@@ -387,7 +564,29 @@
     "When a price falls, the first question is not 'how much did it fall?' but 'is the ship rocking, or does it have a hole?' Earnings came back: swinging. They did not: a hole.",
     "Three checks after a big fall: is demand coming back, are prices steady, is EPS growing again? The answers are in the quarterly results and the concall, not in any tip."
    ],
-   "watch": 226
+   "watch": 226,
+   "pic": [
+    "cut57",
+    "cut58"
+   ],
+   "thumb": "cut58",
+   "notesPic": "cut47",
+   "anim": {
+    "type": "swing",
+    "clip": "img/l2/obj03-ship",
+    "poster": "img/l2/obj03-ship.jpg",
+    "tSwing": 232,
+    "tSink": 239,
+    "swing": {
+     "k": "Swinging = volatility",
+     "p": "The ship rocks, then rights itself. The price dips, the earnings come back, and so does the price."
+    },
+    "sink": {
+     "k": "Sinking = permanent loss of capital",
+     "p": "The ship has a hole. The business's value is gone, and the price never comes back."
+    },
+    "note": "Illustrative lines, not a real stock. From outside both ships look alike in a storm: the question is whether earnings come back."
+   }
   },
   {
    "id": "s4",
@@ -400,7 +599,9 @@
      "full": "Price-to-earnings multiple",
      "plain": "How many rupees the market pays for each ₹1 of yearly earnings. If no other buyer comes along, it is roughly how many years of today's earnings you need to recover your cost.",
      "hi": "₹1.25 crore ka price, ₹1 lakh ki earnings. P/E 125, yaani 125 saal.",
-     "formula": "P/E = price ÷ yearly earnings (illustration: ₹1.25 crore ÷ ₹1 lakh = 125)"
+     "formula": "P/E = price ÷ yearly earnings (illustration: ₹1.25 crore ÷ ₹1 lakh = 125)",
+     "pic": "vwr15",
+     "watch": 597
     }
    ],
    "cases": [
@@ -461,7 +662,25 @@
       }
      ],
      "inference": "The business did its job; the price paid was the problem. The question was the price, not the business, and the crowd's price was not value.",
-     "watch": 604
+     "watch": 604,
+     "pic": "pic06",
+     "stepPics": {
+      "found": {
+       "pic": "cut37",
+       "t": 629
+      },
+      "nums": {
+       "t": 644
+      },
+      "infer": {
+       "pic": "pic30",
+       "t": 605
+      },
+      "doc": [
+       622,
+       622
+      ]
+     }
     }
    ],
    "notes": [
@@ -469,7 +688,53 @@
     "Such a loss is not always permanent; it becomes permanent only if the high multiple never comes back. Years of waiting are also a financial and psychological cost.",
     "How to judge whether a multiple is too high comes in Module 5: Lesson 23 (multiples) and Lesson 26 (what the price assumes)."
    ],
-   "watch": 538
+   "watch": 538,
+   "pic": "pic29",
+   "thumb": "cut33",
+   "notesPic": "cut40",
+   "anim": {
+    "type": "dmart",
+    "t": 578,
+    "tDmart": 639,
+    "years": [
+     {
+      "k": "The chai stall",
+      "v": 125,
+      "label": "125 years",
+      "sub": "₹1.25 crore ÷ ₹1 lakh a year (illustration)",
+      "pic": "l1cut09"
+     },
+     {
+      "k": "DMart, 14 Oct 2021",
+      "v": 314,
+      "label": "about 300 years",
+      "sub": "P/E about 314: close ₹5,323.75 ÷ FY21 basic EPS ₹16.97",
+      "pic": "pic06"
+     }
+    ],
+    "rows": [
+     {
+      "k": "Business: consolidated net profit",
+      "v": "₹1,099.43 crore (FY21) → ₹2,969.86 crore (FY26)",
+      "x": 2.7,
+      "tag": "about 2.7X"
+     },
+     {
+      "k": "Multiple: P/E",
+      "v": "about 314 (14 Oct 2021) → about 87 (30 Mar 2026)",
+      "x": 0.277,
+      "tag": "about 87"
+     },
+     {
+      "k": "Share price: NSE close",
+      "v": "₹5,323.75 (14 Oct 2021) → ₹3,956.80 (30 Mar 2026)",
+      "x": 0.743,
+      "tag": "about 25% lower"
+     }
+    ],
+    "verdict": "The business grew. The early buyer's money did not: the price paid was the problem.",
+    "period": "Profit: Avenue Supermarts annual reports FY2020-21 p. 24 and FY2025-26 p. 42. P/E and prices: NSE closes and the same reports."
+   }
   },
   {
    "id": "s5",
@@ -482,14 +747,18 @@
      "full": "Time horizon",
      "plain": "When you will need this money. A mango tree is not judged in three months; a vegetable patch is ready in three. Both are fine: only the time frame differs.",
      "hi": "Yeh decide karta hai aapka time horizon. Yaani yeh paisa aapko kab chahiye.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut41",
+     "watch": 719
     },
     {
      "term": "Margin",
      "full": "Margin (money lent by the broker)",
      "plain": "Buying shares with a loan or broker margin means paying interest every day. If the price falls, the broker asks for more money; if you cannot add it, the broker can sell your shares, even at a price where selling makes no sense.",
      "hi": "Udhaar par har din interest lagta hai. Price gira, toh broker aur paisa maangta hai.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut64",
+     "watch": 764
     }
    ],
    "cases": [],
@@ -498,7 +767,37 @@
     "With borrowed money, time is not in your hands: 'Jahaaz sirf hil raha tha. Lekin aapka loss pakka ho gaya.' Many people chose the right company and did the right research, yet lost their capital because they could not manage their cash flow.",
     "A money-safety rule, not stock advice. Before every investment ask: 'Yeh paisa mujhe kab chahiye? Aur kya yeh paisa sach mein mera hai?' (When do I need this money? Is it really mine?)"
    ],
-   "watch": 710
+   "watch": 710,
+   "pic": [
+    "pic07",
+    "pic10"
+   ],
+   "thumb": "cut41",
+   "notesPic": [
+    "cut44",
+    "fa11"
+   ],
+   "anim": {
+    "type": "zoom",
+    "t1": 730,
+    "t10": 738,
+    "tMoney": 755,
+    "one": "Up close, one year: every dip looks like a disaster.",
+    "ten": "The same line over ten years: the swings look small.",
+    "clock": [
+     {
+      "k": "Need it next year?",
+      "p": "Fees or a household expense cannot wait out a swing.",
+      "pic": "cut44"
+     },
+     {
+      "k": "Borrowed money?",
+      "p": "Interest every day, and if the price falls the broker can sell your shares.",
+      "pic": "cut63"
+     }
+    ],
+    "note": "Illustrative line, not a real stock or index."
+   }
   },
   {
    "id": "s6",
@@ -511,42 +810,63 @@
      "full": "Investing",
      "plain": "Buying a slice of a business for what it earns, for years.",
      "hi": "Aap ek business ka hissa khareedte hain, uski earnings ke liye, saalon ke liye.",
-     "formula": ""
+     "formula": "",
+     "pic": [
+      "fa19",
+      "cut07"
+     ],
+     "watch": 848
     },
     {
      "term": "Trading",
      "full": "Trading",
      "plain": "Trying to catch short price moves, over days or weeks, rather than owning the business.",
      "hi": "Aap business nahi, price ke chhote moves pakadne ki koshish karte hain, dinon ya weeks mein.",
-     "formula": ""
+     "formula": "",
+     "pic": [
+      "fa34",
+      "cut17"
+     ],
+     "watch": 854
     },
     {
      "term": "Speculation",
      "full": "Speculation",
      "plain": "A bet on a story without proof: 'this share will fly'.",
      "hi": "Ek kahani par bet, bina proof ke.",
-     "formula": ""
+     "formula": "",
+     "pic": [
+      "cut18",
+      "cut02"
+     ],
+     "watch": 860
     },
     {
      "term": "Gambling",
      "full": "Gambling",
      "plain": "A bet where you have no edge at all: only luck.",
      "hi": "Jahan aapke paas koi edge hi nahi. Bas luck.",
-     "formula": ""
+     "formula": "",
+     "pic": "fa26",
+     "watch": 865
     },
     {
      "term": "F&O",
      "full": "Futures and options",
      "plain": "Contracts where a little money places a big bet, and the outcome is settled within days.",
      "hi": "F&O, yaani futures and options: aise contracts jinmein thode paise se badi bet lagti hai, aur faisla kuch hi dinon mein ho jaata hai.",
-     "formula": ""
+     "formula": "",
+     "pic": "cut21",
+     "watch": 900
     },
     {
      "term": "FY",
      "full": "Financial year",
      "plain": "April to March: FY24 is April 2023 to March 2024.",
      "hi": "FY, yaani financial year: April se March.",
-     "formula": ""
+     "formula": "",
+     "pic": "fa19",
+     "watch": 911
     }
    ],
    "cases": [
@@ -570,7 +890,21 @@
      ],
      "evidence": [],
      "inference": "The fastest game had the worst outcome for most individual players. People who want a fixed monthly income often pick exactly this game.",
-     "watch": 892
+     "watch": 892,
+     "pic": "cut20",
+     "stepPics": {
+      "found": {
+       "pic": "cut22",
+       "t": 915
+      },
+      "nums": {
+       "t": 915
+      },
+      "infer": {
+       "pic": "vwr08",
+       "t": 950
+      }
+     }
     }
    ],
    "notes": [
@@ -578,7 +912,46 @@
     "Ise note kar lijiye. Share market mein jo bhi aapko har mahine pakka return ka promise kare, wahin ruk jaiye. (Stop right there if anyone promises a fixed monthly return.)",
     "SEBI itself wrote: 'there can be no guarantees of assured returns in the securities market' (SEBI PR No. 02/2024, 13 Feb 2024). A business grows over years, not months."
    ],
-   "watch": 821
+   "watch": 821,
+   "pic": "pic11",
+   "thumb": "cut16",
+   "notesPic": "cut46",
+   "anim": {
+    "type": "games",
+    "t": 848,
+    "tSebi": 915,
+    "games": [
+     {
+      "k": "Investing",
+      "h": "years",
+      "p": "A slice of a business, for its earnings",
+      "pic": "fa19",
+      "on": true
+     },
+     {
+      "k": "Trading",
+      "h": "days, weeks",
+      "p": "Catching small price moves",
+      "pic": "fa34"
+     },
+     {
+      "k": "Speculation",
+      "h": "a story",
+      "p": "A bet without proof",
+      "pic": "cut02"
+     },
+     {
+      "k": "Gambling",
+      "h": "luck",
+      "p": "No edge at all",
+      "pic": "fa26"
+     }
+    ],
+    "lost": 93,
+    "lostLabel": "93 in every 100 individual F&O traders lost money",
+    "avg": "Average loss: about ₹2 lakh per trader, including transaction costs",
+    "period": "FY22 to FY24 · SEBI PR No. 22/2024, 23 Sep 2024, p. 1"
+   }
   },
   {
    "id": "s7",
@@ -591,7 +964,9 @@
      "full": "Market capitalisation",
      "plain": "The size of the whole company at a given price: the share price multiplied by the total number of shares.",
      "hi": "Company ka size, yaani market cap, hota hai price into total shares.",
-     "formula": "Market cap = share price × total shares"
+     "formula": "Market cap = share price × total shares",
+     "pic": "cut45",
+     "watch": 1001
     }
    ],
    "cases": [
@@ -646,14 +1021,62 @@
       }
      ],
      "inference": "A ₹10 price is the price of one very small piece of the company. A cheap price and a cheap business are two different things.",
-     "watch": 974
+     "watch": 974,
+     "pic": "fa20",
+     "stepPics": {
+      "found": {
+       "pic": "cut05",
+       "t": 1003
+      },
+      "nums": {
+       "t": 988
+      },
+      "infer": {
+       "pic": "l1cut09",
+       "t": 1009
+      },
+      "doc": [
+       988,
+       988
+      ]
+     }
     }
    ],
    "notes": [
     "Lekin yaad rakhiye. Share ka price akela kuch nahi batata. (A share price alone tells you nothing.)",
     "Reality: a price swing is volatility. Money is lost for good when the business breaks, you overpay, or new shares shrink your slice."
    ],
-   "watch": 974
+   "watch": 974,
+   "pic": "pic21",
+   "thumb": "fa20",
+   "notesPic": "cut45",
+   "anim": {
+    "type": "cheap",
+    "t": 979,
+    "tShares": 1003,
+    "tags": [
+     {
+      "v": "₹12.50",
+      "k": "Rights issue",
+      "p": "May 2019"
+     },
+     {
+      "v": "₹10",
+      "k": "Dues conversion",
+      "p": "Feb 2023; Apr 2025"
+     },
+     {
+      "v": "₹11",
+      "k": "FPO",
+      "p": "23 Apr 2024"
+     }
+    ],
+    "from": "3,600,509,378",
+    "to": "1,08,34,30,35,001",
+    "times": 30,
+    "period": "Shares outstanding 31 Mar 2016 → 31 Mar 2026 · share-capital notes, FY2015-16 p. 107 and FY2025-26 p. 195",
+    "punch": "A ₹10 share is the price of one very small piece. Cheap price ≠ cheap business."
+   }
   },
   {
    "id": "s8",
@@ -667,7 +1090,54 @@
     "Any question about this lesson? Ask in the comments; the host answers every question himself.",
     "Every number has a source. Find it. (Har number ka source hota hai. Dhoondhiye.)"
    ],
-   "watch": 1048
+   "watch": 1048,
+   "pic": "vwr05",
+   "thumb": "cut48",
+   "notesPic": "fa21",
+   "anim": {
+    "type": "aichat",
+    "t": 1113,
+    "tDivide": 1152,
+    "chats": [
+     {
+      "k": "Chat 1 · both reports uploaded",
+      "rows": [
+       [
+        "FY16",
+        "3,600,509,378",
+        "p. 12"
+       ],
+       [
+        "FY26",
+        "1,08,34,30,35,001",
+        "p. 195"
+       ]
+      ],
+      "ok": true
+     },
+     {
+      "k": "Chat 2 · new chat, nothing attached",
+      "rows": [
+       [
+        "FY16",
+        "answered anyway",
+        ""
+       ],
+       [
+        "FY26",
+        "answered anyway",
+        "page: not available"
+       ]
+      ],
+      "ok": false
+     }
+    ],
+    "stamp": "Which document?",
+    "from": "3,600,509,378",
+    "to": "1,08,34,30,35,001",
+    "result": "about 30",
+    "note": "Our run of 16 Nov 2026. The second chat answered with full confidence from 'the extracted report': the files of the earlier chat."
+   }
   }
  ],
  "takeaways": [
@@ -711,7 +1181,8 @@
     "Should I buy more now that it is cheaper?"
    ],
    "answer": 1,
-   "why": "Airtel and Vodafone Idea both fell in the same storm; the difference was whether earnings came back."
+   "why": "Airtel and Vodafone Idea both fell in the same storm; the difference was whether earnings came back.",
+   "sec": "s3"
   },
   {
    "q": "From FY16 to FY26, Vodafone Idea's shares grew about 30X and Airtel's about 1.5X. What does the 30X mainly tell an old Vodafone Idea shareholder?",
@@ -721,7 +1192,8 @@
     "The share price rose about 30 times."
    ],
    "answer": 0,
-   "why": "Every new share shrank each old share's slice, while the business did not grow with it: 'Hissa chhota, aur dukaan bhi nahi badhi.'"
+   "why": "Every new share shrank each old share's slice, while the business did not grow with it: 'Hissa chhota, aur dukaan bhi nahi badhi.'",
+   "sec": "s1"
   },
   {
    "q": "A chai stall earns ₹1 lakh a year and you pay ₹1.25 crore for it. What is its P/E, and what does it mean?",
@@ -731,7 +1203,8 @@
     "125: with no other buyer, about 125 years of today's earnings to recover your cost."
    ],
    "answer": 2,
-   "why": "P/E = price ÷ yearly earnings: ₹1.25 crore ÷ ₹1 lakh = 125, so 'P/E 125, yaani 125 saal'."
+   "why": "P/E = price ÷ yearly earnings: ₹1.25 crore ÷ ₹1 lakh = 125, so 'P/E 125, yaani 125 saal'.",
+   "sec": "s4"
   },
   {
    "q": "DMart's profit grew about 2.7X from FY21 to FY26, yet a buyer at the 14 October 2021 close was still about 25% down on 30 March 2026. Why?",
@@ -741,7 +1214,8 @@
     "DMart issued a large number of new shares."
    ],
    "answer": 1,
-   "why": "The question was the price, not the business: the crowd's price was not value."
+   "why": "The question was the price, not the business: the crowd's price was not value.",
+   "sec": "s4"
   },
   {
    "q": "A company pays a dividend and its share price drops by about the same amount. Has money been permanently lost?",
@@ -751,7 +1225,8 @@
     "No: the cash moved out of the company and into your account."
    ],
    "answer": 2,
-   "why": "The lesson corrects the 'high dividend' answer: 'Paisa dooba nahi. Bas jeb badli.'"
+   "why": "The lesson corrects the 'high dividend' answer: 'Paisa dooba nahi. Bas jeb badli.'",
+   "sec": "s2"
   },
   {
    "q": "Vodafone Idea issued new shares at ₹10, ₹11 and ₹12.50. What does a ₹10 price tell you on its own?",
@@ -761,7 +1236,8 @@
     "That it cannot fall much further."
    ],
    "answer": 0,
-   "why": "A ₹10 share is the price of one very small piece of the company; a cheap price and a cheap business are different things."
+   "why": "A ₹10 share is the price of one very small piece of the company; a cheap price and a cheap business are different things.",
+   "sec": "s7"
   }
  ],
  "sources": [
@@ -871,67 +1347,610 @@
  "chapters": [
   {
    "t": 0,
-   "label": "One Storm, Two Endings"
+   "label": "One Storm, Two Endings",
+   "pic": "pic22"
   },
   {
    "t": 75,
-   "label": "Welcome to Lesson 2"
+   "label": "Welcome to Lesson 2",
+   "pic": "l1thumb"
   },
   {
    "t": 150,
-   "label": "Your Answers, Sorted into Three Roads"
+   "label": "Your Answers, Sorted into Three Roads",
+   "pic": "cut12"
   },
   {
    "t": 226,
-   "label": "Swinging vs Sinking"
+   "label": "Swinging vs Sinking",
+   "pic": "pic24"
   },
   {
    "t": 303,
-   "label": "Airtel vs Vodafone Idea in the Filings"
+   "label": "Airtel vs Vodafone Idea in the Filings",
+   "pic": "pic04"
   },
   {
    "t": 416,
-   "label": "Valiant Organics: Swinging or Sinking?"
+   "label": "Valiant Organics: Swinging or Sinking?",
+   "pic": "pic27"
   },
   {
    "t": 538,
-   "label": "A Great Business at Too High a Price"
+   "label": "A Great Business at Too High a Price",
+   "pic": "pic29"
   },
   {
    "t": 604,
-   "label": "DMart: 300 Years of Earnings"
+   "label": "DMart: 300 Years of Earnings",
+   "pic": "pic06"
   },
   {
    "t": 710,
-   "label": "Your Time Horizon"
+   "label": "Your Time Horizon",
+   "pic": "cut41"
   },
   {
    "t": 754,
-   "label": "Borrowed Money and Your Clock"
+   "label": "Borrowed Money and Your Clock",
+   "pic": "cut64"
   },
   {
    "t": 821,
-   "label": "Four Games on One App"
+   "label": "Four Games on One App",
+   "pic": "pic11"
   },
   {
    "t": 892,
-   "label": "SEBI's F&O Study: 93 in 100 Lost"
+   "label": "SEBI's F&O Study: 93 in 100 Lost",
+   "pic": "cut22"
   },
   {
    "t": 931,
-   "label": "A Fixed Monthly Return?"
+   "label": "A Fixed Monthly Return?",
+   "pic": "cut46"
   },
   {
    "t": 974,
-   "label": "The Cheap-Share Trap"
+   "label": "The Cheap-Share Trap",
+   "pic": "pic21"
   },
   {
    "t": 1048,
-   "label": "Your Turn: Check It with AI"
+   "label": "Your Turn: Check It with AI",
+   "pic": "cut48"
   },
   {
    "t": 1169,
-   "label": "Today's Challenge and What's Next"
+   "label": "Today's Challenge and What's Next",
+   "pic": "fa08"
   }
- ]
+ ],
+ "pics": {
+  "pic04": {
+   "src": "img/l2/pic04.webp",
+   "small": "img/l2/pic04-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A telecom tower at dusk"
+  },
+  "pic06": {
+   "src": "img/l2/pic06.webp",
+   "small": "img/l2/pic06-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A bright supermarket aisle with full shelves"
+  },
+  "pic07": {
+   "src": "img/l2/pic07.webp",
+   "small": "img/l2/pic07-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A young mango sapling: fruit takes years"
+  },
+  "pic10": {
+   "src": "img/l2/pic10.webp",
+   "small": "img/l2/pic10-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A vegetable patch, ready in about 3 months"
+  },
+  "pic11": {
+   "src": "img/l2/pic11.webp",
+   "small": "img/l2/pic11-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A sunlit cricket ground: one ground, four games"
+  },
+  "pic17": {
+   "src": "img/l2/pic17.webp",
+   "small": "img/l2/pic17-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A printing press turning out new sheets"
+  },
+  "pic21": {
+   "src": "img/l2/pic21.webp",
+   "small": "img/l2/pic21-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Looking down a deep old stone well"
+  },
+  "pic22": {
+   "src": "img/l2/pic22.webp",
+   "small": "img/l2/pic22-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Two telecom towers under one storm cloud"
+  },
+  "pic23": {
+   "src": "img/l2/pic23.webp",
+   "small": "img/l2/pic23-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A road that splits in two: one storm, two endings"
+  },
+  "pic24": {
+   "src": "img/l2/pic24.webp",
+   "small": "img/l2/pic24-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A model ship floating in a glass water tank"
+  },
+  "pic27": {
+   "src": "img/l2/pic27.webp",
+   "small": "img/l2/pic27-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A chemicals plant (illustrative, not the company's plant)"
+  },
+  "pic29": {
+   "src": "img/l2/pic29.webp",
+   "small": "img/l2/pic29-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "The chai stall, buyers crowding the owner with bigger offers"
+  },
+  "pic30": {
+   "src": "img/l2/pic30.webp",
+   "small": "img/l2/pic30-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "An excited crowd, phones up, all leaning the same way"
+  },
+  "cut02": {
+   "src": "img/l2/cut02.webp",
+   "w": 398,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A paper rocket taking off"
+  },
+  "cut05": {
+   "src": "img/l2/cut05.webp",
+   "w": 600,
+   "h": 428,
+   "kind": "cutout",
+   "alt": "A cardboard carton: the share count"
+  },
+  "cut07": {
+   "src": "img/l2/cut07.webp",
+   "w": 600,
+   "h": 558,
+   "kind": "cutout",
+   "alt": "A wooden jigsaw piece: a part of the business"
+  },
+  "cut08": {
+   "src": "img/l2/cut08.webp",
+   "w": 350,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A sagging balloon: a price that fell"
+  },
+  "cut09": {
+   "src": "img/l2/cut09.webp",
+   "w": 600,
+   "h": 298,
+   "kind": "cutout",
+   "alt": "A soggy paper boat: 'the money is gone'"
+  },
+  "cut12": {
+   "src": "img/l2/cut12.webp",
+   "w": 600,
+   "h": 515,
+   "kind": "cutout",
+   "alt": "A cracked flower pot: the business breaks"
+  },
+  "cut13": {
+   "src": "img/l2/cut13.webp",
+   "w": 600,
+   "h": 457,
+   "kind": "cutout",
+   "alt": "An envelope with cash: the dividend"
+  },
+  "cut16": {
+   "src": "img/l2/cut16.webp",
+   "w": 182,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "Cricket stumps: which game are you playing?"
+  },
+  "cut17": {
+   "src": "img/l2/cut17.webp",
+   "w": 600,
+   "h": 421,
+   "kind": "cutout",
+   "alt": "A butterfly net: catching small moves"
+  },
+  "cut18": {
+   "src": "img/l2/cut18.webp",
+   "w": 600,
+   "h": 596,
+   "kind": "cutout",
+   "alt": "A soap bubble: a story without proof"
+  },
+  "cut20": {
+   "src": "img/l2/cut20.webp",
+   "w": 600,
+   "h": 314,
+   "kind": "cutout",
+   "alt": "A stack of study reports"
+  },
+  "cut21": {
+   "src": "img/l2/cut21.webp",
+   "w": 600,
+   "h": 200,
+   "kind": "cutout",
+   "alt": "A crowbar lifting a boulder: a small push, a big weight"
+  },
+  "cut22": {
+   "src": "img/l2/cut22.webp",
+   "w": 600,
+   "h": 300,
+   "kind": "cutout",
+   "alt": "An empty wallet"
+  },
+  "cut23": {
+   "src": "img/l2/cut23.webp",
+   "w": 396,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A metronome mid-tick: up and down"
+  },
+  "cut24": {
+   "src": "img/l2/cut24.webp",
+   "w": 492,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A leaking bucket: value draining away"
+  },
+  "cut25": {
+   "src": "img/l2/cut25.webp",
+   "w": 600,
+   "h": 395,
+   "kind": "cutout",
+   "alt": "A small stack of share certificates"
+  },
+  "cut26": {
+   "src": "img/l2/cut26.webp",
+   "w": 411,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A towering pile of share certificates, toppling"
+  },
+  "cut28": {
+   "src": "img/l2/cut28.webp",
+   "w": 600,
+   "h": 198,
+   "kind": "cutout",
+   "alt": "A very long bill unrolling: old government dues"
+  },
+  "cut29": {
+   "src": "img/l2/cut29.webp",
+   "w": 600,
+   "h": 409,
+   "kind": "cutout",
+   "alt": "A sealed invitation: a rights issue"
+  },
+  "cut30": {
+   "src": "img/l2/cut30.webp",
+   "w": 238,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A glass of juice being watered down: your slice shrinks"
+  },
+  "cut31": {
+   "src": "img/l2/cut31.webp",
+   "w": 600,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A tree stump with a fresh shoot: the business stood back up"
+  },
+  "cut33": {
+   "src": "img/l2/cut33.webp",
+   "w": 600,
+   "h": 506,
+   "kind": "cutout",
+   "alt": "An ordinary apple on a velvet cushion: you overpay"
+  },
+  "cut37": {
+   "src": "img/l2/cut37.webp",
+   "w": 600,
+   "h": 500,
+   "kind": "cutout",
+   "alt": "A brass scale tipped far over"
+  },
+  "cut40": {
+   "src": "img/l2/cut40.webp",
+   "w": 600,
+   "h": 272,
+   "kind": "cutout",
+   "alt": "A measuring tape: fair, or too high?"
+  },
+  "cut41": {
+   "src": "img/l2/cut41.webp",
+   "w": 600,
+   "h": 301,
+   "kind": "cutout",
+   "alt": "A brass telescope looking far ahead"
+  },
+  "cut44": {
+   "src": "img/l2/cut44.webp",
+   "w": 441,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "An alarm clock: when do I need this money?"
+  },
+  "cut45": {
+   "src": "img/l2/cut45.webp",
+   "w": 406,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A jar of marbles: market cap"
+  },
+  "cut46": {
+   "src": "img/l2/cut46.webp",
+   "w": 364,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A red stop paddle"
+  },
+  "cut47": {
+   "src": "img/l2/cut47.webp",
+   "w": 407,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A clipboard checklist"
+  },
+  "cut48": {
+   "src": "img/l2/cut48.webp",
+   "w": 600,
+   "h": 400,
+   "kind": "cutout",
+   "alt": "A small workbench: the AI Workbench"
+  },
+  "cut53": {
+   "src": "img/l2/cut53.webp",
+   "w": 600,
+   "h": 300,
+   "kind": "cutout",
+   "alt": "A torch lighting the way: research"
+  },
+  "cut57": {
+   "src": "img/l2/cut57.webp",
+   "w": 600,
+   "h": 195,
+   "kind": "cutout",
+   "alt": "A model ship, upright: swinging"
+  },
+  "cut58": {
+   "src": "img/l2/cut58.webp",
+   "w": 600,
+   "h": 195,
+   "kind": "cutout",
+   "alt": "The same ship with a hole in its hull: sinking"
+  },
+  "cut61": {
+   "src": "img/l2/cut61.webp",
+   "w": 600,
+   "h": 381,
+   "kind": "cutout",
+   "alt": "Two share certificates: a 1:1 bonus"
+  },
+  "cut62": {
+   "src": "img/l2/cut62.webp",
+   "w": 600,
+   "h": 321,
+   "kind": "cutout",
+   "alt": "A conference-call speakerphone: the concall"
+  },
+  "cut63": {
+   "src": "img/l2/cut63.webp",
+   "w": 600,
+   "h": 432,
+   "kind": "cutout",
+   "alt": "A taxi fare meter: interest, every day"
+  },
+  "cut64": {
+   "src": "img/l2/cut64.webp",
+   "w": 600,
+   "h": 411,
+   "kind": "cutout",
+   "alt": "Share certificates chained and padlocked: margin"
+  },
+  "cut67": {
+   "src": "img/l2/cut67.webp",
+   "w": 600,
+   "h": 388,
+   "kind": "cutout",
+   "alt": "One storm cloud"
+  },
+  "fa04": {
+   "src": "img/l2/fa04.webp",
+   "w": 600,
+   "h": 469,
+   "kind": "cutout",
+   "alt": "A bound annual report"
+  },
+  "fa26": {
+   "src": "img/l2/fa26.webp",
+   "w": 600,
+   "h": 478,
+   "kind": "cutout",
+   "alt": "A pair of dice: only luck"
+  },
+  "fa34": {
+   "src": "img/l2/fa34.webp",
+   "w": 443,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A stopwatch: days and weeks"
+  },
+  "vwr05": {
+   "src": "img/l2/vwr05.webp",
+   "w": 456,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "The viewer, worried, staring at his phone"
+  },
+  "vwr08": {
+   "src": "img/l2/vwr08.webp",
+   "w": 433,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "The viewer, over-excited, gripping his phone"
+  },
+  "vwr15": {
+   "src": "img/l2/vwr15.webp",
+   "w": 372,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "The viewer working it out on a calculator"
+  },
+  "vwr16": {
+   "src": "img/l2/vwr16.webp",
+   "w": 403,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "The viewer, surprised"
+  },
+  "vwr17": {
+   "src": "img/l2/vwr17.webp",
+   "w": 435,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "The viewer weighing two options"
+  },
+  "fa08": {
+   "src": "img/l1/fa08.webp",
+   "w": 600,
+   "h": 334,
+   "kind": "cutout",
+   "alt": "A magnifying glass"
+  },
+  "fa11": {
+   "src": "img/l1/fa11.webp",
+   "w": 488,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A clay money pot"
+  },
+  "fa19": {
+   "src": "img/l1/fa19.webp",
+   "w": 600,
+   "h": 407,
+   "kind": "cutout",
+   "alt": "A desk calendar"
+  },
+  "fa20": {
+   "src": "img/l1/fa20.webp",
+   "w": 600,
+   "h": 243,
+   "kind": "cutout",
+   "alt": "A blank price tag"
+  },
+  "fa21": {
+   "src": "img/l1/fa21.webp",
+   "w": 600,
+   "h": 586,
+   "kind": "cutout",
+   "alt": "A rubber stamp"
+  },
+  "fa25": {
+   "src": "img/l1/fa25.webp",
+   "w": 600,
+   "h": 415,
+   "kind": "cutout",
+   "alt": "Three brass gears: the three engines"
+  },
+  "vwr03": {
+   "src": "img/l1/vwr03.webp",
+   "w": 442,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "The viewer, puzzled, phone in hand"
+  },
+  "l1cut09": {
+   "src": "img/l1/cut09.webp",
+   "w": 600,
+   "h": 553,
+   "kind": "cutout",
+   "alt": "The chai stall from Lesson 1"
+  },
+  "l1cut81": {
+   "src": "img/l1/cut81.webp",
+   "w": 396,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "The same stall, grown: a second counter"
+  },
+  "l1thumb": {
+   "src": "img/m1/l1-thumb.webp",
+   "w": 640,
+   "h": 360,
+   "kind": "thumb",
+   "alt": "Lesson 1 video thumbnail, shown in this lesson's welcome"
+  },
+  "cut27": {
+   "src": "img/l2/cut27.webp",
+   "w": 600,
+   "h": 176,
+   "kind": "cutout",
+   "alt": "A glass prism splitting light: spectrum charges"
+  }
+ },
+ "hero": {
+  "pic": "pic23",
+  "t": 20
+ },
+ "duration": 1235,
+ "extraPics": {
+  "takeaways": [
+   "cut57",
+   "cut58"
+  ],
+  "workbench": "cut48",
+  "homework": "cut53",
+  "challenge": "fa08",
+  "quiz": "vwr17",
+  "sources": "fa04",
+  "recap": "cut12"
+ },
+ "extraWatch": {
+  "workbench": 1086,
+  "challenge": 1170,
+  "takeaways": 1035
+ }
 }

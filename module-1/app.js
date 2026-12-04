@@ -1,7 +1,8 @@
-/* Module 1 revision site, v2 (drill-down flow) · Fundamental Analysis with AI (Prompt 2 Profit)
-   Content lives in content/<lesson>.json; this file only renders it.
+/* Module 1 revision site, v3 (pilot: pictures from the lesson, watch-this-moment links, motion)
+   Fundamental Analysis with AI (Prompt 2 Profit). Content lives in content/<lesson>.json; this file only renders it.
    Every screen is one hash route. The tree: Module > Lesson > Chapter > concept / example step / notes.
-   Going deeper zooms in from the tapped tile, going back zooms out to it, Next/Prev slides sideways. */
+   v3 adds, where a lesson's JSON carries them: pics (the pictures from the video), a watch second on every
+   concept / example / step, one animated mechanism per chapter, "check yourself" questions and a timeline scrubber. */
 (function () {
   "use strict";
 
@@ -9,9 +10,10 @@
     number: 1,
     title: "Where Returns Come From",
     intro: "Three lessons on what you really own when you buy a share, where your return comes from, how money is lost for good, and how to tell evidence from noise.",
+    hero: { src: "img/m1/mod01.webp", small: "img/m1/mod01-s.webp", w: 1200, h: 1200, kind: "photo", alt: "Module 1 picture from the course map: a small shop on a desk" },
     lessons: [
-      { id: "l1", ready: true },
-      { id: "l2", ready: true },
+      { id: "l1", ready: true, thumb: { src: "img/m1/l1-thumb.webp", w: 640, h: 360, kind: "thumb", alt: "Lesson 1 video thumbnail: ₹1.28 lakh vs ₹17" } },
+      { id: "l2", ready: true, thumb: { src: "img/m1/l2-thumb.webp", w: 640, h: 360, kind: "thumb", alt: "Lesson 2 video thumbnail: Swinging or Sinking?" } },
       { id: "l3", ready: false, number: 3, title: "Tips, Narratives and the Evidence Ladder",
         teaser: "Tips, stories and forecasts: which ones can you trust, and how do you check them in the company's own filings?" }
     ],
@@ -25,7 +27,7 @@
   var app = document.getElementById("app"), trail = document.getElementById("trail"),
       backBtn = document.getElementById("back"), crumbs = document.getElementById("crumbs"), bbar = document.getElementById("bbar");
   var reduced = !!(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches);
-  var curKey = null, pendingDir = null, GALLERY = [];
+  var curKey = null, pendingDir = null, GALLERY = [], IO = null;
 
   /* ---------- icons (inline, no emoji) ---------- */
   var ICON = {
@@ -49,7 +51,9 @@
     found: '<circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/>',
     infer: '<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>',
     q: '<path d="M4 5h16v11H9l-5 4z"/>',
-    book: '<path d="M12 6c-2-1.5-5-2-8-1.5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-14c-3-.5-6 0-8 1.5zM12 6v14"/>'
+    book: '<path d="M12 6c-2-1.5-5-2-8-1.5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-14c-3-.5-6 0-8 1.5zM12 6v14"/>',
+    replay: '<path d="M4 12a8 8 0 1 0 2.3-5.6L4 8.7"/><path d="M4 4v4.7h4.7"/>',
+    gear: '<path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/><path d="M19.4 13.5l1.6 1.2-1.8 3.1-1.9-.7a7 7 0 0 1-1.8 1l-.3 2h-3.6l-.3-2a7 7 0 0 1-1.8-1l-1.9.7-1.8-3.1 1.6-1.2a7 7 0 0 1 0-2.1L3.4 10.2 5.2 7l1.9.7a7 7 0 0 1 1.8-1l.3-2h3.6l.3 2a7 7 0 0 1 1.8 1l1.9-.7 1.8 3.1-1.6 1.2a7 7 0 0 1 0 2.1z"/>'
   };
   function ic(n, cls) { return '<svg class="ic' + (cls ? " " + cls : "") + '" viewBox="0 0 24 24" aria-hidden="true">' + ICON[n] + "</svg>"; }
 
@@ -59,12 +63,35 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
-  function mmss(t) { var m = Math.floor(t / 60), s = t % 60; return m + ":" + (s < 10 ? "0" : "") + s; }
+  function mmss(t) { t = Math.max(0, Math.round(t)); var m = Math.floor(t / 60), s = t % 60; return m + ":" + (s < 10 ? "0" : "") + s; }
   function at(video, t) { return video + (t ? (video.indexOf("?") < 0 ? "?" : "&") + "t=" + t : ""); }
-  function ext(href, text, cls) {
-    return '<a href="' + esc(href) + '" target="_blank" rel="noopener"' + (cls ? ' class="' + cls + '"' : "") + ">" + text + "</a>";
+  function ext(href, text, cls, extra) {
+    return '<a href="' + esc(href) + '" target="_blank" rel="noopener"' + (cls ? ' class="' + cls + '"' : "") + (extra || "") + ">" + text + "</a>";
   }
-  function watch(video, t, text) { return ext(at(video, t), ic("play") + esc(text || ("Watch this part · " + mmss(t))), "watch"); }
+  /* "Watch · 2:18": every link opens the YouTube lesson at that second */
+  function watch(video, t, text, cls) {
+    if (t == null) return "";
+    return ext(at(video, t), ic("play") + "<span>" + esc(text || "Watch this moment") + ' · <b>' + mmss(t) + "</b></span>", "watch" + (cls ? " " + cls : ""), ' data-t="' + t + '"');
+  }
+  /* In-page player: the part of the YouTube lesson this screen is about. A poster first; YouTube loads only on tap. */
+  function vidId(video) { var m = /(?:youtu\.be\/|v=|embed\/)([\w-]{11})/.exec(video || ""); return m ? m[1] : ""; }
+  function clipEnd(d, t, chapterLevel) {
+    var c = [d.duration || 0];
+    d.sections.forEach(function (s) { c.push(s.watch); if (!chapterLevel) (s.cases || []).forEach(function (x) { c.push(x.watch); }); });
+    if (!chapterLevel) (d.chapters || []).forEach(function (x) { c.push(x.t); });
+    var best = d.duration || 0;
+    c.forEach(function (x) { if (x != null && x > t + 15 && x < best) best = x; });
+    return best;
+  }
+  function player(d, t, title, poster, chapterLevel) {
+    var id = vidId(d.video); if (!id || t == null) return "";
+    var e = clipEnd(d, t, chapterLevel), p = poster ? P(d, arr(poster)[0]) : null;
+    var bg = p ? (p.small || p.src) : "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg";
+    return '<section class="clip"><div class="clip-h"><span class="label">' + esc(title) + '</span><span class="clip-t">' + mmss(t) + " – " + mmss(e) + " · " + mmss(e - t) + " long</span></div>" +
+      '<div class="ytp" data-id="' + id + '" data-s="' + t + '" data-e="' + e + '"><img src="' + esc(bg) + '" alt="" loading="lazy">' +
+      '<button type="button" class="ytplay" aria-label="Play this part of the lesson here, ' + mmss(t) + " to " + mmss(e) + '"><span class="yt-btn">' + ic("play") + '</span><span class="yt-l">Play it here</span></button></div>' +
+      '<p class="clip-n">Plays on YouTube inside this page and stops at the end of this part. ' + ext(at(d.video, t), "Open in the YouTube app") + "</p></section>";
+  }
   function link(key, inner, cls, extra) { return '<a href="#' + key + '" data-key="' + key + '"' + (cls ? ' class="' + cls + '"' : "") + (extra || "") + ">" + inner + "</a>"; }
   function store(k, v) {
     if (v === undefined) {
@@ -82,8 +109,39 @@
   function shortCo(c) {
     return c.replace(/\s*\((from|method)[^)]*\)?.*$/i, "").replace(/\s+(Ltd|Limited)\b\.?/g, "").trim();
   }
+  function chipCo(c) { var m = /\(([^)]{2,14})\)/.exec(c); return m && !/^(from|method)/i.test(m[1]) ? m[1] : trunc(shortCo(c), 22); }
   function chTitle(s) { return s.chapter.replace(/^Chapter \d+\s*[:·]\s*/, ""); }
   function chNum(s) { var m = /^Chapter (\d+)/.exec(s.chapter); return m ? +m[1] : 0; }
+  function arr(x) { return x == null ? [] : Array.isArray(x) ? x : [x]; }
+
+  /* ---------- pictures from the lesson ---------- */
+  function P(d, id) { return id && typeof id === "object" ? id : d && d.pics && d.pics[id] || null; }
+  /* one <img>: lazy, sized, photos get a phone-size source */
+  function img(p, o) {
+    if (!p) return "";
+    o = o || {};
+    var lazy = o.eager ? ' fetchpriority="high"' : ' loading="lazy"';
+    var src = p.src, set = "";
+    if (p.small) {
+      set = ' srcset="' + p.small + " 640w, " + p.src + ' 1200w" sizes="' + (o.sizes || "(min-width: 1000px) 560px, 100vw") + '"';
+      if (o.preferSmall) src = p.small;
+    }
+    return '<img src="' + src + '"' + set + ' width="' + p.w + '" height="' + p.h + '" alt="' + esc(o.alt != null ? o.alt : p.alt) + '" decoding="async"' + lazy + (o.cls ? ' class="' + o.cls + '"' : "") + ">";
+  }
+  function capOf(p) { return p.kind === "thumb" ? "" : /^Thumbnail of our episode/.test(p.alt) ? "Our earlier episode, shown in the lesson" : "Illustration from the lesson"; }
+  /* a picture block: photo (wide) or cut-out (on a soft disc). ids may be a list (shown side by side). */
+  function fig(d, ids, o) {
+    o = o || {};
+    var list = arr(ids).map(function (id) { return P(d, id); }).filter(Boolean);
+    if (!list.length) return "";
+    var kind = list[0].kind === "photo" ? "photo" : "cut";
+    var h = '<figure class="fig ' + kind + (list.length > 1 ? " pair" : "") + (o.cls ? " " + o.cls : "") + '"><div class="fimg">' +
+      list.map(function (p, i) { return '<span class="fi' + (o.not && i === 0 ? "" : "") + '">' + img(p, { eager: o.eager, sizes: o.sizes }) + "</span>"; }).join("") +
+      (o.t != null && o.video ? ext(at(o.video, o.t), ic("play") + "<span>Watch · <b>" + mmss(o.t) + "</b></span>", "fwatch", ' data-t="' + o.t + '"') : "") + "</div>";
+    if (o.cap !== false) h += '<figcaption>' + esc(o.cap || capOf(list[0])) + "</figcaption>";
+    return h + "</figure>";
+  }
+  function thumbIn(d, id, cls) { var p = P(d, arr(id)[0]); return p ? '<span class="tp ' + (p.kind === "photo" || p.kind === "thumb" ? "ph" : "ct") + (cls ? " " + cls : "") + '">' + img(p, { alt: "", preferSmall: true, sizes: "120px" }) + "</span>" : ""; }
 
   /* ---------- the tree ---------- */
   function add(n) { n.ord = ORDER.length; ORDER.push(n.key); NODES[n.key] = n; return n; }
@@ -167,41 +225,82 @@
     if (t.kind === "chapter" && from && from.depth === 3 && from.parent === t.key) return "Chapter overview";
     return t.label;
   }
+  /* ---------- levels: what each screen is, in words, for the trail and Previous / Next ---------- */
+  function hubOf(n) { while (n && n.kind !== "hub") n = n.parent == null ? null : NODES[n.parent]; return n; }
+  function chaptersOf(h) { return h && h.flow ? h.flow.filter(function (x) { return x.kind === "chapter"; }) : []; }
+  function lvl(t) {
+    if (!t) return { tag: "", name: "", icon: "left" };
+    var h = hubOf(t), chs = chaptersOf(h);
+    switch (t.kind) {
+      case "home": return { tag: "Module " + MODULE.number, name: "All lessons", icon: "book", short: "Module " + MODULE.number };
+      case "glossary": return { tag: "Glossary", name: "Every term", icon: "gloss", short: "Glossary" };
+      case "hub": return { tag: "Lesson " + t.d.number + " overview", name: t.title, icon: "book", short: "Lesson " + t.d.number };
+      case "chapter": var i = chs.indexOf(t) + 1;
+        return { tag: "Part " + i + " of " + chs.length + (t.num ? " · Chapter " + t.num : ""), name: t.title, icon: "num", num: i, short: trunc(t.title, 24) };
+      case "concept": return { tag: "Idea " + (t.ci + 1) + " of " + t.s.concepts.length, name: t.title, icon: "concepts", short: "Idea " + (t.ci + 1) };
+      case "step": return { tag: "Example · step " + (t.j + 1) + " of " + t.steps.length, name: t.j ? shortCo(t.c.company) + " · " + t.st.label : shortCo(t.c.company), icon: "doc", short: chipCo(t.c.company) };
+      case "notes": return { tag: "Notes", name: "Things to note", icon: "notes", short: "Notes" };
+      case "recap": return { tag: "Before the lesson", name: t.title, icon: "recap", short: "Recap" };
+      default: return { tag: "After the lesson", name: t.title, icon: t.icon || "take", short: t.crumb };
+    }
+  }
+  function ctag(t) {
+    var L = lvl(t);
+    switch (t.kind) {
+      case "home": return "All lessons";
+      case "hub": return "Lesson " + t.d.number;
+      case "chapter": var chs = chaptersOf(hubOf(t)); return "Part " + (chs.indexOf(t) + 1) + "/" + chs.length;
+      case "concept": return "Idea " + (t.ci + 1) + "/" + t.s.concepts.length;
+      case "step": return "Step " + (t.j + 1) + "/" + t.steps.length;
+      case "recap": return "Before lesson";
+      case "notes": return "Notes";
+      case "glossary": return "Glossary";
+      default: return "After lesson";
+    }
+  }
+  function lvlIcon(L) { return L.icon === "num" ? '<span class="lnum">' + L.num + "</span>" : ic(L.icon); }
   function chain(n) { var c = []; while (n) { c.unshift(n); n = n.parent == null ? null : NODES[n.parent]; } return c; }
+  function sectionAt(d, t) { var best = d.sections[0]; d.sections.forEach(function (s) { if (s.watch <= t && s.watch >= best.watch) best = s; }); return best; }
 
   /* ---------- shared bits ---------- */
   function vhead(eyebrow, title, extra, cls) {
     return '<header class="vhead' + (cls ? " " + cls : "") + '"><div class="eyebrow">' + eyebrow + "</div><h1>" + esc(title) + "</h1>" + (extra || "") + "</header>";
   }
   function footer() {
-    return '<footer class="foot"><p class="disc"><b>For education only.</b> Nothing here is investment advice or a recommendation to buy, sell or hold any security. Every company is a teaching example. Numbers are from the company filings named under each example, for the periods stated; always check the original filing yourself.</p>' +
+    return '<footer class="foot"><p class="disc"><b>For education only.</b> Nothing here is investment advice or a recommendation to buy, sell or hold any security. Every company is a teaching example. Numbers are from the company filings named under each example, for the periods stated; always check the original filing yourself. Pictures marked “Illustration from the lesson” are illustrations, not company evidence; filing pages are labelled as filing pages.</p>' +
       "<p>Questions on a lesson? Ask in that lesson's YouTube comments. Apurv answers every question there, in the comments.</p>" +
       "<p>Prompt Book: " + ext(MODULE.promptBook.en, "English") + " · " + ext(MODULE.promptBook.hi, "Hindi (Hinglish)") + "</p>" +
       "<p>Fundamental Analysis with AI · by Apurv Raj · Prompt 2 Profit</p></footer>";
   }
-  function mini() { return '<p class="mini">For education only, not investment advice. Numbers are from the filings named, for the periods stated.</p>'; }
+  function mini() { return '<p class="minid">For education only, not investment advice. Numbers are from the filings named, for the periods stated.</p>'; }
   function bar(done, of) { var p = of ? Math.round(done * 100 / of) : 0; return '<span class="prog" title="' + done + " of " + of + ' screens seen"><i style="width:' + p + '%"></i></span>'; }
-  function tile(key, icon, eb, title, sub, seen, cls) {
-    return link(key, '<span class="ti">' + ic(icon) + "</span>" + '<span class="tb"><span class="eb">' + eb + "</span><b>" + esc(title) + "</b>" + (sub ? '<span class="sub">' + esc(sub) + "</span>" : "") + "</span>" +
-      (seen ? '<span class="tick" title="Seen">' + ic("check") + "</span>" : "") + '<span class="chev">' + ic("right") + "</span>", "tile" + (cls ? " " + cls : "") + (seen ? " seen" : ""));
+  function tile(key, icon, eb, title, sub, seen, cls, pic) {
+    return link(key, (pic || '<span class="ti">' + ic(icon) + "</span>") + '<span class="tb"><span class="eb">' + eb + "</span><b>" + esc(title) + "</b>" + (sub ? '<span class="sub">' + esc(sub) + "</span>" : "") + "</span>" +
+      (seen ? '<span class="tick" title="Seen">' + ic("check") + "</span>" : "") + '<span class="chev">' + ic("right") + "</span>", "tile" + (pic ? " haspic" : "") + (cls ? " " + cls : "") + (seen ? " seen" : ""));
+  }
+  function nextRow(n, ch) {
+    var nx = n.nextKey;
+    return '<div class="btns endrow">' + link(ch.key, ic("left") + "Chapter overview", "btn ghost") + (nx != null ? link(nx, "Next: " + esc(trunc(navLabel(nx, n), 34)) + " " + ic("right"), "btn primary") : "") + "</div>";
   }
 
   /* ---------- views ---------- */
   function vHome() {
-    var h = vhead("Module " + MODULE.number + " · Revision", MODULE.title,
-      '<p class="lead">' + esc(MODULE.intro) + "</p>" +
-      '<p class="muted">Pick a lesson. It opens into its chapters, and each chapter opens into its concepts, the examples from the video and the filing pages behind them. Back and the trail on top take you out again.</p>');
-    h += '<div class="spread lessons">';
+    var h = '<section class="mhero spread"><div class="mh-t"><div class="eyebrow light">Module ' + MODULE.number + " · Revision</div><h1>" + esc(MODULE.title) + "</h1>" +
+      '<p class="lead">' + esc(MODULE.intro) + '</p><p class="mh-how">Pick a lesson. It opens into its chapters, each with the pictures from the video, the examples worked step by step, and a link to the exact moment in the lesson.</p></div>' +
+      '<div class="mh-p">' + img(MODULE.hero, { eager: true, preferSmall: true, sizes: "(min-width: 1000px) 420px, 60vw" }) + "</div></section>";
+    h += '<div class="label">The lessons</div><div class="spread lessons">';
     MODULE.lessons.forEach(function (L) {
       if (!L.ready || !DATA[L.id]) {
-        h += '<div class="ltile soon"><div class="lnum">L' + L.number + '</div><div class="tb"><span class="eb">Lesson ' + L.number + ' · <span class="pill soon">Coming soon</span></span><b>' + esc(L.title) + '</b><span class="sub">' + esc(L.teaser) + "</span></div></div>";
+        h += '<div class="ltile soon"><div class="lthumb none"><span>L' + L.number + '</span></div><div class="tb"><span class="eb">Lesson ' + L.number + ' · <span class="pill soon">Coming soon</span></span><b>' + esc(L.title) + '</b><span class="sub">' + esc(L.teaser) + "</span></div></div>";
         return;
       }
       var d = DATA[L.id], hub = NODES[d.id], nCases = 0, best = store("quiz." + d.id), sn = seenOf(hub.leafKeys);
       d.sections.forEach(function (s) { nCases += s.cases.length; });
-      h += link(d.id, '<div class="lnum">L' + d.number + '</div><div class="tb"><span class="eb">Lesson ' + d.number + "</span><b>" + esc(d.title) + '</b><span class="sub">' + esc(d.bigIdea) + "</span>" +
+      h += '<div class="ltile">' + link(d.id, '<span class="lthumb">' + img(L.thumb, { eager: true }) + '<span class="lplay">' + ic("right") + "</span></span>" +
+        '<span class="tb"><span class="eb">Lesson ' + d.number + "</span><b>" + esc(d.title) + '</b><span class="sub">' + esc(d.bigIdea) + "</span>" +
         '<span class="meta">' + d.sections.length + " parts · " + nCases + " examples · " + d.quiz.length + " quiz questions" + (best ? ' · <span class="score">Best quiz: ' + best.score + "/" + best.of + "</span>" : "") + "</span>" +
-        (sn ? bar(sn, hub.leafKeys.length) : "") + '</div><span class="chev">' + ic("right") + "</span>", "ltile");
+        (sn ? bar(sn, hub.leafKeys.length) : "") + "</span>", "lmain") +
+        '<div class="lacts">' + link(d.id, (sn ? "Continue revising" : "Start revising") + " " + ic("right"), "btn primary") + ext(d.video, ic("play") + "Watch on YouTube", "btn yt", ' data-t="0"') + "</div></div>";
     });
     h += '</div><div class="spread tiles two">' +
       tile("glossary", "gloss", "Every term", "Glossary", "Each term from the module, one tap from the screen that explains it.") +
@@ -210,101 +309,383 @@
     return h + footer();
   }
 
+  /* timeline scrubber: the video's own chapters, with the picture shown at that moment */
+  function scrubber(d) {
+    if (!d.duration || !d.chapters || !d.chapters.length) return "";
+    var ticks = d.chapters.map(function (c, i) {
+      return '<button class="stk" data-i="' + i + '" style="left:' + (c.t * 100 / d.duration).toFixed(2) + '%" aria-label="' + esc(c.label + ", " + mmss(c.t)) + '"><i></i></button>';
+    }).join("");
+    var strip = d.chapters.map(function (c, i) {
+      return '<button class="sth" data-i="' + i + '">' + thumbIn(d, c.pic) + '<span class="stl"><code>' + mmss(c.t) + "</code>" + esc(c.label) + "</span></button>";
+    }).join("");
+    return '<section class="scrub" id="scrub"><div class="sc-head"><span class="eyebrow light">The video, moment by moment</span><span class="sc-time" id="scTime">0:00 / ' + mmss(d.duration) + "</span></div>" +
+      '<div class="sc-stage" id="scStage"></div>' +
+      '<div class="sc-rail"><input type="range" id="scRange" min="0" max="' + d.duration + '" step="1" value="0" aria-label="Move along the lesson video">' + '<div class="sc-ticks">' + ticks + "</div></div>" +
+      '<div class="sc-strip hscroll" id="scStrip">' + strip + "</div></section>";
+  }
+
   function vHub(n) {
-    var d = n.d, last = store("last." + d.id);
-    var h = vhead("Module " + d.module + " · Lesson " + d.number, d.title,
-      '<p class="lead">' + esc(d.hook) + "</p>" +
-      '<div class="rule"><div class="k">The rule</div><div class="hi">“' + esc(d.rule.hi) + '”</div><div class="en">' + esc(d.rule.en) + "</div></div>" +
-      '<div class="btns">' + ext(d.video, ic("play") + "Watch the full lesson", "btn red") +
-      (last && NODES[last] && NODES[last].d === d ? link(last, "Continue: " + esc(trunc(NODES[last].label, 38)) + " " + ic("right"), "btn primary") : link(n.flow[0].key, "Start the lesson " + ic("right"), "btn primary")) + "</div>");
+    var d = n.d, last = store("last." + d.id), hero = d.hero ? P(d, d.hero.pic) : null;
+    var h = '<div class="lhero' + (hero ? "" : " nopic") + '"><div class="lh-t">' + vhead("Module " + d.module + " · Lesson " + d.number, d.title,
+      '<p class="lead">' + esc(d.hook) + "</p>") +
+      '<div class="btns">' + ext(d.video, ic("play") + "Watch the full lesson", "btn yt", ' data-t="0"') +
+      (last && NODES[last] && NODES[last].d === d ? link(last, "Continue: " + esc(trunc(NODES[last].label, 38)) + " " + ic("right"), "btn primary") : link(n.flow[0].key, "Start the lesson " + ic("right"), "btn primary")) + "</div></div>" +
+      (hero ? '<div class="lh-p">' + fig(d, d.hero.pic, { eager: true, t: d.hero.t, video: d.video }) + "</div>" : "") + "</div>";
+    h += '<div class="rule"><div class="k">The rule</div><div class="hi">“' + esc(d.rule.hi) + '”</div><div class="en">' + esc(d.rule.en) + "</div></div>";
     if (d.recapOfL1) h += '<div class="spread">' + tile(d.id + "-recap", "recap", "Before you start", "Lesson 1's challenge, answered", trunc(d.recapOfL1.challenge, 90), SEEN[d.id + "-recap"], "recapt") + "</div>";
+    h += scrubber(d);
     h += '<div class="label">The lesson, step by step</div><ol class="path spread">';
     n.flow.forEach(function (c) {
       if (c.kind !== "chapter") return;
       var s = c.s, nc = (s.concepts || []).length, nx = (s.cases || []).length, sn = seenOf(c.leaves.map(function (x) { return x.key; })), all = c.leaves.length, done = all && sn === all;
       var meta = [nx ? plural(nx, "example") : "", nc ? plural(nc, "concept") : "", (s.notes || []).length ? plural(s.notes.length, "note") : ""].filter(Boolean).join(" · ");
-      h += "<li>" + link(c.key, '<span class="dot">' + (done ? ic("check") : c.si + 1) + '</span><span class="tb"><span class="eb">' + (c.num ? "Chapter " + c.num + " · " : "") + "from " + mmss(s.watch) + "</span><b>" + esc(c.title) + "</b>" +
+      h += "<li>" + link(c.key, '<span class="dot">' + (done ? ic("check") : c.si + 1) + "</span>" + (s.thumb || s.pic ? thumbIn(d, s.thumb || s.pic) : "") + '<span class="tb"><span class="eb">' + (c.num ? "Chapter " + c.num + " · " : "") + "from " + mmss(s.watch) + "</span><b>" + esc(c.title) + "</b>" +
         '<span class="sub">' + esc(meta) + "</span>" + (sn && !done ? bar(sn, all) : "") + '</span><span class="chev">' + ic("right") + "</span>", "node" + (done ? " done" : "")) + "</li>";
     });
     h += '</ol><div class="label">After the lesson</div><div class="spread tiles">';
+    var xp = d.extraPics || {};
     n.extras.forEach(function (x) {
       var sub = { takeaways: plural(d.takeaways.length, "key point"), workbench: "Try the prompt yourself", homework: plural((d.homework || []).length, "question") + " to research",
         challenge: "Answer it in the comments", quiz: plural(d.quiz.length, "question"), sources: "Video chapters and the filings used" }[x.kind];
       if (x.kind === "quiz") { var b = store("quiz." + d.id); if (b) sub += " · best " + b.score + "/" + b.of; }
-      h += tile(x.key, x.icon, x.crumb, x.title, sub, SEEN[x.key], "mini");
+      h += tile(x.key, x.icon, x.crumb, x.title, sub, SEEN[x.key], "mini", xp[x.kind] ? thumbIn(d, xp[x.kind]) : "");
     });
     return h + "</div>" + footer();
   }
 
+  /* ---------- the animated mechanisms (one per chapter, from the lesson's own numbers) ---------- */
+  function animBlock(n) {
+    var d = n.d, a = n.s.anim;
+    if (!a) return "";
+    var f = { puzzle: aPuzzle, slice: aSlice, slices: aSlices, engines: aEngines, solved: aSolved, aicheck: aAicheck,
+      storm: aStorm, roads: aRoads, swing: aSwing, dmart: aDmart, zoom: aZoom, games: aGames, cheap: aCheap, aichat: aAichat }[a.type];
+    return f ? '<section class="anim a-' + a.type + '" data-anim="' + a.type + '">' + f(d, a, n.s) + "</section>" : "";
+  }
+  function replayBtn() { return '<button class="replay" type="button">' + ic("replay") + "Replay</button>"; }
+  function aHead(k, t) { return '<div class="ah"><span class="eyebrow light">' + esc(k) + "</span>" + replayBtn() + "</div>" + (t ? "<h3>" + esc(t) + "</h3>" : ""); }
+
+  function aPuzzle(d, a) {
+    function co(c, cls) {
+      var mx = Math.max(c.eps[0], c.eps[1]);
+      var y1 = 100 - (c.price[0] - 80) / 1, y2 = 100 - (c.price[1] - 80);
+      return '<div class="pz ' + cls + '"><div class="pzn"><span class="pzl">' + cls.toUpperCase() + "</span>" + esc(c.name) + "</div>" +
+        '<div class="pzk">Earnings per share</div><div class="bars2">' +
+        c.eps.map(function (v, i) { return '<div class="b2"><span class="bv">' + esc(c.epsLabel[i]) + '</span><i style="--h:' + Math.round(v * 100 / mx) + '%"></i><span class="bx">' + (i ? "FY26" : "FY21") + "</span></div>"; }).join("") + "</div>" +
+        '<div class="pzk">Share price</div><svg class="pline" viewBox="0 0 200 100" preserveAspectRatio="none" aria-hidden="true"><line x1="0" y1="' + y1 + '" x2="200" y2="' + y1 + '" class="base"/><polyline points="4,' + y1 + " 196," + y2 + '" pathLength="1"/></svg>' +
+        '<div class="pzr">' + esc(c.priceLabel) + "</div></div>";
+    }
+    return aHead("See the puzzle", "Earnings went one way. The price went another.") +
+      '<div class="pzs">' + co(a.a, "a") + co(a.b, "b") + "</div>" + '<p class="anote">' + esc(a.period) + ". " + esc(a.note) + "</p>";
+  }
+
+  function grid(total, mine) {
+    var h = "";
+    for (var i = 0; i < total; i++) h += "<i" + (mine.indexOf(i) >= 0 ? ' class="me"' : "") + ' style="--i:' + i + '"></i>';
+    return h;
+  }
+  function aSlice(d, a) {
+    var stall = P(d, "cut09");
+    return aHead("See it", "One share = one equal slice") +
+      '<div class="slw"><div class="stall">' + img(stall, { alt: "The chai stall, cut into 100 equal parts" }) + '<div class="sgrid g100">' + grid(a.total, [44]) + "</div></div>" +
+      '<div class="slr"><div class="big"><span class="cnt" data-to="1" data-suf="%">1%</span></div><p>' + esc(a.label) + "</p></div></div>";
+  }
+  function aSlices(d, a) {
+    var stall = P(d, "cut09"), L = a.labels;
+    return aHead("Try it", "Three ways your slice changes") +
+      '<div class="seg dark" role="group" aria-label="Choose a change">' +
+      [["start", "Start"], ["dilution", "Dilution"], ["buyback", "Buyback"], ["split", "Split / bonus"]].map(function (x, i) { return '<button type="button" data-st="' + x[0] + '"' + (i ? "" : ' class="on"') + ">" + x[1] + "</button>"; }).join("") + "</div>" +
+      '<div class="slw"><div class="stall">' + img(stall, { alt: "The chai stall, cut into equal parts" }) + '<div class="sgrid g125 st-start" id="sg">' + grid(a.base + a.newParts, [44]) + "</div></div>" +
+      '<div class="slr"><div class="big" id="slBig">1 of 100</div><p id="slTxt">' + esc(L.start) + "</p></div></div>" +
+      '<script type="application/json" class="sl-data">' + JSON.stringify(L).replace(/</g, "\\u003c") + "</script>";
+  }
+
+  function aEngines(d, a) {
+    var v = d.video;
+    var led = '<div class="ledger" role="table" aria-label="Chai stall: earnings × years = price"><div class="lr lh" role="row"><span>Earnings a year</span><span></span><span>Years paid</span><span></span><span>Price</span></div>' +
+      a.ledger.map(function (r, i) {
+        return '<div class="lr" role="row" style="--i:' + i + '"><span class="lk">' + esc(r.label) + '</span><span class="lv e">₹<b class="cnt" data-to="' + r.e + '">' + r.e + "</b> lakh</span><span class=\"lop\">×</span><span class=\"lv y\"><b class=\"cnt\" data-to=\"" + r.y + '">' + r.y + '</b></span><span class="lop">=</span><span class="lv p">₹<b class="cnt" data-to="' + r.p + '">' + r.p + "</b> lakh</span>" + (r.note ? '<span class="ln">' + esc(r.note) + "</span>" : "") + "</div>";
+      }).join("") + "</div>";
+    var eng = '<div class="engs">' + a.engines.map(function (e, i) {
+      var p = P(d, e.pic), media = e.clip && !reduced ?
+        '<video muted loop playsinline preload="none" poster="' + esc(p.small || p.src) + '" aria-label="' + esc(p.alt) + '" width="640" height="360"><source src="' + e.clip + '.webm" type="video/webm"><source src="' + e.clip + '.mp4" type="video/mp4"></video>' :
+        img(p, { preferSmall: true, sizes: "(min-width: 1000px) 300px, 100vw" });
+      return '<div class="eng e' + i + '" style="--i:' + i + '"><div class="em">' + media + '<span class="egear">' + ic("gear") + "</span></div>" +
+        '<div class="et"><b>' + esc(e.k) + "</b><span>" + esc(e.sub) + "</span>" + watch(v, e.t, "Watch", "sm") + "</div></div>";
+    }).join("") + "</div>";
+    return aHead("See it move", "Same stall, three prices") + led +
+      '<div class="formula big">' + esc(a.formula) + "</div>" +
+      '<h3 class="mt">The three engines, at one chai stall</h3>' + eng +
+      '<p class="anote">Return = earnings per share + multiple + cash returned. Only these three. ' + watch(v, a.tEngines, "Watch", "sm light") + "</p>";
+  }
+
+  function aSolved(d, a) {
+    function pane(c, i) {
+      return '<div class="sv" data-sv="' + i + '"' + (i ? " hidden" : "") + ">" + '<div class="svp">' + img(P(d, c.pic), { preferSmall: true, sizes: "(min-width: 1000px) 560px, 100vw" }) + '<span class="svn">' + esc(c.name) + "</span></div>" +
+        c.rows.map(function (r, j) {
+          var w = Math.max(-1, Math.min(1, Math.log(r.x) / Math.log(2.5))), up = r.x >= 1;
+          return '<div class="svr" style="--i:' + j + '"><div class="svk"><b>' + esc(r.k) + "</b><span>" + esc(r.v) + '</span></div><div class="svb"><i class="' + (Math.abs(r.x - 1) < 0.08 ? "flat" : up ? "up" : "down") + '" style="--w:' + Math.abs(w).toFixed(3) + '"></i><em>' + esc(r.tag) + "</em></div></div>";
+        }).join("") + '<p class="svc">' + esc(c.cash) + '</p><p class="svv">' + esc(c.verdict) + "</p></div>";
+    }
+    return aHead("See it split", "The three engines, applied") +
+      '<div class="seg dark" role="group" aria-label="Choose a company">' + a.cos.map(function (c, i) { return '<button type="button" data-co="' + i + '"' + (i ? "" : ' class="on"') + ">" + esc(c.name) + "</button>"; }).join("") + "</div>" +
+      a.cos.map(pane).join("") + '<p class="anote">' + esc(a.period) + ". Bars show the change, from the start of the line: right for up, left for down.</p>";
+  }
+
+  function aAicheck(d, a) {
+    var w = d.aiWorkbench;
+    return aHead("What happened in our run", "The AI's page is a claim too") +
+      '<div class="aic"><div class="ac1"><span class="k">AI said</span><b class="pg strike">p. 394</b></div><span class="arw">' + ic("right") + '</span><div class="ac2"><span class="k">The line is on</span><b class="pg">p. 395</b></div>' +
+      '<div class="stamp">Filing wins</div></div><p class="anote">' + esc(trunc(w.ourResult.split(". In our first run")[1] ? "In our first run" + w.ourResult.split(". In our first run")[1] : w.ourResult, 400)) + " " + watch(d.video, a.t, "Watch", "sm light") + "</p>";
+  }
+
+  /* ---------- Lesson 2 mechanisms ---------- */
+  function num(s) { return parseFloat(String(s).replace(/[^\d.]/g, "")) || 0; }
+  function pi(d, id, sizes) { var p = P(d, id); return p ? img(p, { alt: "", preferSmall: true, sizes: sizes || "120px" }) : ""; }
+  function seg(attr, items) {
+    return '<div class="seg dark" role="group">' + items.map(function (x, i) { return '<button type="button" data-' + attr + '="' + x[0] + '"' + (i ? "" : ' class="on"') + ">" + esc(x[1]) + "</button>"; }).join("") + "</div>";
+  }
+
+  /* same storm, two endings: the share counts, to scale */
+  function aStorm(d, a) {
+    var max = 0;
+    a.cos.forEach(function (c) { max = Math.max(max, num(c.from), num(c.to)); });
+    function row(y, v, cls) { return '<div class="str"><span class="sty">' + y + '</span><span class="stv">' + esc(v) + '</span><span class="sbar"><i class="' + cls + '" style="--w:' + Math.max(1.2, num(v) * 100 / max).toFixed(2) + '%"></i></span></div>'; }
+    return aHead("See the storm split", "Same storm, two endings") +
+      '<div class="stm"><div class="cloud">' + img(P(d, "cut67"), { alt: "" }) + '</div><p class="stfall">Both share prices fell.</p></div>' +
+      '<div class="stcs">' + a.cos.map(function (c, i) {
+        return '<div class="stc s' + i + '" style="--i:' + i + '"><div class="stn"><span class="sti">' + pi(d, c.pic) + "</span><b>" + esc(c.name) + '</b><em class="sttag">' + esc(c.tag) + "</em></div>" +
+          row("FY16", c.from, "") + row("FY26", c.to, "b26") +
+          '<p class="ste">' + esc(c.ending) + '</p><p class="sts">Source: ' + esc(c.src) + "</p></div>";
+      }).join("") + "</div>" +
+      '<p class="anote">' + esc(a.period) + ". " + esc(a.note) + " " + watch(d.video, a.t, "Watch", "sm light") + "</p>";
+  }
+
+  /* three roads to money lost for good, and two things that are not */
+  function aRoads(d, a) {
+    return aHead("Tap a road", "When the engines run backwards") +
+      '<div class="rgears" aria-hidden="true">' + [0, 1, 2].map(function (i) { return '<span class="rg g' + i + '">' + ic("gear") + "</span>"; }).join("") + '<span class="rgl">In reverse</span></div>' +
+      '<div class="roads" role="group" aria-label="Choose a road">' + a.roads.map(function (r, i) {
+        return '<button type="button" class="road' + (i ? "" : " on") + '" data-road="' + i + '" style="--i:' + i + '"><span class="rp">' + pi(d, r.pic) + '</span><span class="rn">Road ' + (i + 1) + "</span><b>" + esc(r.k) + "</b><span>" + esc(r.sub) + "</span></button>";
+      }).join("") + "</div>" +
+      a.roads.map(function (r, i) { return '<p class="rmore" data-rm="' + i + '"' + (i ? " hidden" : "") + ">" + esc(r.more) + " " + watch(d.video, r.t, "Watch", "sm light") + "</p>"; }).join("") +
+      '<div class="nots"><div class="nk">Not roads to permanent loss</div>' + a.nots.map(function (x, i) {
+        return '<div class="notr" style="--i:' + i + '"><span class="rp">' + pi(d, x.pic) + '</span><div><b>' + esc(x.k) + "</b><span>" + esc(x.sub) + "</span></div>" + watch(d.video, x.t, "Watch", "sm light") + "</div>";
+      }).join("") + "</div>";
+  }
+
+  /* swinging vs sinking: the rocking ship (a short muted loop) and two illustrative price lines */
+  function aSwing(d, a) {
+    var media = (!reduced && a.clip ? '<video class="swv" muted loop playsinline preload="none" poster="' + esc(a.poster) + '" width="640" height="360" aria-label="A model ship rocks in a water tank and rights itself"><source src="' + a.clip + '.webm" type="video/webm"><source src="' + a.clip + '.mp4" type="video/mp4"></video>' :
+      '<img class="swv" src="' + esc(a.poster) + '" width="640" height="360" alt="A model ship upright in a water tank" loading="lazy">') +
+      '<span class="swk">' + img(P(d, "cut58"), { alt: "The same ship with a hole in its hull" }) + "</span>";
+    var swing = "6,40 40,52 70,46 100,98 125,112 150,92 175,70 200,58 230,44 260,36 294,24",
+        sink = "6,40 40,52 70,46 100,98 125,112 150,124 175,128 200,131 230,132 260,132 294,133";
+    return aHead("Try it", "Swinging, or sinking?") + seg("sw", [["swing", "Swinging"], ["sink", "Sinking"]]) +
+      '<div class="swg st-swing"><div class="swm">' + media + '</div><div class="swc"><div class="swch"><span>Price</span><em>Illustrative</em></div>' +
+      '<svg class="swl" viewBox="0 0 300 140" preserveAspectRatio="none" aria-hidden="true"><line class="base" x1="0" y1="40" x2="300" y2="40"/><line class="zero" x1="0" y1="136" x2="300" y2="136"/>' +
+      '<polyline class="ps" points="' + swing + '" pathLength="1"/><polyline class="pk" points="' + sink + '" pathLength="1"/></svg>' +
+      '<div class="swx"><span>Time</span></div>' +
+      '<div class="swt" data-v="swing"><b>' + esc(a.swing.k) + "</b><p>" + esc(a.swing.p) + "</p>" + watch(d.video, a.tSwing, "Watch", "sm light") + "</div>" +
+      '<div class="swt" data-v="sink" hidden><b>' + esc(a.sink.k) + "</b><p>" + esc(a.sink.p) + "</p>" + watch(d.video, a.tSink, "Watch", "sm light") + "</div></div></div>" +
+      '<p class="anote">' + esc(a.note) + "</p>";
+  }
+
+  /* DMart: 300 years of earnings, then the business grew and the multiple fell */
+  function aDmart(d, a) {
+    var mx = 0; a.years.forEach(function (y) { mx = Math.max(mx, y.v); });
+    var yrs = '<div class="yrs">' + a.years.map(function (y, i) {
+      return '<div class="yr" style="--i:' + i + '"><span class="yp' + (P(d, y.pic) && P(d, y.pic).kind === "photo" ? " ph" : "") + '">' + pi(d, y.pic) + '</span><div class="yb"><span class="yk">' + esc(y.k) + '</span>' +
+        '<div class="ybar"><i style="--w:' + (y.v * 100 / mx).toFixed(1) + '%"></i></div><b class="cntx" data-v="' + esc(y.label) + '">' + esc(y.label) + '</b><span class="ys">' + esc(y.sub) + "</span></div></div>";
+    }).join("") + "</div>";
+    var rows = '<div class="sv">' + a.rows.map(function (r, j) {
+      var w = Math.max(-1, Math.min(1, Math.log(r.x) / Math.log(2.5))), up = r.x >= 1;
+      return '<div class="svr" style="--i:' + j + '"><div class="svk"><b>' + esc(r.k) + "</b><span>" + esc(r.v) + '</span></div><div class="svb"><i class="' + (up ? "up" : "down") + '" style="--w:' + Math.abs(w).toFixed(3) + '"></i><em>' + esc(r.tag) + "</em></div></div>";
+    }).join("") + '<p class="svv">' + esc(a.verdict) + "</p></div>";
+    return aHead("See it", "How many years of earnings did you pay for?") + yrs + '<p class="anote">' + watch(d.video, a.t, "The stall", "sm light") + " " + watch(d.video, a.tDmart, "DMart", "sm light") + "</p>" +
+      '<h3 class="mt">Then the business grew, and the multiple fell</h3>' + rows +
+      '<p class="anote">' + esc(a.period) + " Bars show the change: right for up, left for down.</p>";
+  }
+
+  /* the same price line, at two zooms (illustrative, seeded so it never changes) */
+  function zoomLine() {
+    var s = 7, pts = [], v = 40;
+    function r() { s = (s * 16807) % 2147483647; return s / 2147483647; }
+    for (var i = 0; i < 520; i++) {
+      var dip = i > 300 && i < 352 ? (i < 330 ? -1.1 : 0.9) : 0;
+      v += 0.17 + dip + (r() - 0.5) * 3.2; v = Math.max(8, v); pts.push(v);
+    }
+    return pts;
+  }
+  function polyPts(arr, a, b) {
+    var seg = arr.slice(a, b), lo = Math.min.apply(null, seg), hi = Math.max.apply(null, seg);
+    if (b - a > 100) { lo = 0; }
+    return seg.map(function (v, i) { return (4 + i * 292 / (seg.length - 1)).toFixed(1) + "," + (134 - (v - lo) * 124 / (hi - lo || 1)).toFixed(1); }).join(" ");
+  }
+  function aZoom(d, a) {
+    var L = zoomLine();
+    return aHead("Try it", "One price line, two zooms") + seg("zm", [["one", "1-year chart"], ["ten", "10-year chart"]]) +
+      '<div class="zw z-one"><svg class="zl" viewBox="0 0 300 140" preserveAspectRatio="none" aria-hidden="true"><rect class="zwin" x="' + (4 + 300 * 292 / 519).toFixed(1) + '" y="0" width="' + (52 * 292 / 519).toFixed(1) + '" height="140"/>' +
+      '<polyline class="z1" points="' + polyPts(L, 300, 352) + '" pathLength="1"/><polyline class="z10" points="' + polyPts(L, 0, 520) + '" pathLength="1"/></svg>' +
+      '<span class="ztag">Illustrative · not a real stock</span></div>' +
+      '<p class="zt" data-v="one">' + esc(a.one) + " " + watch(d.video, a.t1, "Watch", "sm light") + '</p><p class="zt" data-v="ten" hidden>' + esc(a.ten) + " " + watch(d.video, a.t10, "Watch", "sm light") + "</p>" +
+      '<h3 class="mt">What decides how long you can wait: your money\'s clock</h3><div class="zcl">' + a.clock.map(function (c, i) {
+        return '<div class="notr" style="--i:' + i + '"><span class="rp">' + pi(d, c.pic) + "</span><div><b>" + esc(c.k) + "</b><span>" + esc(c.p) + "</span></div></div>";
+      }).join("") + "</div>" + '<p class="anote">' + esc(a.note) + " " + watch(d.video, a.tMoney, "Watch", "sm light") + "</p>";
+  }
+
+  /* four games on one app, then SEBI's own number for the fastest one */
+  function aGames(d, a) {
+    var g = "";
+    for (var i = 0; i < 100; i++) g += "<i" + (i < a.lost ? ' class="lo"' : "") + ' style="--i:' + i + '"></i>';
+    return aHead("See it", "One app, four games") +
+      '<div class="games">' + a.games.map(function (x, i) {
+        return '<div class="game' + (x.on ? " on" : "") + '" style="--i:' + i + '"><span class="rp">' + pi(d, x.pic) + '</span><div><b>' + esc(x.k) + '</b><span>' + esc(x.p) + '</span></div><em>' + esc(x.h) + "</em></div>";
+      }).join("") + '</div><p class="anote">This course plays only one game: investing. ' + watch(d.video, a.t, "Watch", "sm light") + "</p>" +
+      '<h3 class="mt">The fastest game, in the regulator\'s own data</h3><div class="sebi"><div class="pgrid" aria-hidden="true">' + g + '</div><div class="sbr"><div class="big"><span class="cnt" data-to="' + a.lost + '">' + a.lost + '</span><small>of 100</small></div><p>' + esc(a.lostLabel) + '</p><p class="sbv">' + esc(a.avg) + "</p></div></div>" +
+      '<p class="anote">' + esc(a.period) + ". " + watch(d.video, a.tSebi, "Watch", "sm light") + "</p>";
+  }
+
+  /* the cheap-share trap: low prices, 30X the shares */
+  function aCheap(d, a) {
+    var boxes = "";
+    for (var i = 0; i < a.times; i++) boxes += '<i style="--i:' + i + '"' + (i ? "" : ' class="me"') + "></i>";
+    return aHead("See it", "Looks cheap?") +
+      '<div class="tags">' + a.tags.map(function (t, i) { return '<div class="ptag" style="--i:' + i + '"><b>' + esc(t.v) + "</b><span>" + esc(t.k) + "</span><small>" + esc(t.p) + "</small></div>"; }).join("") + "</div>" +
+      '<div class="formula big">Market cap = share price × total shares</div>' +
+      '<div class="shx"><div class="shc"><span class="sty">FY16</span><div class="sbx one"><i class="me"></i></div><span class="stv">' + esc(a.from) + '</span></div>' +
+      '<div class="shc"><span class="sty">FY26 · about ' + a.times + 'X</span><div class="sbx many">' + boxes + '</div><span class="stv">' + esc(a.to) + "</span></div></div>" +
+      '<p class="svv">' + esc(a.punch) + '</p><p class="anote">' + esc(a.period) + ". " + watch(d.video, a.t, "Watch", "sm light") + " " + watch(d.video, a.tShares, "Watch", "sm light") + "</p>";
+  }
+
+  /* AI Workbench 2: the same question in two chats */
+  function aAichat(d, a) {
+    return aHead("What happened in our run", "Which document is your AI reading?") +
+      '<div class="chats">' + a.chats.map(function (c, i) {
+        return '<div class="chat' + (c.ok ? " ok" : " bad") + '" style="--i:' + i + '"><div class="chk">' + esc(c.k) + "</div>" + c.rows.map(function (r) {
+          return '<div class="chr"><span>' + esc(r[0]) + "</span><b>" + esc(r[1]) + "</b>" + (r[2] ? "<em>" + esc(r[2]) + "</em>" : "") + "</div>";
+        }).join("") + (c.ok ? '<div class="chm">' + ic("check") + "Pages match the report</div>" : '<div class="stamp red">' + esc(a.stamp) + "</div>") + "</div>";
+      }).join("") + "</div>" +
+      '<div class="divd"><span class="dn">' + esc(a.to) + '</span><span class="dl"></span><span class="dn">' + esc(a.from) + '</span><span class="de">= <b>' + esc(a.result) + "</b></span></div>" +
+      '<p class="anote">' + esc(a.note) + " " + watch(d.video, a.t, "Watch", "sm light") + " " + watch(d.video, a.tDivide, "Watch", "sm light") + "</p>";
+  }
+
+  /* check yourself: the quiz question(s) that belong to this chapter */
+  function checkYourself(n) {
+    var d = n.d, qs = [];
+    (d.quiz || []).forEach(function (q, i) { if (q.sec === n.s.id) qs.push(i); });
+    if (!qs.length) return "";
+    var vw = d.extraPics && d.extraPics.quiz ? P(d, d.extraPics.quiz) : null;
+    return '<section class="check"><div class="ckh">' + (vw ? '<span class="ckp">' + img(vw, { alt: "" }) + "</span>" : "") + '<div><div class="eyebrow">Check yourself</div><p class="muted small">' + plural(qs.length, "question") + " from the quiz, on this chapter.</p></div></div>" +
+      qs.map(function (i) {
+        var q = d.quiz[i];
+        return '<div class="card qcard ck" data-q="' + i + '"><p class="qq">' + esc(q.q) + "</p>" + q.options.map(function (o, j) { return '<button class="opt" type="button" data-o="' + j + '">' + esc(o) + "</button>"; }).join("") + '<div class="why" hidden>' + esc(q.why) + "</div></div>";
+      }).join("") + "</section>";
+  }
+
   function vChapter(n) {
     var d = n.d, s = n.s, first = n.leaves[0];
-    var h = vhead("Lesson " + d.number + (n.num ? " · Chapter " + n.num : ""), n.title,
-      '<p class="lead">' + esc(s.summary) + "</p>" +
-      '<div class="btns">' + (first ? link(first.key, "Start this chapter " + ic("right"), "btn primary") : "") + watch(d.video, s.watch) + "</div>");
+    var h = vhead("Lesson " + d.number + (n.num ? " · Chapter " + n.num : ""), n.title, "");
+    h += '<div class="chgrid' + (s.pic ? "" : " nopic") + '"><div class="cg-t"><div class="label">The big idea</div><p class="lead">' + esc(s.summary) + "</p>" +
+      '<div class="btns">' + (first ? link(first.key, "Start this chapter " + ic("right"), "btn primary") : "") + watch(d.video, s.watch, "Watch this chapter") + "</div></div>" +
+      (s.pic ? '<div class="cg-p">' + fig(d, s.pic, { eager: true, t: s.watch, video: d.video }) + "</div>" : "") + "</div>";
+    h += player(d, s.watch, "Watch this chapter here", s.pic, true);
+    h += animBlock(n);
     h += '<div class="label">Inside this chapter · tap any one</div><div class="spread tiles">';
     var g = n.groups;
     if (g.concepts) {
       var terms = s.concepts.map(function (c) { return c.term; });
-      h += tile(g.concepts[0], "concepts", "Key concepts · " + terms.length, terms.slice(0, 3).join(", ") + (terms.length > 3 ? " +" + (terms.length - 3) : ""), "One idea per screen, in plain words", seenOf(g.concepts) === g.concepts.length);
+      var cp = s.concepts.map(function (c) { return arr(c.pic)[0]; }).filter(Boolean).slice(0, 3);
+      var stack = cp.length ? '<span class="tstack">' + cp.map(function (id) { return thumbIn(d, id); }).join("") + "</span>" : "";
+      h += tile(g.concepts[0], "concepts", "Key concepts · " + terms.length, terms.slice(0, 3).join(", ") + (terms.length > 3 ? " +" + (terms.length - 3) : ""), "One idea per screen, in plain words", seenOf(g.concepts) === g.concepts.length, "", stack);
     }
     (s.cases || []).forEach(function (c, k) {
       var keys = g["c" + k], ne = (c.evidence || []).length;
-      h += tile(keys[0], "doc", "Example" + (ne ? " · " + plural(ne, "filing page") : ""), c.company, c.question, seenOf(keys) === keys.length, "case");
+      h += tile(keys[0], "doc", "Example" + (ne ? " · " + plural(ne, "filing page") : ""), c.company, c.question, seenOf(keys) === keys.length, "case", c.pic ? thumbIn(d, c.pic) : "");
     });
-    if (g.notes) h += tile(g.notes[0], "notes", "Things to note · " + s.notes.length, "Before you move on", trunc(s.notes[0], 80), SEEN[g.notes[0]]);
-    if (/your turn/i.test(s.chapter)) { var wb = d.id + "-workbench"; h += tile(wb, "bench", "Try it now", NODES[wb].title, "Steps, the prompt and what we got", SEEN[wb]); }
-    return h + "</div>" + mini();
+    if (g.notes) h += tile(g.notes[0], "notes", "Things to note · " + s.notes.length, "Before you move on", trunc(s.notes[0], 80), SEEN[g.notes[0]], "", s.notesPic ? thumbIn(d, s.notesPic) : "");
+    if (/your turn/i.test(s.chapter)) { var wb = d.id + "-workbench"; h += tile(wb, "bench", "Try it now", NODES[wb].title, "Steps, the prompt and what we got", SEEN[wb], "", d.extraPics && d.extraPics.workbench ? thumbIn(d, d.extraPics.workbench) : ""); }
+    h += "</div>" + checkYourself(n);
+    return h + mini();
   }
 
   function vConcept(n) {
-    var s = n.s, list = s.concepts, c = list[n.ci], ch = NODES[n.parent];
+    var d = n.d, s = n.s, list = s.concepts, c = list[n.ci], ch = NODES[n.parent];
     var h = vhead("Key concepts · " + (n.ci + 1) + " of " + list.length, c.term, c.full && c.full !== c.term ? '<p class="subt">' + esc(c.full) + "</p>" : "", "mid");
     h += '<div class="hscroll chipsrow">' + list.map(function (x, i) {
       var k = ch.groups.concepts[i];
       return link(k, esc(x.term), "chip" + (i === n.ci ? " on" : "") + (SEEN[k] && i !== n.ci ? " seen" : ""));
     }).join("") + "</div>";
-    h += '<article class="card focus spread"><p class="plain">' + esc(c.plain) + "</p>" +
+    var pic = c.pic ? fig(d, c.pic, { eager: true }) : "";
+    var not = c.notPic ? '<div class="notpic">' + img(P(d, c.notPic), { alt: P(d, c.notPic).alt + ", crossed out" }) + "<span>Not a lottery ticket</span></div>" : "";
+    h += '<article class="cgrid spread' + (pic ? "" : " nopic") + '">' + (pic ? '<div class="cpic">' + pic + not + "</div>" : "") + '<div class="card focus"><p class="plain">' + esc(c.plain) + "</p>" +
       (c.formula ? '<div class="formula">' + esc(c.formula) + "</div>" : "") +
-      (c.hi ? '<div class="said"><b>In the lesson</b>“' + esc(c.hi) + '”</div>' : "") + "</article>";
+      (c.hi ? '<div class="said"><b>In the lesson</b>“' + esc(c.hi) + '”</div>' : "") +
+      (c.watch != null ? '<p class="wrow">' + watch(d.video, c.watch, "Watch it explained") + "</p>" : "") + "</div></article>";
     return h + mini();
   }
 
+  function numTile(x, i, hidden) {
+    return '<div class="nt' + (hidden ? " hid" : "") + '" data-n="' + i + '"><div class="l">' + esc(x.label) + '</div><div class="v" data-v="' + esc(x.value) + '">' + esc(x.value) + '</div><div class="p"><span class="per">' + esc(x.period) + "</span>" + (x.source ? '<span class="srcl">Source: ' + esc(x.source) + "</span>" : "") + "</div></div>";
+  }
+
   function vStep(n) {
-    var d = n.d, c = n.c, st = n.st, ch = NODES[n.parent], keys = ch.groups["c" + n.k];
+    var d = n.d, c = n.c, st = n.st, ch = NODES[n.parent], keys = ch.groups["c" + n.k], sp = c.stepPics || {};
     var h = vhead(esc(c.company), n.j ? st.label : c.question, "", n.j ? "mid" : "");
     h += '<div class="stepbar"><div class="dots">' + n.steps.map(function (x, i) {
       return link(keys[i], '<span class="sr">' + esc(x.label) + "</span>", "d" + (i === n.j ? " on" : SEEN[keys[i]] ? " seen" : ""), ' title="' + esc(x.label) + '"');
     }).join("") + '</div><span class="stepn">Step ' + (n.j + 1) + " of " + n.steps.length + "</span></div>";
     GALLERY = c.evidence || [];
     if (st.t === "q") {
-      h += '<div class="card"><div class="label" style="margin-top:0">In this example</div><ol class="outline spread">' + n.steps.slice(1).map(function (x, i) {
+      h += '<div class="sgrid2' + (c.pic ? "" : " nopic") + '">' + (c.pic ? fig(d, c.pic, { eager: true, t: c.watch, video: d.video }) : "") +
+        '<div class="card"><div class="label" style="margin-top:0">In this example</div><ol class="outline spread">' + n.steps.slice(1).map(function (x, i) {
         return "<li>" + link(keys[i + 1], ic(x.icon) + "<span>" + esc(x.label) + "</span>" + (SEEN[keys[i + 1]] ? '<span class="tick">' + ic("check") + "</span>" : "") + ic("right", "chev"), "") + "</li>";
-      }).join("") + "</ol>" + (c.watch != null ? '<p style="margin:14px 0 0">' + watch(d.video, c.watch, "Watch this example in the lesson · " + mmss(c.watch)) + "</p>" : "") + "</div>";
+      }).join("") + "</ol>" + (c.watch != null ? '<p class="wrow">' + watch(d.video, c.watch, "Watch this example") + "</p>" : "") + "</div></div>";
+      h += player(d, c.watch, "Watch this example here", c.pic, false);
     } else if (st.t === "found") {
-      h += '<div class="card focus spread"><p class="plain">' + esc(c.found) + "</p></div>";
+      var f = sp.found || {};
+      h += '<div class="sgrid2' + (f.pic ? "" : " nopic") + '">' + (f.pic ? fig(d, f.pic, { eager: true, t: f.t, video: d.video }) : "") +
+        '<div class="card focus spread"><p class="plain">' + esc(c.found) + "</p>" + (f.t != null ? '<p class="wrow">' + watch(d.video, f.t) + "</p>" : "") + "</div></div>";
     } else if (st.t === "nums") {
-      h += '<div class="numtiles spread">' + c.numbers.map(function (x) {
-        return '<div class="nt"><div class="l">' + esc(x.label) + '</div><div class="v">' + esc(x.value) + '</div><div class="p">' + esc(x.period) + (x.source ? "<br>" + esc(x.source) : "") + "</div></div>";
-      }).join("") + "</div>";
+      var nm = sp.nums || {}, many = c.numbers.length > 1;
+      if (c.anim === "mcap" && c.sides) {
+        var order = [];
+        for (var r = 0; r < c.sides[0].n.length; r++) c.sides.forEach(function (sd) { order.push(sd.n[r]); });
+        h += '<div class="mcap reveal" data-order="' + order.join(",") + '">' + c.sides.map(function (sd, si) {
+          return '<div class="mc">' + fig(d, sd.pic, { eager: true, cap: sd.name + " · illustration from the lesson", sizes: "(min-width: 1000px) 480px, 50vw" }) + sd.n.map(function (i, r) {
+            return (r ? '<div class="mop">' + (r === 1 ? "×" : "=") + "</div>" : "") + numTile(c.numbers[i], i, true);
+          }).join("") + "</div>";
+        }).join("") + "</div>" +
+        '<div class="mcend" hidden>' + img(P(d, "fa33"), { alt: "A brass balance scale, level" }) + "<p><b>" + esc(c.numbers[2].value) + "</b> vs <b>" + esc(c.numbers[5].value) + "</b><br>" + esc(c.numbers[2].period) + ": about the same size.</p></div>";
+      } else {
+        h += (nm.pic ? '<div class="numpic">' + fig(d, nm.pic, { eager: true, cap: false }) + "</div>" : "") +
+          '<div class="numtiles reveal">' + c.numbers.map(function (x, i) { return numTile(x, i, many); }).join("") + "</div>";
+      }
+      if (many) h += '<div class="btns revbtns"><button class="btn primary" type="button" id="nextNum">Show the next number ' + ic("right") + '</button><button class="btn ghost" type="button" id="allNum">Show all</button></div>';
+      if (nm.t != null) h += '<p class="wrow">' + watch(d.video, nm.t, "Watch the numbers in the lesson") + "</p>";
     } else if (st.t === "doc") {
-      var e = c.evidence[st.i];
-      h += '<figure class="docfig card spread"><button class="shot1" data-g="' + st.i + '" aria-label="Zoom into this page"><img src="' + esc(e.img) + '" width="' + e.w + '" height="' + e.h + '" alt="' + esc(e.caption) + '"><span class="zh">' + ic("zoom") + "Tap to zoom</span></button>" +
-        "<figcaption><b>" + esc(e.caption) + "</b><small>" + esc(e.source) + "</small>" + (e.link ? ext(e.link, "Open the filing") : "") + "</figcaption></figure>";
+      var e = c.evidence[st.i], dt = sp.doc && sp.doc[st.i];
+      h += '<figure class="docfig card spread"><div class="docbadge">Filing page · real document</div><button class="shot1" data-g="' + st.i + '" aria-label="Zoom into this page"><img src="' + esc(e.img) + '" width="' + e.w + '" height="' + e.h + '" alt="' + esc(e.caption) + '"><span class="zh">' + ic("zoom") + "Tap to zoom</span></button>" +
+        "<figcaption><b>" + esc(e.caption) + "</b><small>" + esc(e.source) + "</small>" + (e.link ? ext(e.link, "Open the filing") : "") + "</figcaption></figure>" +
+        (dt != null ? '<p class="wrow">' + watch(d.video, dt, "Watch this filing in the lesson") + "</p>" : "");
     } else if (st.t === "infer") {
-      var nx = n.nextKey;
-      h += '<div class="infer big spread"><b>What we inferred</b><p>' + esc(c.inference) + "</p></div>" +
-        '<div class="btns endrow">' + link(ch.key, ic("left") + "Chapter overview", "btn ghost") + (nx != null ? link(nx, "Next: " + esc(trunc(navLabel(nx, n), 34)) + " " + ic("right"), "btn primary") : "") + "</div>";
+      var fi = sp.infer || {};
+      h += '<div class="sgrid2' + (fi.pic ? "" : " nopic") + '">' + (fi.pic ? fig(d, fi.pic, { eager: true, t: fi.t, video: d.video }) : "") +
+        '<div class="infer big spread"><b>What we inferred</b><p>' + esc(c.inference) + "</p>" + (fi.t != null ? '<p class="wrow">' + watch(d.video, fi.t) + "</p>" : "") + "</div></div>" + nextRow(n, ch);
     }
     return h + mini();
   }
 
   function vNotes(n) {
-    var ch = NODES[n.parent];
+    var ch = NODES[n.parent], s = n.s;
     var h = vhead("Lesson " + n.d.number + " · " + esc(ch.crumb), "Things to note", "", "mid");
-    h += '<ul class="notes spread">' + n.s.notes.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
-    var nx = n.nextKey;
-    h += '<div class="btns endrow">' + link(ch.key, ic("left") + "Chapter overview", "btn ghost") + (nx != null ? link(nx, "Next: " + esc(trunc(navLabel(nx, n), 34)) + " " + ic("right"), "btn primary") : "") + "</div>";
-    return h + mini();
+    h += '<div class="sgrid2 notesg' + (s.notesPic ? "" : " nopic") + '">' + (s.notesPic ? fig(n.d, s.notesPic, { eager: true }) : "") +
+      '<ul class="notes spread">' + s.notes.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>";
+    return h + nextRow(n, ch) + mini();
+  }
+
+  function sidePic(d, kind, t) {
+    var id = d.extraPics && d.extraPics[kind];
+    return id ? '<div class="xpic">' + fig(d, id, { eager: true, t: t, video: d.video }) + "</div>" : "";
   }
 
   function vRecap(n) {
@@ -316,13 +697,14 @@
   }
 
   function vTakeaways(n) {
-    return vhead("Lesson " + n.d.number + " · After the lesson", n.title, "", "mid") +
-      '<ol class="take spread">' + n.d.takeaways.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ol>" + mini();
+    var d = n.d, w = d.extraWatch || {};
+    return vhead("Lesson " + d.number + " · After the lesson", n.title, "", "mid") + sidePic(d, "takeaways", w.takeaways) +
+      '<ol class="take spread">' + d.takeaways.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ol>" + mini();
   }
 
   function vWorkbench(n) {
-    var w = n.d.aiWorkbench;
-    return vhead("Lesson " + n.d.number + " · Try it yourself", w.title, '<p class="muted">Use any AI tool that can read PDFs.</p>', "mid") +
+    var d = n.d, w = d.aiWorkbench, xw = d.extraWatch || {};
+    return vhead("Lesson " + d.number + " · Try it yourself", w.title, '<p class="muted">Use any AI tool that can read PDFs.</p>', "mid") + sidePic(d, "workbench", xw.workbench) +
       '<div class="spread"><ol class="steps card">' + w.steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol>" +
       '<div class="prompt" id="prompt">' + esc(w.prompt) + '<button class="copy" id="copy">Copy prompt</button></div>' +
       (w.ourResult ? '<div class="result"><b>What happened when we ran it</b><br>' + esc(w.ourResult) + "</div>" : "") +
@@ -330,14 +712,14 @@
   }
 
   function vHomework(n) {
-    return vhead("Lesson " + n.d.number + " · After the lesson", "Homework", '<p class="muted">Research these in the filings, with AI if you like. Always open the page it names.</p>', "mid") +
+    return vhead("Lesson " + n.d.number + " · After the lesson", "Homework", '<p class="muted">Research these in the filings, with AI if you like. Always open the page it names.</p>', "mid") + sidePic(n.d, "homework") +
       '<ol class="take spread">' + n.d.homework.map(function (q) { return "<li>" + esc(q) + "</li>"; }).join("") + "</ol>" + mini();
   }
 
   function vChallenge(n) {
-    var d = n.d, ans = null;
+    var d = n.d, ans = null, xw = d.extraWatch || {};
     MODULE.lessons.forEach(function (L) { var num = L.number || (DATA[L.id] && DATA[L.id].number); if (num === d.challenge.answerLesson) ans = L; });
-    return vhead("Lesson " + d.number + " · After the lesson", "Your challenge", "", "mid") +
+    return vhead("Lesson " + d.number + " · After the lesson", "Your challenge", "", "mid") + sidePic(d, "challenge", xw.challenge) +
       '<div class="challenge spread"><div><div class="k">Think it through</div><p class="qq">' + esc(d.challenge.question) + "</p>" +
       '<p style="margin:0">Write your answer in the comments under ' + ext(d.video, "the lesson on YouTube") + ". " +
       (ans && ans.ready ? "The answer comes in " + link(ans.id, "Lesson " + d.challenge.answerLesson) + "." : "The answer comes in Lesson " + d.challenge.answerLesson + ".") + "</p></div></div>" + mini();
@@ -353,7 +735,7 @@
     return vhead("Lesson " + d.number + " · Reference", n.title, "", "mid") +
       '<div class="seg" role="tablist"><button class="on" data-p="pc">Video chapters</button><button data-p="ps">Filings and sources</button></div>' +
       '<div id="pc" class="panel"><ul class="chapters">' + (d.chapters || []).map(function (c) {
-        return "<li>" + ext(at(d.video, c.t), "<code>" + mmss(c.t) + "</code> " + esc(c.label)) + "</li>";
+        return "<li>" + ext(at(d.video, c.t), (c.pic ? thumbIn(d, c.pic) : "") + "<code>" + mmss(c.t) + "</code> <span>" + esc(c.label) + "</span>", "", ' data-t="' + c.t + '"') + "</li>";
       }).join("") + "</ul></div>" +
       '<div id="ps" class="panel" hidden><ul class="src">' + d.sources.map(function (s) {
         return "<li>" + (s.link ? ext(s.link, esc(s.doc)) : esc(s.doc)) + (s.period ? " · " + esc(s.period) : "") + (s.pages ? "<small>" + esc(s.pages) + "</small>" : "") + "</li>";
@@ -373,7 +755,7 @@
       '<p class="lead">' + items.length + ' terms from the lessons. Tap one to open the screen that explains it.</p><input class="search" id="q" type="search" placeholder="Search a term, e.g. P/E, dilution, market cap" autocomplete="off">');
     h += '<div class="glist spread" id="gl">' + items.map(function (it) {
       var c = it.c;
-      return link(it.n.key, "<span><b>" + esc(c.term) + "</b>" + (c.full && c.full !== c.term ? '<span class="sub">' + esc(c.full) + "</span>" : "") + "</span>" +
+      return link(it.n.key, (c.pic ? thumbIn(it.n.d, c.pic, "gp") : '<span class="tp gp none"></span>') + "<span><b>" + esc(c.term) + "</b>" + (c.full && c.full !== c.term ? '<span class="sub">' + esc(c.full) + "</span>" : "") + "</span>" +
         [it.n].concat(it.more).map(function (x) { return '<span class="tag">L' + x.d.number + "</span>"; }).join("") + ic("right", "chev"),
         "grow", ' data-k="' + esc((c.term + " " + (c.full || "") + " " + c.plain).toLowerCase()) + '"');
     }).join("") + '</div><p id="none" class="muted" style="display:none">No term matches. Try another word.</p>';
@@ -393,39 +775,224 @@
     Array.prototype.forEach.call(document.querySelectorAll("[data-nav]"), function (a) {
       a.classList.toggle("on", a.getAttribute("data-nav") === (n.kind === "glossary" ? "glossary" : n.kind === "home" ? "home" : ""));
     });
+    var partsEl = document.getElementById("parts");
     if (n.kind === "home") { crumbs.hidden = true; }
     else {
       crumbs.hidden = false;
-      var p = NODES[n.parent];
+      var p = NODES[n.parent], pl = lvl(p);
       backBtn.setAttribute("href", "#" + p.key);
-      backBtn.innerHTML = ic("left") + "<span>" + esc(p.kind === "home" ? "All lessons" : p.crumb) + "</span>";
-      trail.innerHTML = c.map(function (x, i) {
-        return "<li>" + (i < c.length - 1 ? '<a href="#' + x.key + '">' + esc(x.crumb) + "</a>" : "<span>" + esc(x.crumb) + "</span>") + "</li>";
+      backBtn.setAttribute("aria-label", "Back to " + (p.kind === "home" ? "all lessons" : pl.short));
+      var bs = p.kind === "home" ? "All lessons" : p.kind === "chapter" ? ctag(p).replace(/\/.*$/, "") : p.kind === "hub" ? "Lesson " + p.d.number : pl.short;
+      backBtn.innerHTML = ic("left") + '<span><small>Back to</small><b class="lg">' + esc(p.kind === "home" ? "All lessons" : pl.short) + '</b><b class="sm">' + esc(bs) + "</b></span>";
+      var cc = c.slice(1);
+      trail.innerHTML = cc.map(function (x, i) {
+        var L = lvl(x), last = i === cc.length - 1;
+        var sm = x.kind === "hub" ? "L" + x.d.number : x.kind === "chapter" ? "Part " + L.num : L.short;
+        var inner = '<span class="li">' + lvlIcon(L) + '</span><span class="lt">' + (last ? esc(L.short) : '<span class="lg">' + esc(L.short) + '</span><span class="sm">' + esc(sm) + "</span>") + "</span>";
+        return '<li class="lv-' + x.kind + (last ? " cur" : "") + '">' + (last ? '<span aria-current="page">' + inner + "</span>" : '<a href="#' + x.key + '" title="' + esc(L.tag + ": " + L.name) + '">' + inner + "</a>") + "</li>";
       }).join("");
+      var h = hubOf(n), chs = chaptersOf(h), curCh = n.kind === "chapter" ? n : n.chapter;
+      if (h && chs.length && n.kind !== "hub") {
+        var after = !curCh && n.kind !== "recap";
+        partsEl.innerHTML = '<span class="pl">' + (curCh ? "Part " + (chs.indexOf(curCh) + 1) + "/" + chs.length : after ? "After" : "Before") + "</span>" + chs.map(function (x, i) {
+          var on = x === curCh, done = !on && SEEN[x.key];
+          return '<a href="#' + x.key + '" class="pd' + (on ? " on" : "") + (done ? " done" : "") + '" title="' + esc("Part " + (i + 1) + ": " + x.title) + '" aria-label="' + esc("Part " + (i + 1) + " of " + chs.length + ": " + x.title + (on ? " (you are here)" : "")) + '"><i></i></a>';
+        }).join("");
+        partsEl.hidden = false;
+      } else { partsEl.innerHTML = ""; partsEl.hidden = true; }
     }
     var pn = prevNext(n);
     if (pn[0] == null && pn[1] == null) { bbar.hidden = true; document.body.classList.remove("hasbb"); return; }
     bbar.hidden = false; document.body.classList.add("hasbb");
-    function b(key, cls, k) {
-      if (key == null) return '<span class="bb ' + cls + ' off"></span>';
-      return '<a class="bb ' + cls + '" href="#' + key + '" data-dir="' + cls + '">' + (cls === "prev" ? ic("left") : "") + '<span class="bt"><span class="k">' + k + '</span><span class="t">' + esc(navLabel(key, n)) + "</span></span>" + (cls === "next" ? ic("right") : "") + "</a>";
+    function dirWord(t, cls) {
+      if (!t) return cls === "prev" ? "Previous" : "Next";
+      if (t.key === n.parent || (n.depth > t.depth && chain(n).indexOf(t) >= 0)) return "Back to";
+      if (cls === "next" && t.kind === "hub") return "Next lesson";
+      if (cls === "next" && t.kind === "chapter" && n.kind !== "hub") return "Next part";
+      return cls === "prev" ? "Previous" : "Next";
     }
-    bbar.innerHTML = '<div class="wrap">' + b(pn[0], "prev", "Previous") + b(pn[1], "next", "Next") + "</div>";
+    function b(key, cls) {
+      if (key == null) return '<span class="bb ' + cls + ' off"></span>';
+      var t = NODES[key], L = lvl(t), nm = navLabel(key, n);
+      if (t.kind === "chapter" || t.kind === "hub") nm = L.name;
+      return '<a class="bb ' + cls + '" href="#' + key + '" data-dir="' + cls + '">' + (cls === "prev" ? ic("left") : "") + '<span class="bt"><span class="k"><span class="kl">' + esc(dirWord(t, cls)) + ' · </span><span class="lvl">' + lvlIcon(L) + '<span class="kl">' + esc(L.tag) + '</span><span class="ks">' + esc((dirWord(t, cls) === "Back to" && t.kind !== "home" ? "↑ " : "") + ctag(t)) + '</span></span></span><span class="t">' + esc(nm) + "</span></span>" + (cls === "next" ? ic("right") : "") + "</a>";
+    }
+    bbar.innerHTML = '<div class="wrap">' + b(pn[0], "prev") + b(pn[1], "next") + "</div>";
   }
 
-  /* ---------- wiring ---------- */
+  /* ---------- motion ---------- */
   function spread(dir) {
     if (reduced || dir === "out") return;
-    var head = app.querySelector(".vhead"); if (!head) return;
+    var head = app.querySelector(".vhead, .mhero"); if (!head) return;
     var hr = head.getBoundingClientRect(), ox = hr.left + hr.width / 2, oy = hr.top + Math.min(hr.height, 140), i = 0;
     Array.prototype.forEach.call(app.querySelectorAll(".spread"), function (box) {
       var kids = box.children.length ? box.children : [box];
       Array.prototype.forEach.call(kids, function (el) {
         var r = el.getBoundingClientRect();
-        var dx = Math.max(-220, Math.min(220, (ox - (r.left + r.width / 2)) * 0.5)), dy = Math.max(-240, Math.min(240, (oy - (r.top + r.height / 2)) * 0.5));
-        el.style.setProperty("--dx", dx.toFixed(0) + "px"); el.style.setProperty("--dy", dy.toFixed(0) + "px"); el.style.setProperty("--i", Math.min(i++, 12));
+        if (r.top > window.innerHeight * 1.2) return;
+        var dx = Math.max(-160, Math.min(160, (ox - (r.left + r.width / 2)) * 0.4)), dy = Math.max(-180, Math.min(180, (oy - (r.top + r.height / 2)) * 0.4));
+        el.style.setProperty("--dx", dx.toFixed(0) + "px"); el.style.setProperty("--dy", dy.toFixed(0) + "px"); el.style.setProperty("--i", Math.min(i++, 10));
       });
       box.classList.add("go");
+    });
+  }
+
+  /* count a number up to its final text; the final text is always exactly the JSON value */
+  var INR = /^([^\d]*?)(\d{1,3}(?:,\d{2,3})*(?:\.\d+)?|\d+(?:\.\d+)?)([^\d]*)$/;
+  function fmtIN(v, dec, grouped) {
+    var s = v.toFixed(dec), p = s.split("."), x = p[0];
+    if (grouped && x.length > 3) { var last = x.slice(-3), rest = x.slice(0, -3); rest = rest.replace(/\B(?=(\d{2})+(?!\d))/g, ","); x = rest + "," + last; }
+    return x + (p[1] ? "." + p[1] : "");
+  }
+  function countText(el, text, ms) {
+    var m = INR.exec(text);
+    if (reduced || !m) { el.textContent = text; return; }
+    var raw = m[2], num = parseFloat(raw.replace(/,/g, "")), dec = (raw.split(".")[1] || "").length, grouped = raw.indexOf(",") >= 0, t0 = null;
+    ms = ms || 800;
+    function step(ts) {
+      if (!t0) t0 = ts;
+      var k = Math.min(1, (ts - t0) / ms), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = k < 1 ? m[1] + fmtIN(num * e, dec, grouped) + m[3] : text;
+      if (k < 1 && el.isConnected) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  function showTile(t) {
+    if (!t || !t.classList.contains("hid")) return;
+    t.classList.remove("hid"); t.classList.add("in");
+    var v = t.querySelector(".v"); countText(v, v.getAttribute("data-v"));
+  }
+
+  function observe(el, fn) {
+    if (!("IntersectionObserver" in window) || reduced) { fn(); return; }
+    if (!IO) IO = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting && e.target._go) { var f = e.target._go; e.target._go = null; IO.unobserve(e.target); f(); } });
+    }, { threshold: 0.25 });
+    el._go = fn; IO.observe(el);
+  }
+
+  function playAnim(sec) {
+    sec.classList.remove("play"); void sec.offsetWidth; sec.classList.add("play");
+    Array.prototype.forEach.call(sec.querySelectorAll(".cntx"), function (c, i) {
+      var v = c.getAttribute("data-v"); if (reduced) { c.textContent = v; return; }
+      setTimeout(function () { countText(c, v, 900); }, 300 + i * 400);
+    });
+    Array.prototype.forEach.call(sec.querySelectorAll(".cnt"), function (c, i) {
+      var to = c.getAttribute("data-to"), suf = c.getAttribute("data-suf") || "";
+      if (reduced) { c.textContent = to + suf; return; }
+      c.textContent = "0" + suf;
+      setTimeout(function () { countText(c, to + suf, 700); }, 250 + i * 160);
+    });
+  }
+
+  function wireAnims() {
+    Array.prototype.forEach.call(app.querySelectorAll(".anim"), function (sec) {
+      observe(sec, function () { playAnim(sec); });
+      var rb = sec.querySelector(".replay"); if (rb) rb.addEventListener("click", function () { playAnim(sec); });
+      var type = sec.getAttribute("data-anim");
+      if (type === "slices") wireSlices(sec);
+      if (type === "roads") wireToggle(sec, "road", ".rmore", "rm", false);
+      if (type === "swing") wireToggle(sec, "sw", ".swt", "v", "st-", ".swg");
+      if (type === "zoom") wireToggle(sec, "zm", ".zt", "v", "z-", ".zw");
+      if (type === "solved") {
+        Array.prototype.forEach.call(sec.querySelectorAll("[data-co]"), function (b) {
+          b.addEventListener("click", function () {
+            Array.prototype.forEach.call(sec.querySelectorAll("[data-co]"), function (x) { x.classList.toggle("on", x === b); });
+            Array.prototype.forEach.call(sec.querySelectorAll(".sv"), function (p) { p.hidden = p.getAttribute("data-sv") !== b.getAttribute("data-co"); });
+            playAnim(sec);
+          });
+        });
+      }
+      Array.prototype.forEach.call(sec.querySelectorAll("video"), function (v) {
+        if (!("IntersectionObserver" in window)) return;
+        new IntersectionObserver(function (es) {
+          es.forEach(function (e) { if (e.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.pause(); });
+        }, { threshold: 0.5 }).observe(v);
+      });
+    });
+  }
+
+  /* a tap group: buttons [data-<attr>] switch which panel shows, optionally a state class on a stage, and replay the motion */
+  function wireToggle(sec, attr, panelSel, panelAttr, prefix, stageSel) {
+    var btns = sec.querySelectorAll("[data-" + attr + "]"), stage = stageSel ? sec.querySelector(stageSel) : null;
+    Array.prototype.forEach.call(btns, function (b) {
+      b.addEventListener("click", function () {
+        var v = b.getAttribute("data-" + attr);
+        Array.prototype.forEach.call(btns, function (x) { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+        Array.prototype.forEach.call(sec.querySelectorAll(panelSel), function (p) { p.hidden = p.getAttribute("data-" + panelAttr) !== v; });
+        if (stage) { stage.className = stage.className.split(" ").filter(function (c) { return c.indexOf(prefix) !== 0; }).concat(prefix + v).join(" "); }
+        if (!reduced) { sec.classList.remove("play"); void sec.offsetWidth; sec.classList.add("play"); }
+      });
+    });
+  }
+
+  function wireSlices(sec) {
+    var g = sec.querySelector("#sg"), big = sec.querySelector("#slBig"), txt = sec.querySelector("#slTxt"), L = {};
+    try { L = JSON.parse(sec.querySelector(".sl-data").textContent); } catch (e) {}
+    var BIG = { start: "1 of 100", dilution: "1 of 125", buyback: "Fewer parts", split: "2 of 200" };
+    Array.prototype.forEach.call(sec.querySelectorAll("[data-st]"), function (b) {
+      b.addEventListener("click", function () {
+        var st = b.getAttribute("data-st");
+        Array.prototype.forEach.call(sec.querySelectorAll("[data-st]"), function (x) { x.classList.toggle("on", x === b); });
+        g.className = "sgrid g125 st-" + st;
+        big.textContent = BIG[st]; txt.textContent = L[st] || "";
+        if (!reduced) { big.classList.remove("pop"); void big.offsetWidth; big.classList.add("pop"); }
+      });
+    });
+  }
+
+  function wireReveal() {
+    var box = app.querySelector(".reveal"); if (!box) return;
+    var nb = document.getElementById("nextNum"), ab = document.getElementById("allNum"), end = app.querySelector(".mcend");
+    var order = box.getAttribute("data-order") ? box.getAttribute("data-order").split(",") : null, k = 0;
+    var tiles = Array.prototype.slice.call(box.querySelectorAll(".nt"));
+    if (order) tiles = order.map(function (i) { return box.querySelector('.nt[data-n="' + i + '"]'); });
+    function done() { if (nb) nb.parentNode.hidden = true; if (end) { end.hidden = false; if (!reduced) end.classList.add("in"); } }
+    function next() { showTile(tiles[k++]); if (k >= tiles.length) done(); else if (nb) nb.innerHTML = "Show the next number (" + (k + 1) + " of " + tiles.length + ") " + ic("right"); }
+    if (!nb) return;
+    if (reduced) { tiles.forEach(function (t) { t.classList.remove("hid"); }); done(); return; }
+    nb.addEventListener("click", next);
+    ab.addEventListener("click", function () { while (k < tiles.length) next(); });
+    next();
+  }
+
+  function wireScrub(d) {
+    var r = document.getElementById("scRange"); if (!r) return;
+    var stage = document.getElementById("scStage"), time = document.getElementById("scTime"), strip = document.getElementById("scStrip"), cur = -1;
+    function idxAt(t) { var i = 0; d.chapters.forEach(function (c, j) { if (c.t <= t) i = j; }); return i; }
+    function show(i, fromStrip) {
+      var c = d.chapters[i], s = sectionAt(d, c.t), key = d.id + "-" + s.id;
+      if (i !== cur) {
+        cur = i;
+        stage.innerHTML = '<div class="scp">' + thumbIn(d, c.pic, "big") + '</div><div class="sci"><span class="scn">Chapter ' + (i + 1) + " of " + d.chapters.length + " · from " + mmss(c.t) + "</span><b>" + esc(c.label) + "</b>" +
+          '<div class="btns">' + watch(d.video, c.t, "Watch from here") + (NODES[key] ? link(key, "Revise: " + esc(trunc(NODES[key].title, 30)) + " " + ic("right"), "btn ghost light") : "") + "</div></div>";
+        if (!reduced) { stage.classList.remove("sw"); void stage.offsetWidth; stage.classList.add("sw"); }
+        Array.prototype.forEach.call(strip.querySelectorAll(".sth"), function (b, j) { b.classList.toggle("on", j === i); });
+        Array.prototype.forEach.call(app.querySelectorAll(".stk"), function (b, j) { b.classList.toggle("on", j === i); });
+        if (!fromStrip) { var on = strip.querySelector(".sth.on"); if (on) strip.scrollTo({ left: on.offsetLeft - strip.clientWidth / 2 + on.clientWidth / 2, behavior: reduced ? "auto" : "smooth" }); }
+      }
+    }
+    function upd(fromStrip) { var t = +r.value; time.textContent = mmss(t) + " / " + mmss(d.duration); r.style.setProperty("--p", (t * 100 / d.duration).toFixed(2) + "%"); show(idxAt(t), fromStrip); }
+    r.addEventListener("input", function () { upd(false); });
+    function jump(i, fromStrip) { r.value = d.chapters[i].t; upd(fromStrip); }
+    Array.prototype.forEach.call(app.querySelectorAll(".sth"), function (b) { b.addEventListener("click", function () { jump(+b.getAttribute("data-i"), true); }); });
+    Array.prototype.forEach.call(app.querySelectorAll(".stk"), function (b) { b.addEventListener("click", function () { jump(+b.getAttribute("data-i")); }); });
+    var start = d.hero && d.hero.t != null ? d.chapters[idxAt(d.hero.t)].t : 0; r.value = start; upd(true);
+  }
+
+  function wireCheck() {
+    Array.prototype.forEach.call(app.querySelectorAll(".ck"), function (card) {
+      var d = NODES[curKey].d, q = d.quiz[+card.getAttribute("data-q")];
+      Array.prototype.forEach.call(card.querySelectorAll(".opt"), function (b) {
+        b.addEventListener("click", function () {
+          var j = +b.getAttribute("data-o");
+          Array.prototype.forEach.call(card.querySelectorAll(".opt"), function (o) {
+            var k = +o.getAttribute("data-o"); o.disabled = true;
+            if (k === q.answer) o.classList.add("right"); else if (k === j) o.classList.add("wrong");
+          });
+          card.querySelector(".why").hidden = false;
+        });
+      });
     });
   }
 
@@ -434,6 +1001,8 @@
     Array.prototype.forEach.call(app.querySelectorAll(".shot1"), function (b) { b.addEventListener("click", function () { openLb(+b.getAttribute("data-g")); }); });
     var on = app.querySelector(".chipsrow .on");
     if (on) { var row = on.parentNode; row.scrollLeft = on.offsetLeft - row.clientWidth / 2 + on.clientWidth / 2; }
+    wireAnims(); wireReveal(); wireCheck();
+    if (n.kind === "hub") wireScrub(n.d);
     if (n.kind === "workbench") wireCopy(n.d.aiWorkbench.prompt);
     if (n.kind === "quiz") wireQuiz(n);
     if (n.kind === "sources") {
@@ -472,6 +1041,7 @@
 
   function wireQuiz(n) {
     var d = n.d, box = document.getElementById("qbox"), dots = document.getElementById("qdots"), h1 = app.querySelector(".vhead h1"), res = [];
+    var vw = d.extraPics && d.extraPics.quiz ? P(d, d.extraPics.quiz) : null;
     function drawDots() {
       dots.innerHTML = d.quiz.map(function (q, i) { return '<span class="' + (res[i] === true ? "r" : res[i] === false ? "w" : i === res.length ? "on" : "") + '"></span>'; }).join("");
     }
@@ -482,18 +1052,18 @@
         var right = res.filter(Boolean).length, best = store("quiz." + d.id);
         if (!best || right > best.score) { store("quiz." + d.id, { score: right, of: d.quiz.length }); best = { score: right, of: d.quiz.length }; }
         h1.textContent = "Your score";
-        box.innerHTML = '<div class="card qcard qin score-card"><div class="big">' + right + " / " + d.quiz.length + "</div><p>" +
+        box.innerHTML = '<div class="card qcard qin score-card">' + (vw ? '<span class="qvw">' + img(vw, { alt: "" }) + "</span>" : "") + '<div class="big">' + right + " / " + d.quiz.length + "</div><p>" +
           (right === d.quiz.length ? "Full marks. You have this lesson." : right >= d.quiz.length - 2 ? "Nearly there. Open the chapters behind the ones you missed." : "Worth another look at the chapters, then try again.") +
           '</p><p class="muted small">Your best: ' + best.score + " / " + best.of + " (kept on this device)</p>" +
           '<div class="btns" style="justify-content:center"><button class="btn ghost" id="retry">Try again</button>' + link(d.id, "Back to Lesson " + d.number, "btn primary") + "</div></div>";
         document.getElementById("retry").addEventListener("click", function () { res = []; draw(); });
         return;
       }
-      var q = d.quiz[i];
+      var q = d.quiz[i], s = q.sec ? NODES[d.id + "-" + q.sec] : null;
       h1.textContent = "Question " + (i + 1) + " of " + d.quiz.length;
       box.innerHTML = '<div class="card qcard qin"><p class="qq">' + esc(q.q) + "</p>" +
         q.options.map(function (o, j) { return '<button class="opt" data-o="' + j + '">' + esc(o) + "</button>"; }).join("") +
-        '<div class="why" hidden>' + esc(q.why) + '</div><div class="btns qnext" hidden><button class="btn primary" id="qn">' + (i < d.quiz.length - 1 ? "Next question" : "See your score") + " " + ic("right") + "</button></div></div>";
+        '<div class="why" hidden>' + esc(q.why) + (s ? ' <span class="whyl">' + link(s.key, "Revise " + esc(s.crumb) + " " + ic("right")) + "</span>" : "") + '</div><div class="btns qnext" hidden><button class="btn primary" id="qn">' + (i < d.quiz.length - 1 ? "Next question" : "See your score") + " " + ic("right") + "</button></div></div>";
       Array.prototype.forEach.call(box.querySelectorAll(".opt"), function (b) {
         b.addEventListener("click", function () {
           var j = +b.getAttribute("data-o");
@@ -531,6 +1101,7 @@
     var html = view(n), toEl = null;
     closeLb();
     function apply() {
+      if (IO) { IO.disconnect(); IO = null; }
       app.innerHTML = html; frame(n); window.scrollTo(0, 0);
       curKey = key; markSeen(key);
       if (n.d && n.kind !== "hub") store("last." + n.d.id, key);
@@ -550,6 +1121,8 @@
       apply();
       if (fromEl && toSel) { toEl = app.querySelector(toSel); if (toEl) { toEl.style.viewTransitionName = "focus"; toEl.classList.add("nofx"); } }
     });
+    if (vt.ready) vt.ready.catch(function () {});
+    if (vt.updateCallbackDone) vt.updateCallbackDone.catch(function () {});
     vt.finished.then(done, done);
     function done() { document.documentElement.removeAttribute("data-dir"); if (toEl) toEl.style.viewTransitionName = ""; }
   }
@@ -563,7 +1136,39 @@
   window.addEventListener("hashchange", go);
   bbar.addEventListener("click", function (e) { var a = e.target.closest("a.bb"); if (a) pendingDir = a.getAttribute("data-dir"); });
 
+  /* Tap the poster: swap in YouTube's player, starting and ending at this part (youtube-nocookie, no related videos from other channels) */
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".ytplay"); if (!b) return;
+    var box = b.parentNode, id = box.getAttribute("data-id"), st = box.getAttribute("data-s"), en = box.getAttribute("data-e");
+    var f = document.createElement("iframe");
+    f.src = "https://www.youtube-nocookie.com/embed/" + id + "?start=" + st + "&end=" + en + "&autoplay=1&rel=0&playsinline=1&modestbranding=1";
+    f.title = "Lesson video, " + mmss(+st) + " to " + mmss(+en);
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+    f.allowFullscreen = true; f.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+    box.innerHTML = ""; box.appendChild(f); box.classList.add("on");
+  });
+  addEventListener("hashchange", function () { closeYt(); });
+  /* Every "Watch" link plays inside this page: a pop-up YouTube player from that second (ctrl/cmd-click still opens YouTube) */
+  var ytm = null;
+  function closeYt() { if (!ytm) return; ytm.remove(); ytm = null; document.body.classList.remove("ytm-open"); }
+  function openYt(href, t) {
+    var id = vidId(href); if (!id) return false;
+    closeYt();
+    ytm = document.createElement("div"); ytm.className = "ytm"; ytm.setAttribute("role", "dialog"); ytm.setAttribute("aria-modal", "true"); ytm.setAttribute("aria-label", "Lesson video");
+    ytm.innerHTML = '<div class="ytm-box"><div class="ytm-bar"><span class="ytm-t">Lesson video · from ' + mmss(t) + '</span>' + ext(href, "Open in YouTube", "ytm-o") +
+      '<button type="button" class="ytm-x" aria-label="Close the video">×</button></div><div class="ytm-v"><iframe title="Lesson video from ' + mmss(t) + '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/' + id + "?start=" + t + '&autoplay=1&rel=0&playsinline=1&modestbranding=1"></iframe></div></div>';
+    document.body.appendChild(ytm); document.body.classList.add("ytm-open");
+    ytm.addEventListener("click", function (e) { if (e.target === ytm || e.target.closest(".ytm-x")) closeYt(); });
+    ytm.querySelector(".ytm-x").focus();
+    return true;
+  }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[data-t]");
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
+    if (openYt(a.getAttribute("href"), Math.max(0, parseInt(a.getAttribute("data-t"), 10) || 0))) e.preventDefault();
+  });
   document.addEventListener("keydown", function (e) {
+    if (ytm) { if (e.key === "Escape") closeYt(); return; }
     if (lb.classList.contains("on")) {
       if (e.key === "Escape") closeLb(); else if (e.key === "ArrowLeft") openLb(cur - 1); else if (e.key === "ArrowRight") openLb(cur + 1);
       return;
@@ -578,11 +1183,11 @@
 
   var tx = null;
   document.addEventListener("touchstart", function (e) {
-    if (e.touches.length !== 1 || lb.classList.contains("on") || e.target.closest(".hscroll,.prompt,input,.chapters,.src")) { tx = null; return; }
+    if (e.touches.length !== 1 || lb.classList.contains("on") || e.target.closest(".hscroll,.prompt,input,.chapters,.src,.anim,.scrub")) { tx = null; return; }
     tx = { x: e.touches[0].clientX, y: e.touches[0].clientY, t: Date.now() };
   }, { passive: true });
   document.addEventListener("touchend", function (e) {
-    if (!tx) return;
+    if (!tx || ytm) { tx = null; return; }
     var dx = e.changedTouches[0].clientX - tx.x, dy = e.changedTouches[0].clientY - tx.y, dt = Date.now() - tx.t; tx = null;
     if (Math.abs(dx) < 70 || Math.abs(dy) > Math.abs(dx) * 0.6 || dt > 700) return;
     var n = NODES[curKey]; if (!n) return;
