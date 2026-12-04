@@ -3,404 +3,914 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Prompt 2 Profit</title>
-<meta name="description" content="Prompt 2 Profit by Apurv Raj: Indian companies researched from their own filings, with AI doing the heavy lifting and the decision left to you. Company deep dives, sector discoveries, P2P Paathshala, The Great Crashes and the Fundamental Analysis with AI course.">
-<meta property="og:title" content="Prompt 2 Profit · Apurv Raj">
-<meta property="og:description" content="Research meri. Faisla aapka. Boss aap ho. Indian companies, researched from their own filings.">
+<title>Prompt 2 Profit · Apurv Raj</title>
+<meta name="description" content="Prompt 2 Profit by Apurv Raj: Indian companies researched from their own filings, with AI doing the heavy lifting and the decision left to you.">
+<meta name="theme-color" content="#0E1310">
 <link rel="icon" href="img/avatar.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<link rel="preload" as="font" type="font/woff2" href="fonts/spectral-700.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/plex-sans-400.woff2" crossorigin>
+<link rel="preload" as="image" href="img/apurv.webp">
+<style id="selfhosted">
+/* Self-hosted fonts (OFL, fonts/). Switched on by fetch_fonts.py once the files are in place. */
+@font-face{font-family:Spectral;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/spectral-700.woff2) format("woff2")}
+@font-face{font-family:Spectral;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/spectral-500.woff2) format("woff2")}
+@font-face{font-family:Spectral;font-style:italic;font-weight:500;font-display:swap;src:url(fonts/spectral-500i.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/plex-sans-400.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/plex-sans-600.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/plex-mono-500.woff2) format("woff2")}
+</style>
 <style>
-/* VOICE occasion: a classy research house introducing itself, calm and sure
-   IDEA the evidence file: real filing page, yellow highlight, source badge, verdict left blank for the reader
-   PICTURE the research route across the first screen: filing page, AI reading it, your decision
-   COLOUR terminal black-green ground up top, paper below; ivory ink, channel green, highlighter yellow; pillar hues for SCALE
-   TYPE Spectral (channel headline face) + IBM Plex Sans; Plex Mono only on source badges
-   LAYOUT laptop: title band with the brand line at its right, route of three cards beneath; phone: title, route stacked, buttons */
+/* BLEND: Direction C (the programme guide) carrying A's filing flip and B's prompt card.
+   Phone first at 360 px; wide guide layout from 1000 px. Fonts are self-hosted (OFL) in fonts/. */
+/* metric-matched fallbacks so the swap does not shift the layout */
+@font-face{font-family:"Spectral fb";src:local("Georgia");size-adjust:104%;ascent-override:92%;descent-override:36%;line-gap-override:0%}
+@font-face{font-family:"Plex fb";src:local("Arial");size-adjust:102%;ascent-override:100%;descent-override:27%;line-gap-override:0%}
 :root{color-scheme:light dark;
-  --paper:light-dark(#F6F1E6,#11130F);--card:light-dark(#FFFCF4,#191C17);--ink:light-dark(#17160F,#EEE8DA);--soft:light-dark(#5E5A4E,#ABA593);
-  --line:light-dark(#E3DACA,#2A2E27);--term:#0E1310;--term2:#151B17;--ivory:#F4EEDF;--green:#2FB36B;--forest:light-dark(#1E7A4B,#45C07E);
-  --hl:#FFE45C;--clay:#B4462F;--gold:#C8A15A;
-  --s:#1E7A4B;--c:#2F5D7C;--a:#B86E14;--l:#6B3F6E;--e:#1F6F73}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+  --serif:Spectral,"Spectral fb",Georgia,serif;--sans:"IBM Plex Sans","Plex fb",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  --paper:light-dark(#F6F1E6,#11130F);--card:light-dark(#FFFCF4,#191C17);--ink:light-dark(#17160F,#EEE8DA);
+  --soft:light-dark(#5A564A,#ADA795);--line:light-dark(#E1D8C6,#2B2F28);--line2:light-dark(#CFC5B0,#3A3F37);
+  --forest:light-dark(#1E7A4B,#4CC283);--term:#0E1310;--term2:#161D18;--ivory:#F4EEDF;--green:#2FB36B;--hl:#FFE45C;
+  --mint:#A9CDB7;--clay:light-dark(#B4462F,#E07A62);
+  --s:#1E7A4B;--c:#2F5D7C;--a:#995A0E;--l:#6B3F6E;--e:#1F6F73;
+  --pad:16px;--hh:52px;--ch:48px;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:60px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
 img{max-width:100%;height:auto;display:block}
 a{color:inherit}
-.disp{font-family:Spectral,Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:-.02em;line-height:1.05}
-.band{padding:clamp(44px,6vw,92px) max(5vw,16px)}
-.in{max-width:1240px;margin:0 auto}
-.mono{font-family:"IBM Plex Mono",ui-monospace,Consolas,monospace;font-weight:500}
-h2{font-family:Spectral,Georgia,serif;font-weight:700;letter-spacing:-.02em;line-height:1.08;font-size:clamp(32px,4.4vw,50px);margin:0 0 14px;text-wrap:balance}
-h3{font-family:Spectral,Georgia,serif;font-weight:700;font-size:25px;line-height:1.15;margin:0 0 8px;letter-spacing:-.01em}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.eyebrow{font:500 13px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--forest);margin:0 0 10px;display:flex;align-items:center;gap:10px}
+.eyebrow:before{content:"";width:18px;height:2px;background:currentColor}
+h2{font-family:var(--serif);font-weight:700;letter-spacing:-.02em;line-height:1.08;font-size:27px;margin:0 0 8px;text-wrap:balance}
+h3{font-family:var(--serif);font-weight:700}
 p{margin:0 0 14px}
-.lede{font-size:19px;color:var(--soft);max-width:62ch}
-.btn{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;transition:transform .15s,background .15s}
-.btn:hover{transform:translateY(-1px)}
+.lede{color:var(--soft);font-size:16px;max-width:60ch}
+.gloss{display:block;font-family:var(--sans);font-style:normal;font-weight:400;letter-spacing:0;font-size:14px;line-height:1.45;color:var(--soft);margin-top:4px}
+section{padding:24px 0}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16px;line-height:1.2;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,background-color .15s,box-shadow .15s}
 .btn svg{width:18px;height:18px;flex:none}
+.btn:active{transform:scale(.98)}
 .b-green{background:var(--green);color:#06120B}
-.b-line{box-shadow:inset 0 0 0 1.5px currentColor}
-.mark{background:linear-gradient(transparent 12%,var(--hl) 12%,var(--hl) 88%,transparent 88%);color:#17160F;padding:0 .15em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.b-green:hover{background:#38C477}
+.b-line{box-shadow:inset 0 0 0 1.5px var(--line2);color:var(--ink);background:transparent}
+.b-line:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.b-ivory{background:transparent;color:var(--ivory);box-shadow:inset 0 0 0 1.5px #5B6A5F}.b-ivory:hover{box-shadow:inset 0 0 0 1.5px var(--ivory)}
 
-/* top */
-.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--term) 92%,transparent);backdrop-filter:blur(10px);color:var(--ivory);border-bottom:1px solid #222a24}
-.top .in{display:flex;align-items:center;gap:18px;height:62px;padding:0 max(5vw,16px);max-width:none}
-.wm{display:flex;align-items:center;gap:11px;text-decoration:none;flex:none}
-.wm b{font-family:Spectral,Georgia,serif;font-size:27px;font-weight:700;letter-spacing:-.02em;color:var(--ivory)}
-.wm b i{font-style:normal;color:var(--green)}
-.wm span{font-size:14px;color:#AFA995;line-height:1.2;border-left:1px solid #39413A;padding-left:11px}
-.nav{margin-left:auto;display:flex;gap:4px;align-items:center}
-.nav a{text-decoration:none;font-size:15px;padding:8px 11px;border-radius:8px;color:#D8D2C2}
-.nav a:hover{background:#1D251F;color:#fff}
-.nav .btn{margin-left:8px;min-height:38px;padding:0 15px;font-size:14.5px}
-@media(max-width:860px){.nav a:not(.btn){display:none}.wm span{display:none}}
+.proto-nav{position:absolute;z-index:3;left:12px;top:12px;font:600 12px/1 var(--sans);text-decoration:none;color:#F4EEDF;background:rgba(14,19,16,.7);padding:6px 10px;border-radius:999px;letter-spacing:.02em;border:1px solid rgba(244,238,223,.35)}
 
-/* hero */
-.hero{background:var(--term);color:var(--ivory);position:relative;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(#1a221c 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,#1a221c 1px,transparent 1px) 0 0/44px 44px;opacity:.55;mask-image:linear-gradient(#000,transparent 85%)}
-.hero .in{position:relative}
-.htop{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:end}
-.hero h1{font-size:clamp(42px,6.4vw,82px);margin:0 0 20px;text-wrap:balance}
-.hero h1 em{font-style:italic;font-weight:500;color:#CFC8B4}
-.hsub{font-size:19px;color:#C9C3B2;max-width:58ch;margin:0}
-.creed{border-left:2px solid var(--green);padding:4px 0 4px 22px}
-.creed q{display:block;font-family:Spectral,Georgia,serif;font-size:clamp(26px,2.7vw,34px);font-weight:700;line-height:1.15;quotes:none;letter-spacing:-.01em}
-.creed small{display:block;color:#AFA995;font-size:15.5px;margin:8px 0 22px}
-.creed .row{display:flex;flex-wrap:wrap;gap:10px}
-.creed .b-line{color:var(--ivory)}
+/* ===== BAR ===== */
+.bar{position:sticky;top:0;z-index:30;transition:transform .32s var(--ease)}
+.bar.hide{transform:translateY(calc(-1 * var(--hh)))}
+.hd{height:var(--hh);background:var(--term);color:var(--ivory);display:flex;align-items:center;gap:10px;padding:0 6px 0 var(--pad)}
+.wm{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:48px;min-width:48px;margin-right:auto}
+.logo{width:34px;height:34px;border-radius:50%;background:var(--term);box-shadow:inset 0 0 0 1.5px #3A463E;display:flex;align-items:center;justify-content:center;white-space:nowrap;font:700 12px/1 var(--serif);color:var(--ivory);letter-spacing:-.02em}
+.logo i,.wm b i{font-style:normal;color:var(--green)}
+.wm b{font-family:var(--serif);font-size:20px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+.hsub{display:inline-flex;align-items:center;min-height:48px;padding:0 6px;text-decoration:none}
+.hsub span{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px;border-radius:999px;font-size:14px;font-weight:600;box-shadow:inset 0 0 0 1.5px #4A564D;color:var(--ivory)}
+.hsub span:before{content:"";width:8px;height:8px;border-radius:50%;background:#FF3D3D}
+.hsub:hover span{box-shadow:inset 0 0 0 1.5px var(--ivory)}
+.chips{height:var(--ch);background:var(--paper);border-bottom:1px solid var(--line);display:flex;align-items:center;overflow-x:auto;scrollbar-width:none;padding:0 calc(var(--pad) - 6px)}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;display:flex;align-items:center;height:48px;padding:0 3px;text-decoration:none}
+.chips span{display:block;padding:7px 14px;border-radius:999px;font-size:15px;font-weight:600;color:var(--soft);transition:background-color .2s,color .2s}
+.chips a:hover span{color:var(--ink)}
+.chips a.on span{background:var(--ink);color:var(--paper)}
 
-/* the research route */
-.route{position:relative;display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:clamp(18px,2.4vw,34px);margin-top:clamp(40px,5vw,64px)}
-.wire{position:absolute;left:6%;right:6%;top:50%;height:2px;background:repeating-linear-gradient(90deg,#3B4A3F 0 8px,transparent 8px 14px)}
-.wire i{position:absolute;top:-5px;left:0;width:12px;height:12px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px rgba(47,179,107,.18);animation:travel 5.5s ease-in-out 1s infinite}
-@keyframes travel{0%{left:0;opacity:0}8%{opacity:1}92%{opacity:1}100%{left:calc(100% - 12px);opacity:0}}
-.st{position:relative;border-radius:16px;padding:16px;display:flex;flex-direction:column}
-.st .k{font-size:14px;font-weight:600;color:#9DB8A6;margin-bottom:10px;display:flex;align-items:center;gap:8px}
-.st .k:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green)}
-.s1{background:#F4EEDF;color:#17160F;transform:rotate(-1.2deg);box-shadow:0 18px 40px rgba(0,0,0,.45)}
-.s1 .k{color:#5E5A4E}
-.s1 .page{border:1px solid #D9D0BD;border-radius:6px;overflow:hidden;background:#fff}
-.badge{display:inline-block;margin-top:10px;font-size:12.5px;background:#17160F;color:var(--ivory);border-radius:6px;padding:4px 9px;line-height:1.4;align-self:flex-start}
-.s2{background:var(--term2);border:1px solid #2A352D}
-.msg{border-radius:12px;padding:11px 13px;font-size:15px;line-height:1.5;margin-bottom:10px}
-.msg.you{background:#223027;color:#E8E3D3;margin-left:18px}
-.msg.ai{background:#0B0F0C;border:1px solid #2A352D;color:#D8D2C2;margin-right:12px}
-.msg b{color:#fff;font-weight:600}
-.msg .n{background:var(--hl);color:#17160F;padding:0 4px;border-radius:3px;font-weight:600;white-space:nowrap}
-.chk{font-size:14px;color:#8FD3AC;display:flex;gap:8px;align-items:center;margin-top:auto}
-.chk svg{width:17px;height:17px;flex:none}
-.s3{background:linear-gradient(160deg,#1E7A4B,#14553A);color:#fff;box-shadow:0 18px 40px rgba(0,0,0,.35)}
-.s3 .k{color:#CBEBD8}.s3 .k:before{background:#fff}
-.s3 .big{font-family:Spectral,Georgia,serif;font-size:clamp(46px,4.6vw,64px);font-weight:700;line-height:1;margin:2px 0 8px}
-.s3 p{font-size:15.5px;color:#E3F3EA;margin-bottom:12px}
-.s3 .blank{margin-top:auto;border-top:1px dashed rgba(255,255,255,.45);padding-top:12px;font-family:Spectral,Georgia,serif;font-size:24px;font-weight:700}
-.s3 .blank span{display:block;font-family:"IBM Plex Sans",sans-serif;font-size:14px;font-weight:400;color:#CBEBD8}
-.hfoot{margin-top:26px;font-size:14px;color:#8E8875}
+/* ===== HERO ===== */
+.hero{padding:14px 0 20px;position:relative}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"band" "h1" "screen" "creed";gap:14px}
+/* the host portrait band */
+.pband{grid-area:band;position:relative;overflow:hidden;border-radius:20px;min-height:228px;display:flex;align-items:flex-end;background:radial-gradient(120% 140% at 85% 30%,#3B433D 0,#262C28 48%,#151916 100%);color:var(--ivory);box-shadow:0 18px 40px -24px rgba(14,19,16,.7)}
+.pband img{position:absolute;right:-4%;bottom:0;height:100%;width:auto;max-width:none;aspect-ratio:1;object-fit:cover;object-position:50% 20%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 26%);mask-image:linear-gradient(90deg,transparent 0,#000 26%)}
+.pband .who{position:relative;padding:16px 16px 18px;max-width:50%}
+.pband .k{font:500 12.5px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#9FE0BA;margin:0 0 8px}
+.pband b{display:block;font-family:var(--serif);font-weight:700;font-size:26px;line-height:1.05;letter-spacing:-.02em}
+.pband b i{font-style:normal;color:var(--green)}
+.pband .nm{display:block;font-weight:600;font-size:16px;margin-top:6px}
+.pband small{display:block;font-size:14px;line-height:1.4;color:#CFC9B8;margin-top:6px}
+.h1box{grid-area:h1}
+.h1box h1{font-family:var(--serif);font-weight:700;letter-spacing:-.02em;line-height:1.08;font-size:clamp(24px,6.6vw,28px);margin:0;text-wrap:balance}
+.h1box h1 em{font-style:italic;font-weight:500;color:var(--forest)}
+.h1box p{display:none}
+.ph-hide,.season small.ph-hide,.chk small.ph-hide{display:none}
+/* the screen (stepper) */
+.screen{grid-area:screen;position:relative;background:var(--term);color:var(--ivory);border-radius:18px;padding:10px 10px 12px;border:1px solid light-dark(transparent,#2C372F);box-shadow:0 1px 2px rgba(0,0,0,.08),0 18px 40px -18px rgba(14,19,16,.55)}
+.media{position:relative;display:block;aspect-ratio:16/9;border-radius:11px;overflow:hidden;background:#000;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .38s ease,transform .5s var(--ease);-webkit-user-drag:none;pointer-events:none}
+.media img.front{opacity:1;transform:none}
+.media .play{position:absolute;left:10px;bottom:10px;width:44px;height:44px;border-radius:50%;background:rgba(14,19,16,.82);display:grid;place-items:center;pointer-events:none}
+.media .play svg{width:17px;height:17px;fill:#fff;margin-left:3px}
+.prog{display:flex;align-items:center;gap:12px;margin:10px 2px 0}
+.bars{flex:1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+.bars i{height:3px;border-radius:2px;background:#2E3A31;overflow:hidden;position:relative}
+.bars i:after{content:"";position:absolute;inset:0;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.bars i.done:after{transform:scaleX(1);background:#557560}
+.bars i.on:after{transform:scaleX(1)}
+.pos{font:500 13px/1 var(--mono);letter-spacing:.04em;color:#DCD6C6;white-space:nowrap}
+.info{padding:8px 4px 0;transition:opacity .16s ease}
+.info.fade{opacity:0}
+.meta{display:block;font:500 12.5px/1.4 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--mint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.meta .new{color:#06120B;background:var(--green);border-radius:4px;padding:0 5px;margin-right:2px}
+.ttl{font-family:var(--serif);font-weight:700;font-size:19px;line-height:1.2;letter-spacing:-.01em;margin:5px 0 0;min-height:2.4em}
+.ctl{display:grid;grid-template-columns:50px minmax(0,1fr) 50px;gap:8px;margin-top:12px}
+.step{width:50px;height:50px;border-radius:50%;border:0;background:#1E2721;color:var(--ivory);display:grid;place-items:center;cursor:pointer;transition:background-color .15s}
+.step:hover{background:#2A352D}
+.step svg{width:22px;height:22px}
+.step[disabled]{opacity:.35;cursor:default}
+.ctl .btn{width:100%;white-space:nowrap;padding:0 12px}
+.guide{display:none}
+.creed{grid-area:creed;padding:6px 0 0}
+.creed q{display:block;quotes:none;font-family:var(--serif);font-size:25px;font-weight:700;line-height:1.15;letter-spacing:-.01em}
+.creed q span{color:var(--forest)}
+.creed .gloss{font-size:15px}
+.status{display:inline-flex;align-items:center;min-height:48px;text-decoration:none;margin-top:6px}
+.status span{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--paper);border-radius:14px;padding:7px 13px 7px 10px;font-size:13.5px;font-weight:600;line-height:1.35}
+.status svg{width:16px;height:16px;flex:none}
+.hero .side-act{display:none}
 
-/* SCALE */
-.scale-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:end;margin-bottom:34px}
-.pillars{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
-.pl{border-radius:16px;color:#fff;padding:20px 18px 22px;min-height:330px;display:flex;flex-direction:column;position:relative;overflow:hidden;transition:transform .2s}
-.pl:hover{transform:translateY(-4px)}
-.pl .L{font-family:Spectral,Georgia,serif;font-size:clamp(84px,9vw,128px);font-weight:700;line-height:.85;letter-spacing:-.04em;opacity:.95}
-.pl h3{color:#fff;font-size:22px;margin:auto 0 8px}
-.pl p{font-size:15.5px;color:rgba(255,255,255,.86);margin:0}
-.pl:after{content:"";position:absolute;right:-30px;top:-30px;width:140px;height:140px;border-radius:50%;background:rgba(255,255,255,.07)}
-.ratings{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px 28px;align-items:center;margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
-.scaleb{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-radius:999px;overflow:hidden;font-size:14.5px;font-weight:600;text-align:center}
-.scaleb span{padding:9px 4px;color:#fff}
-.ratings p{margin:0;color:var(--soft);font-size:15.5px}
+/* ===== DOORS ===== */
+.doors{padding:4px 0 18px}
+.doorlist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line2)}
+.doorlist li{border-bottom:1px solid var(--line2)}
+.doorlist a{display:grid;grid-template-columns:minmax(0,1fr) 48px;gap:14px;align-items:center;padding:10px 0;text-decoration:none;min-height:48px}
+.doorlist .q{display:block;font-family:var(--serif);font-weight:700;font-size:19px;line-height:1.2;letter-spacing:-.01em}
+.doorlist .gloss{margin-top:1px}
+.doorlist .rd{width:48px;height:48px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--line2);display:grid;place-items:center;transition:background-color .2s,color .2s,box-shadow .2s}
+.doorlist .rd svg{width:20px;height:20px}
+.doorlist a:hover .rd{background:var(--ink);color:var(--paper);box-shadow:none}
+.counts{margin:12px 0 0;font:500 13px/1.5 var(--mono);letter-spacing:.03em;color:var(--soft)}
+.counts b{font-weight:500;color:var(--ink)}
 
-/* shows */
-.shows{background:var(--card);border-block:1px solid var(--line)}
-.shelf{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(20px,3vw,44px);padding:34px 0;border-top:1px solid var(--line)}
-.shelf:first-of-type{border-top:0}
-.shelf .tag{font-family:Spectral,Georgia,serif;font-style:italic;font-weight:500;font-size:18px;color:var(--forest);margin:10px 0 0}
-.shelf .tag small{display:block;font-family:"IBM Plex Sans",sans-serif;font-style:normal;font-size:14px;color:var(--soft)}
-.shelf .more{display:inline-block;margin-top:14px;font-weight:600;font-size:15px;color:var(--forest)}
-.rail{position:relative}
-.track{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;scrollbar-width:thin}
-.vid{flex:0 0 clamp(236px,24vw,300px);scroll-snap-align:start;text-decoration:none;color:var(--ink)}
-.vid .th{aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--term);box-shadow:0 1px 2px rgba(0,0,0,.08),0 6px 18px rgba(23,22,15,.1);transition:transform .2s}
-.vid:hover .th{transform:translateY(-3px)}
-.vid img{width:100%;height:100%;object-fit:cover}
-.vid .ty{height:100%;display:flex;flex-direction:column;justify-content:space-between;padding:16px;color:var(--ivory);background:radial-gradient(120% 90% at 100% 0,#1E7A4B 0,transparent 55%),var(--term)}
-.vid .ty b{font-family:Spectral,Georgia,serif;font-size:21px;line-height:1.12}
-.vid .ty small{font-size:13px;color:#9DB8A6}
-.vid .cap{font-size:14.5px;line-height:1.4;margin-top:9px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.arrows{display:flex;gap:8px;margin-top:6px}
-.arrows button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--paper);color:var(--ink);font-size:20px;cursor:pointer}
-.arrows button:hover{border-color:var(--ink)}
+/* ===== METHOD (A's filing flip, in C's dark band) ===== */
+.method{background:var(--term);color:var(--ivory);border-block:1px solid light-dark(transparent,#262D27)}
+.method .eyebrow{color:var(--green)}
+.method .lede{color:#C9C3B2}
+.steps{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px}
+.steps>li{position:relative;background:var(--term2);border:1px solid #27322A;border-radius:16px;padding:12px 12px 14px}
+.steps .k{display:flex;align-items:center;gap:10px;font-weight:600;font-size:16px;margin-bottom:12px;color:#E8E3D3}
+.steps .k i{font:500 13px/1 var(--mono);font-style:normal;color:#06120B;background:var(--green);border-radius:5px;padding:5px 6px}
+.flip{perspective:1600px}
+.flip-in{display:grid;transition:transform .75s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d}
+.face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.back{transform:rotateY(180deg)}
+.flip.on .flip-in{transform:rotateY(180deg)}
+.paperc{background:#F4EEDF;color:#17160F;border-radius:12px;padding:8px 8px 4px}
+.sheet{position:relative;display:block;width:100%;border:1px solid #D9D0BD;border-radius:7px;overflow:hidden;background:#fff;aspect-ratio:780/295}
+.sheet img{width:100%;height:100%;object-fit:cover}
+.hl{position:absolute;background:var(--hl);mix-blend-mode:multiply;border-radius:3px;transform-origin:left center;transform:scaleX(0)}
+.inview .hl{animation:sweep .85s cubic-bezier(.65,.05,.25,1) forwards}
+.hl-l{left:3.6%;top:35%;width:92.5%;height:18.5%;opacity:.55}
+.inview .hl-l{animation-delay:.2s;animation-duration:.6s}
+.hl-n{left:28.4%;top:59.5%;width:67.2%;height:24.5%}
+.inview .hl-n{animation-delay:.8s}
+@keyframes sweep{to{transform:scaleX(1)}}
+.hit{position:absolute;inset:0;background:transparent;border:0;cursor:pointer}
+.hit:focus-visible{outline-offset:-3px}
+.tap{position:absolute;left:3%;bottom:9%;font:600 13px/1 var(--sans);background:#17160F;color:var(--hl);border-radius:999px;padding:6px 9px;pointer-events:none;letter-spacing:.04em;transition:opacity .3s}
+.flip.seen .tap{opacity:0}
+.stamprow{display:flex;align-items:center;gap:10px;min-height:48px;padding:4px 2px 2px 4px}
+.stamp{flex:1;font:500 13.5px/1.4 var(--mono);color:#3A372E;margin:0}
+.stamp b{font-weight:500;color:#17160F;background:linear-gradient(transparent 55%,rgba(255,228,92,.9) 55%)}
+.rbtn{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:#17160F;color:#F4EEDF;display:grid;place-items:center;cursor:pointer}
+.rbtn svg{width:20px;height:20px}
+.pagecrop{position:relative;display:block;overflow:hidden;border:1px solid #D9D0BD;border-radius:7px;background:#fff;aspect-ratio:780/295}
+.pagecrop img{position:absolute;width:166.7%;max-width:none;left:-66.7%;top:-90.75%;height:auto}
+.pagecrop.tight img{width:266.7%;left:-163.3%;top:-148%}
+.pagecrop .open{position:absolute;right:6px;bottom:6px;font:600 13px/1 var(--sans);background:#17160F;color:#F4EEDF;border-radius:999px;padding:7px 10px}
+.msg{border-radius:12px;padding:11px 13px;font-size:15px;line-height:1.5;margin-bottom:10px;background:#223027;color:#E8E3D3}
+.msg small{display:block;color:#A9BFB0;font-size:13.5px;margin-top:5px}
+.tiles{display:grid;gap:10px}
+.tcard{border-radius:12px;padding:10px 14px 6px;background:#0B0F0C;border:1px solid #2A352D;height:100%;color:#E8E3D3}
+.tk{display:block;font:500 12.5px/1.3 var(--mono);color:var(--mint);letter-spacing:.06em;text-transform:uppercase;margin:0 0 6px}
+.tbtn{padding-bottom:10px;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;width:100%;text-align:left;cursor:pointer;min-height:48px;padding-right:58px;transition:border-color .2s}
+.tbtn:hover{border-color:var(--green)}
+.tbtn mark{display:inline-block;font-family:var(--serif);font-weight:700;font-size:clamp(24px,7vw,28px);line-height:1.15;letter-spacing:-.01em;color:#17160F;background:linear-gradient(transparent 8%,var(--hl) 8%,var(--hl) 94%,transparent 94%);padding:0 .14em;border-radius:3px}
+.tbtn .ic{position:absolute;right:12px;top:50%;margin-top:-18px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:1.5px solid #3A473E;color:#C9C3B2}
+.tbtn .ic svg{width:17px;height:17px}
+.tu{display:block;font-size:14.5px;color:#C9C3B2;margin:4px 0 0}
+.tcard.src{background:#F4EEDF;color:#17160F;border-color:#F4EEDF}
+.tcard.src .tk{color:#1E7A4B}
+.tcard.src p{font-size:15px;margin:0}
+.tcard.src .stamp{font-size:13.5px}
+.tcard.src .row{display:flex;align-items:center;justify-content:space-between;gap:10px;height:100%}
+.tcard.src{padding:10px 10px 10px 14px}
+.tcard.src a{font-weight:600;font-size:15px;display:inline-flex;align-items:center;min-height:48px;color:#1E7A4B}
+.tcard.src .pagecrop{margin:2px 0 6px}
+.chk{display:flex;gap:12px;align-items:flex-start;margin:0}
+.chk svg{width:34px;height:34px;flex:none;color:#06120B;background:var(--green);border-radius:50%;padding:7px}
+.chk span{font-size:16px;color:#E8E3D3}
+.chk small{display:block;color:#A9BFB0;font-size:14px;margin-top:4px}
+.s4{background:linear-gradient(160deg,#1E7A4B,#14553A)!important;border-color:#1E7A4B!important}
+.s4 .k i{background:#F4EEDF}
+.s4 .tcard:not(.src){background:rgba(6,18,11,.35);border-color:rgba(255,255,255,.25)}
+.s4 .tu,.s4 p{color:#E3F3EA}
+.s4 p{font-size:15.5px;margin:10px 0}
+.s4 .blank{border-top:1px dashed rgba(255,255,255,.5);padding-top:12px;font-family:var(--serif);font-size:24px;font-weight:700}
+.s4 .blank .gloss{color:#CBEBD8}
+.mfoot{margin-top:16px;display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center}
+.mfoot p{margin:0;font-size:14px;color:#ADA795;max-width:52ch}
 
-/* course */
-.course{background:#14553A;color:#F4EEDF;position:relative;overflow:hidden}
-.course .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:center}
+/* ===== SHOWS ===== */
+.listing{border-top:1px solid var(--line2);margin-top:16px}
+.show{border-bottom:1px solid var(--line2)}
+.show h3{margin:0;font-family:var(--sans)}
+.sh{display:grid;grid-template-columns:minmax(0,1fr) 48px;grid-template-areas:"nm rd" "tg rd";gap:0 14px;align-items:center;width:100%;text-align:left;background:none;border:0;padding:16px 0 14px;cursor:pointer}
+.sh>span:first-child{grid-area:nm}.sh .tg{grid-area:tg}.sh .rd{grid-area:rd}
+.sh .no{display:block;font:500 13px/1 var(--mono);letter-spacing:.08em;color:var(--soft);margin-bottom:8px}
+.sh .nm{display:block;font-family:var(--serif);font-weight:700;font-size:26px;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+.sh .tg{display:block;font-family:var(--serif);font-style:italic;font-weight:500;font-size:18px;line-height:1.3;color:var(--forest);margin-top:6px}
+.sh .tg .gloss{margin-top:2px}
+.sh .rd{width:48px;height:48px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--line2);display:grid;place-items:center;transition:transform .3s var(--ease),background-color .2s}
+.sh .rd svg{width:20px;height:20px}
+.sh[aria-expanded=true] .rd{transform:rotate(45deg);background:var(--ink);color:var(--paper);box-shadow:none}
+.sh:hover .rd{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.sb{display:grid;grid-template-rows:0fr;transition:grid-template-rows .42s var(--ease)}
+.sb>div{overflow:hidden}
+.show.open .sb{grid-template-rows:1fr}
+.sb p.lede{margin:0 0 12px;font-size:15.5px}
+.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px var(--pad) 14px;margin:0 calc(-1 * var(--pad));scroll-padding:0 var(--pad);scrollbar-width:thin;scrollbar-color:var(--line2) transparent}
+.vid{flex:0 0 min(74vw,290px);scroll-snap-align:start;text-decoration:none;color:var(--ink);display:block}
+.vid .th{display:block;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:var(--term);box-shadow:0 1px 2px rgba(0,0,0,.08),0 8px 20px -10px rgba(23,22,15,.35)}
+.vid img{width:100%;height:100%;object-fit:cover;transition:transform .35s var(--ease)}
+.vid:hover img{transform:scale(1.03)}
+.vid .m{display:block;font:500 12.5px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-top:9px}
+.vid .t{display:block;font-size:15px;line-height:1.4;font-weight:600;margin-top:3px}
+.vid.all .th{display:flex;flex-direction:column;justify-content:space-between;padding:16px;color:var(--ivory);background:radial-gradient(120% 100% at 100% 0,#1E7A4B 0,transparent 60%),var(--term)}
+.vid.all .th b{font-family:var(--serif);font-size:23px;line-height:1.1}
+.vid.all .th span{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px}
+.vid.all .th span i{width:34px;height:34px;border-radius:50%;background:var(--green);color:#06120B;display:grid;place-items:center;font-style:normal;font-size:18px}
+.rest{margin:0 0 16px}
+.rest summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:48px;font-weight:600;font-size:15px;color:var(--forest)}
+.rest summary::-webkit-details-marker{display:none}
+.rest summary:after{content:"+";font:500 20px/1 var(--mono)}
+.rest[open] summary:after{content:"–"}
+.rest ol{list-style:none;margin:0;padding:0;counter-reset:n 7}
+.rest li{counter-increment:n;border-top:1px solid var(--line)}
+.rest a{display:grid;grid-template-columns:34px minmax(0,1fr);gap:8px;padding:12px 0;min-height:48px;text-decoration:none;font-size:15px;line-height:1.4}
+.rest a:before{content:counter(n,decimal-leading-zero);font:500 13px/1.6 var(--mono);color:var(--soft)}
+.rest a:hover{color:var(--forest)}
+.rail-ctl{display:none}
+.shows-foot{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
+
+/* ===== SCALE ===== */
+.scale{background:var(--card);border-block:1px solid var(--line)}
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:16px}
+.strip button{position:relative;border:0;border-radius:12px;cursor:pointer;min-height:72px;padding:8px 0 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:transform .25s var(--ease),box-shadow .25s}
+.strip button b{font-family:var(--serif);font-size:38px;line-height:.95;font-weight:700;color:#fff}
+.strip button small{font:500 12px/1 var(--mono);color:#fff;opacity:.9;margin-top:3px}
+.strip button[aria-expanded=true]{transform:translateY(-4px);box-shadow:0 0 0 3px var(--card),0 0 0 5px currentColor}
+.pane{margin-top:14px;background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--hue,var(--s));border-radius:14px;padding:14px 16px 12px}
+.pane .pn{font:500 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.pane h3{font-size:23px;line-height:1.15;margin:8px 0 6px;letter-spacing:-.01em}
+.pane p{margin:0;font-size:16px}
+.allp{display:none;list-style:none;margin:14px 0 0;padding:0}
+.allp li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.allp li b.L{font-family:var(--serif);font-size:30px;line-height:1;color:#fff;border-radius:9px;display:grid;place-items:center;height:44px}
+.allp h3{font-size:19px;line-height:1.2;margin:0 0 3px}
+.allp p{margin:0;font-size:15px;color:var(--soft)}
+.scale.all .allp{display:block}.scale.all .pane{display:none}
+.tog{background:none;border:0;cursor:pointer;min-height:48px;padding:0;font-weight:600;font-size:15px;color:var(--forest);display:inline-flex;align-items:center;gap:8px}
+.words{display:flex;flex-wrap:wrap;gap:4px;margin-top:10px}
+.words span{flex:1 0 auto;text-align:center;padding:7px 8px;font-size:14px;font-weight:600;color:#fff;border-radius:6px}
+.words+p{margin:10px 0 0;color:var(--soft);font-size:15px}
+.pillars{display:none;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:28px;list-style:none;padding:0}
+.pillars li{border-radius:16px;color:#fff;padding:18px 18px 20px;min-height:270px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.pillars li:after{content:"";position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,.07)}
+.pillars b.L{font-family:var(--serif);font-size:104px;line-height:.85;letter-spacing:-.04em}
+.pillars h3{font-size:22px;line-height:1.15;margin:auto 0 8px}
+.pillars p{font-size:15.5px;color:rgba(255,255,255,.9);margin:0}
+
+/* ===== COURSE + PROMPT ===== */
+.course{background:#14553A;color:#F4EEDF}
+.course .eyebrow{color:#9FE0BA}
 .course h2{color:#fff}
 .course .lede{color:#CBEBD8}
-.course q{display:block;quotes:none;font-family:Spectral,Georgia,serif;font-size:clamp(25px,2.6vw,32px);font-weight:700;line-height:1.15;margin:0 0 4px}
-.course q+small{display:block;color:#CBEBD8;margin-bottom:22px}
-.course .btn.b-line{color:#fff}
-.course .row{display:flex;flex-wrap:wrap;gap:10px}
-.lessons{list-style:none;margin:0;padding:0;background:#0E1310;border-radius:18px;padding:8px;box-shadow:0 20px 50px rgba(0,0,0,.3)}
-.lessons a{display:grid;grid-template-columns:54px minmax(0,1fr) auto;gap:14px;align-items:center;padding:12px;border-radius:12px;text-decoration:none;color:var(--ivory)}
-.lessons a:hover{background:#18201B}
-.lessons .n{font-family:Spectral,Georgia,serif;font-weight:700;font-size:22px;color:var(--green);text-align:center;border:1px solid #2A352D;border-radius:10px;padding:6px 0}
-.lessons b{display:block;font-weight:600;font-size:16px;line-height:1.3}
-.lessons small{color:#9DB8A6;font-size:13.5px}
-.lessons .go{font-size:13.5px;color:#9DB8A6;white-space:nowrap}
-.lessons li+li{border-top:1px solid #1E2721}
-.lessons .rev{background:#1B2A20}
-.pb{margin-top:16px;font-size:15px;color:#CBEBD8}
-.pb a{color:#fff;font-weight:600}
+.course q{display:block;quotes:none;font-family:var(--serif);font-size:23px;font-weight:700;line-height:1.15;margin:20px 0 0}
+.course q+.gloss{color:#CBEBD8;margin-bottom:0}
+.season{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.season a{display:grid;grid-template-columns:96px minmax(0,1fr) 20px;gap:12px;align-items:center;padding:8px;border-radius:14px;background:#0E1310;text-decoration:none;color:var(--ivory);transition:background-color .2s}
+.season a:hover{background:#18201B}
+.season .tn{display:block;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#1E7A4B}
+.season .tn img{width:100%;height:100%;object-fit:cover}
+.season .tn.m1{display:grid;place-items:center;background:radial-gradient(100% 100% at 0 0,#2FB36B,#14553A)}
+.season .tn.m1 b{font-family:var(--serif);font-size:28px;color:#fff}
+.season .code{font:500 12.5px/1.2 var(--mono);letter-spacing:.08em;color:var(--green)}
+.season b.tl{display:block;font-weight:600;font-size:15.5px;line-height:1.3;margin-top:3px}
+.season small{display:block;color:#A9C9B6;font-size:14px;line-height:1.35;margin-top:2px}
+.season .go{color:#A9C9B6;font-size:22px;text-align:center}
+.course .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.course .b-line{color:#fff;box-shadow:inset 0 0 0 1.5px #5E9C7B}
+.course .b-line:hover{box-shadow:inset 0 0 0 1.5px #fff}
+.pcard{margin-top:12px;background:var(--term);color:var(--ivory);border-radius:18px;padding:16px;border:1px solid #1F4A34}
+.pcard .tk{color:#9FE0BA;margin-bottom:10px}
+.pcard blockquote{margin:0;font-size:16px;line-height:1.5;background:#0A0E0B;border:1px solid #27322A;border-left:3px solid var(--hl);border-radius:12px;padding:12px 14px}
+.pcard blockquote .gloss{color:#A9BFB0;font-size:14px}
+.pcard .then{font-size:14px;color:#B9C3BA;margin:10px 2px 12px}
+.pcard .then b{font:500 13px/1.4 var(--mono);color:#17160F;background:var(--hl);padding:1px 5px;border-radius:3px;font-weight:500}
+.copy{width:100%;background:var(--ivory);color:#0E1310}
+.copy:hover{background:#fff}
+.pbtns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
+.pbtns .btn{min-height:48px;padding:0 6px;font-size:15px;border-radius:12px;background:#1B241E;color:var(--ivory);box-shadow:inset 0 0 0 1px #34433A}
+.pbtns .btn:hover{box-shadow:inset 0 0 0 1px #8FD9AE}
+.copied{font-size:14px;color:#8FD9AE;min-height:22px;margin:8px 2px 0}
+.pb{margin-top:14px}
+.pb p{margin:0 0 8px;font-size:15px;color:#CBEBD8}
+.pb .row{margin-top:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}.pb .btn{padding:0 10px}
 
-/* principles */
-.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:30px}
-.col{border-radius:18px;padding:24px 26px}
-.col.no{background:var(--card);border:1px solid var(--line)}
-.col.yes{background:var(--ink);color:var(--paper)}
-.col h3{font-size:22px}
-.col ul{list-style:none;margin:12px 0 0;padding:0}
-.col li{padding:12px 0 12px 34px;position:relative;border-top:1px solid color-mix(in srgb,currentColor 14%,transparent)}
-.col li:before{position:absolute;left:0;top:12px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700}
-.no li:before{content:"✕";background:color-mix(in srgb,var(--clay) 15%,transparent);color:var(--clay)}
+/* ===== PRINCIPLES (compact) ===== */
+.pr{display:grid;gap:0;margin-top:10px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.pr>div{padding:12px 14px 4px}
+.pr>div+div{border-top:1px solid var(--line)}
+.pr h3{font-size:20px;margin:0 0 4px}
+.pr ul{list-style:none;margin:0;padding:0}
+.pr li{padding:4px 0 4px 28px;position:relative;font-size:14.5px;line-height:1.4}
+.pr li:before{position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
 .yes li:before{content:"✓";background:var(--green);color:#06120B}
-.quote{margin-top:16px;font-family:Spectral,Georgia,serif;font-style:italic;font-size:clamp(22px,2.3vw,28px);line-height:1.25;color:var(--forest)}
+.no li:before{content:"✕";background:color-mix(in srgb,var(--clay) 16%,transparent);color:var(--clay)}
+.pq{margin:14px 0 0;font-family:var(--serif);font-style:italic;font-weight:500;font-size:20px;line-height:1.25;color:var(--forest)}
 
-/* about */
-.about .in{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(24px,5vw,70px);align-items:center}
-.ph{border-radius:22px;overflow:hidden;aspect-ratio:1;box-shadow:0 24px 50px rgba(23,22,15,.18);background:var(--term)}
-.ph img{width:100%;height:100%;object-fit:cover}
-.hi{font-family:Spectral,Georgia,serif;font-size:clamp(24px,2.5vw,30px);font-weight:700;line-height:1.2;margin:0 0 4px}
-.en{color:var(--soft);margin:0 0 20px}
+/* ===== WELCOME ===== */
+.about{background:var(--card);border-top:1px solid var(--line)}
+.agrid{display:grid;grid-template-columns:84px minmax(0,1fr);grid-template-areas:"ph hd" "tx tx" "act act";gap:12px 16px;align-items:center}
+.agrid .ph{grid-area:ph}.agrid .whd{grid-area:hd}.agrid .tx{grid-area:tx}.agrid .act{grid-area:act}
+.ph{border-radius:16px;overflow:hidden;aspect-ratio:4/5;background:#262C28;margin:0}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.about h2{font-size:23px;margin:0}
+.hi{font-family:var(--serif);font-size:19px;font-weight:700;line-height:1.3;margin:0}
+.about .gloss{font-size:15px;margin:4px 0 0}
+.about .act{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+.about .act p{margin:0;color:var(--soft);font-size:15px}
 
-/* disclaimer + footer */
-.disc{background:var(--term);color:#C9C3B2;font-size:15px}
-.disc .in{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:28px}
-.disc b{color:var(--ivory);font-size:16px}
-.disc p{max-width:90ch}
-.foot{background:var(--term);color:#8E8875;font-size:14.5px;border-top:1px solid #222a24;padding-top:26px;padding-bottom:30px}
-.foot .in{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:center}
-.foot a{color:#D8D2C2;text-decoration:none}
+/* ===== DISCLAIMER + FOOTER ===== */
+.disc{background:var(--term);color:#C9C3B2;padding:32px 0 26px}
+.disc h2{color:var(--ivory);font-size:22px}
+.disc p{font-size:15px;max-width:88ch;margin:0}
+.foot{background:var(--term);color:#A8A28F;font-size:14.5px;border-top:1px solid #222A24;padding:14px 0 26px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:0 18px;align-items:center}
+.foot a{color:#E3DED0;text-decoration:none;display:inline-flex;align-items:center;min-height:48px}
 .foot a:hover{text-decoration:underline}
 .foot .wm{margin-right:auto}
+.foot .wm b{font-size:22px}
+.foot .meta-line{flex-basis:100%;font:500 13px/1.5 var(--mono);color:#A8A28F;margin-top:4px}
 
-@media(max-width:1000px){
-  .pillars{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .pl{min-height:230px}
-  .pl:last-child{grid-column:1/-1}
+@media (min-width:700px){
+  :root{--pad:28px}
+  .vid{flex-basis:300px}
+  .ph-hide{display:block}
+  .season small.ph-hide,.chk small.ph-hide{display:block}
+  .steps{grid-template-columns:1fr 1fr}
+  .pr{grid-template-columns:1fr 1fr}
+  .pr>div+div{border-top:0;border-left:1px solid var(--line)}
+  .agrid{grid-template-columns:200px minmax(0,1fr);grid-template-areas:"ph hd" "ph tx" "ph act";gap:12px 32px;align-items:end}
+  .agrid .tx{align-self:start}.agrid .act{align-self:start}
+  .pband{min-height:280px}
+  .pband .who{max-width:46%;padding:24px}
 }
-@media(max-width:900px){
-  .htop,.scale-head,.course .in,.about .in,.disc .in{grid-template-columns:minmax(0,1fr)}
-  .route{grid-template-columns:minmax(0,1fr);max-width:560px}
-  .wire{left:28px;right:auto;top:4%;bottom:4%;width:2px;height:auto;background:repeating-linear-gradient(180deg,#3B4A3F 0 8px,transparent 8px 14px)}
-  .wire i{display:none}
-  .s1{transform:none}
-  .shelf{grid-template-columns:minmax(0,1fr);gap:16px}
-  .arrows{display:none}
-  .vs{grid-template-columns:minmax(0,1fr)}
-  .about .ph{max-width:320px}
+@media (min-width:1000px){
+  :root{--pad:max(40px,4vw);--hh:68px}
+  body{font-size:17px}
+  html{scroll-padding-top:84px}
+  section{padding:76px 0}
+  h2{font-size:clamp(36px,3.2vw,48px)}
+  .lede{font-size:18px}
+  .bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;background:var(--term);height:var(--hh);padding:0 var(--pad)}
+  .bar.hide{transform:none}
+  .hd{display:contents}
+  .wm b{font-size:23px}.logo{width:36px;height:36px;font-size:13px}
+  .hsub{grid-column:3;grid-row:1}
+  .chips{grid-column:2;grid-row:1;justify-content:center;background:transparent;border:0;height:auto}
+  .chips span{color:#C9C3B2}
+  .chips a:hover span{color:#fff;background:#1E2721}
+  .chips a.on span{background:#F4EEDF;color:#0E1310}
+  .hero{padding:36px 0 52px}
+  .hgrid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"band screen" "h1 screen" "creed screen";grid-template-rows:auto auto 1fr;column-gap:clamp(32px,3.6vw,64px);row-gap:22px}
+  .pband{min-height:250px;border-radius:22px}
+  .pband .who{max-width:52%;padding:22px 22px 24px}
+  .pband b{font-size:30px}
+  .h1box h1{font-size:clamp(36px,3.1vw,48px)}
+  .creed{align-self:start;border-top:1px solid var(--line);padding-top:18px}
+  .creed q{font-size:clamp(26px,2.1vw,31px)}
+  .hero .side-act{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .screen{padding:14px 14px 16px;border-radius:22px;align-self:start}
+  .media{border-radius:13px}
+  .ttl{font-size:26px;min-height:0}
+  .info{padding:10px 6px 0}
+  .meta{font-size:13.5px}
+  .ctl{grid-template-columns:52px 52px minmax(0,1fr);align-items:center}
+  .step{width:52px;height:52px}
+  .ctl .btn{width:auto;grid-column:3;justify-self:end;grid-row:1;padding:0 26px;min-height:52px}
+  .ctl .step:first-child{grid-column:1;grid-row:1}
+  .ctl .step:last-child{grid-column:2;grid-row:1}
+  .guide{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:14px 0 0;padding:14px 0 0;border-top:1px solid #222A24;list-style:none}
+  .guide button{display:block;width:100%;background:none;border:0;padding:0;cursor:pointer;text-align:left;color:#C9C3B2;opacity:.62;transition:opacity .2s}
+  .guide button:hover,.guide button[aria-current=true]{opacity:1}
+  .guide .gt{display:block;aspect-ratio:16/9;border-radius:7px;overflow:hidden;background:#1B231E;box-shadow:0 0 0 2px transparent;transition:box-shadow .2s}
+  .guide button[aria-current=true] .gt{box-shadow:0 0 0 2px var(--green)}
+  .guide img{width:100%;height:100%;object-fit:cover}
+  .guide small{display:block;font:500 12px/1.3 var(--mono);letter-spacing:.05em;text-transform:uppercase;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .doors{padding:0 0 64px}
+  .doors .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:48px;align-items:start}
+  .doorlist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:0;gap:14px}
+  .doorlist li{border:1px solid var(--line2);border-radius:16px}
+  .doorlist a{height:100%;padding:18px 18px 18px 20px;align-items:end}
+  .doorlist .q{font-size:22px}
+  .counts{grid-column:1/-1;margin:0}
+  .method-head,.shows-head,.scale-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end}
+  .steps{grid-template-columns:1.3fr 1.15fr .85fr 1fr;align-items:stretch}
+  .sh{grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr) 56px;grid-template-areas:"nm tg rd";gap:32px;padding:26px 0}
+  .sh .nm{font-size:clamp(34px,3vw,44px)}
+  .sh .tg{margin:0;font-size:20px}
+  .sh .rd{width:56px;height:56px}
+  .rail-ctl{display:flex;gap:8px;justify-content:flex-end;margin:-6px 0 10px}
+  .rail-ctl button{width:48px;height:48px;border-radius:50%;border:0;box-shadow:inset 0 0 0 1.5px var(--line2);background:var(--paper);cursor:pointer;font-size:20px}
+  .rail-ctl button:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+  .track{margin:0;padding:2px 0 18px;scroll-padding:0}
+  .strip{display:none}
+  .pane,.tog,.scale .allp{display:none!important}
+  .pillars{display:grid!important}
+  .course .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:64px;align-items:start}
+  .season a{grid-template-columns:140px minmax(0,1fr) 24px;padding:10px}
+  .pr li{font-size:16px}
+  .agrid{grid-template-columns:260px minmax(0,1fr);column-gap:48px}
+  .about h2{margin:0 0 6px}
+  .about h2{font-size:clamp(32px,2.8vw,42px)}
+  .hi{font-size:24px}
+  .disc .wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:28px}
 }
-@media(max-width:600px){
-  body{font-size:16px}
-  .lede,.hsub{font-size:17px}
-  .pillars{grid-template-columns:minmax(0,1fr)}
-  .pl{min-height:0}.pl .L{font-size:72px}.pl h3{margin-top:14px}
-  .ratings{grid-template-columns:minmax(0,1fr)}
-  .scaleb{font-size:12.5px}
-  .col{padding:20px}
+@media (max-width:359px){
+  :root{--pad:12px}
+  .pband .who{max-width:56%;padding:14px}
+  .pband b{font-size:23px}
+  .ttl{font-size:18px}
+  .ctl{grid-template-columns:48px minmax(0,1fr) 48px;gap:6px}
+  .step{width:48px;height:48px}
+  .ctl .btn{padding:0 10px;font-size:15px}
+  .strip button b{font-size:30px}
+  .doorlist .q{font-size:19px}
 }
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .hl{transform:scaleX(1)}
+  html{scroll-behavior:auto}
+}
 </style>
 </head>
 <body>
+<div class="bar" id="bar">
+  <header class="hd">
+    <a class="wm" href="#watch" aria-label="Prompt 2 Profit, back to top"><span class="logo" aria-hidden="true">P<i>2</i>P</span><b>Prompt <i>2</i> Profit</b></a>
+    <a class="hsub" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><span>Subscribe</span></a>
+  </header>
+  <nav class="chips" id="chips" aria-label="On this page">
+    <a href="#watch" class="on"><span>Watch</span></a><a href="#method"><span>Method</span></a><a href="#shows"><span>Shows</span></a><a href="#scale"><span>SCALE</span></a><a href="#course"><span>Course</span></a><a href="#about"><span>About</span></a>
+  </nav>
+</div>
 
-<header class="top"><div class="in">
-  <a class="wm" href="#top"><b>P<i>2</i>P</b><span>Prompt 2 Profit<br>by Apurv Raj</span></a>
-  <nav class="nav"><a href="#scale">SCALE</a><a href="#shows">Shows</a><a href="#course">Course</a><a href="#principles">Principles</a><a href="#about">About</a>
-    <a class="btn b-green" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>YouTube</a></nav>
-</div></header>
+<main>
+<section class="hero" id="watch" data-chip="watch"><div class="wrap hgrid">
+  <div class="pband">
+    
+    <img src="img/apurv.webp" width="720" height="720" alt="Apurv Raj, host of Prompt 2 Profit" fetchpriority="high">
+    <p class="who"><span class="k">Your host</span><b>Prompt <i>2</i> Profit</b><span class="nm">Apurv Raj</span><small>For the thoughtful Indian investor</small></p>
+  </div>
+  <div class="h1box">
+    <h1>Indian companies, researched from <em>their own filings.</em></h1>
+  </div>
 
-<section class="hero band" id="top"><div class="in">
-  <div class="htop">
-    <div>
-      <h1 class="disp">Indian companies, researched from <em>their own filings.</em></h1>
-      <p class="hsub">Prompt 2 Profit is a Hinglish YouTube channel by Apurv Raj. We open the annual reports, concall transcripts and rating reports, let AI take the heavy lifting, and show you the page behind every number. The decision stays with you.</p>
+  <div class="screen" id="stepper" role="region" aria-roledescription="episode guide" aria-label="Latest episodes">
+    <a class="media" id="media" href="https://www.youtube.com/watch?v=SlY49B9kPXs" target="_blank" rel="noopener" aria-describedby="ttl">
+      <img class="front" id="img0" src="img/t/SlY49B9kPXs.webp" width="768" height="432" alt="" fetchpriority="high" draggable="false">
+      <img alt="" width="768" height="432" draggable="false">
+      <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
+    </a>
+    <div class="prog"><div class="bars" id="bars" aria-hidden="true"></div><span class="pos" id="pos">1 of 6</span></div>
+    <div class="info" id="info">
+      <div class="meta" id="meta"><span class="new">NEW</span> Dec 2026 · Sector deep dive</div>
+      <p class="ttl" id="ttl">Defence Industry Deep Dive, Part 2: HAL, BEL, PTC, Sunita Tools. 25 companies, 5 tests</p>
     </div>
-    <div class="creed">
-      <q>Research meri. Faisla aapka. Boss aap ho.</q>
-      <small>My research. Your decision. You're the boss.</small>
+    <div class="ctl">
+      <button class="step" id="prev" type="button" aria-label="Previous episode" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <a class="btn b-green" id="watchbtn" href="https://www.youtube.com/watch?v=SlY49B9kPXs" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Watch on YouTube</a>
+      <button class="step" id="next" type="button" aria-label="Next episode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <ol class="guide" id="guide" aria-label="Jump to an episode"></ol>
+    <p class="sr" id="live" aria-live="polite"></p>
+  </div>
+
+  <div class="creed">
+    <q lang="hi-Latn">Research meri. Faisla aapka. <span>Boss aap ho.</span></q>
+    <span class="gloss">My research. Your decision. You're the boss.</span>
+    <a class="status" href="#disclaimer"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>Education only · Not SEBI-registered · No&nbsp;buy/sell&nbsp;tips</span></a>
+    <div class="side-act">
+      <a class="btn b-line" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="doors" aria-label="Where to start"><div class="wrap">
+  <p class="eyebrow">Where to start</p>
+  <ul class="doorlist">
+    <li><a href="#l0"><span><span class="q" lang="hi-Latn">Naya hoon, kahan se shuru karun?</span><span class="gloss">I'm new. Where do I start?</span></span><span class="rd" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></li>
+    <li><a href="#shows"><span><span class="q" lang="hi-Latn">Ek company ka deep dive dikhaiye</span><span class="gloss">Show me a company deep dive</span></span><span class="rd" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></li>
+    <li><a href="#prompt"><span><span class="q" lang="hi-Latn">Ek prompt dijiye, khud chala ke dekhun</span><span class="gloss">Give me a prompt to try</span></span><span class="rd" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></li>
+  </ul>
+  <p class="counts"><b>27</b> long-form videos · <b>3</b> shows · <b>3</b> course lessons live</p>
+</div></section>
+
+<section class="method" id="method" data-chip="method"><div class="wrap">
+  <div class="method-head">
+    <div><p class="eyebrow">How an episode is made</p><h2>The filing first. Then AI. Then you.</h2></div>
+    <p class="lede ph-hide">A real example from Lesson 2 of Fundamental Analysis with AI. Tap a highlighted number to see its source.</p>
+  </div>
+  <ol class="steps">
+    <li>
+      <div class="k"><i>01</i>The filing comes first</div>
+      <figure class="flip" id="fcase" style="margin:0"><div class="flip-in">
+        <div class="face front paperc">
+          <div class="sheet">
+            <img loading="lazy" src="img/evidence-phone.webp" width="780" height="295" alt="Vodafone Idea Annual Report FY26, Note 21: Equity Shares of ₹10 each fully paid up, 1,08,34,30,35,001">
+            <span class="hl hl-l" aria-hidden="true"></span><span class="hl hl-n" aria-hidden="true"></span>
+            <span class="tap" aria-hidden="true">TAP ↻</span>
+            <button class="hit" type="button" data-flip aria-label="Show the filing page behind 1,08,34,30,35,001"></button>
+          </div>
+          <figcaption class="stamprow"><p class="stamp">Vodafone Idea · Annual Report FY26 · <b>Note&nbsp;21&nbsp;·&nbsp;p.195</b></p></figcaption>
+        </div>
+        <div class="face back paperc" inert>
+          <a class="pagecrop" href="img/evidence.webp" target="_blank" rel="noopener" aria-label="Open the full filing page image"><img data-src="img/evidence.webp" width="1600" height="900" alt="The page itself: Vodafone Idea Annual Report 2025-26, Note 21 Share Capital, with the share count highlighted"><span class="open">Full page ↗</span></a>
+          <div class="stamprow"><p class="stamp">The page itself · Note&nbsp;21, Share Capital · <b>p.195</b></p><button class="rbtn" type="button" data-flip aria-label="Flip back to the phone crop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2.3 5.7"/><path d="M4 4v7h7"/></svg></button></div>
+        </div>
+      </div></figure>
+    </li>
+    <li>
+      <div class="k"><i>02</i>AI does the heavy lifting</div>
+      <div class="msg" lang="hi-Latn">Vodafone Idea ke shares 31 March 2016 aur 31 March 2026 ko kitne the? Note aur page number ke saath batao.<small lang="en">How many shares on 31 March 2016 and 31 March 2026? With the note and page number.</small></div>
+      <div class="tiles">
+        <div class="flip"><div class="flip-in">
+          <button class="face front tcard tbtn" type="button" data-flip aria-label="3,600,509,378 shares on 31 March 2016. Show the source"><span class="tk">FY16 · Idea Cellular</span><mark>3,600,509,378</mark><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></span></button>
+          <div class="face back tcard src" inert><div class="row"><p class="stamp"><span class="tk">Source</span>Idea Cellular · Annual Report FY16 · Note&nbsp;3 · p.107</p><button class="rbtn" type="button" data-flip aria-label="Flip back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2.3 5.7"/><path d="M4 4v7h7"/></svg></button></div></div>
+        </div></div>
+        <div class="flip"><div class="flip-in">
+          <button class="face front tcard tbtn" type="button" data-flip aria-label="1,08,34,30,35,001 shares on 31 March 2026. Show the filing page"><span class="tk">FY26 · Vodafone Idea</span><mark>1,08,34,30,35,001</mark><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></span></button>
+          <div class="face back tcard src" inert><div class="row"><p class="stamp"><span class="tk">Source</span>Vodafone Idea · Annual Report FY26 · Note&nbsp;21 · p.195</p><button class="rbtn" type="button" data-flip aria-label="Flip back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2.3 5.7"/><path d="M4 4v7h7"/></svg></button></div></div>
+        </div></div>
+      </div>
+    </li>
+    <li>
+      <div class="k"><i>03</i>Checked on the page</div>
+      <p class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Checked against page 195 before it goes on screen.<small class="ph-hide">The page behind every key number, named with its document, period and page.</small></span></p>
+    </li>
+    <li class="s4">
+      <div class="k"><i>04</i>You make the call</div>
+      <div class="flip"><div class="flip-in">
+        <button class="face front tcard tbtn" type="button" data-flip aria-label="About 30X more shares. Show how it is worked out"><span class="tk" style="color:#CBEBD8">FY16 → FY26</span><mark>~30X</mark><span class="tu">more shares in ten years</span><span class="ic" style="border-color:rgba(255,255,255,.4);color:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></span></button>
+        <div class="face back tcard src" inert><div class="row"><p class="stamp"><span class="tk">The sum · both counts from the filings above</span>1,08,34,30,35,001 ÷ 3,600,509,378 ≈ 30</p><button class="rbtn" type="button" data-flip aria-label="Flip back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2.3 5.7"/><path d="M4 4v7h7"/></svg></button></div></div>
+      </div></div>
+      <p>More shares, the same one company. Each old share now owns a far smaller slice. Is the business worth owning at today's price?</p>
+      <div class="blank" lang="hi-Latn">Faisla aapka.<span class="gloss" lang="en">That part is always yours.</span></div>
+    </li>
+  </ol>
+  <div class="mfoot">
+    <a class="btn b-ivory" href="https://youtu.be/VetqxBSQ_Rk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Watch Lesson 2</a>
+    <p>Teaching example only, not a recommendation.</p>
+  </div>
+</div></section>
+
+<section id="shows" data-chip="shows"><div class="wrap">
+  <div class="shows-head">
+    <div><p class="eyebrow">The shows</p><h2>What we make</h2></div>
+    <p class="lede">Long-form episodes in Hinglish. Tap a show to open its listing.</p>
+  </div>
+  <div class="listing" id="listing"></div>
+  <div class="shows-foot">
+    <a class="btn b-green" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Subscribe on YouTube</a>
+  </div>
+</div></section>
+
+<section class="scale" id="scale" data-chip="scale"><div class="wrap">
+  <div class="scale-head">
+    <div><p class="eyebrow">The framework</p><h2>SCALE: five pillars every company has to stand on</h2></div>
+    <p class="lede ph-hide">Every company deep dive runs the same five checks, with the filing evidence for each one on screen.</p>
+  </div>
+  <div class="strip" id="strip" aria-label="Tap a letter to open its pillar"></div>
+  <div class="pane" id="pane" aria-live="polite"></div>
+  <ul class="allp" id="allp"></ul>
+  <button class="tog" id="tog" type="button" aria-expanded="false">Show all five at once <span aria-hidden="true">+</span></button>
+  <ul class="pillars" id="pillars"></ul>
+  <div class="words" aria-label="Rating words, from worst to best"><span style="background:#B4462F">Negative</span><span style="background:#99590F">Weak</span><span style="background:#77755C">Mixed</span><span style="background:#2A7A4D">Positive</span><span style="background:#1E7A4B">Strong</span></div>
+  <p>Each pillar gets a word, never a score out of ten. A word forces the question: what is the evidence, and how sure are we?</p>
+</div></section>
+
+<section class="course" id="course" data-chip="course"><div class="wrap">
+  <div>
+    <p class="eyebrow">The course · Module 1</p>
+    <h2>Fundamental Analysis with AI</h2>
+    <p class="lede">A lesson-by-lesson course on reading a business through its own filings, with AI as your research assistant.</p>
+    <ol class="season">
+      <li id="l0"><a href="https://youtu.be/2FYqasqu1E4" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/2FYqasqu1E4.webp" width="768" height="432" alt=""></span><span><span class="code">L0 · INTRODUCTION</span><b class="tl">Series introduction</b><small class="ph-hide">ROCE, P/E, annual reports, and how AI fits in</small></span><span class="go" aria-hidden="true">›</span></a></li>
+      <li><a href="https://youtu.be/yPJM1zuvWTk" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/yPJM1zuvWTk.webp" width="768" height="432" alt=""></span><span><span class="code">L1 · LESSON 1</span><b class="tl">What you own, and where your return comes from</b><small class="ph-hide">MRF vs Yes Bank, Asian Paints, IDFC FIRST Bank, Page, Exide</small></span><span class="go" aria-hidden="true">›</span></a></li>
+      <li><a href="https://youtu.be/VetqxBSQ_Rk" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/VetqxBSQ_Rk.webp" width="768" height="432" alt=""></span><span><span class="code">L2 · LESSON 2</span><b class="tl">Investing, trading and permanent loss</b><small class="ph-hide">Airtel vs Vodafone Idea, Valiant Organics, DMart</small></span><span class="go" aria-hidden="true">›</span></a></li>
+      <li><a href="https://prompt2profit.apurvraj.com/module-1/" target="_blank" rel="noopener"><span class="tn m1"><b>M1</b></span><span><span class="code">REVISION SITE</span><b class="tl">Module 1 revision site</b><small class="ph-hide">Concepts, examples and the filing pages, one screen at a time</small></span><span class="go" aria-hidden="true">›</span></a></li>
+    </ol>
+      </div>
+  <div id="prompt">
+    <q lang="hi-Latn">AI se poochhiye. Filing se check kijiye.</q>
+    <span class="gloss">Ask AI. Then check it in the filing.</span>
+    <div class="pcard" id="pcard">
+      <span class="tk">The prompt from Lesson 2</span>
+      <blockquote><span lang="hi-Latn" id="ptext">Vodafone Idea ke shares 31 March 2016 aur 31 March 2026 ko kitne the? Note aur page number ke saath batao.</span><span class="gloss">How many shares did Vodafone Idea have on 31 March 2016 and 31 March 2026? Give the note and page number.</span></blockquote>
+      <p class="then">Then check the answer in the filing: <b>Vodafone Idea · AR FY26 · Note 21 · p.195</b></p>
+      <button class="btn copy" type="button" id="copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span>Copy prompt</span></button>
+      <div class="pbtns" id="pbtns"></div>
+      <p class="copied" id="copied" aria-live="polite"></p>
+    </div>
+    <div class="pb">
+      <p>Every tested prompt is in the Prompt Book:</p>
       <div class="row">
-        <a class="btn b-green" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Watch on YouTube</a>
-        <a class="btn b-line" href="#course">Learn the method</a>
+        <a class="btn b-line" href="https://docs.google.com/document/d/1pFZ2fzDVfK8Lg6jbbmJwnLDHA8XANS-d4TR3CtLPPgg" target="_blank" rel="noopener">English</a>
+        <a class="btn b-line" href="https://docs.google.com/document/d/1K3g0ScCBgr7Ha3PaDHLwUEYRv7CrYtkEXaOYFZUNVWU" target="_blank" rel="noopener">Hindi (Hinglish)</a>
       </div>
     </div>
   </div>
-
-  <div class="route" aria-label="How an episode works: the filing, then AI, then your decision">
-    <div class="wire" aria-hidden="true"><i></i></div>
-    <figure class="st s1" style="margin:0">
-      <div class="k">The filing comes first</div>
-      <div class="page"><img src="img/evidence.webp" width="1600" height="900" alt="Vodafone Idea Annual Report 2025-26, Note 21 Share Capital, with the share count highlighted"></div>
-      <figcaption class="badge mono">Vodafone Idea · Annual Report FY26 · Note 21 · p. 195</figcaption>
-    </figure>
-    <div class="st s2">
-      <div class="k">AI does the heavy lifting</div>
-      <div class="msg you">Vodafone Idea ke shares 31 March 2016 aur 31 March 2026 ko kitne the? Note aur page number ke saath batao.</div>
-      <div class="msg ai"><b>FY16:</b> <span class="n">3,600,509,378</span> (Idea Cellular, Note 3, p. 107)<br><b>FY26:</b> <span class="n">1,08,34,30,35,001</span> (Note 21, p. 195)<br>About 30X in ten years.</div>
-      <div class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Checked against page 195 before it goes on screen</div>
-    </div>
-    <div class="st s3">
-      <div class="k">You make the call</div>
-      <div class="big">~30X</div>
-      <p>More shares, the same one company. Each old share now owns a far smaller slice. Is the business worth owning at today's price?</p>
-      <div class="blank">Faisla aapka.<span>That part is always yours.</span></div>
-    </div>
-  </div>
-  <p class="hfoot">A real example from Lesson 2 of Fundamental Analysis with AI. Teaching example only, not a recommendation.</p>
 </div></section>
 
-<section class="band" id="scale"><div class="in">
-  <div class="scale-head">
-    <div><h2>SCALE: five pillars every company has to stand on</h2></div>
-    <p class="lede" style="margin:0">Every company deep dive runs the same five checks, with the filing evidence for each one on screen. The same questions every time, so episodes can be compared and you can run them yourself.</p>
-  </div>
-  <div class="pillars" id="pillars"></div>
-  <div class="ratings">
-    <div class="scaleb" aria-label="Rating words, from worst to best"><span style="background:#B4462F">Negative</span><span style="background:#C8761E">Weak</span><span style="background:#8C8A6E">Mixed</span><span style="background:#3E9A64">Positive</span><span style="background:#1E7A4B">Strong</span></div>
-    <p>Each pillar gets a word, never a score out of ten. A word forces the question: what is the evidence, and how sure are we?</p>
-  </div>
-</div></section>
-
-<section class="band shows" id="shows"><div class="in">
-  <h2>What we make</h2>
-  <p class="lede">Long-form episodes in Hinglish, with every key number on screen beside its source, and Shorts cut from them. Pick a shelf.</p>
-  <div id="shelves"></div>
-</div></section>
-
-<section class="band course" id="course"><div class="in">
-  <div>
-    <h2>Fundamental Analysis with AI</h2>
-    <p class="lede">A lesson-by-lesson course on reading a business through its own filings, with AI as your research assistant. Each lesson works on real Indian companies and ends with a prompt you can run yourself.</p>
-    <q>AI se poochhiye. Filing se check kijiye.</q>
-    <small>Ask AI. Then check it in the filing.</small>
-    <div class="row">
-      <a class="btn b-green" href="https://youtu.be/2FYqasqu1E4" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Start with the introduction</a>
-      <a class="btn b-line" href="module-1/">Revise Module 1</a>
-    </div>
-    <p class="pb">Every tested prompt is in the Prompt Book: <a href="https://docs.google.com/document/d/1pFZ2fzDVfK8Lg6jbbmJwnLDHA8XANS-d4TR3CtLPPgg" target="_blank" rel="noopener">English</a> · <a href="https://docs.google.com/document/d/1K3g0ScCBgr7Ha3PaDHLwUEYRv7CrYtkEXaOYFZUNVWU" target="_blank" rel="noopener">Hindi (Hinglish)</a></p>
-  </div>
-  <ul class="lessons">
-    <li><a href="https://youtu.be/2FYqasqu1E4" target="_blank" rel="noopener"><span class="n">L0</span><span><b>Series introduction</b><small>ROCE, P/E, annual reports, and how AI fits in</small></span><span class="go">Watch ›</span></a></li>
-    <li><a href="https://youtu.be/yPJM1zuvWTk" target="_blank" rel="noopener"><span class="n">L1</span><span><b>What you own, and where your return comes from</b><small>MRF vs Yes Bank, Asian Paints, IDFC FIRST Bank, Page, Exide</small></span><span class="go">Watch ›</span></a></li>
-    <li><a href="https://youtu.be/VetqxBSQ_Rk" target="_blank" rel="noopener"><span class="n">L2</span><span><b>Investing, trading and permanent loss</b><small>Airtel vs Vodafone Idea, Valiant Organics, DMart</small></span><span class="go">Watch ›</span></a></li>
-    <li><a class="rev" href="module-1/"><span class="n">M1</span><span><b>Module 1 revision site</b><small>Concepts, examples and the filing pages, one screen at a time</small></span><span class="go">Open ›</span></a></li>
-  </ul>
-</div></section>
-
-<section class="band" id="principles"><div class="in">
+<section id="principles" data-chip="about"><div class="wrap">
+  <p class="eyebrow">Principles</p>
   <h2>How we work, and what you won't get here</h2>
-  <p class="lede">The aim is a well-prepared friend who has done the reading, not a hype channel. That shapes what goes on screen.</p>
-  <div class="vs">
-    <div class="col yes"><h3>What you get</h3><ul>
+  <div class="pr">
+    <div class="yes"><h3>What you get</h3><ul>
       <li>The page behind every key number, named with its document, period and page.</li>
       <li>Plans kept apart from proof. An order announced is not cash received.</li>
       <li>The risks shown beside the opportunity, in the same episode.</li>
       <li>A method you can repeat on any company, with the AI prompts to do it.</li>
     </ul></div>
-    <div class="col no"><h3>What you won't</h3><ul>
+    <div class="no"><h3>What you won't</h3><ul>
       <li>Buy, sell or hold tips, or target prices.</li>
       <li>One-prompt stock picks or magic answers from AI.</li>
       <li>Promises of guaranteed wealth or the next sure multibagger.</li>
       <li>Calls on where the market goes next.</li>
     </ul></div>
   </div>
-  <p class="quote">Explanation is not proof. Kahani sabke paas hai; saboot filing mein hai.</p>
+  <p class="pq">Explanation is not proof. <span lang="hi-Latn">Kahani sabke paas hai; saboot filing mein hai.</span><span class="gloss">Everyone has a story; the proof is in the filing.</span></p>
 </div></section>
 
-<section class="band about" id="about" style="background:var(--card);border-top:1px solid var(--line)"><div class="in">
-  <div class="ph"><img src="img/apurv.webp" width="720" height="720" alt="Apurv Raj, host of Prompt 2 Profit"></div>
-  <div>
-    <h2>Prompt 2 Profit mein aapka swagat hai.</h2>
-    <p class="hi">Main hoon Apurv Raj. Main khud is safar se guzra hoon, aur aaj yahi full time karta hoon.</p>
-    <p class="en">Welcome to Prompt 2 Profit. I'm Apurv Raj. I have walked this road myself, and today this is what I do full time.</p>
-    <p>The channel is for the thoughtful Indian investor who finds company research technical, slow or intimidating. Each episode does the reading with you: the filings first, AI to go faster, and the judgement left where it belongs.</p>
+<section class="about" id="about" data-chip="about"><div class="wrap agrid">
+  <figure class="ph"><img data-src="img/apurv.webp" width="720" height="720" alt="Apurv Raj"></figure>
+  <div class="whd">
+    <p class="eyebrow">Welcome</p>
+    <h2 lang="hi-Latn">Prompt 2 Profit mein aapka swagat hai.</h2>
+  </div>
+  <div class="tx">
+    <p class="hi" lang="hi-Latn">Main hoon Apurv Raj. Main khud is safar se guzra hoon, aur aaj yahi full time karta hoon.</p>
+    <span class="gloss">Welcome to Prompt 2 Profit. I'm Apurv Raj. I have walked this road myself, and today this is what I do full time.</span>
+  </div>
+  <div class="act">
+    <a class="btn b-green" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Subscribe on YouTube</a>
     <p>Questions go in the comments under each video.</p>
-    <a class="btn b-green" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>Subscribe on YouTube</a>
   </div>
 </div></section>
+</main>
 
-<section class="band disc"><div class="in">
-  <b>Disclaimer</b>
+<section class="disc" id="disclaimer" data-chip="about"><div class="wrap">
+  <h2>Disclaimer</h2>
   <p>I am not a SEBI-registered Investment Adviser or Research Analyst. This channel and site are for education and personal journaling only. They are not investment advice or a recommendation to buy, sell, or hold any security. I may have positions in the stocks discussed. Markets involve risk, including loss of capital. Please consult a SEBI-registered adviser before making investment decisions. Every company named here is a teaching example.</p>
 </div></section>
-<footer class="band foot"><div class="in">
-  <a class="wm" href="#top"><b>P<i>2</i>P</b></a>
+<footer class="foot"><div class="wrap">
+  <a class="wm" href="#watch"><b>P<i>2</i>P</b></a>
   <a href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener">YouTube</a>
-  <a href="module-1/">Module 1 revision</a>
+  <a href="https://prompt2profit.apurvraj.com/module-1/" target="_blank" rel="noopener">Module 1 revision</a>
   <a href="https://docs.google.com/document/d/1pFZ2fzDVfK8Lg6jbbmJwnLDHA8XANS-d4TR3CtLPPgg" target="_blank" rel="noopener">Prompt Book</a>
-  <span>© 2026 Prompt 2 Profit · Apurv Raj</span>
+  <span class="meta-line">© 2026 Prompt 2 Profit · Apurv Raj · Page updated Dec 2026</span>
 </div></footer>
 
 <script>
+/*LATEST-START*/const LATEST = [
+  {id:"SlY49B9kPXs", title:"Defence Industry Deep Dive, Part 2: HAL, BEL, PTC, Sunita Tools. 25 companies, 5 tests", date:"Dec 2026", kind:"Sector deep dive"},
+  {id:"VetqxBSQ_Rk", title:"Fundamental Analysis with AI, Lesson 2: Investing, trading and permanent loss", date:"Nov 2026", kind:"Course · Lesson 2"},
+  {id:"NnvS6RzGhtw", title:"Defence Industry Deep Dive, Part 1: HAL ka Tejas ready, engine nahi. BEL, Data Patterns, Zen Tech", date:"Nov 2026", kind:"Sector deep dive"},
+  {id:"TU7KD2DOmMk", title:"Kaynes Technology: Core business 34% badha. Toh share 20% kyun gira?", date:"", kind:"Company deep dive"},
+  {id:"5prn37eazOk", title:"AI stocks crash se darr? Pehle 2000 ki kahani. The Great Crashes Ep 1", date:"", kind:"The Great Crashes · Ep 1"},
+  {id:"16yQNH2aamA", title:"Small cap se darna nahi: 6 companies ne jo sikhaya. P2P Paathshala Class 01", date:"", kind:"P2P Paathshala · Class 01"}
+];/*LATEST-END*/
 {
+const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const RM = matchMedia("(prefers-reduced-motion: reduce)");
+const T = id => `img/t/${id}.webp`;
+const YT = id => `https://www.youtube.com/watch?v=${id}`;
+const ext = 'target="_blank" rel="noopener"';
+const PLUS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
+
+/* ---------- lazy images: load only near the viewport (data-src) ---------- */
+const lazyIO = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const im = e.target; im.src = im.dataset.src; im.removeAttribute("data-src"); lazyIO.unobserve(im); }), {rootMargin:"300px 0px"});
+const lazy = root => (root || document).querySelectorAll("img[data-src]").forEach(im => lazyIO.observe(im));
+
+/* ---------- 1. the episode stepper (reads LATEST) ---------- */
+const N = LATEST.length;
+const metaHTML = (e,i) => (i === 0 ? '<span class="new">NEW</span> ' : "") + esc([e.date, e.kind].filter(Boolean).join(" · "));
+const media = $("#media"), info = $("#info"), imgs = [...media.querySelectorAll("img")];
+$("#bars").innerHTML = LATEST.map((_,k) => `<i${k ? "" : ' class="on"'}></i>`).join("");
+const bars = [...$("#bars").children];
+const guide = $("#guide");
+guide.innerHTML = LATEST.map((e,i) => `<li><button type="button" data-i="${i}" aria-label="Show episode ${i+1} of ${N}: ${esc(e.title)}"${i ? "" : ' aria-current="true"'}><span class="gt"><img loading="lazy" src="${T(e.id)}" width="768" height="432" alt=""></span><small>${esc(e.kind)}</small></button></li>`).join("");
+// keep the server-rendered first card in step with LATEST[0]
+(() => { const e = LATEST[0]; if (!imgs[0].src.endsWith(e.id + ".webp")) imgs[0].src = T(e.id);
+  media.href = YT(e.id); $("#watchbtn").href = YT(e.id); $("#meta").innerHTML = metaHTML(e,0); $("#ttl").textContent = e.title; $("#pos").textContent = `1 of ${N}`; })();
+let cur = 0, busy = 0, warmed = false;
+const preload = i => { if (LATEST[i]) { const im = new Image(); im.src = T(LATEST[i].id); } };
+const warm = () => { if (warmed) return; warmed = true; preload(1); preload(N-1); };
+["pointerenter","touchstart","focusin"].forEach(t => $("#stepper").addEventListener(t, warm, {passive:true, once:true}));
+function go(i){
+  if (i < 0 || i >= N || i === cur) return;
+  const dir = i > cur ? 1 : -1, e = LATEST[i], token = ++busy;
+  cur = i;
+  const front = media.querySelector("img.front"), back = imgs.find(x => x !== front);
+  back.src = T(e.id);
+  back.style.transition = "none"; back.style.transform = RM.matches ? "none" : `translateX(${dir*14}px) scale(1.01)`; back.classList.remove("front");
+  info.classList.add("fade");
+  const swap = () => {
+    if (token !== busy) return;
+    back.offsetWidth; back.style.transition = ""; back.style.transform = "";
+    back.classList.add("front"); front.classList.remove("front");
+    if (!RM.matches) front.style.transform = `translateX(${-dir*14}px)`;
+    setTimeout(() => { front.style.transform = ""; }, 420);
+    $("#meta").innerHTML = metaHTML(e,i); $("#ttl").textContent = e.title; info.classList.remove("fade");
+  };
+  (back.decode ? back.decode() : Promise.resolve()).catch(()=>{}).then(() => setTimeout(swap, RM.matches ? 0 : 90));
+  media.href = YT(e.id); $("#watchbtn").href = YT(e.id);
+  $("#pos").textContent = `${i+1} of ${N}`;
+  $("#prev").disabled = i === 0; $("#next").disabled = i === N - 1;
+  bars.forEach((b,k) => { b.className = k < i ? "done" : k === i ? "on" : ""; });
+  guide.querySelectorAll("button").forEach((b,k) => b.setAttribute("aria-current", k === i));
+  $("#live").textContent = `Episode ${i+1} of ${N}: ${e.title}`;
+  preload(i+1); preload(i-1);
+}
+$("#prev").addEventListener("click", () => go(cur-1));
+$("#next").addEventListener("click", () => go(cur+1));
+guide.addEventListener("click", ev => { const b = ev.target.closest("button[data-i]"); if (b) go(+b.dataset.i); });
+$("#stepper").addEventListener("keydown", ev => {
+  if (ev.key === "ArrowLeft") { go(cur-1); ev.preventDefault(); }
+  if (ev.key === "ArrowRight") { go(cur+1); ev.preventDefault(); }
+});
+let sx = 0, sy = 0, swiped = false, down = false;
+media.addEventListener("pointerdown", ev => { down = true; swiped = false; sx = ev.clientX; sy = ev.clientY; warm(); });
+media.addEventListener("pointermove", ev => {
+  if (!down || swiped) return;
+  const dx = ev.clientX - sx, dy = ev.clientY - sy;
+  if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.4) { swiped = true; go(cur + (dx < 0 ? 1 : -1)); }
+});
+["pointerup","pointercancel","pointerleave"].forEach(t => media.addEventListener(t, () => { down = false; }));
+media.addEventListener("click", ev => { if (swiped) { ev.preventDefault(); swiped = false; } });
+media.addEventListener("dragstart", ev => ev.preventDefault());
+
+/* ---------- 2. flip to source (from Direction A) ---------- */
+document.addEventListener("click", e => {
+  const b = e.target.closest("[data-flip]"); if (!b) return;
+  const card = b.closest(".flip"), on = !card.classList.contains("on");
+  card.classList.toggle("on", on); card.classList.add("seen");
+  const [front, back] = card.querySelector(".flip-in").children;
+  lazy(back); back.querySelectorAll("img[data-src]").forEach(im => { im.src = im.dataset.src; im.removeAttribute("data-src"); });
+  front.inert = on; back.inert = !on;
+  const target = (on ? back : front).querySelector("[data-flip]");
+  if (target) setTimeout(() => target.focus({preventScroll:true}), RM.matches ? 0 : 380);
+  if (!on) card.querySelectorAll(".hl").forEach(h => { h.style.animation = "none"; h.offsetWidth; h.style.animation = ""; });
+});
+// the highlighter sweeps once, when the filing card first comes into view
+new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("inview"); o.unobserve(e.target); } }), {threshold:.5}).observe($("#fcase"));
+
+/* ---------- 3. shows: programme listing ---------- */
+const SHELVES = [
+  {name:"Company deep dives and sector discoveries", text:"One company, or one whole sector, at a time. Every company goes through SCALE with its filings on screen; sector episodes map the value chain and who earns at each step.", tag:"Proof to cash", tagEn:"We follow the story until it shows up as cash.", vids:[
+    ["SlY49B9kPXs","Defence Industry Deep Dive, Part 2: HAL, BEL, PTC, Sunita Tools. 25 companies, 5 tests","Sector · Dec 2026"],
+    ["NnvS6RzGhtw","Defence Industry Deep Dive, Part 1: HAL ka Tejas ready, engine nahi. BEL, Data Patterns, Zen Tech","Sector · Nov 2026"],
+    ["TU7KD2DOmMk","Kaynes Technology: Core business 34% badha. Toh share 20% kyun gira?","Company"],
+    ["jMmqgWrJksE","Next railway multibagger ya trap? Concord Control Systems","Company"],
+    ["4a7XXx6Xdck","Dixon, Kaynes, CG Power: Semiconductor ke asli winners kaun? EMS Masterclass Part 2","Sector"],
+    ["9Mn-1ntgTHQ","Semiconductor stocks: Agla multibagger ya sirf hype? EMS Masterclass Part 1","Sector"],
+    ["jsARwKZC76o","Pace Digitek: ₹11,500 Cr orders, phir bhi share IPO se neeche kyun?","Company"],
+    ["0VhcwClHitI","Complete BESS sector analysis: India vs China, mauka ya trap?","Sector"],
+    ["3ILpytG2YZY","Advait Energy: Entry late hai ya story abhi shuru hui hai?","Company"],
+    ["mlMiIXXthz8","Alpex Solar: 11x revenue in 3 years, phir bhi P/E sirf 11","Company"],
+    ["79o8V_BGpTg","Maxvolt Energy: Revenue +178%, profit +140%. Ab aage kya?","Company"],
+    ["0YCD8vN6p2U","Profit 12.8×: Kya Atlanta Electricals agla multibagger hai?","Company"],
+    ["C79vydiPn7o","Transformer sector A to Z: 32 companies, multibagger kaun ban sakta hai?","Sector"],
+    ["CUtYWT_5ZUU","Waaree vs Premier Energies: Paisa kiska banega?","Company"],
+    ["CexwiYExYjE","Oriana Power: Order book ₹6,612 Cr, par cash kahan hai?","Company"],
+    ["XQvP6loweQk","Bondada Engineering: 400× in 13 years, phir yeh 220-din ka cycle kya hai?","Company"],
+    ["4V0I6nsUOyM","Yash Highvoltage: Transformer sector ka hidden compounder?","Company"]]},
+  {name:"P2P Paathshala and market views", text:"Classes on the ideas behind the numbers, and the big-picture questions: valuation, small caps, IPOs, debt, and where India's next decade could come from.", tag:"Concepts before stocks", tagEn:"Understand the tool before you use it.", vids:[
+    ["16yQNH2aamA","Small cap se darna nahi: 6 companies ne jo sikhaya. P2P Paathshala Class 01","Paathshala · Class 01"],
+    ["tYqoRhAHGyM","Low P/E = sasta nahi hota: 5 checks and 2 real case studies","Paathshala"],
+    ["4ZchSd1H59k","India's next 10 years: 2036 ki opportunities aur sectors kaise pahchaanein","Market view"],
+    ["a2_Q5ME6w2w","Market gir raha hai. Kya India ki growth story bhi?","Market view"],
+    ["7hvs9t6fLx8","NSE share ab khareedein? Pehle risk factors padh lein","Market view"],
+    ["_CvL_W0pC5w","$40 trillion US debt: India par asar kitna?","Market view"],
+    ["LcDUUGDa0Pg","₹69,548 crore, 31 new ECMS approvals: what it actually means","Market view"]]},
+  {name:"The Great Crashes", text:"What history's biggest crashes teach about today, told through the same six gears every time: the story, the debt, the crowd, the trigger, the forced selling and the rescue.", tag:"Crash se dariye mat. Taiyaar rahiye.", tagEn:"Don't fear the crash. Be ready for it.", hi:1, vids:[
+    ["5prn37eazOk","AI stocks crash se darr? Pehle 2000 ki kahani. The Great Crashes Ep 1","Ep 1"],
+    ["rt-AQpqL7PA","Will 2008 happen again? America ka crash, India ka darr. The Great Crashes Ep 2","Ep 2"],
+    ["wzUEgmbPxHM","Nvidia ka dip: Sasta share ya trap? Kharidne se pehle 3 sawaal. Special","Special"]]}
+];
+const RAIL_MAX = 7;
+const card = v => `<a class="vid" href="${YT(v[0])}" ${ext}><span class="th"><img data-src="${T(v[0])}" width="768" height="432" alt=""></span><span class="m">${esc(v[2])}</span><span class="t">${esc(v[1])}</span></a>`;
+const seeAll = n => `<a class="vid all" href="https://www.youtube.com/@Prompt2Profit-AR/videos" ${ext}><span class="th"><b>${n > RAIL_MAX ? "And " + (n-RAIL_MAX) + " more" : "Every episode"}</b><span><i aria-hidden="true">›</i>See all on YouTube</span></span><span class="m">Channel · Videos</span></a>`;
+const OPEN0 = matchMedia("(min-width:700px)").matches;
+$("#listing").innerHTML = SHELVES.map((s,i) => {
+  const n = s.vids.length, rest = s.vids.slice(RAIL_MAX);
+  const op = i===0 && OPEN0;
+  return `<div class="show${op?" open":""}">
+  <h3><button class="sh" type="button" aria-expanded="${op}" aria-controls="sb${i}">
+    <span><span class="no">0${i+1} · ${n} videos</span><span class="nm">${esc(s.name)}</span></span>
+    <span class="tg"${s.hi?' lang="hi-Latn"':""}>${esc(s.tag)}<span class="gloss" lang="en">${esc(s.tagEn)}</span></span>
+    <span class="rd" aria-hidden="true">${PLUS}</span></button></h3>
+  <div class="sb" id="sb${i}"${op?"":" inert"}><div><div class="inner">
+    <p class="lede">${esc(s.text)}</p>
+    <div class="rail-ctl"><button type="button" data-r="${i}" data-d="-1" aria-label="Scroll ${esc(s.name)} back">‹</button><button type="button" data-r="${i}" data-d="1" aria-label="Scroll ${esc(s.name)} on">›</button></div>
+    <div class="track" id="tr${i}">${s.vids.slice(0,RAIL_MAX).map(card).join("")}${seeAll(n)}</div>
+    ${rest.length ? `<details class="rest"><summary>The other ${rest.length} in this show</summary><ol>${rest.map(v => `<li><a href="${YT(v[0])}" ${ext}>${esc(v[1])}</a></li>`).join("")}</ol></details>` : ""}
+  </div></div></div></div>`;}).join("");
+$("#listing").addEventListener("click", ev => {
+  const r = ev.target.closest("button[data-r]");
+  if (r) { const tr = $("#tr" + r.dataset.r); tr.scrollBy({left: +r.dataset.d * tr.clientWidth * .8, behavior: RM.matches ? "auto" : "smooth"}); return; }
+  const b = ev.target.closest(".sh"); if (!b) return;
+  const show = b.closest(".show"), open = b.getAttribute("aria-expanded") !== "true";
+  b.setAttribute("aria-expanded", open); show.classList.toggle("open", open);
+  const body = show.querySelector(".sb"); open ? body.removeAttribute("inert") : body.setAttribute("inert", "");
+  if (open) { const tr = body.querySelector(".track"); if (tr) tr.scrollLeft = 0; }
+});
+
+/* ---------- 4. SCALE ---------- */
 const P = [
   ["S","Small but Seasoned","Is the company small, but experienced and capable?","var(--s)"],
   ["C","Category Tailwind","Is the sector or industry growing?","var(--c)"],
   ["A","Addressable Opportunity","Is there enough future growth runway?","var(--a)"],
   ["L","Leadership Quality","Is management credible and execution-focused?","var(--l)"],
   ["E","Economics and Entry","Do the numbers, cash flow, margins, risks and valuation make sense?","var(--e)"]];
-document.getElementById("pillars").innerHTML = P.map(p => `<div class="pl" style="background:${p[3]}"><div class="L">${p[0]}</div><h3>${esc(p[1])}</h3><p>${esc(p[2])}</p></div>`).join("");
-
-// [video id, title, has thumbnail]
-const SHELVES = [
-  {name:"Company deep dives and sector discoveries", text:"One company, or one whole sector, at a time. Every company goes through SCALE with its filings on screen; sector episodes map the value chain and who earns at each step.", tag:"Proof to cash", tagEn:"We follow the story until it shows up as cash.", vids:[
-    ["SlY49B9kPXs","Defence Industry Deep Dive, Part 2: HAL, BEL, PTC, Sunita Tools. 25 companies, 5 tests",0],
-    ["NnvS6RzGhtw","Defence Industry Deep Dive, Part 1: HAL ka Tejas ready, engine nahi. BEL, Data Patterns, Zen Tech",0],
-    ["TU7KD2DOmMk","Kaynes Technology: Core business 34% badha. Toh share 20% kyun gira?",1],
-    ["jMmqgWrJksE","Next railway multibagger ya trap? Concord Control Systems",1],
-    ["4a7XXx6Xdck","Dixon, Kaynes, CG Power: Semiconductor ke asli winners kaun? EMS Masterclass Part 2",1],
-    ["9Mn-1ntgTHQ","Semiconductor stocks: Agla multibagger ya sirf hype? EMS Masterclass Part 1",1],
-    ["jsARwKZC76o","Pace Digitek: ₹11,500 Cr orders, phir bhi share IPO se neeche kyun?",0],
-    ["0VhcwClHitI","Complete BESS sector analysis: India vs China, mauka ya trap?",1],
-    ["3ILpytG2YZY","Advait Energy: Entry late hai ya story abhi shuru hui hai?",1],
-    ["mlMiIXXthz8","Alpex Solar: 11x revenue in 3 years, phir bhi P/E sirf 11",1],
-    ["79o8V_BGpTg","Maxvolt Energy: Revenue +178%, profit +140%. Ab aage kya?",1],
-    ["0YCD8vN6p2U","Profit 12.8×: Kya Atlanta Electricals agla multibagger hai?",1],
-    ["C79vydiPn7o","Transformer sector A to Z: 32 companies, multibagger kaun ban sakta hai?",1],
-    ["CUtYWT_5ZUU","Waaree vs Premier Energies: Paisa kiska banega?",1],
-    ["CexwiYExYjE","Oriana Power: Order book ₹6,612 Cr, par cash kahan hai?",1],
-    ["XQvP6loweQk","Bondada Engineering: 400× in 13 years, phir yeh 220-din ka cycle kya hai?",1],
-    ["4V0I6nsUOyM","Yash Highvoltage: Transformer sector ka hidden compounder?",1]]},
-  {name:"P2P Paathshala and market views", text:"Classes on the ideas behind the numbers, and the big-picture questions: valuation, small caps, IPOs, debt, and where India's next decade could come from.", tag:"Concepts before stocks", tagEn:"Understand the tool before you use it.", vids:[
-    ["4ZchSd1H59k","India's next 10 years: 2036 ki opportunities aur sectors kaise pahchaanein",1],
-    ["a2_Q5ME6w2w","Market gir raha hai. Kya India ki growth story bhi?",1],
-    ["7hvs9t6fLx8","NSE share ab khareedein? Pehle risk factors padh lein",0],
-    ["tYqoRhAHGyM","Low P/E = sasta nahi hota: 5 checks and 2 real case studies",1],
-    ["16yQNH2aamA","Small cap se darna nahi: 6 companies ne jo sikhaya. P2P Paathshala Class 01",1],
-    ["_CvL_W0pC5w","$40 trillion US debt: India par asar kitna?",1],
-    ["LcDUUGDa0Pg","₹69,548 crore, 31 new ECMS approvals: what it actually means",1]]},
-  {name:"The Great Crashes", text:"What history's biggest crashes teach about today, told through the same six gears every time: the story, the debt, the crowd, the trigger, the forced selling and the rescue.", tag:"Crash se dariye mat. Taiyaar rahiye.", tagEn:"Don't fear the crash. Be ready for it.", vids:[
-    ["5prn37eazOk","AI stocks crash se darr? Pehle 2000 ki kahani. The Great Crashes Ep 1",1],
-    ["rt-AQpqL7PA","Will 2008 happen again? America ka crash, India ka darr. The Great Crashes Ep 2",1],
-    ["wzUEgmbPxHM","Nvidia ka dip: Sasta share ya trap? Kharidne se pehle 3 sawaal. Special",0]]}
-];
-const card = v => {
-  const t = esc(v[1]);
-  const th = v[2] ? `<img loading="lazy" src="img/t/${v[0]}.webp" width="768" height="432" alt="">` : `<div class="ty"><b>${t.split(/[:?]/)[0]}</b><small>Watch on YouTube ›</small></div>`;
-  return `<a class="vid" href="https://www.youtube.com/watch?v=${v[0]}" target="_blank" rel="noopener"><div class="th">${th}</div><div class="cap">${t}</div></a>`;
-};
-document.getElementById("shelves").innerHTML = SHELVES.map((s,i) => `<div class="shelf">
-  <div><h3>${esc(s.name)}</h3><p style="color:var(--soft);font-size:16px;margin:0">${esc(s.text)}</p><p class="tag">${esc(s.tag)}<small>${esc(s.tagEn)}</small></p>
-    <div class="arrows"><button data-r="${i}" data-d="-1" aria-label="Scroll back">‹</button><button data-r="${i}" data-d="1" aria-label="Scroll on">›</button></div></div>
-  <div class="rail"><div class="track" id="tr${i}">${s.vids.map(card).join("")}</div></div></div>`).join("");
-document.getElementById("shelves").addEventListener("click", e => {
-  const b = e.target.closest("button[data-r]"); if (!b) return;
-  const tr = document.getElementById("tr" + b.dataset.r);
-  tr.scrollBy({left: +b.dataset.d * tr.clientWidth * 0.8, behavior: "smooth"});
+$("#strip").innerHTML = P.map((p,i) => `<button type="button" style="background:${p[3]};color:${p[3]}" aria-expanded="${i===0}" aria-controls="pane" data-p="${i}" aria-label="${p[0]}: ${p[1]}"><b>${p[0]}</b><small>${i+1}/5</small></button>`).join("");
+const pane = $("#pane");
+const setP = i => { pane.innerHTML = `<span class="pn">Pillar ${i+1} of 5 · ${P[i][0]}</span><h3>${esc(P[i][1])}</h3><p>${esc(P[i][2])}</p>`; pane.style.setProperty("--hue", P[i][3]);
+  $("#strip").querySelectorAll("button").forEach((b,k) => b.setAttribute("aria-expanded", k === i)); };
+setP(0);
+$("#strip").addEventListener("click", ev => { const b = ev.target.closest("button[data-p]"); if (b) setP(+b.dataset.p); });
+$("#allp").innerHTML = P.map(p => `<li><b class="L" style="background:${p[3]}">${p[0]}</b><div><h3>${esc(p[1])}</h3><p>${esc(p[2])}</p></div></li>`).join("");
+$("#tog").addEventListener("click", ev => {
+  const s = $("#scale"), on = !s.classList.contains("all"); s.classList.toggle("all", on);
+  const b = ev.currentTarget; b.setAttribute("aria-expanded", on);
+  b.innerHTML = on ? 'Back to one at a time <span aria-hidden="true">–</span>' : 'Show all five at once <span aria-hidden="true">+</span>';
 });
+$("#pillars").innerHTML = P.map(p => `<li style="background:${p[3]}"><b class="L">${p[0]}</b><h3>${esc(p[1])}</h3><p>${esc(p[2])}</p></li>`).join("");
+
+/* ---------- 5. prompt card (from Direction B) ---------- */
+const PROMPT = $("#ptext").textContent.trim();
+$("#pbtns").innerHTML = `<a class="btn" href="https://chatgpt.com/?q=${encodeURIComponent(PROMPT)}" ${ext}>ChatGPT</a><a class="btn" href="https://claude.ai/new?q=${encodeURIComponent(PROMPT)}" ${ext}>Claude</a><a class="btn" href="https://gemini.google.com/app" ${ext} data-gemini>Gemini</a>`;
+async function copyText(t){
+  try { await navigator.clipboard.writeText(t); return true; }
+  catch(e){ const ta = document.createElement("textarea"); ta.value = t; ta.setAttribute("readonly",""); ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta); ta.select();
+    let ok = false; try { ok = document.execCommand("copy"); } catch(_){} ta.remove(); return ok; }
+}
+$("#copy").addEventListener("click", async ev => {
+  const b = ev.currentTarget, ok = await copyText(PROMPT);
+  b.querySelector("span").textContent = ok ? "Copied" : "Copy prompt";
+  $("#copied").textContent = ok ? "Prompt copied. Paste it into your AI tool." : "Could not copy. Select the prompt text and copy it.";
+  setTimeout(() => { b.querySelector("span").textContent = "Copy prompt"; }, 2200);
+});
+$("#pbtns").addEventListener("click", async ev => {
+  if (!ev.target.closest("[data-gemini]")) return;
+  const ok = await copyText(PROMPT);
+  $("#copied").textContent = ok ? "Prompt copied. Gemini opens empty: paste it in." : "Copy the prompt above, then paste it in Gemini.";
+});
+
+lazy();
+
+/* ---------- 6. header hides on scroll-down, returns on scroll-up ---------- */
+const bar = $("#bar"); let lastY = scrollY, ticking = false, lockUntil = 0;
+const setHide = h => bar.classList.toggle("hide", h);
+addEventListener("scroll", () => {
+  if (ticking) return; ticking = true;
+  requestAnimationFrame(() => {
+    const y = scrollY, dy = y - lastY;
+    if (performance.now() > lockUntil) {
+      if (y < 80) setHide(false);
+      else if (dy > 6) setHide(true);
+      else if (dy < -6) setHide(false);
+    }
+    lastY = y; ticking = false;
+  });
+}, {passive:true});
+
+/* ---------- 7. chips + doors: jump, then follow the reader ---------- */
+const chips = $("#chips"), links = [...chips.querySelectorAll("a")];
+document.addEventListener("click", ev => { const a = ev.target.closest('a[href^="#"]'); if (!a || a.getAttribute("href").length < 2) return; setHide(true); lockUntil = performance.now() + 900; });
+const mark = id => {
+  links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + id));
+  const on = links.find(a => a.classList.contains("on"));
+  if (on && chips.scrollWidth > chips.clientWidth) chips.scrollTo({left: on.offsetLeft - 12, behavior: RM.matches ? "auto" : "smooth"});
+};
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) mark(e.target.dataset.chip); }), {rootMargin:"-40% 0px -55% 0px"});
+document.querySelectorAll("[data-chip]").forEach(s => io.observe(s));
 }
 </script>
 </body>
