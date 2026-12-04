@@ -381,7 +381,9 @@ section{padding:24px 0}
   .bar.hide{transform:none}
   .hd{display:contents}
   .wm b{font-size:23px}.logo{width:36px;height:36px;font-size:13px}
-  .hsub{grid-column:3;grid-row:1}
+  .hsub{grid-column:4;grid-row:1}
+  .bar{grid-template-columns:auto minmax(0,1fr) auto auto;column-gap:10px}
+  .lpick{grid-column:3;grid-row:1}
   .chips{grid-column:2;grid-row:1;justify-content:center;background:transparent;border:0;height:auto}
   .chips span{color:#C9C3B2}
   .chips a:hover span{color:#fff;background:#1E2721}
@@ -457,13 +459,62 @@ section{padding:24px 0}
   .hl{transform:scaleX(1)}
   html{scroll-behavior:auto}
 }
+
+/* ---------- v3: arrows on the newest-episode picture (#444) ---------- */
+.mwrap{position:relative}
+.edge{position:absolute;top:50%;z-index:2;width:46px;height:46px;margin-top:-23px;border:0;border-radius:50%;background:rgba(14,19,16,.74);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.35),inset 0 0 0 1.5px rgba(255,255,255,.28);transition:background-color .15s,opacity .2s,transform .15s;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.edge:hover{background:rgba(14,19,16,.92)}.edge:active{transform:scale(.94)}
+.edge.l{left:8px}.edge.r{right:8px}
+.edge svg{width:22px;height:22px}
+.edge[disabled]{opacity:0;pointer-events:none}
+/* ---------- v3: YouTube-style buttons (#445) ---------- */
+.b-yt{background:#FF0000;color:#fff;box-shadow:none}
+.b-yt:hover{background:#D90000}
+.btn .yti{width:24px;height:17px}
+.hsub span{background:#FF0000;color:#fff;box-shadow:none;padding:0 13px 0 10px;gap:7px}
+.hsub span:before{display:none}
+.hsub .yti{width:20px;height:14px}
+.hsub:hover span{background:#D90000;box-shadow:none}
+/* ---------- v3: languages (#446-447, lang.js) ---------- */
+html.i18n-wait body{opacity:0}
+.lpick{position:relative;flex:none}
+.lp-btn{display:flex;align-items:center;gap:6px;height:36px;padding:0 10px 0 9px;border:0;border-radius:999px;background:#1F2A23;box-shadow:inset 0 0 0 1.5px #3E5547;color:var(--ivory);font:600 14px/1 var(--sans);cursor:pointer}
+.lp-btn:hover,.lpick.open .lp-btn{box-shadow:inset 0 0 0 1.5px var(--green)}
+.lp-btn svg{width:18px;height:18px;flex:none;color:var(--mint)}
+.lp-btn .ch{width:14px;height:14px;color:#B9C7BD;transition:transform .2s}
+.lpick.open .ch{transform:rotate(180deg)}
+.lp-menu{position:absolute;right:0;top:calc(100% + 8px);z-index:60;list-style:none;margin:0;padding:6px;min-width:210px;background:var(--card);border-radius:14px;box-shadow:0 14px 40px rgba(14,19,16,.3),inset 0 0 0 1.5px var(--line)}
+.lp-menu button{width:100%;display:flex;align-items:center;gap:10px;min-height:46px;padding:0 12px;border:0;border-radius:10px;background:none;color:var(--ink);font:600 16px/1.2 var(--sans);text-align:left;cursor:pointer}
+.lp-menu button:hover,.lp-menu button:focus-visible{background:light-dark(#EEF6F0,#1F2A23);outline:none}
+.lp-menu [aria-checked="true"]{background:light-dark(#E3F1E8,#22332A)}
+.lp-e{font:500 12px/1 var(--sans);color:var(--soft)}
+.lp-t{margin-left:auto;color:var(--green);display:flex}.lp-t svg{width:18px;height:18px}
+.lstrip{background:light-dark(#E3F1E8,#16241C);border-bottom:1px solid light-dark(#C9DFD1,#263A2E)}
+.ls-in{max-width:1180px;margin:0 auto;padding:8px var(--pad);display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none}
+.ls-in::-webkit-scrollbar{display:none}
+.ls-k{display:flex;align-items:center;gap:6px;font:600 13.5px/1.2 var(--sans);color:var(--forest);white-space:nowrap;margin-right:4px}
+.ls-k svg{width:18px;height:18px}
+.lstrip button{flex:none;min-height:38px;padding:0 13px;border:0;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1.5px light-dark(#B8D6C3,#335443);color:var(--ink);font:600 15px/1 var(--sans);cursor:pointer;white-space:nowrap}
+.lstrip button[aria-pressed="true"]{background:var(--forest);color:light-dark(#fff,#0E1310);box-shadow:none}
+.lstrip .ls-x{margin-left:auto;background:none;box-shadow:none;font-size:22px;color:var(--forest);padding:0 8px}
+.lp-s{display:none}
+@media(max-width:560px){.lp-btn .lp-cur,.lp-btn .ch{display:none}.lp-s{display:inline;font:600 13px/1 var(--sans)}.lp-btn{padding:0 9px 0 8px;gap:5px}.ls-k span{display:none}.hsub span{padding:0 11px 0 9px}}
+@media(max-width:420px){.hsub span b{display:none}.hsub span{padding:0 10px}.wm b{font-size:18.5px}}
+html.l-hl .gloss{display:none}
+html:lang(gu) body{--serif:Spectral,"Noto Serif Gujarati","Noto Sans Gujarati","Nirmala UI","Gujarati Sangam MN",serif;--sans:"IBM Plex Sans","Noto Sans Gujarati","Nirmala UI","Gujarati Sangam MN",system-ui,sans-serif;--mono:"IBM Plex Mono","Noto Sans Gujarati","Nirmala UI",monospace}
+html:lang(mr) body{--serif:Spectral,"Noto Serif Devanagari","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",serif;--sans:"IBM Plex Sans","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,sans-serif;--mono:"IBM Plex Mono","Noto Sans Devanagari","Nirmala UI",monospace}
+html:lang(bn) body{--serif:Spectral,"Noto Serif Bengali","Noto Sans Bengali","Nirmala UI","Kohinoor Bangla",serif;--sans:"IBM Plex Sans","Noto Sans Bengali","Nirmala UI","Kohinoor Bangla",system-ui,sans-serif;--mono:"IBM Plex Mono","Noto Sans Bengali","Nirmala UI",monospace}
+html:is(:lang(gu),:lang(mr),:lang(bn)) body *{letter-spacing:0!important}
+html:is(:lang(gu),:lang(mr),:lang(bn)) body{line-height:1.7}
+html:is(:lang(gu),:lang(mr),:lang(bn)) :is(h1,h2,h3){line-height:1.28}
 </style>
+<script src="lang.js"></script>
 </head>
 <body>
 <div class="bar" id="bar">
   <header class="hd">
     <a class="wm" href="#watch" aria-label="Prompt 2 Profit, back to top"><span class="logo" aria-hidden="true">P<i>2</i>P</span><b>Prompt <i>2</i> Profit</b></a>
-    <a class="hsub" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><span>Subscribe</span></a>
+    <a class="hsub" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener" aria-label="Subscribe on YouTube"><span><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg><b>Subscribe</b></span></a>
   </header>
   <nav class="chips" id="chips" aria-label="On this page">
     <a href="#watch" class="on"><span>Watch</span></a><a href="#method"><span>Method</span></a><a href="#shows"><span>Shows</span></a><a href="#scale"><span>SCALE</span></a><a href="#course"><span>Course</span></a><a href="#about"><span>About</span></a>
@@ -478,15 +529,19 @@ section{padding:24px 0}
     <p class="who"><span class="k">Your host</span><b>Prompt <i>2</i> Profit</b><span class="nm">Apurv Raj</span><small>For the thoughtful Indian investor</small></p>
   </div>
   <div class="h1box">
-    <h1>Indian companies, researched from <em>their own filings.</em></h1>
+    <h1 data-tu>Indian companies, researched from <em>their own filings.</em></h1>
   </div>
 
   <div class="screen" id="stepper" role="region" aria-roledescription="episode guide" aria-label="Latest episodes">
+    <div class="mwrap">
     <a class="media" id="media" href="https://www.youtube.com/watch?v=SlY49B9kPXs" target="_blank" rel="noopener" aria-describedby="ttl">
       <img class="front" id="img0" src="img/t/SlY49B9kPXs.webp" width="768" height="432" alt="" fetchpriority="high" draggable="false">
       <img alt="" width="768" height="432" draggable="false">
       <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
     </a>
+    <button class="edge l" id="eprev" type="button" aria-label="Previous episode" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="edge r" id="enext" type="button" aria-label="Next episode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
     <div class="prog"><div class="bars" id="bars" aria-hidden="true"></div><span class="pos" id="pos">1 of 6</span></div>
     <div class="info" id="info">
       <div class="meta" id="meta"><span class="new">NEW</span> Dec 2026 · Sector deep dive</div>
@@ -494,7 +549,7 @@ section{padding:24px 0}
     </div>
     <div class="ctl">
       <button class="step" id="prev" type="button" aria-label="Previous episode" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-      <a class="btn b-green" id="watchbtn" href="https://www.youtube.com/watch?v=SlY49B9kPXs" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Watch on YouTube</a>
+      <a class="btn b-yt" id="watchbtn" href="https://www.youtube.com/watch?v=SlY49B9kPXs" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Watch on YouTube</a>
       <button class="step" id="next" type="button" aria-label="Next episode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
     </div>
     <ol class="guide" id="guide" aria-label="Jump to an episode"></ol>
@@ -506,7 +561,7 @@ section{padding:24px 0}
     <span class="gloss">My research. Your decision. You're the boss.</span>
     <a class="status" href="#disclaimer"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>Education only · Not SEBI-registered · No&nbsp;buy/sell&nbsp;tips</span></a>
     <div class="side-act">
-      <a class="btn b-line" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube</a>
+      <a class="btn b-yt" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Subscribe on YouTube</a>
     </div>
   </div>
 </div></section>
@@ -518,7 +573,7 @@ section{padding:24px 0}
     <li><a href="#shows"><span><span class="q" lang="hi-Latn">Ek company ka deep dive dikhaiye</span><span class="gloss">Show me a company deep dive</span></span><span class="rd" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></li>
     <li><a href="#prompt"><span><span class="q" lang="hi-Latn">Ek prompt dijiye, khud chala ke dekhun</span><span class="gloss">Give me a prompt to try</span></span><span class="rd" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></li>
   </ul>
-  <p class="counts"><b>27</b> long-form videos · <b>3</b> shows · <b>3</b> course lessons live</p>
+  <p class="counts" data-tu><b>27</b> long-form videos · <b>3</b> shows · <b>3</b> course lessons live</p>
 </div></section>
 
 <section class="method" id="method" data-chip="method"><div class="wrap">
@@ -537,11 +592,11 @@ section{padding:24px 0}
             <span class="tap" aria-hidden="true">TAP ↻</span>
             <button class="hit" type="button" data-flip aria-label="Show the filing page behind 1,08,34,30,35,001"></button>
           </div>
-          <figcaption class="stamprow"><p class="stamp">Vodafone Idea · Annual Report FY26 · <b>Note&nbsp;21&nbsp;·&nbsp;p.195</b></p></figcaption>
+          <figcaption class="stamprow"><p class="stamp" data-tu>Vodafone Idea · Annual Report FY26 · <b>Note&nbsp;21&nbsp;·&nbsp;p.195</b></p></figcaption>
         </div>
         <div class="face back paperc" inert>
           <a class="pagecrop" href="img/evidence.webp" target="_blank" rel="noopener" aria-label="Open the full filing page image"><img data-src="img/evidence.webp" width="1600" height="900" alt="The page itself: Vodafone Idea Annual Report 2025-26, Note 21 Share Capital, with the share count highlighted"><span class="open">Full page ↗</span></a>
-          <div class="stamprow"><p class="stamp">The page itself · Note&nbsp;21, Share Capital · <b>p.195</b></p><button class="rbtn" type="button" data-flip aria-label="Flip back to the phone crop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2.3 5.7"/><path d="M4 4v7h7"/></svg></button></div>
+          <div class="stamprow"><p class="stamp" data-tu>The page itself · Note&nbsp;21, Share Capital · <b>p.195</b></p><button class="rbtn" type="button" data-flip aria-label="Flip back to the phone crop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2.3 5.7"/><path d="M4 4v7h7"/></svg></button></div>
         </div>
       </div></figure>
     </li>
@@ -574,7 +629,7 @@ section{padding:24px 0}
     </li>
   </ol>
   <div class="mfoot">
-    <a class="btn b-ivory" href="https://youtu.be/VetqxBSQ_Rk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Watch Lesson 2</a>
+    <a class="btn b-yt" href="https://youtu.be/VetqxBSQ_Rk" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Watch Lesson 2</a>
     <p>Teaching example only, not a recommendation.</p>
   </div>
 </div></section>
@@ -586,7 +641,7 @@ section{padding:24px 0}
   </div>
   <div class="listing" id="listing"></div>
   <div class="shows-foot">
-    <a class="btn b-green" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Subscribe on YouTube</a>
+    <a class="btn b-yt" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Subscribe on YouTube</a>
   </div>
 </div></section>
 
@@ -622,7 +677,7 @@ section{padding:24px 0}
     <div class="pcard" id="pcard">
       <span class="tk">The prompt from Lesson 2</span>
       <blockquote><span lang="hi-Latn" id="ptext">Vodafone Idea ke shares 31 March 2016 aur 31 March 2026 ko kitne the? Note aur page number ke saath batao.</span><span class="gloss">How many shares did Vodafone Idea have on 31 March 2016 and 31 March 2026? Give the note and page number.</span></blockquote>
-      <p class="then">Then check the answer in the filing: <b>Vodafone Idea · AR FY26 · Note 21 · p.195</b></p>
+      <p class="then" data-tu>Then check the answer in the filing: <b>Vodafone Idea · AR FY26 · Note 21 · p.195</b></p>
       <button class="btn copy" type="button" id="copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span>Copy prompt</span></button>
       <div class="pbtns" id="pbtns"></div>
       <p class="copied" id="copied" aria-live="polite"></p>
@@ -668,7 +723,7 @@ section{padding:24px 0}
     <span class="gloss">Welcome to Prompt 2 Profit. I'm Apurv Raj. I have walked this road myself, and today this is what I do full time.</span>
   </div>
   <div class="act">
-    <a class="btn b-green" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg>Subscribe on YouTube</a>
+    <a class="btn b-yt" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Subscribe on YouTube</a>
     <p>Questions go in the comments under each video.</p>
   </div>
 </div></section>
@@ -742,13 +797,15 @@ function go(i){
   (back.decode ? back.decode() : Promise.resolve()).catch(()=>{}).then(() => setTimeout(swap, RM.matches ? 0 : 90));
   media.href = YT(e.id); $("#watchbtn").href = YT(e.id);
   $("#pos").textContent = `${i+1} of ${N}`;
-  $("#prev").disabled = i === 0; $("#next").disabled = i === N - 1;
+  $("#prev").disabled = $("#eprev").disabled = i === 0; $("#next").disabled = $("#enext").disabled = i === N - 1;
   bars.forEach((b,k) => { b.className = k < i ? "done" : k === i ? "on" : ""; });
   guide.querySelectorAll("button").forEach((b,k) => b.setAttribute("aria-current", k === i));
   $("#live").textContent = `Episode ${i+1} of ${N}: ${e.title}`;
   preload(i+1); preload(i-1);
 }
 $("#prev").addEventListener("click", () => go(cur-1));
+$("#eprev").addEventListener("click", () => go(cur-1));
+$("#enext").addEventListener("click", () => go(cur+1));
 $("#next").addEventListener("click", () => go(cur+1));
 guide.addEventListener("click", ev => { const b = ev.target.closest("button[data-i]"); if (b) go(+b.dataset.i); });
 $("#stepper").addEventListener("keydown", ev => {
@@ -884,6 +941,7 @@ $("#pbtns").addEventListener("click", async ev => {
 });
 
 lazy();
+if (window.P2PLANG) { P2PLANG.mount($(".hd"), $(".hsub")); P2PLANG.strip($("#bar")); }
 
 /* ---------- 6. header hides on scroll-down, returns on scroll-up ---------- */
 const bar = $("#bar"); let lastY = scrollY, ticking = false, lockUntil = 0;
