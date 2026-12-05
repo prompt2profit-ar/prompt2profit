@@ -14,8 +14,7 @@
     lessons: [
       { id: "l1", ready: true, thumb: { src: "img/m1/l1-thumb.webp", w: 640, h: 360, kind: "thumb", alt: "Lesson 1 video thumbnail: ₹1.28 lakh vs ₹17" } },
       { id: "l2", ready: true, thumb: { src: "img/m1/l2-thumb.webp", w: 640, h: 360, kind: "thumb", alt: "Lesson 2 video thumbnail: Swinging or Sinking?" } },
-      { id: "l3", ready: false, number: 3, title: "Tips, Narratives and the Evidence Ladder",
-        teaser: "Tips, stories and forecasts: which ones can you trust, and how do you check them in the company's own filings?" }
+      { id: "l3", ready: true, thumb: { src: "img/m1/l3-thumb.webp", w: 640, h: 360, kind: "thumb", alt: "Lesson 3 video thumbnail: Tip, Headline or Filing?" } }
     ],
     promptBook: {
       en: "https://docs.google.com/document/d/1pFZ2fzDVfK8Lg6jbbmJwnLDHA8XANS-d4TR3CtLPPgg",
@@ -53,6 +52,8 @@
     q: '<path d="M4 5h16v11H9l-5 4z"/>',
     book: '<path d="M12 6c-2-1.5-5-2-8-1.5v14c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-14c-3-.5-6 0-8 1.5zM12 6v14"/>',
     replay: '<path d="M4 12a8 8 0 1 0 2.3-5.6L4 8.7"/><path d="M4 4v4.7h4.7"/>',
+    copy: '<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>',
+    list: '<path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1"/><circle cx="4.5" cy="12" r="1"/><circle cx="4.5" cy="18" r="1"/>',
     gear: '<path d="M12 8.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z"/><path d="M19.4 13.5l1.6 1.2-1.8 3.1-1.9-.7a7 7 0 0 1-1.8 1l-.3 2h-3.6l-.3-2a7 7 0 0 1-1.8-1l-1.9.7-1.8-3.1 1.6-1.2a7 7 0 0 1 0-2.1L3.4 10.2 5.2 7l1.9.7a7 7 0 0 1 1.8-1l.3-2h3.6l.3 2a7 7 0 0 1 1.8 1l1.9-.7 1.8 3.1-1.6 1.2a7 7 0 0 1 0 2.1z"/>'
   };
   function ic(n, cls) { return '<svg class="ic' + (cls ? " " + cls : "") + '" viewBox="0 0 24 24" aria-hidden="true">' + ICON[n] + "</svg>"; }
@@ -64,14 +65,16 @@
     });
   }
   function mmss(t) { t = Math.max(0, Math.round(t)); var m = Math.floor(t / 60), s = t % 60; return m + ":" + (s < 10 ? "0" : "") + s; }
-  function at(video, t) { return video + (t ? (video.indexOf("?") < 0 ? "?" : "&") + "t=" + t : ""); }
+  /* a lesson whose "video" is not a single YouTube video yet (e.g. the playlist): links open it as it is, no "&t=" */
+  function at(video, t) { if (!vidId(video)) return video; return video + (t ? (video.indexOf("?") < 0 ? "?" : "&") + "t=" + t : ""); }
+  function wtext(video, t, text) { return vidId(video) ? esc(text || "Watch this moment") + ' · <b>' + mmss(t) + "</b>" : "Watch on YouTube"; }
   function ext(href, text, cls, extra) {
     return '<a href="' + esc(href) + '" target="_blank" rel="noopener"' + (cls ? ' class="' + cls + '"' : "") + (extra || "") + ">" + text + "</a>";
   }
   /* "Watch · 2:18": every link opens the YouTube lesson at that second */
   function watch(video, t, text, cls) {
     if (t == null) return "";
-    return ext(at(video, t), ic("play") + "<span>" + esc(text || "Watch this moment") + ' · <b>' + mmss(t) + "</b></span>", "watch" + (cls ? " " + cls : ""), ' data-t="' + t + '"');
+    return ext(at(video, t), ic("play") + "<span>" + wtext(video, t, text) + "</span>", "watch" + (cls ? " " + cls : ""), ' data-t="' + t + '"');
   }
   /* In-page player: the part of the YouTube lesson this screen is about. A poster first; YouTube loads only on tap. */
   function vidId(video) { var m = /(?:youtu\.be\/|v=|embed\/)([\w-]{11})/.exec(video || ""); return m ? m[1] : ""; }
@@ -113,6 +116,7 @@
   function chTitle(s) { return s.chapter.replace(/^Chapter \d+\s*[:·]\s*/, ""); }
   function chNum(s) { var m = /^Chapter (\d+)/.exec(s.chapter); return m ? +m[1] : 0; }
   function arr(x) { return x == null ? [] : Array.isArray(x) ? x : [x]; }
+  function recapOf(d) { return d.recapOfL2 || d.recapOfL1; }
 
   /* ---------- pictures from the lesson ---------- */
   function P(d, id) { return id && typeof id === "object" ? id : d && d.pics && d.pics[id] || null; }
@@ -128,7 +132,7 @@
     }
     return '<img src="' + src + '"' + set + ' width="' + p.w + '" height="' + p.h + '" alt="' + esc(o.alt != null ? o.alt : p.alt) + '" decoding="async"' + lazy + (o.cls ? ' class="' + o.cls + '"' : "") + ">";
   }
-  function capOf(p) { return p.kind === "thumb" ? "" : /^Thumbnail of our episode/.test(p.alt) ? "Our earlier episode, shown in the lesson" : "Illustration from the lesson"; }
+  function capOf(p) { return p.credit ? p.credit : p.kind === "thumb" ? "" : /^Thumbnail of our episode/.test(p.alt) ? "Our earlier episode, shown in the lesson" : "Illustration from the lesson"; }
   /* a picture block: photo (wide) or cut-out (on a soft disc). ids may be a list (shown side by side). */
   function fig(d, ids, o) {
     o = o || {};
@@ -137,7 +141,7 @@
     var kind = list[0].kind === "photo" ? "photo" : "cut";
     var h = '<figure class="fig ' + kind + (list.length > 1 ? " pair" : "") + (o.cls ? " " + o.cls : "") + '"><div class="fimg">' +
       list.map(function (p, i) { return '<span class="fi' + (o.not && i === 0 ? "" : "") + '">' + img(p, { eager: o.eager, sizes: o.sizes }) + "</span>"; }).join("") +
-      (o.t != null && o.video ? ext(at(o.video, o.t), ic("play") + "<span>Watch · <b>" + mmss(o.t) + "</b></span>", "fwatch", ' data-t="' + o.t + '"') : "") + "</div>";
+      (o.t != null && o.video ? ext(at(o.video, o.t), ic("play") + "<span>" + wtext(o.video, o.t, "Watch") + "</span>", "fwatch", ' data-t="' + o.t + '"') : "") + "</div>";
     if (o.cap !== false) h += '<figcaption>' + esc(o.cap || capOf(list[0])) + "</figcaption>";
     return h + "</figure>";
   }
@@ -165,7 +169,10 @@
       var hub = add({ key: lid, kind: "hub", depth: 1, parent: "", d: d, crumb: "Lesson " + d.number, label: "Lesson " + d.number + ": " + d.title, title: d.title });
       hubs.push(hub);
       var flow = [], leafKeys = [];
-      if (d.recapOfL1) flow.push(add({ key: lid + "-recap", kind: "recap", depth: 2, parent: lid, d: d, crumb: "Lesson 1 recap", label: "Lesson 1's challenge, answered", title: "Lesson 1's challenge, answered" }));
+      if (recapOf(d)) {
+        var r2 = !!d.recapOfL2, rl = r2 ? "Lesson 2's challenge, answered" : "Lesson 1's challenge, answered";
+        flow.push(add({ key: lid + "-recap", kind: "recap", depth: 2, parent: lid, d: d, crumb: r2 ? "Lesson 2 recap" : "Lesson 1 recap", label: rl, title: rl }));
+      }
       d.sections.forEach(function (s, si) {
         var ck = lid + "-" + s.id, num = chNum(s);
         var ch = add({ key: ck, kind: "chapter", depth: 2, parent: lid, d: d, s: s, si: si, num: num,
@@ -188,6 +195,8 @@
         leaves.forEach(function (n, i) { n.prevKey = i ? leaves[i - 1].key : ck; n.nextKey = i < leaves.length - 1 ? leaves[i + 1].key : null; n.chapter = ch; leafKeys.push(n.key); });
       });
       var sp = [["takeaways", "Key takeaways", "Takeaways", "take"], ["workbench", d.aiWorkbench.title, "AI Workbench", "bench"]];
+      if (d.prompts && d.prompts.length) sp.push(["prompts", "Every prompt from the lesson", "Prompts", "copy"]);
+      if (d.extraExercises && d.extraExercises.length) sp.push(["exercises", "Extra exercises", "Exercises", "list"]);
       if (d.homework && d.homework.length) sp.push(["homework", "Homework", "Homework", "hw"]);
       sp.push(["challenge", "Your challenge", "Challenge", "chal"], ["quiz", "Quick quiz", "Quiz", "quiz"], ["sources", "Video chapters and sources", "Sources", "src"]);
       hub.extras = [];
@@ -332,7 +341,7 @@
       (last && NODES[last] && NODES[last].d === d ? link(last, "Continue: " + esc(trunc(NODES[last].label, 38)) + " " + ic("right"), "btn primary") : link(n.flow[0].key, "Start the lesson " + ic("right"), "btn primary")) + "</div></div>" +
       (hero ? '<div class="lh-p">' + fig(d, d.hero.pic, { eager: true, t: d.hero.t, video: d.video }) + "</div>" : "") + "</div>";
     h += '<div class="rule"><div class="k">The rule</div><div class="hi">“' + esc(d.rule.hi) + '”</div><div class="en">' + esc(d.rule.en) + "</div></div>";
-    if (d.recapOfL1) h += '<div class="spread">' + tile(d.id + "-recap", "recap", "Before you start", "Lesson 1's challenge, answered", trunc(d.recapOfL1.challenge, 90), SEEN[d.id + "-recap"], "recapt") + "</div>";
+    if (recapOf(d)) h += '<div class="spread">' + tile(d.id + "-recap", "recap", "Before you start", NODES[d.id + "-recap"].title, trunc(recapOf(d).challenge, 90), SEEN[d.id + "-recap"], "recapt") + "</div>";
     h += scrubber(d);
     h += '<div class="label">The lesson, step by step</div><ol class="path spread">';
     n.flow.forEach(function (c) {
@@ -346,11 +355,12 @@
     var xp = d.extraPics || {};
     n.extras.forEach(function (x) {
       var sub = { takeaways: plural(d.takeaways.length, "key point"), workbench: "Try the prompt yourself", homework: plural((d.homework || []).length, "question") + " to research",
-        challenge: "Answer it in the comments", quiz: plural(d.quiz.length, "question"), sources: "Video chapters and the filings used" }[x.kind];
+        challenge: "Answer it in the comments", quiz: plural(d.quiz.length, "question"), sources: "Video chapters and the filings used",
+        prompts: plural((d.prompts || []).length, "prompt") + " to copy · English and Hinglish", exercises: plural((d.extraExercises || []).length, "exercise") + " to try on companies you follow" }[x.kind];
       if (x.kind === "quiz") { var b = store("quiz." + d.id); if (b) sub += " · best " + b.score + "/" + b.of; }
       h += tile(x.key, x.icon, x.crumb, x.title, sub, SEEN[x.key], "mini", xp[x.kind] ? thumbIn(d, xp[x.kind]) : "");
     });
-    return h + "</div>" + footer();
+    return h + "</div>" + closer(d) + footer();
   }
 
   /* ---------- the animated mechanisms (one per chapter, from the lesson's own numbers) ---------- */
@@ -358,7 +368,8 @@
     var d = n.d, a = n.s.anim;
     if (!a) return "";
     var f = { puzzle: aPuzzle, slice: aSlice, slices: aSlices, engines: aEngines, solved: aSolved, aicheck: aAicheck,
-      storm: aStorm, roads: aRoads, swing: aSwing, dmart: aDmart, zoom: aZoom, games: aGames, cheap: aCheap, aichat: aAichat }[a.type];
+      storm: aStorm, roads: aRoads, swing: aSwing, dmart: aDmart, zoom: aZoom, games: aGames, cheap: aCheap, aichat: aAichat,
+      messages: aMessages, reports: aReports, ladder: aLadder, walk: aWalk, card: aCard, saidvs: aSaidvs, zudio: aZudio, three: aThree, road: aRoad, aiwb: aAiwb }[a.type];
     return f ? '<section class="anim a-' + a.type + '" data-anim="' + a.type + '">' + f(d, a, n.s) + "</section>" : "";
   }
   function replayBtn() { return '<button class="replay" type="button">' + ic("replay") + "Replay</button>"; }
@@ -569,6 +580,134 @@
       '<p class="anote">' + esc(a.note) + " " + watch(d.video, a.t, "Watch", "sm light") + " " + watch(d.video, a.tDivide, "Watch", "sm light") + "</p>";
   }
 
+  /* ---------- Lesson 3 mechanisms ---------- */
+  function wl(d, t, label) { return watch(d.video, t, label || "Watch", "sm light"); }
+
+  /* four messages, one company: three tell a story, one only has proof */
+  function aMessages(d, a) {
+    return aHead("Try it", "Four messages, one company") + seg("ms", [["story", "The story"], ["proof", "The proof"]]) +
+      '<div class="msgs m-story">' + a.msgs.map(function (m, i) {
+        return '<div class="msg' + (m.proof ? " pf" : "") + '" style="--i:' + i + '"><span class="rp">' + pi(d, m.pic) + '</span><div class="mtx"><span class="mk">' + (i + 1) + " · " + esc(m.k) + "</span><b>" + (m.proof ? esc(m.text) : "“" + esc(m.text) + "”") + "</b></div>" +
+          '<em class="mtag">' + (m.proof ? "Proof" : "Story") + "</em></div>";
+      }).join("") + "</div>" +
+      '<p class="mv rmore" data-v="story">' + esc(a.story) + " " + wl(d, a.tRead) + '</p><p class="mv rmore" data-v="proof" hidden>' + esc(a.proof) + " " + wl(d, a.tProof) + "</p>" +
+      '<p class="anote">' + esc(a.note) + " " + wl(d, a.t) + "</p>";
+  }
+
+  /* Lesson 2's answer: the document came before the news */
+  function aReports(d, a) {
+    return aHead("See it", "The document came first") +
+      '<ol class="tl">' + a.steps.map(function (s, i) {
+        return '<li class="tli' + (s.tag === "Document" ? " doc" : "") + '" style="--i:' + i + '"><span class="tld"></span><div><span class="tlk">' + esc(s.d) + " · <em>" + esc(s.tag) + "</em></span><b>" + esc(s.k) + "</b>" +
+          (s.v ? '<span class="tlv">' + esc(s.v) + "</span>" : "") + (s.src ? "<small>Source: " + esc(s.src) + "</small>" : "") + wl(d, s.t) + "</div></li>";
+      }).join("") + "</ol>" +
+      '<h3 class="mt">' + esc(a.yearsLabel) + '</h3><div class="yrow">' + a.years.map(function (y, i) {
+        return '<span class="yc' + (y[1] ? " on" : "") + '" style="--i:' + i + '"><b>' + esc(y[0]) + "</b><i>" + (y[1] ? "Heading" : "Not this year") + "</i></span>";
+      }).join("") + '</div><p class="sts">Source: ' + esc(a.yearsSrc) + '</p><p class="svv">' + esc(a.punch) + '</p><p class="anote">' + wl(d, a.tNews) + "</p>";
+  }
+
+  /* the centrepiece: put each claim on its level of the evidence ladder */
+  function aLadder(d, a) {
+    var lv = a.levels.map(function (L, i) {
+      return '<div class="lvr" data-lv="' + (i + 1) + '" style="--i:' + i + '"><span class="lvn">' + (i + 1) + '</span><span class="rp">' + pi(d, L.pic) + '</span><div class="lvt"><b>' + esc(L.k) + "</b><span>" + esc(L.sub) + '</span><div class="lvs"></div></div></div>';
+    }).join("");
+    return aHead("Try it", "Put each claim on the ladder") +
+      '<div class="ldr"><div class="lrail" aria-hidden="true"><span>More proof</span><i></i><span>Less proof</span></div><div class="lvls">' + lv + "</div></div>" +
+      '<p class="lq">Tap a claim to place it on its level.</p><div class="lclaims" role="group" aria-label="Claims to place">' + a.claims.map(function (c, i) {
+        return '<button type="button" class="lc" data-c="' + i + '" data-lv="' + c.lv + '">' + esc(c.k) + "</button>";
+      }).join("") + '</div><p class="lwhy" aria-live="polite" hidden></p>' +
+      '<div class="btns"><button type="button" class="btn ghost light" data-lall>Place them all</button></div>' +
+      '<script type="application/json" class="ld-data">' + JSON.stringify(a.claims.map(function (c) { return c.why; })).replace(/</g, "\\u003c") + "</script>" +
+      '<p class="anote">' + wl(d, a.t, "The ladder") + " " + wl(d, a.tYoutube, "YouTube") + " " + wl(d, a.tAi, "AI") + "</p>";
+  }
+
+  /* one real number walking down the ladder */
+  function aWalk(d, a) {
+    function cr(v) { return "₹" + fmtIN(v, 0, true) + " crore"; }
+    return aHead("See it walk", "One number, every level") +
+      '<div class="nbar" role="img" aria-label="' + esc(cr(a.tot) + " = " + cr(a.rev) + " + " + cr(a.oth)) + '"><i class="nb1" style="--w:' + (a.rev * 100 / a.tot).toFixed(2) + '%"></i><i class="nb2" style="--w:' + (a.oth * 100 / a.tot).toFixed(2) + '%"></i></div>' +
+      '<div class="nbl"><span><b>' + cr(a.rev) + "</b> revenue from operations</span><span class=\"o\"><b>+ " + cr(a.oth) + "</b> other income</span><span class=\"t\">= <b>" + cr(a.tot) + "</b> total income</span></div>" +
+      '<ol class="walk">' + a.rows.map(function (r, i) {
+        return '<li class="wk ' + r.st + '" style="--i:' + i + '"><span class="wl">' + esc(r.lv) + "</span><b>" + esc(r.txt) + "</b>" + wl(d, r.t) + "</li>";
+      }).join("") + '</ol><p class="svv">' + esc(a.punch) + '</p><p class="anote"><span>' + esc(a.period) + ".</span> <span>Source: " + esc(a.src) + ".</span> " + wl(d, a.t, "The number") + " " + wl(d, a.tBack, "Back to the filing") + "</p>";
+  }
+
+  /* Kaynes: the same card, printed again and again; and the cash */
+  function aCard(d, a) {
+    var mx = 0; a.prints.forEach(function (p) { if (p.n) mx = Math.max(mx, p.n); });
+    var media = !reduced && a.clip ? '<video class="cdv" muted loop playsinline preload="none" poster="' + esc(a.poster) + '" width="640" height="360" aria-label="A small press prints wedding cards, again and again"><source src="' + a.clip + '.webm" type="video/webm"><source src="' + a.clip + '.mp4" type="video/mp4"></video>' :
+      '<img class="cdv" src="' + esc(a.poster) + '" width="640" height="360" alt="A small press printing wedding cards" loading="lazy">';
+    return aHead("Try it", "One card, printed again and again") + seg("cd", [["card", "The revenue card"], ["cash", "And the cash?"]]) +
+      '<div class="cdw st-card"><div class="cdm">' + media + '<span class="cdtag">Illustration</span></div>' +
+      '<div class="cdp" data-v="card"><div class="prints">' + a.prints.map(function (p, i) {
+        return '<div class="prn" style="--i:' + i + '"><span class="prk">Print ' + (i + 1) + " · " + esc(p.d) + "</span><b>" + esc(p.v) + "</b>" + (p.n ? '<span class="pbar"><i style="--w:' + (p.n * 100 / mx).toFixed(1) + '%"></i></span>' : "") + "</div>";
+      }).join("") + '</div><p class="sts">' + esc(a.between) + "</p>" + wl(d, a.t) + "</div>" +
+      '<div class="cdp" data-v="cash" hidden><div class="cash"><div class="csh ok"><span class="k">' + esc(a.said.k) + "</span><b>" + esc(a.said.v) + "</b><small>" + esc(a.said.src) + "</small></div>" +
+      '<span class="cvs" aria-hidden="true">' + ic("right") + "</span>" +
+      '<div class="csh bad"><span class="k">' + esc(a.got.k) + "</span><b>" + esc(a.got.v) + "</b><small>" + esc(a.got.src) + "</small></div></div>" + wl(d, a.tCash) + "</div></div>" +
+      '<p class="anote">' + esc(a.note) + "</p>";
+  }
+
+  /* Ola Electric: what the company said, then what it reported */
+  function aSaidvs(d, a) {
+    return aHead("Try it", "The card, then the photos") + seg("so", [["card", "The card"], ["photo", "The card + the photos"]]) +
+      '<div class="svs st-card">' + a.rows.map(function (r, i) {
+        var lo = (r.lo * 100 / r.hi).toFixed(1);
+        return '<div class="svx" style="--i:' + i + '"><b class="svh">' + esc(r.k) + "</b>" +
+          '<div class="sbr2"><span class="sbl">Said</span><span class="strk"><i class="sdb" style="--lo:' + lo + '%"></i></span><span class="svl">' + esc(r.said) + "<small>" + esc(r.saidSrc) + "</small></span></div>" +
+          (r.cut ? '<p class="svcut">' + esc(r.cut) + "</p>" : "") +
+          '<div class="sbr2 got"><span class="sbl">Reported</span><span class="strk"><i class="gotb" style="--w:' + (r.g * 100 / r.hi).toFixed(1) + '%"></i></span><span class="svl">' + esc(r.got) + "<small>" + esc(r.gotSrc) + "</small></span></div></div>";
+      }).join("") + "</div>" +
+      '<p class="rmore">' + esc(a.why) + " " + wl(d, a.tWhy) + '</p><p class="anote">' + esc(a.note) + " " + wl(d, a.t, "The card") + " " + wl(d, a.tPhotos, "The photos") + "</p>";
+  }
+
+  /* Trent: a card that came true; and the three parts of an annual report */
+  function aZudio(d, a) {
+    var mx = 0; a.stores.forEach(function (s) { mx = Math.max(mx, s.v); });
+    return aHead("See it", "The card, then the photos") +
+      '<div class="zcard"><span class="k">The card</span><b>' + esc(a.card) + "</b><small>" + esc(a.cardSrc) + "</small>" + wl(d, a.t) + "</div>" +
+      '<div class="zst"><span class="k">The photos · Zudio stores</span><div class="zbars">' + a.stores.map(function (s, i) {
+        return '<div class="zb" style="--i:' + i + '"><b class="cnt" data-to="' + s.v + '">' + s.v + '</b><span class="zcol"><i style="--h:' + (s.v * 100 / mx).toFixed(1) + '%"></i></span><span class="zk">' + esc(s.k) + "</span><small>" + esc(s.src) + "</small></div>";
+      }).join("") + '</div></div><p class="svv">' + esc(a.punch) + '</p><p class="anote">' + wl(d, a.tStores) + "</p>" +
+      '<h3 class="mt">Inside the annual report: a card and photos too</h3><div class="arp">' + a.parts.map(function (p, i) {
+        return '<div class="notr" style="--i:' + i + '"><span class="rp">' + pi(d, p.pic) + "</span><div><b>" + (i + 1) + ". " + esc(p.k) + "</b><span>" + esc(p.sub) + '</span></div><em class="artag">' + esc(p.tag) + "</em></div>";
+      }).join("") + '</div><p class="anote">' + wl(d, a.tAr) + " " + wl(d, a.tAudited) + "</p>";
+  }
+
+  /* the three questions, for a bike and for a tip; then a claim against SEBI's finding */
+  function aThree(d, a) {
+    return aHead("Try it", "Three questions, for a bike or a tip") + seg("tq", [["bike", "A second-hand bike"], ["tip", "Any tip"]]) +
+      '<div class="tqs st-bike">' + a.qs.map(function (q, i) {
+        return '<div class="tq" style="--i:' + i + '"><span class="rp">' + pi(d, q.pic) + '</span><div><span class="tqst">' + esc(q.q) + "</span>" + (q.more ? "<small>" + esc(q.more) + "</small>" : "") +
+          '<p data-v="bike">' + esc(q.bike) + '</p><p data-v="tip" hidden>' + esc(q.tip) + "</p></div></div>";
+      }).join("") + '</div><p class="anote">' + wl(d, a.t) + " " + wl(d, a.tRule, "The rule") + "</p>" +
+      '<h3 class="mt">Who gains? A real case</h3><div class="cvr"><div class="cv cl"><span class="k">The claim</span><b>' + esc(a.claim) + "</b><small>" + esc(a.claimSrc) + '</small></div><span class="cvs">vs</span>' +
+      '<div class="cv rs"><span class="k">SEBI found</span><b>' + esc(a.result) + "</b><small>" + esc(a.resultPer) + "</small></div></div>" +
+      '<ul class="cva">' + a.after.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + '</ul><p class="anote">Source: ' + esc(a.src) + ". " + wl(d, a.tClaim) + " " + wl(d, a.tResult) + "</p>";
+  }
+
+  /* true, but not yet: the long road from a plant to cash */
+  function aRoad(d, a) {
+    return aHead("Try it", "From plant to profit: a long road") + seg("rd", [["road", "The road"], ["story", "The story"]]) +
+      '<div class="rdw st-road"><ol class="stones">' + a.stones.map(function (s, i) {
+        return '<li class="stn2' + (s.done ? " done" : "") + (s.here ? " here" : "") + '" style="--i:' + i + '"><span class="sdot">' + (s.done ? ic("check") : i + 1) + "</span><div><b>" + esc(s.k) + "</b>" +
+          (s.here ? '<em class="shere">The plant is here</em>' : "") + (s.fact ? "<small>" + esc(s.fact) + "</small>" : '<small class="sah">Still ahead</small>') + (s.t != null ? wl(d, s.t) : "") + "</div></li>";
+      }).join("") + '</ol><p class="rstory" data-v="story" hidden>' + esc(a.story) + "</p></div>" +
+      '<p class="rmore">' + esc(a.ahead) + " " + wl(d, a.tAhead) + '</p><p class="anote">' + esc(a.note) + " " + wl(d, a.t, "The road") + " " + wl(d, a.tStory, "The story") + "</p>";
+  }
+
+  /* AI Workbench 3: the same AI, asked two ways */
+  function aAiwb(d, a) {
+    return aHead("What happened in our runs", "Same AI, two ways to ask") + '<div class="chats">' + a.runs.map(function (r, i) {
+      return '<div class="chat' + (r.ok ? " ok" : " bad") + '" style="--i:' + i + '"><div class="chk">' + esc(r.k) + "</div>" + r.rows.map(function (x) {
+        return '<div class="chr"><span>' + esc(x[0]) + "</span><b>" + esc(x[1]) + "</b></div>";
+      }).join("") + (r.ok ? '<div class="chm">' + ic("check") + esc(r.okText) + "</div>" : '<div class="stamp red">' + esc(r.stamp) + "</div>") + "</div>";
+    }).join("") + "</div>" +
+      '<h3 class="mt">AI level 2, in three steps</h3><ol class="aflow">' + a.flow.map(function (f, i) { return '<li style="--i:' + i + '">' + esc(f) + "</li>"; }).join("") + "</ol>" +
+      '<p class="lq">Then mark each claim:</p><div class="marks">' + a.marks.map(function (m, i) { return '<span class="mk' + i + '">' + esc(m) + "</span>"; }).join("") + "</div>" +
+      '<p class="svv">' + esc(a.punch) + '</p><p class="anote">' + wl(d, a.t) + " " + wl(d, a.tLevel2) + "</p>";
+  }
+
   /* check yourself: the quiz question(s) that belong to this chapter */
   function checkYourself(n) {
     var d = n.d, qs = [];
@@ -689,31 +828,60 @@
   }
 
   function vRecap(n) {
-    var d = n.d, first = NODES[n.flowNext];
-    return vhead("Lesson " + d.number + " · Before you start", n.title, "", "mid") +
-      '<div class="spread"><div class="challenge"><div class="k">The challenge from Lesson 1</div><p class="qq">' + esc(d.recapOfL1.challenge) + "</p></div>" +
-      '<div class="infer big"><b>The answer</b><p>' + esc(d.recapOfL1.answer) + "</p></div></div>" +
+    var d = n.d, first = NODES[n.flowNext], rc = recapOf(d), xw = d.extraWatch || {};
+    return vhead("Lesson " + d.number + " · Before you start", n.title, "", "mid") + (d.recapOfL2 ? sidePic(d, "recap", xw.recap) : "") +
+      '<div class="spread"><div class="challenge"><div class="k">' + (d.recapOfL2 ? "The challenge from Lesson 2" : "The challenge from Lesson 1") + '</div><p class="qq">' + esc(rc.challenge) + "</p></div>" +
+      '<div class="infer big"><b>The answer</b><p>' + esc(rc.answer) + "</p>" + (d.recapOfL2 && xw.recap != null ? '<p class="wrow">' + watch(d.video, xw.recap, "Watch the answer") + "</p>" : "") + "</div></div>" +
       (first ? '<div class="btns endrow">' + link(first.key, "Start Lesson " + d.number + " " + ic("right"), "btn primary") + "</div>" : "") + mini();
   }
 
   function vTakeaways(n) {
     var d = n.d, w = d.extraWatch || {};
     return vhead("Lesson " + d.number + " · After the lesson", n.title, "", "mid") + sidePic(d, "takeaways", w.takeaways) +
-      '<ol class="take spread">' + d.takeaways.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ol>" + mini();
+      '<ol class="take spread">' + d.takeaways.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ol>" + closer(d) + mini();
+  }
+
+  /* the lesson's last line (Hinglish as said, English under it) */
+  function closer(d) {
+    if (!d.closer) return "";
+    return '<div class="rule closer"><div class="k">The lesson\'s last line</div><div class="hi" lang="hi-Latn">“' + esc(d.closer.hi) + '”</div><div class="en">' + esc(d.closer.en) + "</div></div>";
+  }
+  /* one prompt, English and Hinglish, each with its own copy button */
+  function promptCard(name, en, hi) {
+    return '<div class="pcard">' + (name ? '<div class="pcn">' + esc(name) + "</div>" : "") +
+      (hi ? '<div class="seg pls" role="group"><button type="button" class="on" data-pl="en" aria-pressed="true">English</button><button type="button" data-pl="hi" aria-pressed="false">Hindi (Hinglish)</button></div>' : "") +
+      '<div class="prompt" data-pv="en"><span class="ptx">' + esc(en) + '</span><button class="copy" type="button">Copy prompt</button></div>' +
+      (hi ? '<div class="prompt" data-pv="hi" lang="hi-Latn" hidden><span class="ptx">' + esc(hi) + '</span><button class="copy" type="button">Copy prompt</button></div>' : "") + "</div>";
   }
 
   function vWorkbench(n) {
     var d = n.d, w = d.aiWorkbench, xw = d.extraWatch || {};
-    return vhead("Lesson " + d.number + " · Try it yourself", w.title, '<p class="muted">Use any AI tool that can read PDFs.</p>', "mid") + sidePic(d, "workbench", xw.workbench) +
-      '<div class="spread"><ol class="steps card">' + w.steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol>" +
-      '<div class="prompt" id="prompt">' + esc(w.prompt) + '<button class="copy" id="copy">Copy prompt</button></div>' +
+    var pr = w.promptHi || w.promptLevel2 ? '<div class="pcards">' + promptCard(w.promptLevel2 ? "Step 1: list the claims" : "", w.prompt, w.promptHi) +
+      (w.promptLevel2 ? promptCard("Step 2 (AI level 2), in the same chat: find the filings", w.promptLevel2, w.promptLevel2Hi) : "") + "</div>" :
+      '<div class="prompt" id="prompt">' + esc(w.prompt) + '<button class="copy" id="copy">Copy prompt</button></div>';
+    return vhead("Lesson " + d.number + " · Try it yourself", w.title, '<p class="muted">' + (w.promptLevel2 ? "Step 2 needs an AI tool that can browse the web." : "Use any AI tool that can read PDFs.") + "</p>", "mid") + sidePic(d, "workbench", xw.workbench) +
+      '<div class="spread"><ol class="steps card">' + w.steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol>" + pr +
       (w.ourResult ? '<div class="result"><b>What happened when we ran it</b><br>' + esc(w.ourResult) + "</div>" : "") +
+      (d.prompts && NODES[d.id + "-prompts"] ? '<div class="btns">' + link(d.id + "-prompts", "Every prompt from the lesson " + ic("right"), "btn ghost") + "</div>" : "") +
       '<p class="muted small">More tested prompts: Prompt Book ' + ext(MODULE.promptBook.en, "English") + " · " + ext(MODULE.promptBook.hi, "Hindi (Hinglish)") + "</p></div>" + mini();
   }
 
   function vHomework(n) {
-    return vhead("Lesson " + n.d.number + " · After the lesson", "Homework", '<p class="muted">Research these in the filings, with AI if you like. Always open the page it names.</p>', "mid") + sidePic(n.d, "homework") +
+    return vhead("Lesson " + n.d.number + " · After the lesson", "Homework", '<p class="muted">Research these in the filings, with AI if you like. Always open the page it names.</p>', "mid") + sidePic(n.d, "homework", (n.d.extraWatch || {}).homework) +
       '<ol class="take spread">' + n.d.homework.map(function (q) { return "<li>" + esc(q) + "</li>"; }).join("") + "</ol>" + mini();
+  }
+
+  function vPrompts(n) {
+    var d = n.d;
+    return vhead("Lesson " + d.number + " · Try it yourself", n.title, '<p class="muted">Copy one into any AI tool. Then open every page it names: the filing wins.</p>', "mid") + sidePic(d, "prompts", (d.extraWatch || {}).prompts) +
+      '<div class="spread pcards">' + d.prompts.map(function (p) { return promptCard(p.name, p.en, p.hi); }).join("") + "</div>" +
+      '<p class="muted small">More tested prompts: Prompt Book ' + ext(MODULE.promptBook.en, "English") + " · " + ext(MODULE.promptBook.hi, "Hindi (Hinglish)") + "</p>" + mini();
+  }
+
+  function vExercises(n) {
+    var d = n.d;
+    return vhead("Lesson " + d.number + " · After the lesson", n.title, '<p class="muted">Try them on companies you follow, with the ladder and the three questions. Always open the page.</p>', "mid") + sidePic(d, "exercises", (d.extraWatch || {}).exercises) +
+      '<ol class="xlist spread">' + d.extraExercises.map(function (x) { return "<li><b>" + esc(x.title) + "</b><span>" + esc(x.task) + "</span></li>"; }).join("") + "</ol>" + mini();
   }
 
   function vChallenge(n) {
@@ -764,7 +932,7 @@
 
   function view(n) {
     var f = { home: vHome, hub: vHub, chapter: vChapter, concept: vConcept, step: vStep, notes: vNotes, recap: vRecap, takeaways: vTakeaways,
-      workbench: vWorkbench, homework: vHomework, challenge: vChallenge, quiz: vQuiz, sources: vSources, glossary: vGlossary }[n.kind];
+      workbench: vWorkbench, homework: vHomework, challenge: vChallenge, quiz: vQuiz, sources: vSources, glossary: vGlossary, prompts: vPrompts, exercises: vExercises }[n.kind];
     return '<div class="view v-' + n.kind + '"><div class="wrap">' + f(n) + "</div></div>";
   }
 
@@ -894,6 +1062,12 @@
       if (type === "roads") wireToggle(sec, "road", ".rmore", "rm", false);
       if (type === "swing") wireToggle(sec, "sw", ".swt", "v", "st-", ".swg");
       if (type === "zoom") wireToggle(sec, "zm", ".zt", "v", "z-", ".zw");
+      if (type === "messages") wireToggle(sec, "ms", ".mv", "v", "m-", ".msgs");
+      if (type === "card") wireToggle(sec, "cd", ".cdp", "v", "st-", ".cdw");
+      if (type === "saidvs") wireToggle(sec, "so", ".nopanel", "v", "st-", ".svs");
+      if (type === "three") wireToggle(sec, "tq", ".tq [data-v]", "v", "st-", ".tqs");
+      if (type === "road") wireToggle(sec, "rd", ".rstory", "v", "st-", ".rdw");
+      if (type === "ladder") wireLadder(sec);
       if (type === "solved") {
         Array.prototype.forEach.call(sec.querySelectorAll("[data-co]"), function (b) {
           b.addEventListener("click", function () {
@@ -923,6 +1097,34 @@
         if (stage) { stage.className = stage.className.split(" ").filter(function (c) { return c.indexOf(prefix) !== 0; }).concat(prefix + v).join(" "); }
         if (!reduced) { sec.classList.remove("play"); void sec.offsetWidth; sec.classList.add("play"); }
       });
+    });
+  }
+
+  /* the evidence ladder: tap a claim, it lands on its level and says why */
+  function wireLadder(sec) {
+    var why = sec.querySelector(".lwhy"), all = sec.querySelector("[data-lall]"), lq = sec.querySelector(".lq"), box = sec.querySelector(".lclaims"), W = [];
+    try { W = JSON.parse(sec.querySelector(".ld-data").textContent); } catch (e) {}
+    function left() { return sec.querySelectorAll(".lc:not(.done)").length; }
+    function finish() { lq.hidden = true; box.hidden = true; all.textContent = "Start again"; all.setAttribute("data-lall", "reset"); }
+    function place(b, say) {
+      if (b.classList.contains("done")) return;
+      var lv = b.getAttribute("data-lv"), row = sec.querySelector('.lvr[data-lv="' + lv + '"]'), chip = document.createElement("span");
+      chip.className = "lchip"; chip.textContent = b.textContent; row.querySelector(".lvs").appendChild(chip);
+      b.classList.add("done"); b.hidden = true;
+      row.classList.remove("hit"); void row.offsetWidth; row.classList.add("hit");
+      if (say) { why.hidden = false; why.innerHTML = "<b>Level " + lv + ".</b> " + esc(W[+b.getAttribute("data-c")] || ""); }
+      if (!left()) finish();
+    }
+    Array.prototype.forEach.call(sec.querySelectorAll(".lc"), function (b) { b.addEventListener("click", function () { place(b, true); }); });
+    all.addEventListener("click", function () {
+      if (all.getAttribute("data-lall") === "reset") {
+        Array.prototype.forEach.call(sec.querySelectorAll(".lchip"), function (c) { c.parentNode.removeChild(c); });
+        Array.prototype.forEach.call(sec.querySelectorAll(".lc"), function (b) { b.classList.remove("done"); b.hidden = false; });
+        lq.hidden = false; box.hidden = false; why.hidden = true; all.textContent = "Place them all"; all.setAttribute("data-lall", "");
+        return;
+      }
+      Array.prototype.forEach.call(sec.querySelectorAll(".lc"), function (b) { place(b, false); });
+      why.hidden = false; why.textContent = "Filings at the top; forwards, videos with no filing page and AI answers with no document at the bottom.";
     });
   }
 
@@ -1003,7 +1205,8 @@
     if (on) { var row = on.parentNode; row.scrollLeft = on.offsetLeft - row.clientWidth / 2 + on.clientWidth / 2; }
     wireAnims(); wireReveal(); wireCheck();
     if (n.kind === "hub") wireScrub(n.d);
-    if (n.kind === "workbench") wireCopy(n.d.aiWorkbench.prompt);
+    if (n.kind === "workbench" && document.getElementById("copy")) wireCopy(n.d.aiWorkbench.prompt);
+    wirePrompts();
     if (n.kind === "quiz") wireQuiz(n);
     if (n.kind === "sources") {
       Array.prototype.forEach.call(app.querySelectorAll(".seg button"), function (b) {
@@ -1036,6 +1239,32 @@
         document.body.removeChild(ta);
       }
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok, fallback); else fallback();
+    });
+  }
+
+  /* prompt cards: English / Hinglish switch, and a copy button on each version */
+  function copyText(text, btn) {
+    function ok() { btn.textContent = "Copied ✓"; setTimeout(function () { btn.textContent = "Copy prompt"; }, 1800); }
+    function fallback() {
+      var ta = document.createElement("textarea"); ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); ok(); } catch (e) { btn.textContent = "Select and copy"; }
+      document.body.removeChild(ta);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(ok, fallback); else fallback();
+  }
+  function wirePrompts() {
+    Array.prototype.forEach.call(app.querySelectorAll(".pcard"), function (card) {
+      Array.prototype.forEach.call(card.querySelectorAll("[data-pl]"), function (b) {
+        b.addEventListener("click", function () {
+          var v = b.getAttribute("data-pl");
+          Array.prototype.forEach.call(card.querySelectorAll("[data-pl]"), function (x) { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+          Array.prototype.forEach.call(card.querySelectorAll("[data-pv]"), function (p) { p.hidden = p.getAttribute("data-pv") !== v; });
+        });
+      });
+      Array.prototype.forEach.call(card.querySelectorAll(".copy"), function (b) {
+        b.addEventListener("click", function () { copyText(b.parentNode.querySelector(".ptx").textContent, b); });
+      });
     });
   }
 

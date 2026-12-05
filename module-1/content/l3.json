@@ -1,0 +1,2919 @@
+{
+ "id": "l3",
+ "number": 3,
+ "module": 1,
+ "title": "Tips, Narratives and the Evidence Ladder",
+ "video": "https://youtu.be/zFiFGy3LED0",
+ "hook": "One morning, four messages about the same company land on your phone: a family-group forward, a news headline, the CEO's post, and one page of the annual report. Most people read the first three and skip the fourth, because the first three tell a story and the fourth only has proof.",
+ "bigIdea": "Every claim sits on an evidence ladder: filings at the top, then the company's own words, analysts and ratings, media, and social media at the bottom. A plan is not yet a result. Before you trust any tip, headline or AI answer, ask who said it, where it is written, and whether it has happened or is still to come.",
+ "rule": {
+  "en": "Who said it? Where is it written? Done, or still to come?",
+  "hi": "Kisne kaha? Kahan likha? Hua, ya hone wala hai?"
+ },
+ "recapOfL2": {
+  "challenge": "Was the hole in Vodafone Idea's ship visible in a document before the news? If yes, which document? ('It was in the news' is not an answer.) Open the company's own annual reports and comment what you found.",
+  "answer": "Yes, in the company's own annual reports. The FY16 report (filed as Idea Cellular) already listed the AGR demands as a contingent liability, before the Supreme Court ruling of October 2019. After the ruling, from FY20 and for several years, the auditor's report carried the heading 'Material uncertainty related to going concern'. The proof came before the news; you only had to look for it."
+ },
+ "recapOfL1": {
+  "challenge": "Was the hole in Vodafone Idea's ship visible in a document before the news? If yes, which document? ('It was in the news' is not an answer.) Open the company's own annual reports and comment what you found.",
+  "answer": "Yes, in the company's own annual reports. The FY16 report (filed as Idea Cellular) already listed the AGR demands as a contingent liability, before the Supreme Court ruling of October 2019. After the ruling, from FY20 and for several years, the auditor's report carried the heading 'Material uncertainty related to going concern'. The proof came before the news; you only had to look for it."
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "chapter": "Four Messages, One Company",
+   "scriptStart": "0:00",
+   "watch": 0,
+   "summary": "One morning, four messages about one company reach your phone: a family-group forward, a news headline, the CEO's post, and one plain page of the annual report. Most people trust the first three and skip the fourth, because the first three tell a story and the fourth only has proof. This lesson gives you a ladder and three questions to judge any claim.",
+   "concepts": [
+    {
+     "term": "The myth",
+     "full": "So many people say it, it was in the news, so it must be true",
+     "plain": "The belief this lesson tests: if a claim is repeated everywhere, it must be true.",
+     "hi": "Itne log bol rahe hain, news mein bhi aaya hai, toh sach hi hoga.",
+     "formula": "",
+     "watch": 47,
+     "pic": "cut02"
+    },
+    {
+     "term": "Why repetition feels true",
+     "full": "Daniel Kahneman, Thinking, Fast and Slow (2011)",
+     "plain": "Nobel prize winner Daniel Kahneman explains it in his book: what we hear again and again starts to feel familiar, and what feels familiar starts to feel true. Familiar is not the same as true.",
+     "hi": "Jo baat hum baar-baar sunte hain, woh jaani-pehchaani lagne lagti hai. Aur jaani-pehchaani baat, sach jaisi lagti hai.",
+     "formula": "",
+     "watch": 55,
+     "pic": [
+      "kahneman",
+      "cut71"
+     ]
+    }
+   ],
+   "cases": [],
+   "notes": [
+    "The four messages: a forward ('this share will double in two years, inside news'), a headline ('big plan, thousands of crores of investment'), a CEO post ('we will change the whole industry') and one boring report page with only numbers.",
+    "By the end you get one ladder and three questions for any tip, any headline, and any AI answer.",
+    "Every company in this lesson is only an example, not a recommendation."
+   ],
+   "pic": "veo01",
+   "thumb": "cut56",
+   "notesPic": "cut16",
+   "anim": {
+    "type": "messages",
+    "t": 4,
+    "tRead": 37,
+    "tProof": 44,
+    "msgs": [
+     {
+      "k": "Forward",
+      "from": "Family group",
+      "text": "This share will double in two years, inside news",
+      "pic": "cut56"
+     },
+     {
+      "k": "Headline",
+      "from": "News",
+      "text": "Big plan, thousands of crores of investment",
+      "pic": "fa27"
+     },
+     {
+      "k": "CEO's post",
+      "from": "The CEO",
+      "text": "We will change the whole industry",
+      "pic": "cut01"
+     },
+     {
+      "k": "Report page",
+      "from": "Annual report",
+      "text": "One boring page with only numbers",
+      "pic": "fa04",
+      "proof": true
+     }
+    ],
+    "story": "The first three tell a story.",
+    "proof": "The fourth only has proof.",
+    "note": "Illustrative messages, as in the lesson. Most people read the first three and skip the fourth."
+   }
+  },
+  {
+   "id": "s2",
+   "chapter": "Welcome · Lesson 2's Answer Was in the Reports",
+   "scriptStart": "1:55",
+   "watch": 92,
+   "summary": "Lesson 2's challenge asked whether the hole in Vodafone Idea's ship was visible in a document before the news. Yes: in the company's own annual reports. The FY16 report already listed the AGR demands as a contingent liability, before the 2019 court ruling, and from FY20 the auditor wrote a going-concern warning for several years. The proof came before the news; you only had to look.",
+   "concepts": [
+    {
+     "term": "Contingent liability",
+     "full": "Contingent liability",
+     "plain": "A possible bill that is not certain yet but may come. It sits in the notes to the accounts, not in the main numbers.",
+     "hi": "Contingent liability, yaani ek aisa bill, jo abhi pakka nahi hai, lekin aa sakta hai.",
+     "formula": "",
+     "watch": 161,
+     "pic": "cut19"
+    },
+    {
+     "term": "Auditor's report",
+     "full": "Independent auditor's report",
+     "plain": "Every annual report has one: the outside accountant checks the company's accounts and signs an opinion on them.",
+     "hi": "Auditor, yaani woh bahar ka accountant, jo company ke accounts check karke sign karta hai.",
+     "formula": "",
+     "watch": 172,
+     "pic": "cut77"
+    },
+    {
+     "term": "Going concern",
+     "full": "Material uncertainty related to going concern",
+     "plain": "Whether the company can keep running. When the auditor writes 'material uncertainty' here, the auditor sees a big question over it.",
+     "hi": "Going concern, yaani company aage chalti rahegi ya nahi. Auditor clear words mein keh raha tha: is par bada sawaal hai.",
+     "formula": "",
+     "watch": 185,
+     "pic": "cut18"
+    }
+   ],
+   "cases": [
+    {
+     "company": "Vodafone Idea Limited (FY16 report filed as Idea Cellular Limited)",
+     "question": "Was the hole in Vodafone Idea's ship visible in a document before the news?",
+     "found": "Yes, in its own annual reports, in the order the evidence became public. First, the FY16 report (Idea Cellular), before the Supreme Court's AGR judgment of 24 October 2019: its contingent-liabilities note listed 'Other Licensing Disputes', including demands over the definition of Adjusted Gross Revenue (AGR). Then, after the judgment, the auditor's report carried the heading 'Material Uncertainty Related to Going Concern' from FY20, in several years (FY20 to FY23 and FY25; not every year).",
+     "numbers": [
+      {
+       "label": "Contingent liability: Other Licensing Disputes (includes AGR-definition demands)",
+       "value": "₹30,501.90 Mn (about ₹3,050 crore)",
+       "period": "31 Mar 2016 (FY16)",
+       "source": "Idea Cellular Ltd, Annual Report 2015-16, Note 32 Contingent Liabilities, p. 119 (PDF p. 128)"
+      },
+      {
+       "label": "Supreme Court AGR judgment",
+       "value": "24 Oct 2019",
+       "period": "FY20",
+       "source": "Vodafone Idea Ltd, Annual Report 2019-20, Independent Auditor's Report, p. 114"
+      },
+      {
+       "label": "Auditor's 'material uncertainty related to going concern' heading",
+       "value": "FY20, FY21, FY22, FY23 and FY25 (not FY24, FY26)",
+       "period": "FY20 to FY26",
+       "source": "Vodafone Idea annual reports, auditor's reports (lesson's facts table)"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L03-EVD-01b2 zoom.png",
+       "caption": "FY16, before the ruling: 'Demands due to difference in interpretation of definition of Adjusted Gross Revenue (AGR)', listed as a contingent liability.",
+       "source": "Idea Cellular Ltd, Annual Report 2015-16, Note 32 Contingent Liabilities, p. 119 (PDF p. 128)",
+       "link": "https://www.bseindia.com/bseplus/AnnualReport/532822/5328220316.pdf",
+       "img": "img/l3/evd-01b2.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-01b zoom.png",
+       "caption": "The same note: 'Other Licensing Disputes - ₹30,501.90 Mn' (about ₹3,050 crore) at 31 March 2016.",
+       "source": "Idea Cellular Ltd, Annual Report 2015-16, Note 32 Contingent Liabilities, p. 119 (PDF p. 128)",
+       "link": "https://www.bseindia.com/bseplus/AnnualReport/532822/5328220316.pdf",
+       "img": "img/l3/evd-01b.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-01a zoom.png",
+       "caption": "FY20, after the ruling: the auditor's heading 'Material Uncertainty Related to Going Concern', pointing to the DoT demand after the Supreme Court judgment of 24 October 2019.",
+       "source": "Vodafone Idea Ltd, Annual Report 2019-20, Independent Auditor's Report (standalone), p. 114 (PDF p. 147)",
+       "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7d329cce-37b7-4e4f-9ce9-db3edf0216ea.pdf",
+       "img": "img/l3/evd-01a.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "The proof was in the company's own reports before the news. 'It was in the news' was never the answer: the document came first. In the lesson's words: 'Bas, dhoondhna padta tha.'",
+     "watch": 143,
+     "pic": "fa04",
+     "stepPics": {
+      "found": {
+       "pic": "cut76",
+       "t": 150
+      },
+      "nums": {
+       "pic": "cut19",
+       "t": 161
+      },
+      "infer": {
+       "pic": "pic32",
+       "t": 193
+      },
+      "doc": [
+       153,
+       153,
+       167
+      ]
+     }
+    }
+   ],
+   "notes": [
+    "Sandeep ji spotted one more signal in the comments: in his view, the Vodafone-Idea merger was the first sign of strain on earnings. A good observation, and his view.",
+    "Why do so many people still follow tips and headlines? A story is easy to hear; a report feels hard to read. This lesson fills that gap.",
+    "Divyansh ji answered Lesson 1's challenge: one way money sinks is buying shares on tips without research, and quick-rich schemes. Today: when a tip arrives, how do you check it?"
+   ],
+   "pic": "pic16",
+   "thumb": "cut37",
+   "notesPic": [
+    "cut78",
+    "cut79"
+   ],
+   "anim": {
+    "type": "reports",
+    "t": 150,
+    "steps": [
+     {
+      "d": "31 Mar 2016 · FY16 annual report",
+      "k": "Contingent liability: 'Other Licensing Disputes', including the AGR-definition demands",
+      "v": "₹30,501.90 Mn (about ₹3,050 crore)",
+      "src": "Idea Cellular Ltd, Annual Report 2015-16, Note 32, p. 119",
+      "tag": "Document",
+      "t": 150
+     },
+     {
+      "d": "24 Oct 2019",
+      "k": "Supreme Court AGR judgment",
+      "v": "",
+      "src": "",
+      "tag": "The ruling",
+      "t": 167
+     },
+     {
+      "d": "FY20 annual report onwards",
+      "k": "Auditor's heading: 'Material uncertainty related to going concern'",
+      "v": "",
+      "src": "Vodafone Idea Ltd, Annual Report 2019-20, Independent Auditor's Report, p. 114",
+      "tag": "Document",
+      "t": 178
+     }
+    ],
+    "years": [
+     [
+      "FY20",
+      true
+     ],
+     [
+      "FY21",
+      true
+     ],
+     [
+      "FY22",
+      true
+     ],
+     [
+      "FY23",
+      true
+     ],
+     [
+      "FY24",
+      false
+     ],
+     [
+      "FY25",
+      true
+     ],
+     [
+      "FY26",
+      false
+     ]
+    ],
+    "yearsLabel": "The going-concern heading, year by year",
+    "yearsSrc": "Vodafone Idea annual reports, auditor's reports",
+    "punch": "The proof came before the news; you only had to look.",
+    "tNews": 193
+   }
+  },
+  {
+   "id": "s3",
+   "chapter": "Chapter 1 · The Evidence Ladder",
+   "scriptStart": "5:30",
+   "watch": 287,
+   "summary": "Sort five claims by how much you trust them: an annual-report number, a brokerage analyst report, the CEO's TV interview, a news headline and a WhatsApp forward. A visit to the doctor shows the order: lab report, doctor's opinion, neighbour's advice, WhatsApp remedy. The share market has the same ladder, and YouTube and AI sit on it too.",
+   "concepts": [
+    {
+     "term": "Evidence ladder",
+     "full": "The evidence ladder",
+     "plain": "Sources ranked by how much proof they carry. Level 1: filings. Level 2: the company's own words. Level 3: analysts and credit rating agencies. Level 4: media. Level 5: social media and WhatsApp.",
+     "hi": "Share market mein bhi bilkul yahi ladder hai. Ise kehte hain evidence ladder.",
+     "formula": "1 Filings · 2 Company's own words · 3 Analysts and ratings · 4 Media · 5 Social media and WhatsApp",
+     "watch": 330,
+     "pic": "fa22"
+    },
+    {
+     "term": "Filing",
+     "full": "Filing (level 1)",
+     "plain": "A document the company must post on the exchange by law: the annual report, quarterly results. The auditor checks them, and if something is wrong, the company is accountable.",
+     "hi": "Yaani woh documents, jo company ko law ke hisaab se exchange par daalne padte hain.",
+     "formula": "",
+     "watch": 337,
+     "pic": [
+      "cut23",
+      "cut17"
+     ]
+    },
+    {
+     "term": "Investor presentation and concall",
+     "full": "The company's own words (level 2)",
+     "plain": "The company's slides for investors, and the concall (earnings call), where management answers investors' questions. The company's own words, but not a filing.",
+     "hi": "Concall, yaani earnings call, jahan management investors ke sawaalon ke jawab deta hai.",
+     "formula": "",
+     "watch": 350,
+     "pic": [
+      "cut24",
+      "cut25"
+     ]
+    },
+    {
+     "term": "Analysts and credit ratings",
+     "full": "Analysts and credit rating agencies (level 3)",
+     "plain": "Experts who give views on a company or its debt. Their word is opinion, not proof.",
+     "hi": "Expert hain, lekin unki baat opinion hai.",
+     "formula": "",
+     "watch": 361,
+     "pic": [
+      "cut03",
+      "cut26"
+     ]
+    },
+    {
+     "term": "AI on the ladder",
+     "full": "Where an AI answer sits",
+     "plain": "An AI answer is like a very fast research assistant: help, not proof. It is only as firm as the document it read. It read a filing and named the page? Open the page and you reach the top level. It answered without a document? No firmer than a forward.",
+     "hi": "AI ka jawab ek bahut tez research assistant jaisa hai. Madad hai. Proof nahi.",
+     "formula": "",
+     "watch": 422,
+     "pic": "cut27"
+    }
+   ],
+   "cases": [],
+   "notes": [
+    "The sort test, answered: annual-report number at the top (filing); the CEO's TV interview on level 2 (the company's own words, but not a filing); the analyst report on level 3; the headline on level 4; the WhatsApp forward at the bottom.",
+    "YouTube, this channel included, sits at the bottom with social media until every number comes with its filing page. That is why this course shows a source with every number: trust the filing, not the presenter."
+   ],
+   "pic": "pic02",
+   "thumb": "fa22",
+   "notesPic": "cut80",
+   "anim": {
+    "type": "ladder",
+    "t": 330,
+    "tYoutube": 397,
+    "tAi": 423,
+    "levels": [
+     {
+      "k": "Filings",
+      "sub": "Annual report, quarterly results",
+      "pic": "cut23"
+     },
+     {
+      "k": "The company's own words",
+      "sub": "Investor presentation, concall",
+      "pic": "cut24"
+     },
+     {
+      "k": "Analysts and ratings",
+      "sub": "Opinion, not proof",
+      "pic": "cut26"
+     },
+     {
+      "k": "Media",
+      "sub": "TV, newspapers",
+      "pic": "cut20"
+     },
+     {
+      "k": "Social media and WhatsApp",
+      "sub": "Forwards",
+      "pic": "fa06"
+     }
+    ],
+    "claims": [
+     {
+      "k": "A number in the annual report",
+      "lv": 1,
+      "why": "A filing: the company must post it by law, and the auditor checks it."
+     },
+     {
+      "k": "The CEO's TV interview",
+      "lv": 2,
+      "why": "The company's own words, but not a filing."
+     },
+     {
+      "k": "A brokerage's analyst report",
+      "lv": 3,
+      "why": "An expert's view: opinion, not proof."
+     },
+     {
+      "k": "A news headline",
+      "lv": 4,
+      "why": "Media: one more step away from the document."
+     },
+     {
+      "k": "A WhatsApp forward",
+      "lv": 5,
+      "why": "The bottom of the ladder."
+     },
+     {
+      "k": "A YouTube video, no filing page",
+      "lv": 5,
+      "why": "YouTube, this channel included, sits at the bottom until every number comes with its filing page."
+     },
+     {
+      "k": "An AI answer with no document",
+      "lv": 5,
+      "why": "It answered without a document? No firmer than a forward."
+     },
+     {
+      "k": "An AI answer that read the filing and named the page",
+      "lv": 1,
+      "why": "Open the page yourself, and you reach the top level."
+     }
+    ]
+   }
+  },
+  {
+   "id": "s4",
+   "chapter": "Chapter 1 · One Number, Every Level",
+   "scriptStart": "8:30",
+   "watch": 444,
+   "summary": "Follow one real number down the ladder. Ola Electric's first quarterly results after listing split ₹1,718 crore of total income into scooter sales and other income; by the time it reaches WhatsApp, all of it has become 'scooter sales'. Then find the filings yourself on BSE, check whether a result is audited or only reviewed, and tell the company's story apart from its filings.",
+   "concepts": [
+    {
+     "term": "Revenue from operations",
+     "full": "Revenue from operations",
+     "plain": "What the company earns from its business: for Ola Electric, selling scooters.",
+     "hi": "Scooters ki sales, yaani revenue from operations.",
+     "formula": "",
+     "watch": 459,
+     "pic": "cut06"
+    },
+    {
+     "term": "Other income",
+     "full": "Other income",
+     "plain": "Income from outside the core business, such as interest.",
+     "hi": "Other income, yaani core business ke bahar ki income, jaise interest.",
+     "formula": "",
+     "watch": 465,
+     "pic": "cut30"
+    },
+    {
+     "term": "Corporate announcements",
+     "full": "Corporate announcements (BSE, NSE)",
+     "plain": "The company's notice board on the exchange website: results, investor presentations and concall transcripts, each with its PDF. NSE has the same.",
+     "hi": "Corporate Announcements. Yeh company ka notice board hai.",
+     "formula": "",
+     "watch": 537,
+     "pic": "cut82"
+    },
+    {
+     "term": "EPS",
+     "full": "Earnings per share",
+     "plain": "One share's part of the company's profit. Data websites such as Screener show it for thousands of companies, but they take it from the filing.",
+     "hi": "EPS, yaani earnings per share: company ke profit mein ek share ka hissa.",
+     "formula": "EPS = profit ÷ number of shares",
+     "watch": 570,
+     "pic": "vwr12"
+    },
+    {
+     "term": "Limited review vs audit",
+     "full": "Unaudited (limited review) vs audited results",
+     "plain": "Quarterly results are often only reviewed by the auditor, a much smaller check; year-end results carry a full audit ('Independent Auditor's Report'). Both are filings on level 1, but the audited number is the firmest.",
+     "hi": "Yaani auditor ne review kiya. Poora audit nahi.",
+     "formula": "",
+     "watch": 601,
+     "pic": [
+      "cut83",
+      "cut84"
+     ]
+    },
+    {
+     "term": "Rating rationale",
+     "full": "Credit rating rationale",
+     "plain": "The rating agency's report explaining its credit rating, posted on its website. When a rating comes or changes, the company also tells the exchange. An expert's opinion, not proof.",
+     "hi": "Rating agency apni website par report daalti hai. Use rationale kehte hain.",
+     "formula": "",
+     "watch": 657,
+     "pic": "cut26"
+    }
+   ],
+   "cases": [
+    {
+     "company": "Ola Electric Mobility Limited",
+     "question": "What happens to one real number as it walks down the ladder?",
+     "found": "Level 1, the filing for its first quarter after listing (quarter ended 30 June 2024): revenue from operations about ₹1,644 crore, and on a separate line other income (such as interest) about ₹74 crore. Level 2, its investor presentation: the biggest number, ₹1,718 crore of total income, the two added together. Both correct. A headline could then say 'Ola's revenue ₹1,718 crore', and a forward 'Ola sold ₹1,700 crore of scooters!' (illustrative): the ₹74 crore of interest has become scooter sales.",
+     "numbers": [
+      {
+       "label": "Revenue from operations",
+       "value": "₹1,644 crore",
+       "period": "Q1 FY25 (quarter ended 30 Jun 2024)",
+       "source": "Ola Electric Mobility Ltd, unaudited consolidated results, PDF p. 4"
+      },
+      {
+       "label": "Other income",
+       "value": "₹74 crore",
+       "period": "Q1 FY25 (quarter ended 30 Jun 2024)",
+       "source": "Ola Electric Mobility Ltd, unaudited consolidated results, PDF p. 4"
+      },
+      {
+       "label": "Total income (revenue from operations + other income)",
+       "value": "₹1,718 crore",
+       "period": "Q1 FY25",
+       "source": "Ola Electric Q1 FY25 investor presentation / shareholders' letter (14 Aug 2024), PDF p. 2; same total on the results PDF p. 4"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L03-EVD-02a zoom.png",
+       "caption": "Level 1, the filing: 'Revenue from operations' ₹1,644 crore for the quarter ended 30 June 2024 (unaudited).",
+       "source": "Ola Electric Mobility Ltd, unaudited consolidated results, quarter ended 30 Jun 2024, PDF p. 4",
+       "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/q1_financials_results.pdf",
+       "img": "img/l3/evd-02a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-02b zoom.png",
+       "caption": "The next line: 'Other income' ₹74 crore; total income (I+II) ₹1,718 crore.",
+       "source": "Ola Electric Mobility Ltd, unaudited consolidated results, quarter ended 30 Jun 2024, PDF p. 4",
+       "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/q1_financials_results.pdf",
+       "img": "img/l3/evd-02b.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-03a zoom.png",
+       "caption": "Level 2, the presentation: the headline tile '₹1718 Cr Total Income'.",
+       "source": "Ola Electric Mobility, Q1 FY25 shareholders' letter / investor presentation (14 Aug 2024), PDF p. 2",
+       "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/q1fy25_presentation.pdf",
+       "img": "img/l3/evd-03a.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "On the top two levels everything was correct; further down, the meaning of the number changed. Here the gap looks small, but often the same gap is large and changes a company's whole story. So take every number back to the filing.",
+     "watch": 444,
+     "pic": "cut06",
+     "stepPics": {
+      "found": {
+       "pic": "fa27",
+       "t": 481
+      },
+      "nums": {
+       "pic": "cut30",
+       "t": 461
+      },
+      "infer": {
+       "pic": "cut23",
+       "t": 510
+      },
+      "doc": [
+       459,
+       462,
+       471
+      ]
+     }
+    }
+   ],
+   "notes": [
+    "Where filings live: on bseindia.com, search the company, open its page and go to Corporate Announcements: results, investor presentations and concall transcripts all reach the exchange there. Next time someone says 'the result is out', skip the headline and go there.",
+    "Bas yaad rakhiye, website ne yeh number filing se hi uthaya hai. (Remember, the data website took this number from the filing.) Shortcut: the website. Proof: the filing. See the number on the website, then open the results PDF and match the line. (Satyendra ji's question.)",
+    "Open any result PDF at the auditor's page first. Ola's first quarterly results say 'Limited Review Report' on unaudited results, and the auditor itself writes that a review is much smaller in scope than an audit. The year-end result says 'Independent Auditor's Report': a full audit.",
+    "Lekin dhyaan dijiye. Kai baar isi page par results bhi rakhe hote hain. (An Investor Relations page often holds results too: two levels on one page.) Before opening any PDF, ask: is this a filing, or the company's story?",
+    "Ratings example: ICRA's rationale of 28 Apr 2026 rated Ola's subsidiary, Ola Electric Technologies Pvt Ltd (the listed company itself is not rated), and Ola Electric Mobility told NSE about it on 29 Apr 2026. A good-quality opinion, but an opinion."
+   ],
+   "pic": "pic19",
+   "thumb": "cut06",
+   "notesPic": "fa21",
+   "anim": {
+    "type": "walk",
+    "t": 446,
+    "period": "Ola Electric Mobility Ltd · Q1 FY25 (quarter ended 30 Jun 2024)",
+    "src": "Unaudited consolidated results, PDF p. 4; investor presentation (14 Aug 2024), PDF p. 2",
+    "rev": 1644,
+    "oth": 74,
+    "tot": 1718,
+    "rows": [
+     {
+      "lv": "Level 1 · The filing",
+      "txt": "Revenue from operations ₹1,644 crore · Other income ₹74 crore",
+      "t": 461,
+      "st": "ok"
+     },
+     {
+      "lv": "Level 2 · Investor presentation",
+      "txt": "₹1,718 crore total income: the two added together",
+      "t": 471,
+      "st": "ok"
+     },
+     {
+      "lv": "Level 4 · A headline (illustrative)",
+      "txt": "'Ola's revenue ₹1,718 crore'",
+      "t": 481,
+      "st": "warn"
+     },
+     {
+      "lv": "Level 5 · A forward (illustrative)",
+      "txt": "'Ola sold ₹1,700 crore of scooters!'",
+      "t": 484,
+      "st": "bad"
+     }
+    ],
+    "punch": "The ₹74 crore of interest has become scooter sales. Take every number back to the filing.",
+    "tBack": 510
+   }
+  },
+  {
+   "id": "s5",
+   "chapter": "Chapter 2 · The Wedding Card",
+   "scriptStart": "12:30",
+   "watch": 677,
+   "summary": "A wedding card promises a grand reception, 1,000 guests and a live band; only the photos show how the wedding really went. A company's presentation is the card (its narrative); the filing is the photos. Guidance is a card too, and Kaynes Technology reprinted its card four times in one year.",
+   "concepts": [
+    {
+     "term": "Narrative",
+     "full": "Narrative",
+     "plain": "The story told about a company: the card, not the photos.",
+     "hi": "Market ki language mein ise narrative kehte hain.",
+     "formula": "",
+     "watch": 696,
+     "pic": "cut04"
+    },
+    {
+     "term": "Guidance",
+     "full": "Guidance",
+     "plain": "A number or target the company gives about its own future. Guidance is not bad: every company plans. It is the card, not the photo.",
+     "hi": "Company jab aage ke baare mein koi number ya target bataati hai, toh use guidance kehte hain.",
+     "formula": "",
+     "watch": 703,
+     "pic": "pic33"
+    },
+    {
+     "term": "Forward-looking statement",
+     "full": "Forward-looking statement",
+     "plain": "The company's own label on what it says about the future: not a guarantee, and actual results may differ. Most concalls and presentations carry this line; most people skip it.",
+     "hi": "Aage ke baare mein jo bhi kaha jaaye, woh forward-looking statement hai.",
+     "formula": "",
+     "watch": 775,
+     "pic": "cut86"
+    }
+   ],
+   "cases": [
+    {
+     "company": "Kaynes Technology India Limited",
+     "question": "What did management say about FY26, and how did the card change during the year?",
+     "found": "In May 2025 management said FY26 growth would be at least 60%. Through the year the revenue target came down step by step: ₹4,500 crore-plus (July 2025), then about ₹4,200 crore (December 2025), then 'about ₹4,000 crores minimum' on the February 2026 call, and ₹4,000-4,100 crore by March 2026. The same wedding card printed four times, with fewer guests each time. On cash, management said operating cash flow would be 'significantly positive'; for FY26, as first reported, consolidated operating cash flow was about minus ₹600 crore.",
+     "numbers": [
+      {
+       "label": "FY26 growth guidance",
+       "value": "at least 60%",
+       "period": "May 2025 (CFO, call of 16 May 2025)",
+       "source": "Kaynes Technology concall transcript, May 2025"
+      },
+      {
+       "label": "FY26 revenue target (consolidated)",
+       "value": "₹4,500 crore-plus",
+       "period": "31 Jul 2025 call",
+       "source": "Kaynes Technology Q1 FY26 earnings call transcript, p. 5"
+      },
+      {
+       "label": "FY26 revenue target",
+       "value": "about ₹4,200 crore",
+       "period": "18 Dec 2025",
+       "source": "TV interview (CNBC), as checked for the lesson"
+      },
+      {
+       "label": "FY26 revenue, management's words (an analyst on the call restated the target as ₹4,100 crore)",
+       "value": "'about ₹4,000 crores minimum'",
+       "period": "6 Feb 2026 call",
+       "source": "Kaynes Technology Q3 FY26 earnings call transcript, pp. 7, 10"
+      },
+      {
+       "label": "FY26 revenue target",
+       "value": "₹4,000-4,100 crore",
+       "period": "25 Mar 2026",
+       "source": "TV interview (ET Now), as checked for the lesson"
+      },
+      {
+       "label": "Operating cash flow, as said",
+       "value": "'significantly positive' in FY26",
+       "period": "31 Jul 2025 call",
+       "source": "Kaynes Technology Q1 FY26 earnings call transcript, p. 6"
+      },
+      {
+       "label": "Net cash from operating activities (consolidated, as first reported; standalone was about +₹247 crore)",
+       "value": "₹(6,004.04) Mn, about −₹600 crore",
+       "period": "FY26",
+       "source": "Kaynes Technology Annual Report 2025-26, consolidated cash flow statement, PDF p. 239"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L03-EVD-12a zoom.png",
+       "caption": "July 2025 call, the CFO: 'we maintain ... the guidance of INR4,500 crores plus on a consol basis.'",
+       "source": "Kaynes Technology India Ltd, Q1 FY26 earnings call transcript, 31 Jul 2025, p. 5",
+       "link": "https://www.kaynestechnology.co.in/doc/Regulation-46-of-sebi-lodr-regulation/Earnings%20Call%20Transcript%2031.07.2025.pdf",
+       "img": "img/l3/evd-12a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-12b zoom.png",
+       "caption": "Same call, on cash: 'a positive OCF and significantly positive OCF' expected in FY26.",
+       "source": "Kaynes Technology India Ltd, Q1 FY26 earnings call transcript, 31 Jul 2025, p. 6",
+       "link": "https://www.kaynestechnology.co.in/doc/Regulation-46-of-sebi-lodr-regulation/Earnings%20Call%20Transcript%2031.07.2025.pdf",
+       "img": "img/l3/evd-12b.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-12c zoom.png",
+       "caption": "February 2026 call, the CFO: FY26 'we'll cross about INR4,000 crores minimum'.",
+       "source": "Kaynes Technology India Ltd, Q3 FY26 earnings call transcript, 6 Feb 2026, p. 7",
+       "link": "https://www.kaynestechnology.co.in/doc/Regulation-46-of-sebi-lodr-regulation/Earnings%20Call%20Transcript%2005.02.2026.pdf",
+       "img": "img/l3/evd-12c.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-12c2 zoom.png",
+       "caption": "Same call, an analyst's question (not management's words): 'now we are targeting INR4,100 crores.'",
+       "source": "Kaynes Technology India Ltd, Q3 FY26 earnings call transcript, 6 Feb 2026, p. 10",
+       "link": "https://www.kaynestechnology.co.in/doc/Regulation-46-of-sebi-lodr-regulation/Earnings%20Call%20Transcript%2005.02.2026.pdf",
+       "img": "img/l3/evd-12c2.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-12d zoom.png",
+       "caption": "The photo: FY26 consolidated 'Net Cash from Operating Activities' ₹(6,004.04) Mn, about minus ₹600 crore.",
+       "source": "Kaynes Technology India Ltd, Annual Report 2025-26, consolidated cash flow statement, PDF p. 239",
+       "link": "https://www.kaynestechnology.co.in/doc/Regulation-46-of-sebi-lodr-regulation/2025-26.pdf",
+       "img": "img/l3/evd-12d.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "The card kept changing; the photos told the real story. A target is a plan, not a result: wait for the filed numbers before treating it as done.",
+     "watch": 721,
+     "pic": "pic24",
+     "stepPics": {
+      "found": {
+       "pic": "cut66",
+       "t": 730
+      },
+      "nums": {
+       "pic": "cut66",
+       "t": 725
+      },
+      "infer": {
+       "pic": [
+        "cut04",
+        "cut05"
+       ],
+       "t": 804
+      },
+      "doc": [
+       736,
+       749,
+       740,
+       740,
+       757
+      ]
+     }
+    }
+   ],
+   "notes": [
+    "Bas yaad rakhiye, guidance shaadi ke card jaisa hai. Photo nahi. (Remember: guidance is like the wedding card, not the photo.)",
+    "Companies write this themselves: Ola Electric's May 2026 concall transcript opens by calling what it says about the future a forward-looking statement, 'not guarantees of future performance'. The company's own label says: this is a card.",
+    "Tracking every promise year by year gets a full lesson later in the course: Module 6, Lesson 28, the promise tracker. Today is the first step: tell the card from the photo."
+   ],
+   "pic": "pic18",
+   "thumb": "cut04",
+   "notesPic": [
+    "cut04",
+    "cut05"
+   ],
+   "anim": {
+    "type": "card",
+    "clip": "img/l3/veo04-press",
+    "poster": "img/l3/veo04-press.jpg",
+    "t": 721,
+    "tCash": 747,
+    "prints": [
+     {
+      "d": "16 May 2025 call",
+      "v": "FY26 growth: at least 60%",
+      "n": null
+     },
+     {
+      "d": "31 Jul 2025 call",
+      "v": "FY26 revenue: ₹4,500 crore-plus",
+      "n": 4500
+     },
+     {
+      "d": "18 Dec 2025 · TV interview",
+      "v": "FY26 revenue: about ₹4,200 crore",
+      "n": 4200
+     },
+     {
+      "d": "25 Mar 2026 · TV interview",
+      "v": "FY26 revenue: ₹4,000-4,100 crore",
+      "n": 4000
+     }
+    ],
+    "between": "6 Feb 2026 call, management's words: 'about ₹4,000 crores minimum'.",
+    "said": {
+     "k": "Said, 31 Jul 2025 call",
+     "v": "Operating cash flow 'significantly positive' in FY26",
+     "src": "Q1 FY26 earnings call transcript, p. 6"
+    },
+    "got": {
+     "k": "Reported, FY26 (consolidated, as first reported)",
+     "v": "Net cash from operating activities: ₹(6,004.04) Mn, about −₹600 crore",
+     "src": "Annual Report 2025-26, consolidated cash flow statement, PDF p. 239"
+    },
+    "note": "Kaynes Technology India Ltd. Sources: concall transcripts and TV interviews as checked for the lesson. The press is an illustration."
+   }
+  },
+  {
+   "id": "s6",
+   "chapter": "Chapter 2 · What Ola Said, What Happened",
+   "scriptStart": "15:05",
+   "watch": 817,
+   "summary": "At its IPO, Ola Electric's red herring prospectus set out a battery-cell plant timeline, and its own risk factors said delays were expected. In July 2025 it guided FY26 volumes and revenue. Then the photos: what it reported for FY26, and the reasons it gave itself. The question is not whether the company was wrong, but whether you took the card for the photo.",
+   "concepts": [
+    {
+     "term": "IPO",
+     "full": "Initial public offer",
+     "plain": "When a company sells its shares to the public for the first time.",
+     "hi": "IPO, yaani jab company pehli baar public ko shares bechti hai.",
+     "formula": "",
+     "watch": 819,
+     "pic": [
+      "cut35",
+      "vwr08"
+     ]
+    },
+    {
+     "term": "DRHP",
+     "full": "Draft red herring prospectus",
+     "plain": "The first draft of the IPO offer document, filed with SEBI for review.",
+     "hi": "Pehle aata hai DRHP, yaani draft red herring prospectus. Yeh pehla draft hai, jo company SEBI ko review ke liye deti hai.",
+     "formula": "",
+     "watch": 831,
+     "pic": "cut85"
+    },
+    {
+     "term": "RHP",
+     "full": "Red herring prospectus",
+     "plain": "The near-final IPO document that comes after SEBI's comments, without the final share price. It is on SEBI's website (Filings, then Public Issues). On its Contents page, find Risk Factors (the risks the company itself admits) and Objects of the Offer (where the IPO money will go).",
+     "hi": "SEBI ke comments ke baad aata hai RHP, IPO se pehle ka lagbhag final document. Bas share ka final price usmein nahi hota.",
+     "formula": "",
+     "watch": 840,
+     "pic": "cut35"
+    },
+    {
+     "term": "GWh",
+     "full": "Gigawatt-hour",
+     "plain": "The unit for battery-making capacity.",
+     "hi": "GWh, yaani battery banane ki capacity ka unit.",
+     "formula": "",
+     "watch": 900,
+     "pic": "cut36"
+    }
+   ],
+   "cases": [
+    {
+     "company": "Ola Electric Mobility Limited",
+     "question": "What did the company say (the card), and what did it later report (the photos)?",
+     "found": "The card: its RHP (26 July 2024) set a cell-plant timeline of 5 GWh by 28 February 2025, and its own risk factors said 'delays are expected'. In July 2025 it guided FY26 at 3.25-3.75 lakh vehicles and ₹4,200-4,700 crore of revenue; mid-year it cut the revenue guidance to about ₹3,000-3,200 crore. The photos: in its May 2026 concall it reported 2.5 GWh of operational capacity, and for FY26 about 1.74 lakh vehicles and about ₹2,250 crore of revenue. Its own reasons for lower sales: slower growth in EV penetration, and, in its own words, 'gaps in service execution'.",
+     "numbers": [
+      {
+       "label": "Cell plant, Phase 1(b) cumulative capacity (timeline 'in terms of D&B Report')",
+       "value": "5 GWh by 28 Feb 2025",
+       "period": "RHP, 26 Jul 2024",
+       "source": "Ola Electric RHP, Objects of the Offer, p. 124 (PDF p. 128)"
+      },
+      {
+       "label": "FY26 volume guidance",
+       "value": "3,25,000-3,75,000 vehicles",
+       "period": "Jul 2025",
+       "source": "Ola Electric Q1 FY26 Shareholders' Letter (14 Jul 2025), p. 9"
+      },
+      {
+       "label": "FY26 revenue guidance",
+       "value": "₹4,200-4,700 crore",
+       "period": "Jul 2025",
+       "source": "Ola Electric Q1 FY26 Shareholders' Letter (14 Jul 2025), p. 9"
+      },
+      {
+       "label": "FY26 revenue guidance, after the cut",
+       "value": "about ₹3,000-3,200 crore",
+       "period": "Nov 2025",
+       "source": "Ola Electric Q2 FY26 Shareholders' Letter, PDF p. 7"
+      },
+      {
+       "label": "Operational cell capacity",
+       "value": "2.5 GWh",
+       "period": "May 2026 (Q4 FY26 call)",
+       "source": "Ola Electric Q4 FY26 earnings call transcript, p. 6 (PDF p. 8)"
+      },
+      {
+       "label": "FY26 deliveries",
+       "value": "173,794, about 1.74 lakh (the FY26 annual report says 173,787)",
+       "period": "FY26",
+       "source": "Ola Electric Q4 FY26 earnings call transcript, p. 2 (PDF p. 4)"
+      },
+      {
+       "label": "FY26 consolidated revenue",
+       "value": "₹2,253 crore (said as about ₹2,250 crore)",
+       "period": "FY26",
+       "source": "Ola Electric Q4 FY26 earnings call transcript, p. 2 (PDF p. 4)"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L03-EVD-04a zoom.png",
+       "caption": "The card, in the RHP: cell-plant capacity of 5 GWh, expected by 28 February 2025.",
+       "source": "Ola Electric Mobility Ltd, Red Herring Prospectus (26 Jul 2024), Objects of the Offer, p. 124 (PDF p. 128)",
+       "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/ola_electric_mobility_limited_rhp_unsigned.pdf",
+       "img": "img/l3/evd-04a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-04b zoom.png",
+       "caption": "Same RHP, Risk Factors: 'delays are expected for the completion of Phase 1(b)' (the date in this line is a separate programme milestone, 31 Dec 2024).",
+       "source": "Ola Electric Mobility Ltd, Red Herring Prospectus (26 Jul 2024), Risk Factors, p. 37 (PDF p. 41)",
+       "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/ola_electric_mobility_limited_rhp_unsigned.pdf",
+       "img": "img/l3/evd-04b.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-05a zoom.png",
+       "caption": "July 2025 guidance: FY26 volumes 'around 3,25,000 - 3,75,000 vehicles' and revenue around ₹4,200-4,700 crore.",
+       "source": "Ola Electric Mobility, Q1 FY26 Shareholders' Letter (14 Jul 2025), p. 9",
+       "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/financials/fy26/q1/Ola_Electric_Mobility_Limited_Q1_FY26_Shareholders_Letter.pdf",
+       "img": "img/l3/evd-05a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-13c zoom.png",
+       "caption": "The mid-year cut: FY26 consolidated revenue now expected 'around Rs 3,000 - Rs 3200 cr'.",
+       "source": "Ola Electric Mobility, Q2 FY26 Shareholders' Letter (Nov 2025), PDF p. 7",
+       "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/financials/fy26/q2/Ola_Electric_Mobility_Limited_Q2_FY26_Shareholders_Letter.pdf",
+       "img": "img/l3/evd-13c.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-13c2 zoom.png",
+       "caption": "Same letter: 'we expect lower volumes than the Q1 guidance'.",
+       "source": "Ola Electric Mobility, Q2 FY26 Shareholders' Letter (Nov 2025), PDF p. 7",
+       "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/financials/fy26/q2/Ola_Electric_Mobility_Limited_Q2_FY26_Shareholders_Letter.pdf",
+       "img": "img/l3/evd-13c2.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-06a zoom.png",
+       "caption": "The photo, May 2026: 'We currently have 2.5 GWh operational capacity.'",
+       "source": "Ola Electric Mobility, Q4 FY26 earnings call transcript (May 2026), p. 6 (PDF p. 8)",
+       "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/financials/fy26/q4/Ola_Electric_Mobility_Limited_Earnings_Call_Transcript_Q4_FY26.pdf",
+       "img": "img/l3/evd-06a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-06c zoom.png",
+       "caption": "FY26 'consolidated revenue stood at 2,253 crores'.",
+       "source": "Ola Electric Mobility, Q4 FY26 earnings call transcript (May 2026), p. 2 (PDF p. 4)",
+       "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/financials/fy26/q4/Ola_Electric_Mobility_Limited_Earnings_Call_Transcript_Q4_FY26.pdf",
+       "img": "img/l3/evd-06c.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-06b zoom.png",
+       "caption": "Same line: '173,794 deliveries' in FY26, about 1.74 lakh.",
+       "source": "Ola Electric Mobility, Q4 FY26 earnings call transcript (May 2026), p. 2 (PDF p. 4)",
+       "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/financials/fy26/q4/Ola_Electric_Mobility_Limited_Earnings_Call_Transcript_Q4_FY26.pdf",
+       "img": "img/l3/evd-06b.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-13a zoom.png",
+       "caption": "The company's own reason: 'EV penetration growth slows down and we identified gaps in service execution'.",
+       "source": "Ola Electric Mobility, Q3 FY26 earnings call transcript (13 Feb 2026), PDF p. 2",
+       "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/financials/fy26/q3/Ola_Electric_Mobility_Limited_Earnings_Call_Transcript_Q3_FY26.pdf",
+       "img": "img/l3/evd-13a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-13b zoom.png",
+       "caption": "The FY26 annual report: 'slower electric two-wheeler penetration, heightened competitive intensity and service-related execution challenges'.",
+       "source": "Ola Electric Mobility Ltd, Annual Report 2025-26, Board's Report, p. 24 (PDF p. 25)",
+       "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/financials/fy26/OLA_Electric_Mobility_Limited_FY26_Annual_Report.pdf",
+       "img": "img/l3/evd-13b.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "The card and the photos did not match, and the company gave its own reasons. This is not a verdict on the company: making a plan is not wrong; treating the plan as reality is. Markets change and problems come. The question is yours: did you invest taking the card for the photo?",
+     "watch": 922,
+     "pic": "cut36",
+     "stepPics": {
+      "found": {
+       "pic": "pic31",
+       "t": 939
+      },
+      "nums": {
+       "pic": "cut06",
+       "t": 922
+      },
+      "infer": {
+       "pic": [
+        "cut04",
+        "cut05"
+       ],
+       "t": 967
+      },
+      "doc": [
+       895,
+       905,
+       913,
+       937,
+       937,
+       926,
+       932,
+       931,
+       940,
+       946
+      ]
+     }
+    }
+   ],
+   "notes": [
+    "Aur dhyaan dijiye. Main yeh nahi keh raha ki company ne galat bola. (This does not say the company said anything wrong.) Plan banana galat nahi hai. Galat hai, company ke diye hue plan ko hi asliyat maan lena.",
+    "Draft vs final matters: in P2P Paathshala's NSE IPO episode, the shares offered fell about 15% from draft to final (14.89 crore to 12.64 crore). That episode also has eight questions for reading any IPO from its document.",
+    "Ola's RHP runs to over 400 pages (461 PDF pages). Don't panic: on the Contents page, find Risk Factors and Objects of the Offer.",
+    "Check the track record. Warren Buffett went a step further: in his 2000 shareholder letter he called CEOs predicting their company's growth 'both deceptive and dangerous'. Before projecting from guidance, see how much of what management said in past years it actually did. The Promise vs Delivery prompt (below) puts past promises and actual results in one table: open every source page."
+   ],
+   "pic": "veo02",
+   "thumb": "cut35",
+   "notesPic": "cut72",
+   "anim": {
+    "type": "saidvs",
+    "t": 895,
+    "tPhotos": 925,
+    "tWhy": 939,
+    "rows": [
+     {
+      "k": "Cell capacity",
+      "said": "5 GWh by 28 Feb 2025",
+      "saidSrc": "RHP, 26 Jul 2024, p. 124",
+      "lo": 5,
+      "hi": 5,
+      "got": "2.5 GWh operational",
+      "gotSrc": "Q4 FY26 call, May 2026, p. 6",
+      "g": 2.5
+     },
+     {
+      "k": "FY26 vehicles",
+      "said": "3.25-3.75 lakh",
+      "saidSrc": "Q1 FY26 letter, 14 Jul 2025, p. 9",
+      "lo": 3.25,
+      "hi": 3.75,
+      "got": "about 1.74 lakh (173,794 deliveries)",
+      "gotSrc": "Q4 FY26 call, May 2026, p. 2",
+      "g": 1.74
+     },
+     {
+      "k": "FY26 revenue",
+      "said": "₹4,200-4,700 crore",
+      "saidSrc": "Q1 FY26 letter, 14 Jul 2025, p. 9",
+      "lo": 4200,
+      "hi": 4700,
+      "cut": "Cut in Nov 2025 to about ₹3,000-3,200 crore",
+      "got": "₹2,253 crore",
+      "gotSrc": "Q4 FY26 call, May 2026, p. 2",
+      "g": 2253
+     }
+    ],
+    "why": "The company's own reasons: slower growth in EV penetration and, in its own words, 'gaps in service execution'.",
+    "note": "Ola Electric Mobility Ltd. Not a verdict on the company: making a plan is not wrong; treating the plan as reality is."
+   }
+  },
+  {
+   "id": "s7",
+   "chapter": "Chapter 2 · A Plan Delivered; Inside the Annual Report",
+   "scriptStart": "18:50",
+   "watch": 1033,
+   "summary": "Not every plan stays a card. Trent's chairman said it would keep expanding its stores, and Zudio's store count shows it happened. So not every story is false: just keep the story and the proof apart. The clearest photos are in the annual report, but even the annual report holds both a card and photos.",
+   "concepts": [
+    {
+     "term": "Three parts of an annual report",
+     "full": "Corporate Overview · Statutory Reports · Financial Statements",
+     "plain": "Corporate Overview: the company's story in its own words. Statutory Reports: the Board's Report and Management Discussion and Analysis, the year through management's eyes. Financial Statements: the audited accounts.",
+     "hi": "Teen bade hisse. Pehla, Corporate Overview. Company ki kahani, uske apne words mein.",
+     "formula": "",
+     "watch": 1111,
+     "pic": "pic35"
+    },
+    {
+     "term": "We have audited",
+     "full": "The opening words of the auditor's report",
+     "plain": "The financial statements section opens with the auditor's report, which begins 'We have audited': we have checked these accounts. The real photos start here.",
+     "hi": "We have audited. Yaani humne yeh accounts check kiye hain. Asli photos yahan se shuru hoti hain.",
+     "formula": "",
+     "watch": 1135,
+     "pic": "fa21"
+    }
+   ],
+   "cases": [
+    {
+     "company": "Trent Limited (Westside, Zudio)",
+     "question": "The chairman said the company would expand its stores. Did the photos match the card?",
+     "found": "In the Q3 FY24 press release (7 February 2024), the chairman said: 'We will continue to expand and deepen our store presence.' That was the card; Trent gave no numeric store target. The reports: Zudio had about 545 stores at the end of FY24, 765 at the end of FY25 and about 963 at the end of FY26: over 400 new stores in two years.",
+     "numbers": [
+      {
+       "label": "Zudio stores",
+       "value": "545",
+       "period": "Mar 2024 (end of FY24)",
+       "source": "Trent Ltd, Annual Report 2023-24, PDF p. 78"
+      },
+      {
+       "label": "Zudio stores",
+       "value": "765",
+       "period": "Mar 2025 (end of FY25)",
+       "source": "Trent Ltd, Annual Report 2024-25, PDF p. 105"
+      },
+      {
+       "label": "Zudio stores",
+       "value": "963 (310 cities in India and 3 locations in the UAE)",
+       "period": "Mar 2026 (end of FY26)",
+       "source": "Trent Ltd, Integrated Annual Report 2025-26, PDF p. 119"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L03-EVD-07a zoom.png",
+       "caption": "The card: the chairman's line, 'We will continue to expand and deepen our store presence'.",
+       "source": "Trent Ltd, Press Release, Q3 FY24 (7 Feb 2024), PDF p. 4",
+       "link": "",
+       "img": "img/l3/evd-07a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-07b zoom.png",
+       "caption": "Photo 1: 'As of March 2024, Zudio had 545 stores'.",
+       "source": "Trent Ltd, Annual Report 2023-24, PDF p. 78",
+       "link": "",
+       "img": "img/l3/evd-07b.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-07c zoom.png",
+       "caption": "Photo 2: 'As of March 2025, Zudio had 765 stores'.",
+       "source": "Trent Ltd, Annual Report 2024-25, PDF p. 105",
+       "link": "",
+       "img": "img/l3/evd-07c.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-07d zoom.png",
+       "caption": "Photo 3: 'As of March 2026, Zudio had 963 stores'.",
+       "source": "Trent Ltd, Integrated Annual Report 2025-26, PDF p. 119",
+       "link": "",
+       "img": "img/l3/evd-07d.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "What was written on the card also showed up in the photos. So not every story is false: listen to the story, but look at the photos before you invest.",
+     "watch": 1047,
+     "pic": "cut07",
+     "stepPics": {
+      "found": {
+       "pic": "pic10",
+       "t": 1032
+      },
+      "nums": {
+       "pic": "cut07",
+       "t": 1047
+      },
+      "infer": {
+       "pic": [
+        "cut04",
+        "cut05"
+       ],
+       "t": 1062
+      },
+      "doc": [
+       1038,
+       1050,
+       1053,
+       1056
+      ]
+     }
+    }
+   ],
+   "notes": [
+    "Toh har kahani jhoothi nahi hoti. Bas, kahani aur proof ko alag rakhiye. (Not every story is false; just keep the story and the proof apart.)",
+    "A viewer asked: if the market mood is bad, do earnings not matter at all? They matter; it takes time. For some months the price moves with the mood, but over the long run the price mostly follows the business. 'Card se mood banta hai. Photos se business.'",
+    "Ola Electric's FY26 annual report, Contents page: Corporate Overview, Statutory Reports (Board's Report, Management Discussion and Analysis) and Financial Statements, which open with the Independent Auditor's Report (printed p. 148)."
+   ],
+   "pic": "pic10",
+   "thumb": "cut07",
+   "notesPic": "cut87",
+   "anim": {
+    "type": "zudio",
+    "t": 1038,
+    "tStores": 1047,
+    "tAr": 1111,
+    "tAudited": 1135,
+    "card": "'We will continue to expand and deepen our store presence.'",
+    "cardSrc": "Trent Ltd, chairman, Q3 FY24 press release, 7 Feb 2024 · no numeric store target",
+    "stores": [
+     {
+      "k": "Mar 2024",
+      "v": 545,
+      "src": "Annual Report 2023-24, PDF p. 78"
+     },
+     {
+      "k": "Mar 2025",
+      "v": 765,
+      "src": "Annual Report 2024-25, PDF p. 105"
+     },
+     {
+      "k": "Mar 2026",
+      "v": 963,
+      "src": "Integrated Annual Report 2025-26, PDF p. 119"
+     }
+    ],
+    "punch": "Over 400 new stores in two years: the card showed up in the photos.",
+    "parts": [
+     {
+      "k": "Corporate Overview",
+      "sub": "The company's story, in its own words",
+      "tag": "Card",
+      "pic": "cut15"
+     },
+     {
+      "k": "Statutory Reports",
+      "sub": "Board's Report and Management Discussion and Analysis: the year through management's eyes",
+      "tag": "Management's view",
+      "pic": "cut01"
+     },
+     {
+      "k": "Financial Statements",
+      "sub": "Opens with the auditor's report: 'We have audited'",
+      "tag": "Photos",
+      "pic": "fa21"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "chapter": "Chapter 3 · Three Questions",
+   "scriptStart": "21:35",
+   "watch": 1189,
+   "summary": "Buying a second-hand bike, you ask three things: who is saying it and what do they gain, where is it written (service record, RC), and has it happened or is it only promised. The same three questions work for any tip. A SEBI order shows how much a tipster can gain, and SEBI's own lists let you check who is registered to advise.",
+   "concepts": [
+    {
+     "term": "The three questions",
+     "full": "Who said it? Where is it written? Done, or still to come?",
+     "plain": "The rule of this lesson. If it is still to come, ask further: when, how much, and what is already firm?",
+     "hi": "Kisne kaha? Kahan likha? Hua, ya hone wala hai?",
+     "formula": "",
+     "watch": 1221,
+     "pic": "cut54"
+    },
+    {
+     "term": "Who gains?",
+     "full": "What does the person saying it gain?",
+     "plain": "The part of the first question people forget. The person sending a tip may already hold that share; a CEO will speak well of the company. That is not wrong; just remember it.",
+     "hi": "Kehne wale ko kya milega?",
+     "formula": "",
+     "watch": 1240,
+     "pic": [
+      "cut14",
+      "cut45"
+     ]
+    },
+    {
+     "term": "Finfluencer",
+     "full": "Finfluencer",
+     "plain": "A social-media influencer who talks about money and markets.",
+     "hi": "YouTube par 'Baap of Chart' naam se ek finfluencer the.",
+     "formula": "",
+     "watch": 1261,
+     "pic": "cut80"
+    },
+    {
+     "term": "SEBI registration",
+     "full": "SEBI-registered investment adviser or research analyst",
+     "plain": "SEBI's permission to give investment advice or research. SEBI's website lists registered investment advisers and research analysts: ask for the registration number and match it in the list.",
+     "hi": "Yaani woh log, jinhe SEBI ne advice dene ki permission di hai.",
+     "formula": "",
+     "watch": 1343,
+     "pic": [
+      "cut70",
+      "cut53"
+     ]
+    },
+    {
+     "term": "F&O",
+     "full": "Futures and options",
+     "plain": "Contracts where a little money places a big bet.",
+     "hi": "F&O, yaani futures and options: thode paise se badi bet.",
+     "formula": "",
+     "watch": 1381,
+     "pic": "cut69"
+    }
+   ],
+   "cases": [
+    {
+     "company": "Securities and Exchange Board of India (SEBI): final order on 'Baap of Chart'",
+     "question": "A finfluencer claimed 95% profit accuracy. What did SEBI find?",
+     "found": "In its final order of 2 December 2024, SEBI found that the website claimed a 'profit accuracy of 95%' and sold a course called 'Make sureshot profit', while the person's own trading from 1 January 2021 to 7 July 2023 showed a net loss of about ₹2.9 crore, which was concealed. In this case SEBI ordered about ₹17.2 crore to be refunded (the total across all the noticees in the order) and barred him from the securities market for one year. The claim: profit. The real result: loss.",
+     "numbers": [
+      {
+       "label": "Claim on the website",
+       "value": "'profit accuracy of 95%'",
+       "period": "as quoted in the order",
+       "source": "SEBI final order on Baap of Chart, 2 Dec 2024 (WTM/AS/MIRSD/MIRSD-SEC-6/31009/2024-25), para 41, p. 33"
+      },
+      {
+       "label": "Course name",
+       "value": "'Make sureshot profit'",
+       "period": "as quoted in the order",
+       "source": "SEBI final order on Baap of Chart, 2 Dec 2024 (WTM/AS/MIRSD/MIRSD-SEC-6/31009/2024-25), para 42.1, p. 34"
+      },
+      {
+       "label": "Net trading loss in his own account",
+       "value": "₹2,89,60,828 (about ₹2.9 crore)",
+       "period": "1 Jan 2021 to 7 Jul 2023",
+       "source": "SEBI final order on Baap of Chart, 2 Dec 2024 (WTM/AS/MIRSD/MIRSD-SEC-6/31009/2024-25), para 41, p. 34"
+      },
+      {
+       "label": "Refund ordered (total across all noticees)",
+       "value": "₹17,20,76,616 (about ₹17.2 crore)",
+       "period": "2 Dec 2024",
+       "source": "SEBI final order on Baap of Chart, 2 Dec 2024 (WTM/AS/MIRSD/MIRSD-SEC-6/31009/2024-25), para 52.1, p. 41"
+      },
+      {
+       "label": "Barred from the securities market",
+       "value": "one year",
+       "period": "from 2 Dec 2024",
+       "source": "SEBI final order on Baap of Chart, 2 Dec 2024 (WTM/AS/MIRSD/MIRSD-SEC-6/31009/2024-25), para 52.8, p. 43"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L03-EVD-11a zoom.png",
+       "caption": "The claim, as SEBI quotes it: 'Clocking a profit accuracy of 95%'.",
+       "source": "SEBI final order on Baap of Chart, 2 Dec 2024 (WTM/AS/MIRSD/MIRSD-SEC-6/31009/2024-25), para 41, p. 33",
+       "link": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1733151002336_1.pdf",
+       "img": "img/l3/evd-11a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-11b zoom.png",
+       "caption": "The course: 'The full form of the course MSP was Make sureshot profit'.",
+       "source": "SEBI final order on Baap of Chart, 2 Dec 2024 (WTM/AS/MIRSD/MIRSD-SEC-6/31009/2024-25), para 42.1, p. 34",
+       "link": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1733151002336_1.pdf",
+       "img": "img/l3/evd-11b.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-11c zoom.png",
+       "caption": "The result: 'a net trading loss amounting to INR 2,89,60,828' for 1 Jan 2021 - 7 Jul 2023.",
+       "source": "SEBI final order on Baap of Chart, 2 Dec 2024 (WTM/AS/MIRSD/MIRSD-SEC-6/31009/2024-25), para 41, p. 34",
+       "link": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1733151002336_1.pdf",
+       "img": "img/l3/evd-11c.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-11d zoom.png",
+       "caption": "SEBI's finding: 'He also concealed the losses made by him'.",
+       "source": "SEBI final order on Baap of Chart, 2 Dec 2024 (WTM/AS/MIRSD/MIRSD-SEC-6/31009/2024-25), para 45, p. 35",
+       "link": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1733151002336_1.pdf",
+       "img": "img/l3/evd-11d.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-11e zoom.png",
+       "caption": "The direction: refund of 'INR 17,20,76,616 collected / received from investors' (total across the noticees).",
+       "source": "SEBI final order on Baap of Chart, 2 Dec 2024 (WTM/AS/MIRSD/MIRSD-SEC-6/31009/2024-25), para 52.1, p. 41",
+       "link": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1733151002336_1.pdf",
+       "img": "img/l3/evd-11e.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-11f zoom.png",
+       "caption": "The direction: debarred from the securities market 'for a period of one year'.",
+       "source": "SEBI final order on Baap of Chart, 2 Dec 2024 (WTM/AS/MIRSD/MIRSD-SEC-6/31009/2024-25), para 52.8, p. 43",
+       "link": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1733151002336_1.pdf",
+       "img": "img/l3/evd-11f.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "Sometimes the person giving a tip gains a lot. Screenshots of profits also sit at the bottom of the ladder: they show the winning trades, not the losing ones.",
+     "watch": 1257,
+     "pic": "pic28",
+     "stepPics": {
+      "found": {
+       "pic": "cut88",
+       "t": 1287
+      },
+      "nums": {
+       "pic": "fa29",
+       "t": 1276
+      },
+      "infer": {
+       "pic": "cut68",
+       "t": 1301
+      },
+      "doc": [
+       1266,
+       1273,
+       1283,
+       1287,
+       1293,
+       1297
+      ]
+     }
+    },
+    {
+     "company": "Securities and Exchange Board of India (SEBI): study of individual F&O traders",
+     "question": "Where do 'sure daily profit in F&O' tip groups sit on the ladder, and what does the regulator's own data say?",
+     "found": "Such tip groups sit at the bottom of the ladder. SEBI's own study found that from FY22 to FY24, 93 in every 100 individual F&O traders made a loss.",
+     "numbers": [
+      {
+       "label": "Individual F&O traders who incurred losses",
+       "value": "93% (of over 1 crore traders)",
+       "period": "FY22 to FY24",
+       "source": "SEBI PR No. 22/2024, 23 Sep 2024, p. 1"
+      }
+     ],
+     "evidence": [],
+     "inference": "So the first question again: who said it, and what do they gain?",
+     "watch": 1371,
+     "pic": "pic27",
+     "stepPics": {
+      "found": {
+       "pic": "cut69",
+       "t": 1380
+      },
+      "nums": {
+       "t": 1392
+      },
+      "infer": {
+       "pic": "fa22",
+       "t": 1385
+      }
+     }
+    }
+   ],
+   "notes": [
+    "Is lesson ka rule likh lijiye. (Note down this lesson's rule.) Kisne kaha? Kahan likha? Hua, ya hone wala hai?",
+    "Bas, ise yaad rakhiye. (Just remember it.) A tipster may already own the share; a CEO will speak well of the company. Not wrong, but remember who gains.",
+    "Not even me: don't accept anyone's word just because they say it, not a promoter's, not a YouTuber's. First check their work, their track record, and whether their words match the documents. 'Meri baat bhi aankh band karke mat maaniye.' That is why every number here comes with its document.",
+    "Before you put money on anyone's advice, ask for their SEBI registration number and match it in SEBI's list. Na mile, toh wahin ruk jaiye. (If it doesn't match, stop right there.)"
+   ],
+   "pic": "pic07",
+   "thumb": "cut42",
+   "notesPic": [
+    "cut70",
+    "cut53"
+   ],
+   "anim": {
+    "type": "three",
+    "t": 1201,
+    "tRule": 1216,
+    "tClaim": 1266,
+    "tResult": 1298,
+    "qs": [
+     {
+      "q": "Who said it?",
+      "more": "And what do they gain?",
+      "bike": "The seller: and what does he gain by selling?",
+      "tip": "The sender may already hold that share; a CEO will speak well of the company",
+      "pic": "cut14"
+     },
+     {
+      "q": "Where is it written?",
+      "more": "",
+      "bike": "Service record, RC",
+      "tip": "In a filing, or only someone's words?",
+      "pic": "cut44"
+     },
+     {
+      "q": "Done, or still to come?",
+      "more": "If still to come: when, how much, what is already firm?",
+      "bike": "The new tyre: fitted, or only promised?",
+      "tip": "A result, or a plan?",
+      "pic": "cut43"
+     }
+    ],
+    "claim": "'profit accuracy of 95%'",
+    "claimSrc": "On the website, as quoted in SEBI's order",
+    "result": "Net trading loss ₹2,89,60,828 (about ₹2.9 crore)",
+    "resultPer": "His own trading, 1 Jan 2021 to 7 Jul 2023 · the loss was concealed",
+    "after": [
+     "About ₹17.2 crore to be refunded (total across all the noticees)",
+     "Barred from the securities market for one year"
+    ],
+    "src": "SEBI final order on Baap of Chart, 2 Dec 2024, paras 41-52"
+   }
+  },
+  {
+   "id": "s9",
+   "chapter": "True, but Not Yet",
+   "scriptStart": "25:40",
+   "watch": 1409,
+   "summary": "The most dangerous claim is not false: false claims are often caught. It is the claim that is true, but has not happened yet. Kaynes Technology's chip-packaging plant at Sanand is real and was inaugurated, but customer validation was only starting in August 2026, and commercial production and its revenue were still ahead. Between capacity and earnings lies a long road.",
+   "concepts": [
+    {
+     "term": "OSAT",
+     "full": "Outsourced semiconductor assembly and test (chip packaging)",
+     "plain": "Chip assembly, testing and packaging: the step after the chip is made.",
+     "hi": "Gujarat ke Sanand mein iska chip packaging plant hai.",
+     "formula": "",
+     "watch": 1425,
+     "pic": "cut67"
+    },
+    {
+     "term": "Validation",
+     "full": "Customer validation",
+     "plain": "The customer's check of a new plant's output before regular orders and billing.",
+     "hi": "Validation abhi shuru ho raha hai. Yaani customer abhi check kar raha hai.",
+     "formula": "",
+     "watch": 1445,
+     "pic": "cut90"
+    },
+    {
+     "term": "Capex",
+     "full": "Capital expenditure",
+     "plain": "Big spending on a new plant or machines.",
+     "hi": "Is plant par jo paisa laga, use capex kehte hain: naye plant ya machine par ki gayi badi spending.",
+     "formula": "",
+     "watch": 1499,
+     "pic": "pic08"
+    },
+    {
+     "term": "Capacity",
+     "full": "Capacity",
+     "plain": "How much a plant can make. Not the same as what it sells.",
+     "hi": "Aur plant kitna bana sakta hai, use capacity kehte hain.",
+     "formula": "",
+     "watch": 1506,
+     "pic": "cut50"
+    },
+    {
+     "term": "Earnings",
+     "full": "Earnings",
+     "plain": "The company's profit after all expenses and tax. Between capacity and earnings: built, started, orders, running full, sold, cash in. Every step can be delayed.",
+     "hi": "Earnings, yaani company ka profit, saare expenses aur tax ke baad.",
+     "formula": "Built → Started → Orders → Running full → Sold → Cash in",
+     "watch": 1518,
+     "pic": "cut10"
+    }
+   ],
+   "cases": [
+    {
+     "company": "Kaynes Technology India Limited",
+     "question": "The chip plant is real. Has the business from it already happened?",
+     "found": "In October 2025 the Sanand plant (run by its wholly owned subsidiary Kaynes Semicon) shipped its first chip modules to an American company, Alpha & Omega Semiconductor. The story became 'India's chip plant is live!', and it was true. On 31 March 2026 the plant was inaugurated. But in August 2026 the MD said customer validation for the OSAT plant was only starting, and the company itself says validation to commercial production typically takes about 12-14 months. The plant is real; commercial production, and the revenue from it, are still ahead. The share also rose fast with the story: a high of about ₹7,700 in October 2025. Then results began to trail the promises, a brokerage report raised questions on the accounts, and on 17 November 2026 the share closed below ₹2,900, under half the high.",
+     "numbers": [
+      {
+       "label": "First chip modules shipped from Sanand",
+       "value": "900 multi-chip modules, to Alpha & Omega Semiconductor (USA)",
+       "period": "15 Oct 2025",
+       "source": "Kaynes Technology Reg. 30 intimation of press release, 15 Oct 2025, PDF p. 2"
+      },
+      {
+       "label": "Plant inaugurated",
+       "value": "Kaynes Semicon plant, Sanand GIDC",
+       "period": "31 Mar 2026",
+       "source": "Kaynes Technology Reg. 30 intimation, 31 Mar 2026, p. 1"
+      },
+      {
+       "label": "OSAT customer validation (the founder also said on that call that validation 'is getting over now')",
+       "value": "'starting now'",
+       "period": "8 Aug 2026 call",
+       "source": "Kaynes Technology Q1 FY27 earnings call transcript, p. 9"
+      },
+      {
+       "label": "Validation to commercial production",
+       "value": "typically about 12-14 months",
+       "period": "16 Nov 2026 call",
+       "source": "Kaynes Technology Q2 FY27 earnings call transcript (company-filed), p. 5"
+      },
+      {
+       "label": "Share price high",
+       "value": "about ₹7,700 (intraday ₹7,705; close ₹7,593)",
+       "period": "7 Oct 2025",
+       "source": "NSE bhavcopy"
+      },
+      {
+       "label": "Share price close",
+       "value": "₹2,858 (below half the high)",
+       "period": "17 Nov 2026",
+       "source": "NSE bhavcopy"
+      }
+     ],
+     "evidence": [
+      {
+       "file": "L03-EVD-09a zoom.png",
+       "caption": "October 2025: 'rollout and shipment of 900 Multi-Chip Modules' from the OSAT facility in Sanand on 15 October 2025.",
+       "source": "Kaynes Technology India Ltd, Regulation 30 intimation of press release, 15 Oct 2025, PDF p. 2",
+       "link": "",
+       "img": "img/l3/evd-09a.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-09a2 zoom.png",
+       "caption": "The buyer: 'delivered to Alpha & Omega Semiconductor (AOS)' of Sunnyvale, USA.",
+       "source": "Kaynes Technology India Ltd, Regulation 30 intimation of press release, 15 Oct 2025, PDF p. 2",
+       "link": "",
+       "img": "img/l3/evd-09a2.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-09b zoom.png",
+       "caption": "31 March 2026: the company tells the exchanges the plant of Kaynes Semicon at Sanand GIDC was inaugurated.",
+       "source": "Kaynes Technology India Ltd, Regulation 30 intimation, 31 Mar 2026, PDF p. 1",
+       "link": "https://www.kaynestechnology.co.in/doc/Stock-Exchange-Disclosures/Disclosure-%20Inauguration%20of%20KSPL%20Sanand-1.pdf",
+       "img": "img/l3/evd-09b.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-09c zoom.png",
+       "caption": "August 2026, the MD: 'OSAT validation is starting now'.",
+       "source": "Kaynes Technology India Ltd, Q1 FY27 earnings call transcript, 8 Aug 2026, p. 9",
+       "link": "https://www.kaynestechnology.co.in/doc/Regulation-46-of-sebi-lodr-regulation/EarningsCallTranscript8Aug26.pdf",
+       "img": "img/l3/evd-09c.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "file": "L03-EVD-09d zoom.png",
+       "caption": "November 2026: 'validation to commercial production ... typically takes about 12 months- 14 months.'",
+       "source": "Kaynes Technology India Ltd, Q2 FY27 earnings call transcript, 16 Nov 2026, p. 5",
+       "link": "https://www.kaynestechnology.co.in/doc/Regulation-46-of-sebi-lodr-regulation/EarningsCallTranscript16Nov26.pdf",
+       "img": "img/l3/evd-09d.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "True, but not yet. The plant exists; the earnings from it are still on the road. Where the capex went and what it returned is covered in Module 3, Lesson 16. No view on the share is given here: the two prices are only dated facts.",
+     "watch": 1420,
+     "pic": "pic25",
+     "stepPics": {
+      "found": {
+       "pic": "cut12",
+       "t": 1435
+      },
+      "nums": {
+       "pic": "cut67",
+       "t": 1429
+      },
+      "infer": {
+       "pic": "pic11",
+       "t": 1522
+      },
+      "doc": [
+       1429,
+       1432,
+       1439,
+       1444,
+       1454
+      ]
+     }
+    }
+   ],
+   "notes": [
+    "In a story, the whole road from plant to cash ends in one line: 'a new plant is coming'.",
+    "When someone says 'the company's new plant is coming', ask the third question: has it happened, or is it still to come? Then ask: when will it start? When will revenue come, and how much? Are there orders or customers already? And is the market already treating it as done?",
+    "The reality: every claim sits on a ladder, filings at the top and forwards at the bottom, and a plan is not yet a result. The four morning messages land on the ladder in reverse order of arrival: the report page at the top, the forward at the bottom."
+   ],
+   "pic": "pic21",
+   "thumb": "cut10",
+   "notesPic": "cut54",
+   "anim": {
+    "type": "road",
+    "t": 1522,
+    "tStory": 1531,
+    "stones": [
+     {
+      "k": "Built",
+      "done": true,
+      "fact": "15 Oct 2025: first 900 multi-chip modules shipped to Alpha & Omega Semiconductor (USA). 31 Mar 2026: plant inaugurated.",
+      "t": 1429
+     },
+     {
+      "k": "Started",
+      "done": false,
+      "here": true,
+      "fact": "8 Aug 2026: customer validation 'starting now'",
+      "t": 1444
+     },
+     {
+      "k": "Orders",
+      "done": false
+     },
+     {
+      "k": "Running full",
+      "done": false
+     },
+     {
+      "k": "Sold",
+      "done": false
+     },
+     {
+      "k": "Cash in",
+      "done": false
+     }
+    ],
+    "ahead": "Validation to commercial production: typically about 12-14 months (company, 16 Nov 2026 call).",
+    "tAhead": 1454,
+    "story": "In a story, the whole road ends in one line: 'a new plant is coming'.",
+    "note": "Kaynes Technology India Ltd, Sanand plant (Kaynes Semicon). Sources: Reg. 30 intimations of 15 Oct 2025 and 31 Mar 2026; Q1 and Q2 FY27 call transcripts."
+   }
+  },
+  {
+   "id": "s10",
+   "chapter": "Your Turn: Check It with AI",
+   "scriptStart": "29:05",
+   "watch": 1603,
+   "summary": "Next time a tip lands in the family group or a headline excites you, stop for a second and ask the three questions. Checking used to take hours of reading; with AI it takes minutes, so not checking is no longer an option. AI Workbench 3 goes one level up: the AI finds the company's filings itself and cites the link, page and exact line, and you open every page.",
+   "concepts": [],
+   "cases": [],
+   "notes": [
+    "Yaad hai ladder? Bina source ka jawab, bas ek forward hai. (Remember the ladder: an answer without a source is just a forward.) Asked 'Is this true?' with no document, AI often just confirms the story.",
+    "AI level 2: you no longer upload the filing yourself. The AI fetches it, only from the company's website, BSE or NSE, and gives document, link, page and exact line, or 'not available'. AI sometimes names the wrong page, so open the link and read the line yourself.",
+    "Any question about this lesson? Ask in the comments; the host answers every question himself, right there.",
+    "Module 1 in one line each: Lesson 1, what you really get in a share and the three return engines; Lesson 2, swinging is not sinking; Lesson 3, how much to trust which claim.",
+    "The course's aim: one day you should not need to wait for anyone's video on a company. The ladder and the three questions are yours now.",
+    "Next, Module 2 (Lessons 4 to 10): the top level of the ladder, the annual report. P&L, balance sheet, cash flow, and the 20 pages of the annual report that really matter."
+   ],
+   "pic": "pic22",
+   "thumb": "cut27",
+   "notesPic": "pic30",
+   "anim": {
+    "type": "aiwb",
+    "t": 1666,
+    "tLevel2": 1688,
+    "runs": [
+     {
+      "k": "16 Nov 2026 · 'Is this true?', no document",
+      "rows": [
+       [
+        "AI",
+        "'Yes, the news is true'"
+       ],
+       [
+        "Other claims",
+        "marked 'verified'"
+       ],
+       [
+        "Filing or page",
+        "none"
+       ]
+      ],
+      "ok": false,
+      "stamp": "No source"
+     },
+     {
+      "k": "4 Dec 2026 · the two-step level-2 prompt",
+      "rows": [
+       [
+        "Text",
+        "An August 2024 news article on Ola Electric"
+       ],
+       [
+        "Claims found",
+        "11"
+       ],
+       [
+        "Pages the AI named",
+        "every one right"
+       ]
+      ],
+      "ok": true,
+      "okText": "Still, open every link yourself"
+     }
+    ],
+    "flow": [
+     "Step 1: list every claim",
+     "Step 2: the AI finds the filings, only from the company's website, BSE or NSE",
+     "You open every page"
+    ],
+    "marks": [
+     "In the filing",
+     "Only a plan",
+     "Nowhere"
+    ],
+    "punch": "The filing wins."
+   }
+  }
+ ],
+ "takeaways": [
+  "Every claim sits on a ladder: filings at the top, then the company's own words, analysts and ratings, media, and social media and WhatsApp at the bottom. YouTube and AI answers sit low until they show the filing page.",
+  "A number can change meaning as it walks down the ladder: Ola Electric's ₹1,718 crore was total income (₹1,644 crore of revenue from operations plus ₹74 crore of other income), not scooter sales. Take every number back to the filing.",
+  "Guidance is the wedding card, filings are the photos: Ola Electric's RHP and FY26 guidance vs what it reported, Kaynes Technology's FY26 target printed four times. Not every card is false: Trent's Zudio stores grew from 545 to 963 in two years.",
+  "The rule: Kisne kaha? Kahan likha? Hua, ya hone wala hai? And if it is still to come: when, how much, and what is already firm?",
+  "True, but not yet is the most dangerous claim: a real plant is not yet earnings. Check who gains from a tip, and check an adviser's SEBI registration.",
+  "At AI level 2, let the AI fetch the filings from official sources with link, page and exact line, then open every page yourself."
+ ],
+ "aiWorkbench": {
+  "title": "AI Workbench 3 (AI level 2)",
+  "steps": [
+   "Take any tip, or any news article about a company.",
+   "Step 1: paste it into any AI tool with the claim-list prompt: every claim, which document would prove it, and whether it has happened or is only a plan.",
+   "Don't just ask 'Is this true?' without a document: AI often confirms the story with no source.",
+   "Step 2 (level 2), in the same chat: the AI finds the company's latest filings itself, only from its website, BSE or NSE, and gives document, link, page and exact line for each claim, or 'not available'. Use an AI tool that can browse the web.",
+   "Open every link and page yourself and mark each claim: in the filing, only a plan, or nowhere."
+  ],
+  "prompt": "List every claim in this text. For each claim, say which kind of company document would prove it (annual report, results, presentation), and whether it has already happened or is only a plan. Do not give any recommendation.",
+  "promptHi": "Is text mein jitne bhi claims hain, sabki list banaiye. Har claim ke saath bataiye: yeh kis tarah ke company document se prove hoga (annual report, results, presentation), aur yeh ho chuka hai, ya sirf plan hai. Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye.",
+  "promptLevel2": "Now find this company's latest official filings yourself. Use only official sources: the company's own website (investor relations), BSE (bseindia.com) or NSE (nseindia.com). Do not use news sites, blogs or social media. For each claim above, give: the document name and date, its direct link, the page number, and the exact line from that page. If you cannot find it in an official filing, write \"not available\". Then mark each claim: \"In the filing\", \"Only a plan\", or \"Nowhere\". Do not give any recommendation.",
+  "promptLevel2Hi": "Ab is company ki sabse nayi official filings khud dhoondhiye. Sirf official jagah se: company ki apni website (investor relations), BSE (bseindia.com) ya NSE (nseindia.com). News sites, blogs ya social media use mat kijiye. Upar ke har claim ke liye dijiye: document ka naam aur date, uska direct link, page number, aur us page ki exact line. Official filing mein na mile, toh \"not available\" likhiye. Phir har claim ko mark kijiye: \"In the filing\", \"Only a plan\", ya \"Nowhere\". Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye.",
+  "ourResult": "Our runs. 16 Nov 2026: asked 'Is this true?' about an Ola Electric news text with no document, the AI answered 'Yes, the news is true' and marked other claims 'verified', with no filing or page (it did call the cell plan a future target). 4 Dec 2026: the two-step level-2 prompt on an August 2024 news article on Ola Electric found 11 claims, and every page the AI named was right. Still, open every link yourself: the filing wins."
+ },
+ "prompts": [
+  {
+   "name": "AI Workbench 3, step 1: list the claims",
+   "en": "List every claim in this text. For each claim, say which kind of company document would prove it (annual report, results, presentation), and whether it has already happened or is only a plan. Do not give any recommendation.",
+   "hi": "Is text mein jitne bhi claims hain, sabki list banaiye. Har claim ke saath bataiye: yeh kis tarah ke company document se prove hoga (annual report, results, presentation), aur yeh ho chuka hai, ya sirf plan hai. Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+  },
+  {
+   "name": "AI Workbench 3, step 2 (AI level 2): find the filings",
+   "en": "Now find this company's latest official filings yourself. Use only official sources: the company's own website (investor relations), BSE (bseindia.com) or NSE (nseindia.com). Do not use news sites, blogs or social media. For each claim above, give: the document name and date, its direct link, the page number, and the exact line from that page. If you cannot find it in an official filing, write \"not available\". Then mark each claim: \"In the filing\", \"Only a plan\", or \"Nowhere\". Do not give any recommendation.",
+   "hi": "Ab is company ki sabse nayi official filings khud dhoondhiye. Sirf official jagah se: company ki apni website (investor relations), BSE (bseindia.com) ya NSE (nseindia.com). News sites, blogs ya social media use mat kijiye. Upar ke har claim ke liye dijiye: document ka naam aur date, uska direct link, page number, aur us page ki exact line. Official filing mein na mile, toh \"not available\" likhiye. Phir har claim ko mark kijiye: \"In the filing\", \"Only a plan\", ya \"Nowhere\". Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+  },
+  {
+   "name": "Promise vs Delivery: management's track record",
+   "en": "Company: [company name, NSE/BSE symbol]. Years: FY[start] to FY[end].\n1. Find this company's earnings-call transcripts, investor presentations and annual reports for these years, only from the company's own website, BSE or NSE. Give me the link of each document you use.\n2. List every specific promise the management made: a number or a target with a time (revenue, volumes, capacity, a plant start, margins, cash flow). For each, give the document, its date, the page and the exact line.\n3. For each promise, find what the company actually reported for that period, with the document, page and exact line. If the period has not ended, write \"not due yet\". If you cannot find it, write \"not available\".\n4. Show one table: Promise | Said in (document, date, page) | Due by | Actually reported (document, page) | Delivered / Partly / Missed / Not due yet.\n5. Use no number that is not from these documents, and do not give any recommendation.",
+   "hi": "Company: [company ka naam, NSE/BSE symbol]. Saal: FY[shuru] se FY[aakhri] tak.\n1. In saalon ke is company ke earnings-call transcripts, investor presentations aur annual reports dhoondhiye, sirf company ki apni website, BSE ya NSE se. Har document ka link dijiye.\n2. Management ne jo bhi pakke promises kiye, unki list banaiye: koi number ya target, ek time ke saath (revenue, volumes, capacity, plant shuru hona, margins, cash flow). Har promise ke liye document, uski date, page aur exact line dijiye.\n3. Har promise ke liye dhoondhiye ki us period mein company ne asal mein kya report kiya, document, page aur exact line ke saath. Period abhi khatam nahi hua, toh \"not due yet\" likhiye. Na mile, toh \"not available\" likhiye.\n4. Ek table dijiye: Promise | Kahan kaha (document, date, page) | Kab tak | Asal mein kya report hua (document, page) | Delivered / Partly / Missed / Not due yet.\n5. Jo number in documents mein nahi hai, use mat lijiye. Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+  }
+ ],
+ "homework": [
+  "Ladder sort: take five things you heard about one company this week (a forward, a headline, a CEO post, a broker note, a filing). Put each on its level of the evidence ladder.",
+  "One number, every level: in a company's latest results, find revenue from operations and other income. Which number did the headlines use?",
+  "Audited or reviewed? Open a quarterly result and the annual result. What does the auditor's heading say on each?",
+  "Card or photo: find one target a company gave a year ago (its guidance). What did it actually report?",
+  "True, but not yet: pick a \"new plant\" story. Started? Revenue when? How much? Orders or customers? Already priced in?",
+  "Who gains? Before you follow anyone's advice, find their SEBI registration number in SEBI's list."
+ ],
+ "extraExercises": [
+  {
+   "title": "A. Put a claim on the ladder",
+   "task": "Take any claim. Who said it, and what do they gain? Is it in a filing, or only someone's words? If AI said it, did it name a document and page? Use the step 1 prompt to list the claims."
+  },
+  {
+   "title": "B. Find the filing yourself",
+   "task": "On BSE or NSE, open a company's Corporate Announcements. Find its latest results, presentation and concall transcript. Which one is the filing? Or ask AI for the direct BSE/NSE link to the latest results PDF, and nothing else."
+  },
+  {
+   "title": "C. One number, every level",
+   "task": "In a company's latest quarterly results PDF, find revenue from operations, other income and total income, with the page and line. Which one did the headlines use?"
+  },
+  {
+   "title": "D. Audited or reviewed?",
+   "task": "Open a results PDF. Does the auditor's heading say limited review or audit? Note any qualification, emphasis of matter or going-concern line, with its page."
+  },
+  {
+   "title": "E. Card or photo",
+   "task": "Pick a company. What did it promise, and by when? What did it report for that period, and what reason did it give for any gap? Use the Promise vs Delivery prompt."
+  },
+  {
+   "title": "F. Read an IPO document",
+   "task": "Open an RHP on SEBI's site (Filings, then Public Issues). From the Contents page, read Objects of the Offer (where the money goes, by when) and the risk factors that matter most, with pages."
+  },
+  {
+   "title": "G. True, but not yet",
+   "task": "Pick a plant or project story. From the company's filings and concall transcripts: when was it announced, what is its status, when do production and revenue start, how much, and are customers named?"
+  },
+  {
+   "title": "H. Who gains? Check the registration",
+   "task": "Before following anyone's advice, search their name in SEBI's lists of registered investment advisers and research analysts, and match the registration number. No AI needed."
+  },
+  {
+   "title": "1. Your last tip",
+   "task": "Write the last share tip you received in one line. Apply the three questions. Which level of the ladder is it on?"
+  },
+  {
+   "title": "2. Which is the filing?",
+   "task": "Pick any company you follow. Find its latest results, presentation and concall transcript on BSE. Which of the three is a filing?"
+  },
+  {
+   "title": "3. Headline number",
+   "task": "In those results, is the headline number revenue from operations or total income? How big is other income?"
+  },
+  {
+   "title": "4. Two-year-old guidance",
+   "task": "Find one company's guidance from two years ago. Run the Promise vs Delivery prompt. How many promises were delivered, partly delivered or missed?"
+  },
+  {
+   "title": "5. An IPO's purpose",
+   "task": "Pick an IPO from the last two years. Find its RHP on SEBI's site. What are its Objects of the Offer?"
+  },
+  {
+   "title": "6. A new-plant story",
+   "task": "Find one 'new plant' announcement. Run the plant checklist: started? revenue when? how much? orders? already priced in?"
+  },
+  {
+   "title": "7. 'Is this true?' vs level 2",
+   "task": "Ask your AI 'Is this true?' about a news article with no document, then run the level-2 prompt. What changed?"
+  },
+  {
+   "title": "8. The challenge",
+   "task": "Tata Motors Passenger Vehicles' FY26 profit was about 3X FY25's. Where did it come from? Answer in the comments; the answer comes at the start of Lesson 4."
+  }
+ ],
+ "challenge": {
+  "question": "A company's profit jumps many times in one year: \"record profit!\" Did the business really get that much better, or did the profit come from somewhere else? Hint: Tata Motors Passenger Vehicles, whose FY26 profit was about 3X FY25's. Open its results, find where the profit came from, and comment. (\"Record profit, so the business got better\" is not an answer.) Answer at the start of Lesson 4.",
+  "answerLesson": 4
+ },
+ "quiz": [
+  {
+   "q": "Put these in order of trust, highest first: a WhatsApp forward, the CEO's TV interview, an annual-report number.",
+   "options": [
+    "CEO's TV interview, annual-report number, WhatsApp forward",
+    "Annual-report number, CEO's TV interview, WhatsApp forward",
+    "Annual-report number, WhatsApp forward, CEO's TV interview"
+   ],
+   "answer": 1,
+   "why": "Filings sit on level 1; the CEO's interview is the company's own words (level 2) but not a filing; forwards sit at the bottom.",
+   "sec": "s3"
+  },
+  {
+   "q": "Ola Electric's Q1 FY25 presentation showed ₹1,718 crore of total income. What was it made of?",
+   "options": [
+    "All scooter sales",
+    "About ₹1,644 crore of revenue from operations plus about ₹74 crore of other income, such as interest",
+    "Revenue for the whole year"
+   ],
+   "answer": 1,
+   "why": "Both numbers were correct on the top two levels; the meaning changed only as it walked down the ladder to 'scooter sales'.",
+   "sec": "s4"
+  },
+  {
+   "q": "A quarterly result carries a 'Limited Review Report'. What does that mean?",
+   "options": [
+    "It is not a filing",
+    "The auditor fully audited it",
+    "The auditor only reviewed it, a much smaller check than an audit; it is still a filing"
+   ],
+   "answer": 2,
+   "why": "Both reviewed and audited results are filings on level 1, but the audited year-end number is the firmest.",
+   "sec": "s4"
+  },
+  {
+   "q": "A company says it expects FY26 revenue of ₹4,200-4,700 crore. On the wedding-card idea, what is this?",
+   "options": [
+    "Guidance: the card, a plan, not yet a result",
+    "A photo: a reported result",
+    "A false statement"
+   ],
+   "answer": 0,
+   "why": "Guidance is not bad, every company plans; but only filed results are the photos. Ola Electric reported about ₹2,250 crore for FY26.",
+   "sec": "s6"
+  },
+  {
+   "q": "A news story says a company's new chip plant has shipped its first modules and was inaugurated. Which question matters most next?",
+   "options": [
+    "Is the news true?",
+    "Has the business from it happened, or is it still to come: when, how much revenue, and are there orders?",
+    "How many people shared the news?"
+   ],
+   "answer": 1,
+   "why": "The most dangerous claim is true, but not yet: Kaynes' plant was real, but validation was only starting and commercial production was still ahead.",
+   "sec": "s9"
+  },
+  {
+   "q": "Someone offers you advice on which shares to buy. What is the simple first check this lesson teaches?",
+   "options": [
+    "Count their subscribers",
+    "Look at their profit screenshots",
+    "Ask for their SEBI registration number and match it in SEBI's list"
+   ],
+   "answer": 2,
+   "why": "Profit screenshots sit at the bottom of the ladder: they show winning trades, not losing ones. If the registration does not match, stop right there.",
+   "sec": "s8"
+  }
+ ],
+ "sources": [
+  {
+   "doc": "Idea Cellular Ltd (now Vodafone Idea Ltd), Annual Report",
+   "period": "FY2015-16",
+   "pages": "Note 32 Contingent Liabilities, p. 119 (PDF p. 128)",
+   "link": "https://www.bseindia.com/bseplus/AnnualReport/532822/5328220316.pdf"
+  },
+  {
+   "doc": "Vodafone Idea Ltd, Annual Report",
+   "period": "FY2019-20",
+   "pages": "Independent Auditor's Report, p. 114 (PDF p. 147): 'Material Uncertainty Related to Going Concern'",
+   "link": "https://www.bseindia.com/xml-data/corpfiling/AttachHis/7d329cce-37b7-4e4f-9ce9-db3edf0216ea.pdf"
+  },
+  {
+   "doc": "Ola Electric Mobility Ltd, unaudited consolidated results",
+   "period": "Quarter ended 30 Jun 2024 (Q1 FY25)",
+   "pages": "PDF p. 1 (Limited Review Report); PDF p. 4 (revenue from operations, other income, total income)",
+   "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/q1_financials_results.pdf"
+  },
+  {
+   "doc": "Ola Electric Mobility, Q1 FY25 shareholders' letter / investor presentation",
+   "period": "14 Aug 2024",
+   "pages": "PDF p. 2 ('₹1718 Cr Total Income')",
+   "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/q1fy25_presentation.pdf"
+  },
+  {
+   "doc": "Ola Electric Mobility Ltd, Red Herring Prospectus",
+   "period": "26 Jul 2024",
+   "pages": "Contents, PDF p. 4; Risk Factors, p. 37 (PDF p. 41); Objects of the Offer, p. 124 (PDF p. 128)",
+   "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/ola_electric_mobility_limited_rhp_unsigned.pdf"
+  },
+  {
+   "doc": "Ola Electric Mobility, Q1 FY26 Shareholders' Letter",
+   "period": "14 Jul 2025",
+   "pages": "p. 9 (FY26 guidance)",
+   "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/financials/fy26/q1/Ola_Electric_Mobility_Limited_Q1_FY26_Shareholders_Letter.pdf"
+  },
+  {
+   "doc": "Ola Electric Mobility, Q2 FY26 Shareholders' Letter",
+   "period": "Nov 2025",
+   "pages": "PDF p. 7 (guidance cut)",
+   "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/financials/fy26/q2/Ola_Electric_Mobility_Limited_Q2_FY26_Shareholders_Letter.pdf"
+  },
+  {
+   "doc": "Ola Electric Mobility, Q3 FY26 earnings call transcript",
+   "period": "13 Feb 2026",
+   "pages": "PDF p. 2 (reasons for lower sales)",
+   "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/financials/fy26/q3/Ola_Electric_Mobility_Limited_Earnings_Call_Transcript_Q3_FY26.pdf"
+  },
+  {
+   "doc": "Ola Electric Mobility, Q4 FY26 earnings call transcript",
+   "period": "May 2026",
+   "pages": "p. 2 (FY26 revenue, deliveries); p. 3 (forward-looking statement); p. 6 (2.5 GWh)",
+   "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/financials/fy26/q4/Ola_Electric_Mobility_Limited_Earnings_Call_Transcript_Q4_FY26.pdf"
+  },
+  {
+   "doc": "Ola Electric Mobility Ltd, audited consolidated annual results",
+   "period": "Year ended 31 Mar 2026",
+   "pages": "PDF p. 1 (Independent Auditor's Report)",
+   "link": ""
+  },
+  {
+   "doc": "Ola Electric Mobility Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Contents, PDF p. 3; Board's Report, p. 24; Independent Auditor's Report, p. 148 (PDF p. 149)",
+   "link": "https://cdn.olaelectric.com/sites/evdp/pages/investor/financials/fy26/OLA_Electric_Mobility_Limited_FY26_Annual_Report.pdf"
+  },
+  {
+   "doc": "ICRA rating rationale for Ola Electric Technologies Pvt Ltd (subsidiary); Ola Electric Mobility's NSE intimation",
+   "period": "28 Apr 2026; 29 Apr 2026",
+   "pages": "Headings only; no grade discussed",
+   "link": ""
+  },
+  {
+   "doc": "Kaynes Technology India Ltd, earnings call transcripts",
+   "period": "16 May 2025; 31 Jul 2025; 6 Feb 2026",
+   "pages": "31 Jul 2025: pp. 5-6; 6 Feb 2026: pp. 7, 10",
+   "link": "https://www.kaynestechnology.co.in/doc/Regulation-46-of-sebi-lodr-regulation/Earnings%20Call%20Transcript%2031.07.2025.pdf"
+  },
+  {
+   "doc": "Kaynes Technology India Ltd, management TV interviews (CNBC; ET Now)",
+   "period": "18 Dec 2025; 25 Mar 2026",
+   "pages": "FY26 revenue target",
+   "link": ""
+  },
+  {
+   "doc": "Kaynes Technology India Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Consolidated cash flow statement, PDF p. 239",
+   "link": "https://www.kaynestechnology.co.in/doc/Regulation-46-of-sebi-lodr-regulation/2025-26.pdf"
+  },
+  {
+   "doc": "Kaynes Technology India Ltd, Regulation 30 intimations (900 modules shipped; plant inauguration)",
+   "period": "15 Oct 2025; 31 Mar 2026",
+   "pages": "PDF p. 2; p. 1",
+   "link": "https://www.kaynestechnology.co.in/doc/Stock-Exchange-Disclosures/Disclosure-%20Inauguration%20of%20KSPL%20Sanand-1.pdf"
+  },
+  {
+   "doc": "Kaynes Technology India Ltd, Q1 FY27 and Q2 FY27 earnings call transcripts",
+   "period": "8 Aug 2026; 16 Nov 2026",
+   "pages": "p. 9; p. 5",
+   "link": "https://www.kaynestechnology.co.in/doc/Regulation-46-of-sebi-lodr-regulation/EarningsCallTranscript16Nov26.pdf"
+  },
+  {
+   "doc": "NSE bhavcopies, Kaynes Technology",
+   "period": "7 Oct 2025; 17 Nov 2026",
+   "pages": "",
+   "link": ""
+  },
+  {
+   "doc": "Trent Ltd, Press Release Q3 FY24 (chairman's comment)",
+   "period": "7 Feb 2024",
+   "pages": "PDF p. 4",
+   "link": ""
+  },
+  {
+   "doc": "Trent Ltd, Annual Reports",
+   "period": "FY2023-24, FY2024-25, FY2025-26",
+   "pages": "Zudio stores: PDF p. 78, p. 105, p. 119",
+   "link": ""
+  },
+  {
+   "doc": "SEBI, final order in the matter of Baap of Chart (WTM/AS/MIRSD/MIRSD-SEC-6/31009/2024-25)",
+   "period": "2 Dec 2024",
+   "pages": "pp. 33-35, 41, 43",
+   "link": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1733151002336_1.pdf"
+  },
+  {
+   "doc": "SEBI, press release PR No. 22/2024: study of individual F&O traders",
+   "period": "23 Sep 2024 (study period FY22-FY24)",
+   "pages": "p. 1",
+   "link": "https://www.sebi.gov.in/sebi_data/attachdocs/sep-2024/1727086965496.pdf"
+  },
+  {
+   "doc": "Berkshire Hathaway Inc., Chairman's letter to shareholders for 2000",
+   "period": "dated 28 Feb 2001",
+   "pages": "printed p. 18",
+   "link": "https://www.berkshirehathaway.com/2000ar/2000letter.pdf"
+  },
+  {
+   "doc": "Daniel Kahneman, Thinking, Fast and Slow",
+   "period": "2011",
+   "pages": "ch. 5 'Cognitive Ease', section 'Illusions of Truth'",
+   "link": ""
+  },
+  {
+   "doc": "Tata Motors Passenger Vehicles Ltd, Annual Report (for the challenge)",
+   "period": "FY2025-26",
+   "pages": "Consolidated results: open them yourself",
+   "link": ""
+  }
+ ],
+ "closer": {
+  "hi": "Kahani sabke paas hai. Proof filing mein hai.",
+  "en": "Everyone has a story. The proof is in the filing."
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "label": "Four Messages, One Company",
+   "pic": "pic14"
+  },
+  {
+   "t": 144,
+   "label": "Lesson 2's Answer Was in the Reports",
+   "pic": "cut19"
+  },
+  {
+   "t": 331,
+   "label": "The Evidence Ladder, and Where AI Sits",
+   "pic": "fa22"
+  },
+  {
+   "t": 444,
+   "label": "One Number, Every Level; Where Filings Live",
+   "pic": "pic19"
+  },
+  {
+   "t": 594,
+   "label": "Audited or Reviewed? The Wedding Card",
+   "pic": "cut84"
+  },
+  {
+   "t": 764,
+   "label": "What Ola Said: Guidance and the RHP",
+   "pic": "cut86"
+  },
+  {
+   "t": 922,
+   "label": "What Happened: Ola, Trent, the Track Record",
+   "pic": "pic31"
+  },
+  {
+   "t": 1100,
+   "label": "Inside the Annual Report; Three Questions",
+   "pic": "pic35"
+  },
+  {
+   "t": 1257,
+   "label": "SEBI's Baap of Chart Order",
+   "pic": "pic28"
+  },
+  {
+   "t": 1405,
+   "label": "True, but Not Yet: Kaynes' Chip Plant",
+   "pic": "pic21"
+  },
+  {
+   "t": 1620,
+   "label": "Check It with AI; Your Challenge",
+   "pic": "pic22"
+  },
+  {
+   "t": 1778,
+   "label": "Module 1 Revised, and What's Next",
+   "pic": "pic30"
+  }
+ ],
+ "duration": 1922,
+ "pics": {
+  "cut01": {
+   "src": "img/l3/cut01.webp",
+   "w": 509,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A podium microphone: the CEO's post"
+  },
+  "cut02": {
+   "src": "img/l3/cut02.webp",
+   "w": 600,
+   "h": 508,
+   "kind": "cutout",
+   "alt": "A megaphone: a claim repeated everywhere"
+  },
+  "cut03": {
+   "src": "img/l3/cut03.webp",
+   "w": 600,
+   "h": 535,
+   "kind": "cutout",
+   "alt": "A stack of analyst research notes"
+  },
+  "cut04": {
+   "src": "img/l3/cut04.webp",
+   "w": 600,
+   "h": 406,
+   "kind": "cutout",
+   "alt": "A red-and-gold wedding card: the plan, the card"
+  },
+  "cut05": {
+   "src": "img/l3/cut05.webp",
+   "w": 600,
+   "h": 406,
+   "kind": "cutout",
+   "alt": "A fan of wedding photos: what really happened"
+  },
+  "cut06": {
+   "src": "img/l3/cut06.webp",
+   "w": 600,
+   "h": 425,
+   "kind": "cutout",
+   "alt": "An electric scooter (illustration, no brand)"
+  },
+  "cut07": {
+   "src": "img/l3/cut07.webp",
+   "w": 418,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A paper shopping bag: more stores"
+  },
+  "cut10": {
+   "src": "img/l3/cut10.webp",
+   "w": 372,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A roadside milestone stone"
+  },
+  "cut12": {
+   "src": "img/l3/cut12.webp",
+   "w": 423,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A toy rocket: the story takes off"
+  },
+  "cut14": {
+   "src": "img/l3/cut14.webp",
+   "w": 402,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "An empty executive chair: the CEO"
+  },
+  "cut15": {
+   "src": "img/l3/cut15.webp",
+   "w": 600,
+   "h": 421,
+   "kind": "cutout",
+   "alt": "An open storybook: the company's story"
+  },
+  "cut16": {
+   "src": "img/l3/cut16.webp",
+   "w": 515,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "An evidence bag: only proof"
+  },
+  "cut17": {
+   "src": "img/l3/cut17.webp",
+   "w": 600,
+   "h": 562,
+   "kind": "cutout",
+   "alt": "A fountain pen, about to sign"
+  },
+  "cut18": {
+   "src": "img/l3/cut18.webp",
+   "w": 181,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A traffic signal on amber: a warning"
+  },
+  "cut19": {
+   "src": "img/l3/cut19.webp",
+   "w": 299,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A long paper bill: may come, not certain yet"
+  },
+  "cut20": {
+   "src": "img/l3/cut20.webp",
+   "w": 478,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A TV camera: the media"
+  },
+  "cut23": {
+   "src": "img/l3/cut23.webp",
+   "w": 374,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A filing cabinet: the filings"
+  },
+  "cut24": {
+   "src": "img/l3/cut24.webp",
+   "w": 448,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A presentation screen: the company's slides"
+  },
+  "cut25": {
+   "src": "img/l3/cut25.webp",
+   "w": 600,
+   "h": 312,
+   "kind": "cutout",
+   "alt": "A conference speakerphone: the concall"
+  },
+  "cut26": {
+   "src": "img/l3/cut26.webp",
+   "w": 600,
+   "h": 182,
+   "kind": "cutout",
+   "alt": "Rating stars: an expert's opinion"
+  },
+  "cut27": {
+   "src": "img/l3/cut27.webp",
+   "w": 309,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A small desktop robot: the AI"
+  },
+  "cut30": {
+   "src": "img/l3/cut30.webp",
+   "w": 514,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A money plant with coins: other income, such as interest"
+  },
+  "cut35": {
+   "src": "img/l3/cut35.webp",
+   "w": 600,
+   "h": 437,
+   "kind": "cutout",
+   "alt": "A thick offer document: the IPO prospectus"
+  },
+  "cut36": {
+   "src": "img/l3/cut36.webp",
+   "w": 178,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A battery cell: GWh measures battery-making capacity"
+  },
+  "cut37": {
+   "src": "img/l3/cut37.webp",
+   "w": 600,
+   "h": 440,
+   "kind": "cutout",
+   "alt": "A caution barrier: the auditor's warning"
+  },
+  "cut42": {
+   "src": "img/l3/cut42.webp",
+   "w": 600,
+   "h": 512,
+   "kind": "cutout",
+   "alt": "A bike odometer"
+  },
+  "cut43": {
+   "src": "img/l3/cut43.webp",
+   "w": 318,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A new tyre, not yet fitted: promised, not done"
+  },
+  "cut44": {
+   "src": "img/l3/cut44.webp",
+   "w": 600,
+   "h": 282,
+   "kind": "cutout",
+   "alt": "A bike service booklet: where is it written?"
+  },
+  "cut45": {
+   "src": "img/l3/cut45.webp",
+   "w": 600,
+   "h": 492,
+   "kind": "cutout",
+   "alt": "A coin pouch: what do they gain?"
+  },
+  "cut50": {
+   "src": "img/l3/cut50.webp",
+   "w": 600,
+   "h": 457,
+   "kind": "cutout",
+   "alt": "A factory machine: capacity"
+  },
+  "cut53": {
+   "src": "img/l3/cut53.webp",
+   "w": 341,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A raised hand: stop right there"
+  },
+  "cut54": {
+   "src": "img/l3/cut54.webp",
+   "w": 398,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A clipboard checklist: still to come? When, how much?"
+  },
+  "cut56": {
+   "src": "img/l3/cut56.webp",
+   "w": 270,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A parrot: what is repeated starts to feel true"
+  },
+  "cut66": {
+   "src": "img/l3/cut66.webp",
+   "w": 600,
+   "h": 408,
+   "kind": "cutout",
+   "alt": "A stack of wedding cards, printed again"
+  },
+  "cut67": {
+   "src": "img/l3/cut67.webp",
+   "w": 600,
+   "h": 359,
+   "kind": "cutout",
+   "alt": "A chip module: chip packaging (OSAT)"
+  },
+  "cut68": {
+   "src": "img/l3/cut68.webp",
+   "w": 600,
+   "h": 502,
+   "kind": "cutout",
+   "alt": "A folded photo: only the winning half shows"
+  },
+  "cut69": {
+   "src": "img/l3/cut69.webp",
+   "w": 600,
+   "h": 425,
+   "kind": "cutout",
+   "alt": "Casino chips: a little money, a big bet"
+  },
+  "cut70": {
+   "src": "img/l3/cut70.webp",
+   "w": 600,
+   "h": 416,
+   "kind": "cutout",
+   "alt": "An ID card on a lanyard: check the registration"
+  },
+  "cut71": {
+   "src": "img/l3/cut71.webp",
+   "w": 534,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A gramophone: heard again and again"
+  },
+  "cut72": {
+   "src": "img/l3/cut72.webp",
+   "w": 600,
+   "h": 471,
+   "kind": "cutout",
+   "alt": "A typed letter"
+  },
+  "cut76": {
+   "src": "img/l3/cut76.webp",
+   "w": 538,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A stack of old files: the AGR demands"
+  },
+  "cut77": {
+   "src": "img/l3/cut77.webp",
+   "w": 593,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "An accountant checking a ledger: the auditor"
+  },
+  "cut78": {
+   "src": "img/l3/cut78.webp",
+   "w": 600,
+   "h": 120,
+   "kind": "cutout",
+   "alt": "Two ropes in a tight knot: a merger under strain"
+  },
+  "cut79": {
+   "src": "img/l3/cut79.webp",
+   "w": 600,
+   "h": 292,
+   "kind": "cutout",
+   "alt": "A sinking paper boat: money lost"
+  },
+  "cut80": {
+   "src": "img/l3/cut80.webp",
+   "w": 324,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A ring light and phone: a YouTube video"
+  },
+  "cut81": {
+   "src": "img/l3/cut81.webp",
+   "w": 462,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "The robot reading a thick report: AI is as firm as the document it read"
+  },
+  "cut82": {
+   "src": "img/l3/cut82.webp",
+   "w": 600,
+   "h": 536,
+   "kind": "cutout",
+   "alt": "A notice board: the company's corporate announcements"
+  },
+  "cut83": {
+   "src": "img/l3/cut83.webp",
+   "w": 600,
+   "h": 399,
+   "kind": "cutout",
+   "alt": "A closed folder with glasses: a review, a lighter check"
+  },
+  "cut84": {
+   "src": "img/l3/cut84.webp",
+   "w": 600,
+   "h": 309,
+   "kind": "cutout",
+   "alt": "An open folder full of flags: a full audit"
+  },
+  "cut85": {
+   "src": "img/l3/cut85.webp",
+   "w": 600,
+   "h": 453,
+   "kind": "cutout",
+   "alt": "Draft pages marked in red: the draft prospectus"
+  },
+  "cut86": {
+   "src": "img/l3/cut86.webp",
+   "w": 600,
+   "h": 417,
+   "kind": "cutout",
+   "alt": "Binoculars: a forward-looking statement"
+  },
+  "cut87": {
+   "src": "img/l3/cut87.webp",
+   "w": 600,
+   "h": 468,
+   "kind": "cutout",
+   "alt": "A man walking his dog: the price follows the business"
+  },
+  "cut88": {
+   "src": "img/l3/cut88.webp",
+   "w": 600,
+   "h": 385,
+   "kind": "cutout",
+   "alt": "A crumpled loss chart: the loss that was hidden"
+  },
+  "cut90": {
+   "src": "img/l3/cut90.webp",
+   "w": 600,
+   "h": 462,
+   "kind": "cutout",
+   "alt": "A test board: customer validation"
+  },
+  "fa04": {
+   "src": "img/l3/fa04.webp",
+   "w": 600,
+   "h": 471,
+   "kind": "cutout",
+   "alt": "A closed annual report"
+  },
+  "fa06": {
+   "src": "img/l3/fa06.webp",
+   "w": 317,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A smartphone"
+  },
+  "fa21": {
+   "src": "img/l3/fa21.webp",
+   "w": 600,
+   "h": 587,
+   "kind": "cutout",
+   "alt": "A rubber stamp: audited"
+  },
+  "fa22": {
+   "src": "img/l3/fa22.webp",
+   "w": 246,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A wooden ladder: the evidence ladder"
+  },
+  "fa27": {
+   "src": "img/l3/fa27.webp",
+   "w": 600,
+   "h": 307,
+   "kind": "cutout",
+   "alt": "A folded newspaper: the headline"
+  },
+  "fa29": {
+   "src": "img/l3/fa29.webp",
+   "w": 600,
+   "h": 312,
+   "kind": "cutout",
+   "alt": "A judge's gavel: the regulator's order"
+  },
+  "vwr04": {
+   "src": "img/l3/vwr04.webp",
+   "w": 501,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A viewer working at his laptop"
+  },
+  "vwr08": {
+   "src": "img/l3/vwr08.webp",
+   "w": 439,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "An excited viewer with his phone: a new IPO!"
+  },
+  "vwr12": {
+   "src": "img/l3/vwr12.webp",
+   "w": 450,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A viewer checking a page with a magnifier"
+  },
+  "vwr13": {
+   "src": "img/l3/vwr13.webp",
+   "w": 347,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A viewer typing on his phone"
+  },
+  "vwr21": {
+   "src": "img/l3/vwr21.webp",
+   "w": 373,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A viewer writing in his notebook"
+  },
+  "pic02": {
+   "src": "img/l3/pic02.webp",
+   "small": "img/l3/pic02-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A doctor at his desk: the doctor's opinion"
+  },
+  "pic07": {
+   "src": "img/l3/pic07.webp",
+   "small": "img/l3/pic07-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A second-hand bike and its seller"
+  },
+  "pic08": {
+   "src": "img/l3/pic08.webp",
+   "small": "img/l3/pic08-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A construction site for a new plant: capex"
+  },
+  "pic10": {
+   "src": "img/l3/pic10.webp",
+   "small": "img/l3/pic10-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A bright fashion store interior"
+  },
+  "pic11": {
+   "src": "img/l3/pic11.webp",
+   "small": "img/l3/pic11-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "An empty road to the horizon: from plant to profit, a long road"
+  },
+  "pic14": {
+   "src": "img/l3/pic14.webp",
+   "small": "img/l3/pic14-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A family breakfast table with four phones: four messages, one company"
+  },
+  "pic16": {
+   "src": "img/l3/pic16.webp",
+   "small": "img/l3/pic16-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Two telecom towers under one storm"
+  },
+  "pic18": {
+   "src": "img/l3/pic18.webp",
+   "small": "img/l3/pic18-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A wedding reception lawn before the guests"
+  },
+  "pic19": {
+   "src": "img/l3/pic19.webp",
+   "small": "img/l3/pic19-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A row of parked electric scooters"
+  },
+  "pic21": {
+   "src": "img/l3/pic21.webp",
+   "small": "img/l3/pic21-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "An empty plot marked with pegs: true, but not yet"
+  },
+  "pic22": {
+   "src": "img/l3/pic22.webp",
+   "small": "img/l3/pic22-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A workbench with a laptop: AI Workbench 3"
+  },
+  "pic24": {
+   "src": "img/l3/pic24.webp",
+   "small": "img/l3/pic24-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A small press printing wedding cards"
+  },
+  "pic25": {
+   "src": "img/l3/pic25.webp",
+   "small": "img/l3/pic25-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A chip-packaging cleanroom"
+  },
+  "pic27": {
+   "src": "img/l3/pic27.webp",
+   "small": "img/l3/pic27-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A phone lighting up with tips at night"
+  },
+  "pic28": {
+   "src": "img/l3/pic28.webp",
+   "small": "img/l3/pic28-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A home trading desk at night"
+  },
+  "pic29": {
+   "src": "img/l3/pic29.webp",
+   "small": "img/l3/pic29-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A car assembly line (no brand)"
+  },
+  "pic30": {
+   "src": "img/l3/pic30.webp",
+   "small": "img/l3/pic30-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A study desk with a laptop in the evening"
+  },
+  "pic31": {
+   "src": "img/l3/pic31.webp",
+   "small": "img/l3/pic31-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A busy two-wheeler service workshop"
+  },
+  "pic32": {
+   "src": "img/l3/pic32.webp",
+   "small": "img/l3/pic32-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A roadside newspaper stall"
+  },
+  "pic33": {
+   "src": "img/l3/pic33.webp",
+   "small": "img/l3/pic33-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A family planning a wedding: guidance is a plan"
+  },
+  "pic35": {
+   "src": "img/l3/pic35.webp",
+   "small": "img/l3/pic35-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "An annual report lying open on a table"
+  },
+  "veo01": {
+   "src": "img/l3/veo01.webp",
+   "small": "img/l3/veo01-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A man with tea on his balcony, early morning"
+  },
+  "veo02": {
+   "src": "img/l3/veo02.webp",
+   "small": "img/l3/veo02-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Scooters in city traffic"
+  },
+  "kahneman": {
+   "src": "img/l3/kahneman.webp",
+   "w": 505,
+   "h": 600,
+   "kind": "portrait",
+   "alt": "Daniel Kahneman",
+   "credit": "Daniel Kahneman · Photo: NRKbeta / Eirik Solheim, CC BY-SA"
+  }
+ },
+ "hero": {
+  "pic": "pic14",
+  "t": 33
+ },
+ "extraPics": {
+  "takeaways": [
+   "fa22",
+   "fa04"
+  ],
+  "workbench": "cut81",
+  "prompts": "vwr13",
+  "exercises": "vwr04",
+  "homework": "vwr21",
+  "challenge": "pic29",
+  "quiz": "vwr12",
+  "sources": "fa04",
+  "recap": "cut37"
+ },
+ "extraWatch": {
+  "takeaways": 1568,
+  "workbench": 1636,
+  "prompts": 1641,
+  "exercises": 1833,
+  "homework": 1785,
+  "challenge": 1730,
+  "recap": 143
+ }
+}
