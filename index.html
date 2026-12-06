@@ -518,6 +518,48 @@ html:is(:lang(gu),:lang(mr),:lang(bn)) body *{letter-spacing:0!important}
 html:is(:lang(gu),:lang(mr),:lang(bn)) body{line-height:1.7}
 html:is(:lang(gu),:lang(mr),:lang(bn)) :is(h1,h2,h3){line-height:1.28}
 </style>
+<style id="herox">
+@font-face{font-family:Anton;src:url(fonts/anton-latin.woff) format("woff");font-display:swap}
+.xban{display:none}
+.xn{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.004em;line-height:.93;margin:0;color:#fff}
+.xn .ai{color:#3DDC84}
+.xeb{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#C9D4B8;font-size:15px}
+.xeb i{font-style:normal;color:#FFD21F}
+.xbox{display:inline-block;background:#FFD21F;color:#111;font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1.05;padding:.36em .55em .3em}
+.xurl{font:600 15px/1.3 var(--sans);color:#E9E4D8}.xurl b{color:#FFD21F;font-weight:600}
+/* ---------- A + C: full-width banner ---------- */
+html[data-hero=A] .xban,html[data-hero=C] .xban{display:block}
+html[data-hero=A] .pband,html[data-hero=A] .h1box,html[data-hero=C] .pband,html[data-hero=C] .h1box{display:none}
+section.xban{position:relative;overflow:hidden;background:#22251b;color:#fff;padding:0}
+.xban picture,.xban img{position:absolute;inset:0;width:100%;height:100%}
+.xban img{object-fit:cover;object-position:78% 32%}
+.xban:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,20,15,.96) 0%,rgba(18,20,15,.85) 38%,rgba(18,20,15,.15) 66%,rgba(18,20,15,0) 80%)}
+.xban .in{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;min-height:520px;padding:24px var(--pad) 26px}
+.xban h1{font-size:clamp(46px,13.5vw,62px)}
+.xban .h2{font-size:clamp(28px,8vw,36px);margin-top:2px}
+.xban .xbox{font-size:15px;align-self:flex-start;margin-top:6px}
+.xcta{display:none;gap:10px;flex-wrap:wrap;margin-top:8px}
+html[data-hero=C] .xcta{display:flex}
+.xcta a{display:inline-flex;align-items:center;gap:9px;min-height:50px;padding:8px 20px;border-radius:999px;font:600 16px/1.2 var(--sans);text-decoration:none}
+.xcta .p{background:#FF0000;color:#fff}.xcta .s{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+.xcta svg{width:22px;height:16px}
+html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30px);max-height:none}
+@media (min-width:1000px){
+ .xban img{object-position:100% 30%}
+ .xban:after{background:linear-gradient(90deg,#22251b 0%,#22251b 30%,rgba(34,37,27,.86) 40%,rgba(34,37,27,.25) 56%,rgba(34,37,27,0) 66%),linear-gradient(0deg,rgba(14,15,11,.45) 0%,rgba(14,15,11,0) 35%)}
+ .xban .in{min-height:clamp(380px,31vw,470px);justify-content:center;padding:40px var(--pad);max-width:1440px;margin:0 auto}
+ .xban h1{font-size:clamp(76px,6.6vw,104px)}
+ .xban .h2{font-size:clamp(44px,3.8vw,60px)}
+ .xban .xeb{font-size:18px}
+ .xban .xbox{font-size:clamp(19px,1.5vw,24px)}
+ .xurl{font-size:17px}
+ html[data-hero=C] .xban .in{min-height:0;justify-content:flex-start;padding:50px var(--pad) 34px}
+ html[data-hero=C] .xban img{object-position:100% 42%}
+ html[data-hero=A] .hgrid,html[data-hero=C] .hgrid{grid-template-areas:"creed screen";grid-template-rows:auto}
+ html[data-hero=A] .hero,html[data-hero=C] .hero{padding-top:44px}
+}
+</style>
+<script>document.documentElement.dataset.hero='C'</script>
 <script src="lang.js"></script>
 </head>
 <body>
@@ -527,11 +569,17 @@ html:is(:lang(gu),:lang(mr),:lang(bn)) :is(h1,h2,h3){line-height:1.28}
     <a class="hsub" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener" aria-label="Subscribe on YouTube"><span><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg><b>Subscribe</b></span></a>
   </header>
   <nav class="chips" id="chips" aria-label="On this page">
-    <a href="#watch" class="on"><span>Watch</span></a><a href="#method"><span>Method</span></a><a href="#shows"><span>Shows</span></a><a href="#scale"><span>SCALE</span></a><a href="#course"><span>Course</span></a><a href="#about"><span>About</span></a>
+    <a href="#watch" class="on"><span>Watch</span></a><a href="#method"><span>Method</span></a><a href="#shows"><span>Shows</span></a><a href="#scale"><span>SCALE</span></a><a href="#course"><span>Fundamental Analysis with AI</span></a><a href="#about"><span>About</span></a>
   </nav>
 </div>
 
 <main>
+<section class="xban" aria-label="Prompt 2 Profit"><picture><source media="(min-width:1000px)" srcset="img/desk-1600.webp"><img src="img/desk-900.webp" width="900" height="600" alt="Apurv Raj reading a company's annual report at his desk" fetchpriority="high"></picture>
+<div class="in"><div class="xeb">Apurv Raj <i>·</i> Prompt 2 Profit</div>
+<h1 class="xn">The filing first.</h1><p class="xn h2" data-tu>Then <span class="ai">AI</span>. Then you.</p>
+<span class="xbox">Indian companies, researched from their own filings</span>
+<div class="xcta"><a class="p" href="#stepper"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Watch the latest episode</a><a class="s" href="#course">Start the Fundamental Analysis with AI course</a></div>
+<div class="xurl"><b>YouTube</b> @Prompt2Profit-AR</div></div></section>
 <section class="hero" id="watch" data-chip="watch"><div class="wrap hgrid">
   <div class="pband">
     
@@ -583,7 +631,7 @@ html:is(:lang(gu),:lang(mr),:lang(bn)) :is(h1,h2,h3){line-height:1.28}
     <li><a href="#shows"><span><span class="q" lang="hi-Latn">Ek company ka deep dive dikhaiye</span><span class="gloss">Show me a company deep dive</span></span><span class="rd" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></li>
     <li><a href="#prompt"><span><span class="q" lang="hi-Latn">Ek prompt dijiye, khud chala ke dekhun</span><span class="gloss">Give me a prompt to try</span></span><span class="rd" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></li>
   </ul>
-  <p class="counts" data-tu><b>27</b> long-form videos · <b>3</b> shows · <b>3</b> course lessons live</p>
+  <p class="counts" data-tu><b>27</b> long-form videos · <b>3</b> shows · <b>3</b> Fundamental Analysis with AI lessons live</p>
 </div></section>
 
 <section class="method" id="method" data-chip="method"><div class="wrap">
@@ -671,8 +719,8 @@ html:is(:lang(gu),:lang(mr),:lang(bn)) :is(h1,h2,h3){line-height:1.28}
 
 <section class="course" id="course" data-chip="course"><div class="wrap">
   <div>
-    <p class="eyebrow">The course · Module 1</p>
-    <h2>Fundamental Analysis with AI</h2>
+    <p class="eyebrow">Module 1</p>
+    <h2>Fundamental Analysis with AI Course</h2>
     <p class="lede">A lesson-by-lesson course on reading a business through its own filings, with AI as your research assistant.</p>
     <ol class="season">
       <li id="l0"><a href="https://youtu.be/2FYqasqu1E4" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/2FYqasqu1E4.webp" width="768" height="432" alt=""></span><span><span class="code">L0 · INTRODUCTION</span><b class="tl">Series introduction</b><small class="ph-hide">ROCE, P/E, annual reports, and how AI fits in</small></span><span class="go" aria-hidden="true">›</span></a></li>
