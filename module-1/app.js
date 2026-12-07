@@ -9,7 +9,7 @@
   var MODULE = {
     number: 1,
     title: "Where returns come from",
-    intro: "Three lessons on what you really own when you buy a share, where your return comes from, how money is lost for good, and how to tell evidence from noise.",
+    intro: "After these three lessons you can tell what you really own in a share, where your return will come from, how money is lost for good, and which evidence to trust.",
     hero: { src: "img/m1/mod01.webp", small: "img/m1/mod01-s.webp", w: 1200, h: 1200, kind: "photo", alt: "Module 1 picture from the course map: a small shop on a desk" },
     lessons: [
       { id: "l1", ready: true, thumb: { src: "img/m1/l1-thumb.webp", w: 640, h: 360, kind: "thumb", alt: "Lesson 1 video thumbnail: ₹1.28 lakh vs ₹17" } },
