@@ -24,6 +24,12 @@
   root.setAttribute("lang", L.html);
   root.classList.add("l-" + code);
   if (code !== "en") root.classList.add("i18n-wait");
+  /* search: a ?lang= address is its own language version (the page lists them as hreflang alternates), so its
+     canonical points at itself rather than at the English page */
+  if (q && code !== "en") {
+    var canon = document.querySelector('link[rel="canonical"]');
+    if (canon) canon.setAttribute("href", canon.getAttribute("href").split("?")[0] + "?lang=" + code);
+  }
 
   /* ---------- the dictionary ---------- */
   var EXACT = {}, PATS = [];

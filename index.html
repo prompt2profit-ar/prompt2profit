@@ -17,8 +17,20 @@
 <meta name="twitter:image" content="https://prompt2profit.apurvraj.com/img/og-card.jpg">
 <meta name="theme-color" content="#0E1310">
 <link rel="icon" href="img/avatar.png">
+<link rel="canonical" href="https://prompt2profit.apurvraj.com/">
+<link rel="alternate" hreflang="en" href="https://prompt2profit.apurvraj.com/">
+<link rel="alternate" hreflang="hi-Latn" href="https://prompt2profit.apurvraj.com/?lang=hl">
+<link rel="alternate" hreflang="gu" href="https://prompt2profit.apurvraj.com/?lang=gu">
+<link rel="alternate" hreflang="mr" href="https://prompt2profit.apurvraj.com/?lang=mr">
+<link rel="alternate" hreflang="bn" href="https://prompt2profit.apurvraj.com/?lang=bn">
+<link rel="alternate" hreflang="x-default" href="https://prompt2profit.apurvraj.com/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Person","@id":"https://prompt2profit.apurvraj.com/#apurv","name":"Apurv Raj","url":"https://prompt2profit.apurvraj.com/","image":"https://prompt2profit.apurvraj.com/img/apurv.webp","sameAs":["https://www.youtube.com/@Prompt2Profit-AR","https://www.linkedin.com/in/apurvraj/"]},
+ {"@type":"WebSite","@id":"https://prompt2profit.apurvraj.com/#site","name":"Prompt 2 Profit","url":"https://prompt2profit.apurvraj.com/","inLanguage":["en","hi-Latn","gu","mr","bn"],"author":{"@id":"https://prompt2profit.apurvraj.com/#apurv"},"publisher":{"@id":"https://prompt2profit.apurvraj.com/#apurv"}}
+]}
+</script>
 <link rel="preload" as="font" type="font/woff2" href="fonts/spectral-700.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/plex-sans-400.woff2" crossorigin>
-<link rel="preload" as="image" href="img/apurv.webp">
 <style id="selfhosted">
 /* Self-hosted fonts (OFL, fonts/). Switched on by fetch_fonts.py once the files are in place. */
 @font-face{font-family:Spectral;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/spectral-700.woff2) format("woff2")}
@@ -92,7 +104,7 @@ section{padding:24px 0}
 
 /* ===== HERO ===== */
 .hero{padding:14px 0 20px;position:relative}
-.hgrid{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"band" "h1" "screen" "creed";gap:14px}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"band" "h1" "screen" "creed" "doors";gap:14px}
 /* the host portrait band */
 .pband{grid-area:band;position:relative;overflow:hidden;border-radius:20px;min-height:228px;display:flex;align-items:flex-end;background:radial-gradient(120% 140% at 85% 30%,#3B433D 0,#262C28 48%,#151916 100%);color:var(--ivory);box-shadow:0 18px 40px -24px rgba(14,19,16,.7)}
 .pband img{position:absolute;right:-4%;bottom:0;height:100%;width:auto;max-width:none;aspect-ratio:1;object-fit:cover;object-position:50% 20%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 26%);mask-image:linear-gradient(90deg,transparent 0,#000 26%)}
@@ -140,10 +152,10 @@ section{padding:24px 0}
 .status{display:inline-flex;align-items:center;min-height:48px;text-decoration:none;margin-top:6px}
 .status span{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--paper);border-radius:14px;padding:7px 13px 7px 10px;font-size:13.5px;font-weight:600;line-height:1.35}
 .status svg{width:16px;height:16px;flex:none}
-.hero .side-act{display:none}
+.hero .side-act{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
 
 /* ===== DOORS ===== */
-.doors{padding:4px 0 18px}
+.doors{grid-area:doors;padding:4px 0 0}
 .doorlist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line2)}
 .doorlist li{border-bottom:1px solid var(--line2)}
 .doorlist a{display:grid;grid-template-columns:minmax(0,1fr) 48px;gap:14px;align-items:center;padding:10px 0;text-decoration:none;min-height:48px}
@@ -202,6 +214,10 @@ section{padding:24px 0}
 .tbtn .ic{position:absolute;right:12px;top:50%;margin-top:-18px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:1.5px solid #3A473E;color:#C9C3B2}
 .tbtn .ic svg{width:17px;height:17px}
 .tu{display:block;font-size:14.5px;color:#C9C3B2;margin:4px 0 0}
+/* W10: the long share counts shrink to their tile instead of running into the flip icon */
+.tiles .tbtn{container-type:inline-size}
+.tiles .tbtn mark{font-size:min(28px,calc(100cqw / 9.4));white-space:nowrap}
+.cmp{margin:2px 2px 0;font:500 13.5px/1.45 var(--mono);color:var(--mint)}
 .tcard.src{background:#F4EEDF;color:#17160F;border-color:#F4EEDF}
 .tcard.src .tk{color:#1E7A4B}
 .tcard.src p{font-size:15px;margin:0}
@@ -424,13 +440,10 @@ section{padding:24px 0}
   .guide button[aria-current=true] .gt{box-shadow:0 0 0 2px var(--green)}
   .guide img{width:100%;height:100%;object-fit:cover}
   .guide small{display:block;font:500 12px/1.3 var(--mono);letter-spacing:.05em;text-transform:uppercase;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .doors{padding:0 0 64px}
-  .doors .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:48px;align-items:start}
-  .doorlist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:0;gap:14px}
-  .doorlist li{border:1px solid var(--line2);border-radius:16px}
-  .doorlist a{height:100%;padding:18px 18px 18px 20px;align-items:end}
+  .doors{align-self:start;padding:6px 0 0}
+  .doorlist a{padding:14px 0}
   .doorlist .q{font-size:22px}
-  .counts{grid-column:1/-1;margin:0}
+  .counts{margin:14px 0 0}
   .method-head,.shows-head,.scale-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end}
   .steps{grid-template-columns:1.3fr 1.15fr .85fr 1fr;align-items:stretch}
   .sh{grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr) 56px;grid-template-areas:"nm tg rd";gap:32px;padding:26px 0}
@@ -511,7 +524,21 @@ html.i18n-wait body{opacity:0}
 .lstrip .ls-x{margin-left:auto;background:none;box-shadow:none;font-size:22px;color:var(--forest);padding:0 8px}
 .lp-s{display:none}
 @media(max-width:560px){.lp-btn .lp-cur,.lp-btn .ch{display:none}.lp-s{display:inline;font:600 13px/1 var(--sans)}.lp-btn{padding:0 9px 0 8px;gap:5px}.ls-k span{display:none}.hsub span{padding:0 11px 0 9px}}
-@media(max-width:420px){.hsub span b{display:none}.hsub span{padding:0 10px}.wm b{font-size:18.5px}}
+.hvis{display:none;align-items:center;min-height:48px;padding:0 6px;text-decoration:none}
+.hvis span{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 13px 0 10px;border-radius:999px;font-size:14px;font-weight:600;color:var(--ivory);box-shadow:inset 0 0 0 1.5px #4A564D}
+.hvis .yti{width:20px;height:14px}
+.hvis:hover span{box-shadow:inset 0 0 0 1.5px #FF0000}
+@media(max-width:420px){.hsub{display:none}.hvis{display:inline-flex}.wm b{font-size:18.5px}}
+/* W17: language strip targets at least 44 px */
+.lstrip button{min-height:44px}
+.lstrip .ls-x{min-width:44px;padding:0}
+/* W16: on phones the first-visit strip sits at the foot of the hero, not under the header */
+.xban .lstrip{background:none;border:0;margin:4px calc(-1 * var(--pad)) 0}
+.xban .ls-in{padding:2px var(--pad) 0}
+.xban .ls-k{color:#C9D4B8}
+.xban .lstrip button{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
+.xban .lstrip button[aria-pressed="true"]{background:#F4EEDF;color:#0E1310;box-shadow:none}
+.xban .lstrip .ls-x{background:none;box-shadow:none;color:#F4EEDF}
 html.l-hl .gloss{display:none}
 html:lang(gu) body{--serif:Spectral,"Noto Serif Gujarati","Noto Sans Gujarati","Nirmala UI","Gujarati Sangam MN",serif;--sans:"IBM Plex Sans","Noto Sans Gujarati","Nirmala UI","Gujarati Sangam MN",system-ui,sans-serif;--mono:"IBM Plex Mono","Noto Sans Gujarati","Nirmala UI",monospace}
 html:lang(mr) body{--serif:Spectral,"Noto Serif Devanagari","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",serif;--sans:"IBM Plex Sans","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,sans-serif;--mono:"IBM Plex Mono","Noto Sans Devanagari","Nirmala UI",monospace}
@@ -557,7 +584,7 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
  .xurl{font-size:17px}
  html[data-hero=C] .xban .in{min-height:0;justify-content:flex-start;padding:50px var(--pad) 34px}
  html[data-hero=C] .xban img{object-position:100% 42%}
- html[data-hero=A] .hgrid,html[data-hero=C] .hgrid{grid-template-areas:"creed screen";grid-template-rows:auto}
+ html[data-hero=A] .hgrid,html[data-hero=C] .hgrid{grid-template-areas:"creed screen" "doors screen";grid-template-rows:auto 1fr}
  html[data-hero=A] .hero,html[data-hero=C] .hero{padding-top:44px}
 }
 </style>
@@ -569,6 +596,7 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
   <header class="hd">
     <a class="wm" href="#watch" aria-label="Prompt 2 Profit, back to top"><span class="logo" aria-hidden="true">P<i>2</i>P</span><b>Prompt <i>2</i> Profit</b></a>
     <a class="hsub" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener" aria-label="Subscribe on YouTube"><span><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg><b>Subscribe</b></span></a>
+    <a class="hvis" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener" aria-label="Visit YouTube channel"><span><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#FF0000"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#fff"/></svg><b>Visit</b></span></a>
   </header>
   <nav class="chips" id="chips" aria-label="On this page">
     <a href="#watch" class="on"><span>Watch</span></a><a href="#method"><span>Method</span></a><a href="#shows"><span>Shows</span></a><a href="#scale"><span>SCALE</span></a><a href="#course"><span>Fundamental Analysis with AI</span></a><a href="#about"><span>About</span></a>
@@ -581,11 +609,11 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
 <h1 class="xn">The filing first.</h1><p class="xn h2" data-tu>Then <span class="ai">AI</span>. Then you.</p>
 <span class="xbox">Indian companies, researched from their own filings</span>
 <div class="xcta"><a class="p" href="#stepper"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Watch the latest episode</a><a class="s" href="#course">Start the Fundamental Analysis with AI course</a></div>
-<div class="xurl"><b>YouTube</b> @Prompt2Profit-AR</div></div></section>
+<a class="xurl" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener"><b>YouTube</b> @Prompt2Profit-AR</a></div></section>
 <section class="hero" id="watch" data-chip="watch"><div class="wrap hgrid">
   <div class="pband">
     
-    <img src="img/apurv.webp" width="720" height="720" alt="Apurv Raj, host of Prompt 2 Profit" fetchpriority="high">
+    <img src="img/apurv.webp" width="720" height="720" alt="Apurv Raj, host of Prompt 2 Profit" loading="lazy">
     <p class="who"><span class="k">Your host</span><b>Prompt <i>2</i> Profit</b><span class="nm">Apurv Raj</span><small>For the thoughtful Indian investor</small></p>
   </div>
   <div class="h1box">
@@ -595,7 +623,7 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
   <div class="screen" id="stepper" role="region" aria-roledescription="episode guide" aria-label="Latest episodes">
     <div class="mwrap">
     <a class="media" id="media" href="https://www.youtube.com/watch?v=SlY49B9kPXs" target="_blank" rel="noopener" aria-describedby="ttl">
-      <img class="front" id="img0" src="img/t/SlY49B9kPXs.webp" width="768" height="432" alt="" fetchpriority="high" draggable="false">
+      <img class="front" id="img0" src="img/t/SlY49B9kPXs.webp" width="768" height="432" alt="" draggable="false">
       <img alt="" width="768" height="432" draggable="false">
       <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
     </a>
@@ -625,21 +653,21 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
       <a class="btn b-yt" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Subscribe on YouTube</a>
     </div>
   </div>
-</div></section>
 
-<section class="doors" aria-label="Where to start"><div class="wrap">
+<div class="doors" role="region" aria-label="Where to start">
   <p class="eyebrow">Where to start</p>
   <ul class="doorlist">
     <li><a href="#l0"><span><span class="q">I'm new. Where do I start?</span></span><span class="rd" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></li>
     <li><a href="#shows"><span><span class="q">Show me a company deep dive</span></span><span class="rd" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></li>
     <li><a href="#prompt"><span><span class="q">Give me a prompt to try</span></span><span class="rd" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></li>
   </ul>
-  <p class="counts" data-tu><b>27</b> long-form videos · <b>3</b> shows · <b>3</b> Fundamental Analysis with AI lessons live</p>
+  <p class="counts" data-tu><b>27</b> episodes on this page · <b>3</b> shows · <b>4</b> Fundamental Analysis with AI course videos</p>
+</div>
 </div></section>
 
 <section class="method" id="method" data-chip="method"><div class="wrap">
   <div class="method-head">
-    <div><p class="eyebrow">How an episode is made</p><h2>The filing first. Then AI. Then you.</h2></div>
+    <div><p class="eyebrow">How an episode is made</p><h2>Check any number the way we do</h2></div>
     <p class="lede ph-hide">A real example from Lesson 2 of Fundamental Analysis with AI. Tap a highlighted number to see its source.</p>
   </div>
   <ol class="steps">
@@ -673,6 +701,7 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
           <button class="face front tcard tbtn" type="button" data-flip aria-label="1,08,34,30,35,001 shares on 31 March 2026. Show the filing page"><span class="tk">FY26 · Vodafone Idea</span><mark>1,08,34,30,35,001</mark><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></span></button>
           <div class="face back tcard src" inert><div class="row"><p class="stamp"><span class="tk">Source</span>Vodafone Idea · Annual Report FY26 · Note&nbsp;21 · p.195</p><button class="rbtn" type="button" data-flip aria-label="Flip back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2.3 5.7"/><path d="M4 4v7h7"/></svg></button></div></div>
         </div></div>
+        <p class="cmp">About 360 crore shares → about 10,834 crore</p>
       </div>
     </li>
     <li>
@@ -730,6 +759,7 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
       <li id="l0"><a href="https://youtu.be/2FYqasqu1E4" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/2FYqasqu1E4.webp" width="768" height="432" alt=""></span><span><span class="code">L0 · INTRODUCTION</span><b class="tl">Series introduction</b><small class="ph-hide">ROCE, P/E, annual reports, and how AI fits in</small></span><span class="go" aria-hidden="true">›</span></a></li>
       <li><a href="https://youtu.be/yPJM1zuvWTk" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/yPJM1zuvWTk.webp" width="768" height="432" alt=""></span><span><span class="code">L1 · LESSON 1</span><b class="tl">What you own, and where your return comes from</b><small class="ph-hide">MRF vs Yes Bank, Asian Paints, IDFC FIRST Bank, Page, Exide</small></span><span class="go" aria-hidden="true">›</span></a></li>
       <li><a href="https://youtu.be/VetqxBSQ_Rk" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/VetqxBSQ_Rk.webp" width="768" height="432" alt=""></span><span><span class="code">L2 · LESSON 2</span><b class="tl">Investing, trading and permanent loss</b><small class="ph-hide">Airtel vs Vodafone Idea, Valiant Organics, DMart</small></span><span class="go" aria-hidden="true">›</span></a></li>
+      <li><a href="https://youtu.be/zFiFGy3LED0" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/zFiFGy3LED0.webp" width="768" height="432" alt=""></span><span><span class="code">L3 · LESSON 3</span><b class="tl">Tips, narratives and the evidence ladder</b><small class="ph-hide">Kaynes, Ola Electric, Trent, Vodafone Idea, SEBI</small></span><span class="go" aria-hidden="true">›</span></a></li>
       <li><a href="https://prompt2profit.apurvraj.com/module-1/" target="_blank" rel="noopener"><span class="tn m1"><b>M1</b></span><span><span class="code">REVISION SITE</span><b class="tl">Module 1 revision site</b><small class="ph-hide">Concepts, examples and the filing pages, one screen at a time</small></span><span class="go" aria-hidden="true">›</span></a></li>
     </ol>
       </div>
@@ -798,7 +828,9 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
   <a class="wm" href="#watch"><b>P<i>2</i>P</b></a>
   <a href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener">YouTube</a>
   <a href="https://prompt2profit.apurvraj.com/module-1/" target="_blank" rel="noopener">Module 1 revision</a>
-  <a href="https://docs.google.com/document/d/1pFZ2fzDVfK8Lg6jbbmJwnLDHA8XANS-d4TR3CtLPPgg" target="_blank" rel="noopener">Prompt Book</a>
+  <a href="https://docs.google.com/document/d/1pFZ2fzDVfK8Lg6jbbmJwnLDHA8XANS-d4TR3CtLPPgg" target="_blank" rel="noopener">Prompt Book (English)</a>
+  <a href="https://docs.google.com/document/d/1K3g0ScCBgr7Ha3PaDHLwUEYRv7CrYtkEXaOYFZUNVWU" target="_blank" rel="noopener">Prompt Book (Hinglish)</a>
+  <a href="https://www.linkedin.com/in/apurvraj/" target="_blank" rel="noopener">LinkedIn</a>
   <span class="meta-line">© 2026 Prompt 2 Profit · Apurv Raj · Page updated Dec 2026</span>
 </div></footer>
 
@@ -837,7 +869,7 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
  {
   "id": "TU7KD2DOmMk",
   "title": "Kaynes Technology: Core business 34% badha. Toh share 20% kyun gira?",
-  "date": "",
+  "date": "Nov 2026",
   "kind": "Company deep dive"
  }
 ];/*LATEST-END*/
@@ -934,7 +966,7 @@ const SHELVES = [
   {name:"Company deep dives and sector discoveries", text:"One company, or one whole sector, at a time. Every company goes through SCALE with its filings on screen; sector episodes map the value chain and who earns at each step.", tag:"Proof to cash", tagEn:"We follow the story until it shows up as cash.", vids:[
     ["SlY49B9kPXs","Defence Industry Deep Dive, Part 2: HAL, BEL, PTC, Sunita Tools. 25 companies, 5 tests","Sector · Dec 2026"],
     ["NnvS6RzGhtw","Defence Industry Deep Dive, Part 1: HAL ka Tejas ready, engine nahi. BEL, Data Patterns, Zen Tech","Sector · Nov 2026"],
-    ["TU7KD2DOmMk","Kaynes Technology: Core business 34% badha. Toh share 20% kyun gira?","Company"],
+    ["TU7KD2DOmMk","Kaynes Technology: Core business 34% badha. Toh share 20% kyun gira?","Company · Nov 2026"],
     ["jMmqgWrJksE","Next railway multibagger ya trap? Concord Control Systems","Company"],
     ["4a7XXx6Xdck","Dixon, Kaynes, CG Power: Semiconductor ke asli winners kaun? EMS Masterclass Part 2","Sector"],
     ["9Mn-1ntgTHQ","Semiconductor stocks: Agla multibagger ya sirf hype? EMS Masterclass Part 1","Sector"],
@@ -1036,7 +1068,8 @@ $("#pbtns").addEventListener("click", async ev => {
 });
 
 lazy();
-if (window.P2PLANG) { P2PLANG.mount($(".hd"), $(".hsub")); P2PLANG.strip($("#bar")); }
+/* first-visit language strip: under the header on laptops; at the foot of the hero on phones, so the hero starts sooner (W16) */
+if (window.P2PLANG) { P2PLANG.mount($(".hd"), $(".hsub")); P2PLANG.strip(matchMedia("(min-width:1000px)").matches || !$(".xban .xurl") || !$(".xban").offsetParent ? $("#bar") : $(".xban .xurl")); }
 
 /* ---------- 6. header hides on scroll-down, returns on scroll-up ---------- */
 const bar = $("#bar"); let lastY = scrollY, ticking = false, lockUntil = 0;
