@@ -12,7 +12,7 @@
   --serif:Spectral,"Spectral fb",Georgia,serif;--sans:"IBM Plex Sans","Plex fb",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
   --paper:#F6F1E6;--card:#FFFCF4;--ink:#17160F;--soft:#5A564A;--line:#E1D8C6;--line2:#CFC5B0;
   --forest:#1E7A4B;--green:#2FB36B;--term:#0E1310;--term2:#161D18;--term3:#1E2721;--ivory:#F4EEDF;--mint:#A9CDB7;--hl:#FFE45C;
-  --clay:#B4462F;--clay-soft:#F7E3DC;--green-soft:#E4F1E8;--yt:#C4302B;
+  --clay:#B4462F;--clay-soft:#F7E3DC;--green-soft:#E4F1E8;--yt:#FF0000;--yt-ink:#C4302B;
   --e1:#1E7A4B;--e2:#2F5D7C;--e3:#995A0E;
   --radius:16px;--pad:16px;--ease:cubic-bezier(.2,.7,.2,1);
   --shadow:0 1px 2px rgba(23,22,15,.06),0 6px 18px -8px rgba(23,22,15,.18);
@@ -36,6 +36,12 @@ button{font:inherit;color:inherit;cursor:pointer}
 .top{position:sticky;top:0;z-index:20;view-transition-name:topbar}
 .hd{height:54px;background:var(--term);color:var(--ivory);display:flex;align-items:center;gap:10px;padding:0 6px 0 var(--pad)}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ivory);min-height:48px;margin-right:auto;min-width:0}
+/* the way back to the channel home page (W3): chevron + P2P logo, "Home" written out where there is room */
+.home{display:flex;align-items:center;gap:2px;flex:none;min-height:48px;min-width:44px;margin-left:-6px;text-decoration:none;color:var(--ivory);border-radius:999px}
+.home .hch{width:16px;height:16px;stroke-width:2.4;color:#B9C7BD}
+.home:hover .logo{box-shadow:inset 0 0 0 1.5px var(--green)}
+.home .hlab{display:none;font-size:14px;font-weight:600;color:#DCD6C6;margin:0 6px 0 6px;padding-right:12px;border-right:1px solid #33413A}
+@media(min-width:700px){.home .hlab{display:inline}}
 .logo{width:34px;height:34px;border-radius:50%;box-shadow:inset 0 0 0 1.5px #3A463E;display:flex;align-items:center;justify-content:center;white-space:nowrap;font:700 12px/1 var(--serif);flex:none;letter-spacing:-.02em}
 .logo i{font-style:normal;color:var(--green)}
 .bn{display:flex;flex-direction:column;line-height:1.15;min-width:0}
@@ -131,13 +137,22 @@ h3{font-family:var(--serif);font-weight:700;font-size:22px;line-height:1.2;lette
 .btn.primary .ic{color:var(--green)}
 .btn.primary:hover{background:#1E2721}
 .btn.yt{background:var(--yt);color:#fff}
-.btn.yt:hover{background:#A82822}
+.btn.yt:hover{background:#D90000}
+/* the same YouTube pair as the channel home page: outline "Visit YouTube channel", then red "Subscribe" */
+.btn .yti{width:24px;height:17px;flex:none}
+.btn.b-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line2)}
+.btn.b-line:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.b-yv:hover{box-shadow:inset 0 0 0 1.5px #FF0000}
+.btn.b-yt{background:#FF0000;color:#fff}
+.btn.b-yt:hover{background:#D90000}
+.foot .ytpair{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 16px}
+.foot .ytpair a{display:inline-flex;padding:0 20px}
 .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line2)}
 .btn.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
 .btn.ghost.light{color:var(--ivory);box-shadow:inset 0 0 0 1.5px #4A564D}
 .btn:active{transform:scale(.98)}
 .endrow{justify-content:space-between;margin-top:22px}
-.watch{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px 0 12px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:var(--yt);background:#FBE8E5;box-shadow:inset 0 0 0 1.5px #F2C9C3}
+.watch{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 16px 0 12px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;color:var(--yt-ink);background:#FBE8E5;box-shadow:inset 0 0 0 1.5px #F2C9C3}
 .watch .ic{width:16px;height:16px}
 .watch b{font-family:var(--mono);font-weight:500}
 .watch span{white-space:nowrap}
@@ -228,6 +243,19 @@ a.tile:hover .chev,a.node:hover .chev{color:var(--ink)}
 /* ===== lesson hub ===== */
 .lhero{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
 .lhero .lh-p{order:-1}
+/* W4: on phones the lesson hub's first screen holds the title and both buttons: a shorter picture, and the
+   Previous/Next bar waits until the hero buttons have scrolled away (app.js toggles body.bbwait) */
+@media(max-width:999px){
+  .lhero{gap:12px}
+  .lhero .fig.photo .fi img{aspect-ratio:auto;height:150px}
+  .lhero .fig.cut .fimg{min-height:0;padding:8px}
+  .lhero .fig.cut .fi img{max-height:130px}
+  .lhero .fig figcaption{margin-top:5px}
+  .lhero .lead{font-size:16.5px;line-height:1.5;margin-bottom:8px}
+  .lhero .btns{margin-top:10px}
+}
+.bbar{transition:transform .3s var(--ease)}
+body.bbwait .bbar{transform:translateY(110%)}
 .rule{margin:18px 0 6px;background:var(--term);color:var(--ivory);border-radius:20px;padding:20px 20px 22px;position:relative;overflow:hidden}
 .rule .k{font:500 12.5px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--mint)}
 .rule .hi{font-family:var(--serif);font-size:clamp(24px,6.4vw,34px);font-weight:700;line-height:1.15;margin:8px 0 6px;letter-spacing:-.01em}
@@ -251,9 +279,12 @@ a.tile:hover .chev,a.node:hover .chev{color:var(--ink)}
 .sc-rail input::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:var(--ivory);box-shadow:0 0 0 5px rgba(47,179,107,.35);margin-top:-11px}
 .sc-rail input::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:var(--ivory);border:0;box-shadow:0 0 0 5px rgba(47,179,107,.35)}
 .sc-ticks{position:absolute;left:14px;right:14px;top:0;bottom:0;pointer-events:none;z-index:3}
-.stk{position:absolute;top:31px;width:22px;height:17px;margin-left:-11px;border:0;background:transparent;padding:0;pointer-events:auto;display:grid;place-items:end center}
-.stk i{display:block;width:2px;height:9px;background:#5E6E62;border-radius:2px}
+/* chapter ticks: drawn thin, but each is a 44 px tap target hanging below the rail (W24) */
+.sc-rail{margin-bottom:24px}
+.stk{position:absolute;top:28px;width:44px;height:44px;margin-left:-22px;border:0;background:transparent;padding:0;pointer-events:auto;display:grid;place-items:start center}
+.stk i{display:block;width:2px;height:9px;margin-top:3px;background:#5E6E62;border-radius:2px}
 .stk.on i{background:var(--hl);height:12px}
+.stk:hover i{background:#C9D4C0}
 .sc-strip{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:6px 2px 6px;scroll-snap-type:x proximity}
 .sc-strip::-webkit-scrollbar{display:none}
 .sth{flex:none;width:132px;border:0;border-radius:12px;background:#161D18;color:#DCD6C6;padding:6px;text-align:left;scroll-snap-align:center;box-shadow:inset 0 0 0 1.5px transparent;transition:box-shadow .2s}
@@ -531,7 +562,7 @@ a.node:hover{transform:translateX(3px)}
 .chapters{margin:0;padding:0;list-style:none;font-size:15.5px;display:grid;gap:8px}
 .chapters a{display:flex;align-items:center;gap:12px;min-height:56px;text-decoration:none;color:var(--ink);background:var(--card);border-radius:12px;padding:6px 10px 6px 6px;box-shadow:var(--shadow)}
 .chapters .tp{width:72px;height:48px;border-radius:8px}
-.chapters code{flex:none;min-width:48px;color:var(--yt);font:500 14px/1 var(--mono)}
+.chapters code{flex:none;min-width:48px;color:var(--yt-ink);font:500 14px/1 var(--mono)}
 
 /* glossary */
 .search{width:100%;font:inherit;font-size:16px;min-height:50px;padding:0 16px;border-radius:14px;border:0;box-shadow:inset 0 0 0 1.5px var(--line2);background:var(--card);margin:6px 0 12px}
@@ -1134,9 +1165,9 @@ body{transition:opacity .15s}
 .ls-in::-webkit-scrollbar{display:none}
 .ls-k{display:flex;align-items:center;gap:6px;font:600 13.5px/1.2 var(--sans);color:var(--forest);white-space:nowrap;margin-right:4px}
 .ls-k svg{width:18px;height:18px}
-.lstrip button{flex:none;min-height:38px;padding:0 13px;border:0;border-radius:999px;background:#FFFEF9;box-shadow:inset 0 0 0 1.5px #B8D6C3;color:var(--ink);font:600 15px/1 var(--sans);cursor:pointer;white-space:nowrap}
+.lstrip button{flex:none;min-height:44px;padding:0 13px;border:0;border-radius:999px;background:#FFFEF9;box-shadow:inset 0 0 0 1.5px #B8D6C3;color:var(--ink);font:600 15px/1 var(--sans);cursor:pointer;white-space:nowrap}
 .lstrip button[aria-pressed="true"]{background:var(--forest);color:#fff;box-shadow:none}
-.lstrip .ls-x{margin-left:auto;background:none;box-shadow:none;font-size:22px;color:var(--forest);padding:0 8px}
+.lstrip .ls-x{margin-left:auto;background:none;box-shadow:none;font-size:22px;color:var(--forest);padding:0;min-width:44px}
 .lp-s{display:none}
 @media(max-width:560px){.lp-btn .lp-cur,.lp-btn .ch{display:none}.lp-s{display:inline;font:600 13px/1 var(--sans)}.lp-btn{padding:0 9px 0 8px;gap:5px}.top nav a{padding:0 7px;font-size:14px}.bn b{font-size:16.5px}.hd{gap:6px}.ls-k span{display:none}}
 /* Indian scripts: system fonts, no letter-spacing (it breaks joined letters), a little more line height */

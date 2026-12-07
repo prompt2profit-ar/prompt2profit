@@ -8,7 +8,7 @@
 
   var MODULE = {
     number: 1,
-    title: "Where Returns Come From",
+    title: "Where returns come from",
     intro: "Three lessons on what you really own when you buy a share, where your return comes from, how money is lost for good, and how to tell evidence from noise.",
     hero: { src: "img/m1/mod01.webp", small: "img/m1/mod01-s.webp", w: 1200, h: 1200, kind: "photo", alt: "Module 1 picture from the course map: a small shop on a desk" },
     lessons: [
@@ -22,6 +22,9 @@
     }
   };
 
+  var CHANNEL = "https://www.youtube.com/@Prompt2Profit-AR", HOME = "https://prompt2profit.apurvraj.com/";
+  var YTI_RED = '<svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#FF0000"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#fff"/></svg>',
+      YTI_WHITE = '<svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>';
   var DATA = {}, NODES = {}, ORDER = [], mem = {};
   var app = document.getElementById("app"), trail = document.getElementById("trail"),
       backBtn = document.getElementById("back"), crumbs = document.getElementById("crumbs"), bbar = document.getElementById("bbar");
@@ -279,6 +282,8 @@
     return '<footer class="foot"><p class="disc"><b>For education only.</b> Nothing here is investment advice or a recommendation to buy, sell or hold any security. Every company is a teaching example. Numbers are from the company filings named under each example, for the periods stated; always check the original filing yourself. Pictures marked “Illustration from the lesson” are illustrations, not company evidence; filing pages are labelled as filing pages.</p>' +
       "<p>Questions on a lesson? Ask in that lesson's YouTube comments. Apurv answers every question there, in the comments.</p>" +
       "<p>Prompt Book: " + ext(MODULE.promptBook.en, "English") + " · " + ext(MODULE.promptBook.hi, "Hindi (Hinglish)") + "</p>" +
+      '<p class="ytpair">' + ext(CHANNEL, YTI_RED + "Visit YouTube channel", "btn b-line b-yv") + ext(CHANNEL + "?sub_confirmation=1", YTI_WHITE + "Subscribe on YouTube", "btn b-yt") + "</p>" +
+      '<p><a href="' + HOME + '">Prompt 2 Profit home</a></p>' +
       "<p>Fundamental Analysis with AI · by Apurv Raj · Prompt 2 Profit</p></footer>";
   }
   function mini() { return '<p class="minid">For education only, not investment advice. Numbers are from the filings named, for the periods stated.</p>'; }
@@ -337,8 +342,8 @@
     var d = n.d, last = store("last." + d.id), hero = d.hero ? P(d, d.hero.pic) : null;
     var h = '<div class="lhero' + (hero ? "" : " nopic") + '"><div class="lh-t">' + vhead("Module " + d.module + " · Lesson " + d.number, d.title,
       '<p class="lead">' + esc(d.hook) + "</p>") +
-      '<div class="btns">' + ext(d.video, ic("play") + "Watch the full lesson", "btn yt", ' data-t="0"') +
-      (last && NODES[last] && NODES[last].d === d ? link(last, "Continue: " + esc(trunc(NODES[last].label, 38)) + " " + ic("right"), "btn primary") : link(n.flow[0].key, "Start the lesson " + ic("right"), "btn primary")) + "</div></div>" +
+      '<div class="btns">' + (last && NODES[last] && NODES[last].d === d ? link(last, "Continue: " + esc(trunc(NODES[last].label, 38)) + " " + ic("right"), "btn primary") : link(n.flow[0].key, "Start the lesson " + ic("right"), "btn primary")) +
+      ext(d.video, ic("play") + "Watch the full lesson", "btn yt", ' data-t="0"') + "</div></div>" +
       (hero ? '<div class="lh-p">' + fig(d, d.hero.pic, { eager: true, t: d.hero.t, video: d.video }) + "</div>" : "") + "</div>";
     h += '<div class="rule"><div class="k">The rule</div><div class="hi">“' + esc(d.rule.hi) + '”</div><div class="en">' + esc(d.rule.en) + "</div></div>";
     if (recapOf(d)) h += '<div class="spread">' + tile(d.id + "-recap", "recap", "Before you start", NODES[d.id + "-recap"].title, trunc(recapOf(d).challenge, 90), SEEN[d.id + "-recap"], "recapt") + "</div>";
@@ -1335,6 +1340,7 @@
       curKey = key; markSeen(key);
       if (n.d && n.kind !== "hub") store("last." + n.d.id, key);
       wire(n, dir);
+      hubBar(n);
     }
     if (!old || reduced || !document.startViewTransition) {
       apply();
@@ -1354,6 +1360,20 @@
     if (vt.updateCallbackDone) vt.updateCallbackDone.catch(function () {});
     vt.finished.then(done, done);
     function done() { document.documentElement.removeAttribute("data-dir"); if (toEl) toEl.style.viewTransitionName = ""; }
+  }
+  /* W4: on a phone, the lesson hub keeps the Previous/Next bar out of the way until its hero buttons have scrolled past */
+  var hubIO = null;
+  function hubBar(n) {
+    if (hubIO) { hubIO.disconnect(); hubIO = null; }
+    document.body.classList.remove("bbwait");
+    var b = n.kind === "hub" && app.querySelector(".lhero .btns");
+    if (!b || !window.IntersectionObserver || !matchMedia("(max-width: 999px)").matches) return;
+    document.body.classList.add("bbwait");
+    var top = document.querySelector(".top"), hh = top ? Math.round(top.getBoundingClientRect().bottom) : 0;   // buttons hidden under the sticky header count as passed
+    hubIO = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { document.body.classList.toggle("bbwait", e.isIntersecting || e.boundingClientRect.top > hh); });
+    }, { rootMargin: "-" + hh + "px 0px 0px 0px" });
+    hubIO.observe(b);
   }
   function goKey(key, dir) {
     if (key == null) return;
