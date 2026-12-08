@@ -132,6 +132,18 @@ figure{margin:0}
 .hero .eyebrow{color:#9FE0BA}
 .hero h1{font-family:var(--anton);font-weight:400;text-transform:uppercase;font-size:clamp(50px,15vw,104px);line-height:.92;letter-spacing:.005em;margin:0 0 14px}
 .gain{font-size:19px;line-height:1.45;font-weight:600;margin:0 0 18px;max-width:34ch}
+.below{margin-top:26px;border-top:1px solid #26302A;padding-top:18px}
+.bl-h{font:600 13px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#9FE0BA;margin:0 0 6px}
+.below ol{list-style:none;margin:0 0 16px;padding:0}
+.below li a{display:flex;align-items:center;gap:12px;min-height:46px;color:var(--ivory);text-decoration:none;border-bottom:1px solid #1F2823;font-size:16.5px;font-weight:500}
+.below li a:hover span{text-decoration:underline;text-underline-offset:3px}
+.below li b{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#1E2721;color:#9FE0BA;font:600 13px/1 var(--mono)}
+.godown{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px 0 22px;border-radius:999px;background:var(--hl);color:#17160F;font-weight:700;font-size:16px;text-decoration:none}
+.godown i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#17160F;color:var(--hl)}
+.godown svg{width:18px;height:18px;animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
+@media(prefers-reduced-motion:reduce){.godown svg{animation:none}}
+@media(min-width:1000px){.hgrid>div:first-child{grid-column:1;grid-row:1}.hgrid>div:nth-child(2){grid-column:2;grid-row:1/span 2}.below{grid-column:1;grid-row:2;margin-top:0;align-self:start;max-width:520px}}
 .gain mark{background:var(--hl);color:#17160F;padding:2px 6px;-webkit-box-decoration-break:clone;box-decoration-break:clone;border-radius:3px}
 .tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}
 .tab{display:flex;flex-direction:column;gap:7px;padding:0;border:0;background:none;color:var(--ivory);text-align:left;cursor:pointer;min-height:44px}
@@ -358,6 +370,11 @@ figure{margin:0}
     <p class="dataon"><span>Data as on 24 Nov 2026</span> · <span>company documents and government data</span></p>
     <p class="edu">Education only · Not SEBI-registered · No buy/sell tips</p>
   </div>
+  <nav class="below" aria-label="What is below">
+    <p class="bl-h">Everything from both parts, on this page</p>
+    <ol><li><a href="#layers"><b>1</b><span>Who makes what, in five layers</span></a></li><li><a href="#money"><b>2</b><span>A defence rupee, from budget to bank</span></a></li><li><a href="#board"><b>3</b><span>25 companies on one board</span></a></li><li><a href="#tests"><b>4</b><span>Five tests for any defence company</span></a></li><li><a href="#ai"><b>5</b><span>A ready AI research prompt</span></a></li><li><a href="#you"><b>6</b><span>What to watch next, and your call</span></a></li></ol>
+    <a class="godown" href="#layers"><span>Scroll down and start</span><i><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></i></a>
+  </nav>
 </div></section>
 
 <!-- ===== LAYERS ===== -->
