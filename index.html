@@ -104,20 +104,7 @@ section{padding:24px 0}
 
 /* ===== HERO ===== */
 .hero{padding:14px 0 20px;position:relative}
-.hgrid{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"band" "h1" "screen" "creed" "doors";gap:14px}
-/* the host portrait band */
-.pband{grid-area:band;position:relative;overflow:hidden;border-radius:20px;min-height:228px;display:flex;align-items:flex-end;background:radial-gradient(120% 140% at 85% 30%,#3B433D 0,#262C28 48%,#151916 100%);color:var(--ivory);box-shadow:0 18px 40px -24px rgba(14,19,16,.7)}
-.pband img{position:absolute;right:-4%;bottom:0;height:100%;width:auto;max-width:none;aspect-ratio:1;object-fit:cover;object-position:50% 20%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 26%);mask-image:linear-gradient(90deg,transparent 0,#000 26%)}
-.pband .who{position:relative;padding:16px 16px 18px;max-width:50%}
-.pband .k{font:500 12.5px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#9FE0BA;margin:0 0 8px}
-.pband b{display:block;font-family:var(--serif);font-weight:700;font-size:26px;line-height:1.05;letter-spacing:-.02em}
-.pband b i{font-style:normal;color:var(--green)}
-.pband .nm{display:block;font-weight:600;font-size:16px;margin-top:6px}
-.pband small{display:block;font-size:14px;line-height:1.4;color:#CFC9B8;margin-top:6px}
-.h1box{grid-area:h1}
-.h1box h1{font-family:var(--serif);font-weight:700;letter-spacing:-.02em;line-height:1.08;font-size:clamp(24px,6.6vw,28px);margin:0;text-wrap:balance}
-.h1box h1 em{font-style:italic;font-weight:500;color:var(--forest)}
-.h1box p{display:none}
+.hgrid{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"screen";gap:14px}
 .ph-hide,.season small.ph-hide,.chk small.ph-hide{display:none}
 /* the screen (stepper) */
 .screen{grid-area:screen;position:relative;background:var(--term);color:var(--ivory);border-radius:18px;padding:10px 10px 12px;border:1px solid light-dark(transparent,#2C372F);box-shadow:0 1px 2px rgba(0,0,0,.08),0 18px 40px -18px rgba(14,19,16,.55)}
@@ -132,40 +119,20 @@ section{padding:24px 0}
 .bars i:after{content:"";position:absolute;inset:0;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
 .bars i.done:after{transform:scaleX(1);background:#557560}
 .bars i.on:after{transform:scaleX(1)}
-.pos{font:500 13px/1 var(--mono);letter-spacing:.04em;color:#DCD6C6;white-space:nowrap}
 .info{padding:8px 4px 0;transition:opacity .16s ease}
 .info.fade{opacity:0}
 .meta{display:block;font:500 12.5px/1.4 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--mint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .meta .new{color:#06120B;background:var(--green);border-radius:4px;padding:0 5px;margin-right:2px}
 .ttl{font-family:var(--serif);font-weight:700;font-size:19px;line-height:1.2;letter-spacing:-.01em;margin:5px 0 0;min-height:2.4em}
-.ctl{display:grid;grid-template-columns:50px minmax(0,1fr) 50px;gap:8px;margin-top:12px}
-.step{width:50px;height:50px;border-radius:50%;border:0;background:#1E2721;color:var(--ivory);display:grid;place-items:center;cursor:pointer;transition:background-color .15s}
-.step:hover{background:#2A352D}
-.step svg{width:22px;height:22px}
-.step[disabled]{opacity:.35;cursor:default}
+.ctl{display:flex;margin-top:12px}
 .ctl .btn{width:100%;white-space:nowrap;padding:0 12px}
 .guide{display:none}
-.creed{grid-area:creed;padding:6px 0 0}
-.creed q{display:block;quotes:none;font-family:var(--serif);font-size:25px;font-weight:700;line-height:1.15;letter-spacing:-.01em}
+.creed{grid-column:1/-1;border-top:1px solid var(--line);padding-top:16px;margin-top:4px}
+.creed q{display:block;quotes:none;font-family:var(--serif);font-size:24px;font-weight:700;line-height:1.15;letter-spacing:-.01em}
 .creed q span{color:var(--forest)}
 .creed .gloss{font-size:15px}
-.status{display:inline-flex;align-items:center;min-height:48px;text-decoration:none;margin-top:6px}
-.status span{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:var(--paper);border-radius:14px;padding:7px 13px 7px 10px;font-size:13.5px;font-weight:600;line-height:1.35}
-.status svg{width:16px;height:16px;flex:none}
-.hero .side-act{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
-
-/* ===== DOORS ===== */
-.doors{grid-area:doors;padding:4px 0 0}
-.doorlist{list-style:none;margin:0;padding:0;border-top:1px solid var(--line2)}
-.doorlist li{border-bottom:1px solid var(--line2)}
-.doorlist a{display:grid;grid-template-columns:minmax(0,1fr) 48px;gap:14px;align-items:center;padding:10px 0;text-decoration:none;min-height:48px}
-.doorlist .q{display:block;font-family:var(--serif);font-weight:700;font-size:19px;line-height:1.2;letter-spacing:-.01em}
-.doorlist .gloss{margin-top:1px}
-.doorlist .rd{width:48px;height:48px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--line2);display:grid;place-items:center;transition:background-color .2s,color .2s,box-shadow .2s}
-.doorlist .rd svg{width:20px;height:20px}
-.doorlist a:hover .rd{background:var(--ink);color:var(--paper);box-shadow:none}
-.counts{margin:12px 0 0;font:500 13px/1.5 var(--mono);letter-spacing:.03em;color:var(--soft)}
-.counts b{font-weight:500;color:var(--ink)}
+/* the course card beside the stepper (laptop only) */
+.l0card{display:none}
 
 /* ===== METHOD (A's filing flip, in C's dark band) ===== */
 .method{background:var(--term);color:var(--ivory);border-block:1px solid light-dark(transparent,#262D27)}
@@ -216,7 +183,7 @@ section{padding:24px 0}
 .tu{display:block;font-size:14.5px;color:#C9C3B2;margin:4px 0 0}
 /* W10: the long share counts shrink to their tile instead of running into the flip icon */
 .tiles .tbtn{container-type:inline-size}
-.tiles .tbtn mark{font-size:min(28px,calc(100cqw / 9.4));white-space:nowrap}
+.tiles .tbtn mark{font-size:min(28px,calc(100cqw / 9.4));white-space:nowrap;background:none;color:#F4EEDF;padding:0}
 .cmp{margin:2px 2px 0;font:500 13.5px/1.45 var(--mono);color:var(--mint)}
 .tcard.src{background:#F4EEDF;color:#17160F;border-color:#F4EEDF}
 .tcard.src .tk{color:#1E7A4B}
@@ -226,10 +193,9 @@ section{padding:24px 0}
 .tcard.src{padding:10px 10px 10px 14px}
 .tcard.src a{font-weight:600;font-size:15px;display:inline-flex;align-items:center;min-height:48px;color:#1E7A4B}
 .tcard.src .pagecrop{margin:2px 0 6px}
-.chk{display:flex;gap:12px;align-items:flex-start;margin:0}
-.chk svg{width:34px;height:34px;flex:none;color:#06120B;background:var(--green);border-radius:50%;padding:7px}
-.chk span{font-size:16px;color:#E8E3D3}
-.chk small{display:block;color:#A9BFB0;font-size:14px;margin-top:4px}
+.chk{display:flex;gap:12px;align-items:center;margin:12px 0 0}
+.chk svg{width:28px;height:28px;flex:none;color:#06120B;background:var(--green);border-radius:50%;padding:6px}
+.chk span{font-size:15px;color:#E8E3D3}
 .s4{background:linear-gradient(160deg,#1E7A4B,#14553A)!important;border-color:#1E7A4B!important}
 .s4 .k i{background:#F4EEDF}
 .s4 .tcard:not(.src){background:rgba(6,18,11,.35);border-color:rgba(255,255,255,.25)}
@@ -237,7 +203,15 @@ section{padding:24px 0}
 .s4 p{font-size:15.5px;margin:10px 0}
 .s4 .blank{border-top:1px dashed rgba(255,255,255,.5);padding-top:12px;font-family:var(--serif);font-size:24px;font-weight:700}
 .s4 .blank .gloss{color:#CBEBD8}
-.mfoot{margin-top:16px;display:flex;flex-wrap:wrap;gap:12px 16px;align-items:center}
+.mfoot{margin-top:16px;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}
+.wlk{display:inline-flex;align-items:center;gap:8px;min-height:48px;color:var(--ivory);font-weight:600;font-size:16px;text-decoration:none}
+.wlk svg{width:20px;height:20px;flex:none}
+.wlk i{font-style:normal;font-size:20px;line-height:1;color:#FF4D4D}
+.wlk:hover span{text-decoration:underline}
+.method .copy{margin:0 0 10px;min-height:44px;padding:0 16px;font-size:15px;background:var(--ivory);color:#0E1310}
+.method .copy:hover{background:#fff}
+.method .copied{font-size:14px;color:#8FD9AE;min-height:0;margin:0 2px 8px}
+.method .copied:empty{display:none}
 .mfoot p{margin:0;font-size:14px;color:#ADA795;max-width:52ch}
 
 /* ===== SHOWS ===== */
@@ -246,10 +220,8 @@ section{padding:24px 0}
 .show h3{margin:0;font-family:var(--sans)}
 .sh{display:grid;grid-template-columns:minmax(0,1fr) 48px;grid-template-areas:"nm rd" "tg rd";gap:0 14px;align-items:center;width:100%;text-align:left;background:none;border:0;padding:16px 0 14px;cursor:pointer}
 .sh>span:first-child{grid-area:nm}.sh .tg{grid-area:tg}.sh .rd{grid-area:rd}
-.sh .no{display:block;font:500 13px/1 var(--mono);letter-spacing:.08em;color:var(--soft);margin-bottom:8px}
 .sh .nm{display:block;font-family:var(--serif);font-weight:700;font-size:26px;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
 .sh .tg{display:block;font-family:var(--serif);font-style:italic;font-weight:500;font-size:18px;line-height:1.3;color:var(--forest);margin-top:6px}
-.sh .tg .gloss{margin-top:2px}
 .sh .rd{width:48px;height:48px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--line2);display:grid;place-items:center;transition:transform .3s var(--ease),background-color .2s}
 .sh .rd svg{width:20px;height:20px}
 .sh[aria-expanded=true] .rd{transform:rotate(45deg);background:var(--ink);color:var(--paper);box-shadow:none}
@@ -264,7 +236,8 @@ section{padding:24px 0}
 .vid img{width:100%;height:100%;object-fit:cover;transition:transform .35s var(--ease)}
 .vid:hover img{transform:scale(1.03)}
 .vw .vl{display:block;text-decoration:none;color:inherit}
-.vw .rp{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:4px;padding:0 14px;border-radius:999px;background:var(--hl,#FFE45C);color:#17160F;font-weight:600;font-size:14.5px;text-decoration:none}
+.vw .rp{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:4px;padding:0 14px;border-radius:999px;background:transparent;box-shadow:inset 0 0 0 1.5px var(--forest);color:var(--forest);font-weight:600;font-size:14.5px;text-decoration:none}
+.vw .rp:hover{background:var(--forest);color:#fff}
 .vw .rp i{font-style:normal;font-size:18px;line-height:1}
 .vid .m{display:block;font:500 12.5px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-top:9px}
 .vid .t{display:block;font-size:15px;line-height:1.4;font-weight:600;margin-top:3px}
@@ -272,99 +245,35 @@ section{padding:24px 0}
 .vid.all .th b{font-family:var(--serif);font-size:23px;line-height:1.1}
 .vid.all .th span{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px}
 .vid.all .th span i{width:34px;height:34px;border-radius:50%;background:var(--green);color:#06120B;display:grid;place-items:center;font-style:normal;font-size:18px}
-.rest{margin:0 0 16px}
-.rest summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;min-height:48px;font-weight:600;font-size:15px;color:var(--forest)}
-.rest summary::-webkit-details-marker{display:none}
-.rest summary:after{content:"+";font:500 20px/1 var(--mono)}
-.rest[open] summary:after{content:"–"}
-.rest ol{list-style:none;margin:0;padding:0;counter-reset:n 7}
-.rest li{counter-increment:n;border-top:1px solid var(--line)}
-.rest a{display:grid;grid-template-columns:34px minmax(0,1fr);gap:8px;padding:12px 0;min-height:48px;text-decoration:none;font-size:15px;line-height:1.4}
-.rest a:before{content:counter(n,decimal-leading-zero);font:500 13px/1.6 var(--mono);color:var(--soft)}
-.rest a:hover{color:var(--forest)}
 .rail-ctl{display:none}
-.shows-foot{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
+.scl{margin-top:14px;padding:12px 0 2px;border-top:1px solid var(--line2)}
+.scl p{margin:0 0 8px;font-size:15px;color:var(--soft)}
+.scl p b{font:700 15px/1 var(--mono);letter-spacing:.12em;color:var(--ink);margin-right:6px}
+.sc5{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 18px}
+.sc5 li{display:flex;align-items:baseline;gap:7px;font-size:15px;font-weight:600}
+.sc5 b{font-family:var(--serif);font-size:20px;line-height:1;color:var(--forest)}
 
-/* ===== SCALE ===== */
-.scale{background:var(--card);border-block:1px solid var(--line)}
-.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:16px}
-.strip button{position:relative;border:0;border-radius:12px;cursor:pointer;min-height:72px;padding:8px 0 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:transform .25s var(--ease),box-shadow .25s}
-.strip button b{font-family:var(--serif);font-size:38px;line-height:.95;font-weight:700;color:#fff}
-.strip button small{font:500 12px/1 var(--mono);color:#fff;opacity:.9;margin-top:3px}
-.strip button[aria-expanded=true]{transform:translateY(-4px);box-shadow:0 0 0 3px var(--card),0 0 0 5px currentColor}
-.pane{margin-top:14px;background:var(--paper);border:1px solid var(--line);border-left:5px solid var(--hue,var(--s));border-radius:14px;padding:14px 16px 12px}
-.pane .pn{font:500 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
-.pane h3{font-size:23px;line-height:1.15;margin:8px 0 6px;letter-spacing:-.01em}
-.pane p{margin:0;font-size:16px}
-.allp{display:none;list-style:none;margin:14px 0 0;padding:0}
-.allp li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
-.allp li b.L{font-family:var(--serif);font-size:30px;line-height:1;color:#fff;border-radius:9px;display:grid;place-items:center;height:44px}
-.allp h3{font-size:19px;line-height:1.2;margin:0 0 3px}
-.allp p{margin:0;font-size:15px;color:var(--soft)}
-.scale.all .allp{display:block}.scale.all .pane{display:none}
-.tog{background:none;border:0;cursor:pointer;min-height:48px;padding:0;font-weight:600;font-size:15px;color:var(--forest);display:inline-flex;align-items:center;gap:8px}
-.words{display:flex;flex-wrap:wrap;gap:4px;margin-top:10px}
-.words span{flex:1 0 auto;text-align:center;padding:7px 8px;font-size:14px;font-weight:600;color:#fff;border-radius:6px}
-.words+p{margin:10px 0 0;color:var(--soft);font-size:15px}
-.pillars{display:none;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:28px;list-style:none;padding:0}
-.pillars li{border-radius:16px;color:#fff;padding:18px 18px 20px;min-height:270px;display:flex;flex-direction:column;position:relative;overflow:hidden}
-.pillars li:after{content:"";position:absolute;right:-30px;top:-30px;width:130px;height:130px;border-radius:50%;background:rgba(255,255,255,.07)}
-.pillars b.L{font-family:var(--serif);font-size:104px;line-height:.85;letter-spacing:-.04em}
-.pillars h3{font-size:22px;line-height:1.15;margin:auto 0 8px}
-.pillars p{font-size:15.5px;color:rgba(255,255,255,.9);margin:0}
-
-/* ===== COURSE + PROMPT ===== */
-.course{background:#14553A;color:#F4EEDF}
-.course .eyebrow{color:#9FE0BA}
-.course h2{color:#fff}
-.course .lede{color:#CBEBD8}
-.course q{display:block;quotes:none;font-family:var(--serif);font-size:23px;font-weight:700;line-height:1.15;margin:20px 0 0}
-.course q+.gloss{color:#CBEBD8;margin-bottom:0}
-.season{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.season a{display:grid;grid-template-columns:96px minmax(0,1fr) 20px;gap:12px;align-items:center;padding:8px;border-radius:14px;background:#0E1310;text-decoration:none;color:var(--ivory);transition:background-color .2s}
-.season a:hover{background:#18201B}
-.season .tn{display:block;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#1E7A4B}
+/* ===== COURSE ===== */
+.course{border-top:1px solid var(--line)}
+.season{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
+.season a{display:grid;grid-template-columns:96px minmax(0,1fr) 20px;gap:12px;align-items:center;padding:8px;border-radius:14px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);text-decoration:none;color:var(--ink);transition:box-shadow .2s}
+.season a:hover{box-shadow:inset 0 0 0 1.5px var(--forest)}
+.season .first a{box-shadow:inset 0 0 0 1.5px var(--forest)}
+.season .tn{display:block;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:var(--term)}
 .season .tn img{width:100%;height:100%;object-fit:cover}
 .season .tn.m1{display:grid;place-items:center;background:radial-gradient(100% 100% at 0 0,#2FB36B,#14553A)}
 .season .tn.m1 b{font-family:var(--serif);font-size:28px;color:#fff}
-.season .code{font:500 12.5px/1.2 var(--mono);letter-spacing:.08em;color:var(--green)}
+.season .code{font:500 12.5px/1.2 var(--mono);letter-spacing:.08em;color:var(--forest);text-transform:uppercase}
 .season b.tl{display:block;font-weight:600;font-size:15.5px;line-height:1.3;margin-top:3px}
-.season small{display:block;color:#A9C9B6;font-size:14px;line-height:1.35;margin-top:2px}
-.season .go{color:#A9C9B6;font-size:22px;text-align:center}
-.course .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.course .b-line{color:#fff;box-shadow:inset 0 0 0 1.5px #5E9C7B}
-.course .b-line:hover{box-shadow:inset 0 0 0 1.5px #fff}
-.pcard{margin-top:12px;background:var(--term);color:var(--ivory);border-radius:18px;padding:16px;border:1px solid #1F4A34}
-.pcard .tk{color:#9FE0BA;margin-bottom:10px}
-.pcard blockquote{margin:0;font-size:16px;line-height:1.5;background:#0A0E0B;border:1px solid #27322A;border-left:3px solid var(--hl);border-radius:12px;padding:12px 14px}
-.pcard blockquote .gloss{color:#A9BFB0;font-size:14px}
-.pcard .then{font-size:14px;color:#B9C3BA;margin:10px 2px 12px}
-.pcard .then b{font:500 13px/1.4 var(--mono);color:#17160F;background:var(--hl);padding:1px 5px;border-radius:3px;font-weight:500}
-.copy{width:100%;background:var(--ivory);color:#0E1310}
-.copy:hover{background:#fff}
-.pbtns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:8px}
-.pbtns .btn{min-height:48px;padding:0 6px;font-size:15px;border-radius:12px;background:#1B241E;color:var(--ivory);box-shadow:inset 0 0 0 1px #34433A}
-.pbtns .btn:hover{box-shadow:inset 0 0 0 1px #8FD9AE}
-.copied{font-size:14px;color:#8FD9AE;min-height:22px;margin:8px 2px 0}
-.pb{margin-top:14px}
-.pb p{margin:0 0 8px;font-size:15px;color:#CBEBD8}
-.pb .row{margin-top:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}.pb .btn{padding:0 10px}
-
-/* ===== PRINCIPLES (compact) ===== */
-.pr{display:grid;gap:0;margin-top:10px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
-.pr>div{padding:12px 14px 4px}
-.pr>div+div{border-top:1px solid var(--line)}
-.pr h3{font-size:20px;margin:0 0 4px}
-.pr ul{list-style:none;margin:0;padding:0}
-.pr li{padding:4px 0 4px 28px;position:relative;font-size:14.5px;line-height:1.4}
-.pr li:before{position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
-.yes li:before{content:"✓";background:var(--green);color:#06120B}
-.no li:before{content:"✕";background:color-mix(in srgb,var(--clay) 16%,transparent);color:var(--clay)}
-.pq{margin:14px 0 0;font-family:var(--serif);font-style:italic;font-weight:500;font-size:20px;line-height:1.25;color:var(--forest)}
+.season small{display:block;color:var(--soft);font-size:14px;line-height:1.35;margin-top:2px}
+.season .go{color:var(--soft);font-size:22px;text-align:center}
+.pbk{margin:14px 0 0;font-size:15px;color:var(--soft)}
+.pbk a{color:var(--forest);font-weight:600;display:inline-flex;align-items:center;min-height:44px}
 
 /* ===== WELCOME ===== */
-.about{background:var(--card);border-top:1px solid var(--line)}
-.agrid{display:grid;grid-template-columns:84px minmax(0,1fr);grid-template-areas:"ph hd" "tx tx" "act act";gap:12px 16px;align-items:center}
+.about{border-top:1px solid var(--line)}
+.agrid{display:grid;grid-template-columns:84px minmax(0,1fr);grid-template-areas:"ph hd" "tx tx" "act act" "cr cr";gap:12px 16px;align-items:center}
+.agrid .creed{grid-area:cr}
 .agrid .ph{grid-area:ph}.agrid .whd{grid-area:hd}.agrid .tx{grid-area:tx}.agrid .act{grid-area:act}
 .ph{border-radius:16px;overflow:hidden;aspect-ratio:4/5;background:#262C28;margin:0}
 .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
@@ -373,6 +282,11 @@ section{padding:24px 0}
 .about .gloss{font-size:15px;margin:4px 0 0}
 .about .act{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
 .about .act p{margin:0;color:var(--soft);font-size:15px}
+.prom{list-style:none;margin:12px 0 0;padding:0}
+.prom li{position:relative;padding:4px 0 4px 30px;font-size:15px;line-height:1.4}
+.prom li:before{position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
+.prom .y:before{content:"\2713";background:var(--green);color:#06120B}
+.prom .n:before{content:"\2715";background:color-mix(in srgb,var(--clay) 16%,transparent);color:var(--clay)}
 
 /* ===== DISCLAIMER + FOOTER ===== */
 .disc{background:var(--term);color:#C9C3B2;padding:32px 0 26px}
@@ -392,12 +306,9 @@ section{padding:24px 0}
   .ph-hide{display:block}
   .season small.ph-hide,.chk small.ph-hide{display:block}
   .steps{grid-template-columns:1fr 1fr}
-  .pr{grid-template-columns:1fr 1fr}
-  .pr>div+div{border-top:0;border-left:1px solid var(--line)}
-  .agrid{grid-template-columns:200px minmax(0,1fr);grid-template-areas:"ph hd" "ph tx" "ph act";gap:12px 32px;align-items:end}
+  .agrid{grid-template-columns:200px minmax(0,1fr);grid-template-areas:"ph hd" "ph tx" "ph act" "ph cr";gap:12px 32px;align-items:end}
+  .agrid .creed{align-self:start}
   .agrid .tx{align-self:start}.agrid .act{align-self:start}
-  .pband{min-height:280px}
-  .pband .who{max-width:46%;padding:24px}
 }
 @media (min-width:1000px){
   :root{--pad:max(40px,4vw);--hh:68px}
@@ -418,24 +329,25 @@ section{padding:24px 0}
   .chips a:hover span{color:#fff;background:#1E2721}
   .chips a.on span{background:#F4EEDF;color:#0E1310}
   .hero{padding:36px 0 52px}
-  .hgrid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);grid-template-areas:"band screen" "h1 screen" "creed screen";grid-template-rows:auto auto 1fr;column-gap:clamp(32px,3.6vw,64px);row-gap:22px}
-  .pband{min-height:250px;border-radius:22px}
-  .pband .who{max-width:52%;padding:22px 22px 24px}
-  .pband b{font-size:30px}
-  .h1box h1{font-size:clamp(36px,3.1vw,48px)}
-  .creed{align-self:start;border-top:1px solid var(--line);padding-top:18px}
+  .hgrid{grid-template-columns:minmax(0,8fr) minmax(0,4fr);grid-template-areas:"screen card";column-gap:clamp(28px,3vw,48px)}
   .creed q{font-size:clamp(26px,2.1vw,31px)}
-  .hero .side-act{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .l0card{grid-area:card;align-self:start;display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:22px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);text-decoration:none;color:var(--ink);transition:box-shadow .2s}
+  .l0card:hover{box-shadow:inset 0 0 0 1.5px var(--forest)}
+  .l0card .k{font:500 13px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--forest)}
+  .l0card .tn{display:block;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--term);margin:4px 0}
+  .l0card .tn img{width:100%;height:100%;object-fit:cover}
+  .l0card b{font-family:var(--serif);font-size:24px;line-height:1.15}
+  .l0card small{color:var(--soft);font-size:15px;line-height:1.4}
+  .l0card .go{display:flex;align-items:center;gap:8px;margin-top:6px;font-weight:600;color:var(--forest)}
+  .l0card .go i{font-style:normal;font-size:20px}
   .screen{padding:14px 14px 16px;border-radius:22px;align-self:start}
   .media{border-radius:13px}
   .ttl{font-size:26px;min-height:0}
   .info{padding:10px 6px 0}
   .meta{font-size:13.5px}
-  .ctl{grid-template-columns:52px 52px minmax(0,1fr);align-items:center}
-  .step{width:52px;height:52px}
-  .ctl .btn{width:auto;grid-column:3;justify-self:end;grid-row:1;padding:0 26px;min-height:52px}
-  .ctl .step:first-child{grid-column:1;grid-row:1}
-  .ctl .step:last-child{grid-column:2;grid-row:1}
+  .ctl{justify-content:flex-start}
+  .ctl .btn{width:auto;padding:0 26px;min-height:52px}
+  .prog{display:none}
   .guide{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:14px 0 0;padding:14px 0 0;border-top:1px solid #222A24;list-style:none}
   .guide button{display:block;width:100%;background:none;border:0;padding:0;cursor:pointer;text-align:left;color:#C9C3B2;opacity:.62;transition:opacity .2s}
   .guide button:hover,.guide button[aria-current=true]{opacity:1}
@@ -443,12 +355,8 @@ section{padding:24px 0}
   .guide button[aria-current=true] .gt{box-shadow:0 0 0 2px var(--green)}
   .guide img{width:100%;height:100%;object-fit:cover}
   .guide small{display:block;font:500 12px/1.3 var(--mono);letter-spacing:.05em;text-transform:uppercase;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .doors{align-self:start;padding:6px 0 0}
-  .doorlist a{padding:14px 0}
-  .doorlist .q{font-size:22px}
-  .counts{margin:14px 0 0}
-  .method-head,.shows-head,.scale-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end}
-  .steps{grid-template-columns:1.3fr 1.15fr .85fr 1fr;align-items:stretch}
+  .method-head,.shows-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end}
+  .steps{grid-template-columns:1.3fr 1.3fr 1fr;align-items:stretch}
   .sh{grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr) 56px;grid-template-areas:"nm tg rd";gap:32px;padding:26px 0}
   .sh .nm{font-size:clamp(34px,3vw,44px)}
   .sh .tg{margin:0;font-size:20px}
@@ -457,12 +365,9 @@ section{padding:24px 0}
   .rail-ctl button{width:48px;height:48px;border-radius:50%;border:0;box-shadow:inset 0 0 0 1.5px var(--line2);background:var(--paper);cursor:pointer;font-size:20px}
   .rail-ctl button:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
   .track{margin:0;padding:2px 0 18px;scroll-padding:0}
-  .strip{display:none}
-  .pane,.tog,.scale .allp{display:none!important}
-  .pillars{display:grid!important}
-  .course .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:64px;align-items:start}
+  .course .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:64px;align-items:start}
+  .season{margin-top:0}
   .season a{grid-template-columns:140px minmax(0,1fr) 24px;padding:10px}
-  .pr li{font-size:16px}
   .agrid{grid-template-columns:260px minmax(0,1fr);column-gap:48px}
   .about h2{margin:0 0 6px}
   .about h2{font-size:clamp(32px,2.8vw,42px)}
@@ -471,14 +376,8 @@ section{padding:24px 0}
 }
 @media (max-width:359px){
   :root{--pad:12px}
-  .pband .who{max-width:56%;padding:14px}
-  .pband b{font-size:23px}
   .ttl{font-size:18px}
-  .ctl{grid-template-columns:48px minmax(0,1fr) 48px;gap:6px}
-  .step{width:48px;height:48px}
   .ctl .btn{padding:0 10px;font-size:15px}
-  .strip button b{font-size:30px}
-  .doorlist .q{font-size:19px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*:before,*:after{animation:none!important;transition:none!important}
@@ -556,12 +455,13 @@ html:is(:lang(gu),:lang(mr),:lang(bn)) :is(h1,h2,h3){line-height:1.28}
 .xn{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.004em;line-height:.93;margin:0;color:#fff}
 .xn .ai{color:#3DDC84}
 .xeb{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#C9D4B8;font-size:15px}
-.xeb i{font-style:normal;color:#FFD21F}
+.xby{margin-top:10px}
 .xbox{display:inline-block;background:#FFD21F;color:#111;font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1.05;padding:.36em .55em .3em}
-.xurl{font:600 15px/1.3 var(--sans);color:#E9E4D8}.xurl b{color:#FFD21F;font-weight:600}
+.xdisc{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;min-height:44px;font:500 14px/1.35 var(--sans);color:#D9D3C2;text-decoration:none;margin-top:2px}
+.xdisc svg{width:16px;height:16px;flex:none;opacity:.85}
+.xdisc:hover span{text-decoration:underline}
 /* ---------- A + C: full-width banner ---------- */
 html[data-hero=A] .xban,html[data-hero=C] .xban{display:block}
-html[data-hero=A] .pband,html[data-hero=A] .h1box,html[data-hero=C] .pband,html[data-hero=C] .h1box{display:none}
 section.xban{position:relative;overflow:hidden;background:#22251b;color:#fff;padding:0}
 .xban picture,.xban img{position:absolute;inset:0;width:100%;height:100%}
 .xban img{object-fit:cover;object-position:78% 32%}
@@ -570,10 +470,10 @@ section.xban{position:relative;overflow:hidden;background:#22251b;color:#fff;pad
 .xban h1{font-size:clamp(46px,13.5vw,62px)}
 .xban .h2{font-size:clamp(28px,8vw,36px);margin-top:2px}
 .xban .xbox{font-size:15px;align-self:flex-start;margin-top:6px}
-.xcta{display:none;gap:10px;flex-wrap:wrap;margin-top:8px}
+.xcta{display:none;gap:4px 18px;flex-wrap:wrap;align-items:center;margin-top:8px}
 html[data-hero=C] .xcta{display:flex}
 .xcta a{display:inline-flex;align-items:center;gap:9px;min-height:50px;padding:8px 20px;border-radius:999px;font:600 16px/1.2 var(--sans);text-decoration:none}
-.xcta .p{background:#FF0000;color:#fff}.xcta .s{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+.xcta .p{background:#FF0000;color:#fff}.xcta .s{display:block;padding:10px 2px;min-height:44px;color:#fff;font-weight:600;font-size:15.5px;line-height:1.35}.xcta .s i{font-style:normal;font-size:20px;line-height:1;color:#3DDC84;margin-left:7px;vertical-align:-1px}.xcta .s:hover span{text-decoration:underline}
 .xcta svg{width:22px;height:16px}
 html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30px);max-height:none}
 @media (min-width:1000px){
@@ -584,10 +484,9 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
  .xban .h2{font-size:clamp(44px,3.8vw,60px)}
  .xban .xeb{font-size:18px}
  .xban .xbox{font-size:clamp(19px,1.5vw,24px)}
- .xurl{font-size:17px}
+ .xdisc{font-size:15px}
  html[data-hero=C] .xban .in{min-height:0;justify-content:flex-start;padding:50px var(--pad) 34px}
  html[data-hero=C] .xban img{object-position:100% 42%}
- html[data-hero=A] .hgrid,html[data-hero=C] .hgrid{grid-template-areas:"creed screen" "doors screen";grid-template-rows:auto 1fr}
  html[data-hero=A] .hero,html[data-hero=C] .hero{padding-top:44px}
 }
 </style>
@@ -602,27 +501,18 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
     <a class="hvis" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener" aria-label="Visit YouTube channel"><span><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#FF0000"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#fff"/></svg><b>Visit</b></span></a>
   </header>
   <nav class="chips" id="chips" aria-label="On this page">
-    <a href="#watch" class="on"><span>Watch</span></a><a href="#method"><span>Method</span></a><a href="#shows"><span>Shows</span></a><a href="sectors/defence/"><span>Sectors</span></a><a href="#scale"><span>SCALE</span></a><a href="#course"><span>Fundamental Analysis with AI</span></a><a href="#about"><span>About</span></a>
+    <a href="#watch" class="on"><span>Watch</span></a><a href="#method"><span>Method</span></a><a href="#course"><span>Course</span></a><a href="#shows"><span>Shows</span></a><a href="sectors/defence/"><span>Sectors</span></a><a href="#about"><span>About</span></a>
   </nav>
 </div>
 
 <main>
 <section class="xban" aria-label="Prompt 2 Profit"><picture><source media="(min-width:1000px)" srcset="img/desk-1600.webp"><img src="img/desk-900.webp" width="900" height="600" alt="Apurv Raj reading a company's annual report at his desk" fetchpriority="high"></picture>
-<div class="in"><div class="xeb">Apurv Raj <i>·</i> Prompt 2 Profit</div>
+<div class="in">
 <h1 class="xn">The filing first.</h1><p class="xn h2" data-tu>Then <span class="ai">AI</span>. Then you.</p>
-<span class="xbox">Learn to check any Indian company's story in its own filings</span>
-<div class="xcta"><a class="p" href="#stepper"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Watch the latest episode</a><a class="s" href="#course">Start the Fundamental Analysis with AI course</a></div>
-<a class="xurl" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener"><b>YouTube</b> @Prompt2Profit-AR</a></div></section>
+<div class="xeb xby" translate="no" data-i18n-skip>Apurv Raj · Prompt 2 Profit</div>
+<div class="xcta"><a class="p" href="#stepper"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Watch the latest episode</a><a class="s" href="#course"><span>Start the Fundamental Analysis with AI course</span><i aria-hidden="true">›</i></a></div>
+<a class="xdisc" href="#disclaimer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>Education only · Not SEBI-registered · No buy/sell tips</span></a></div></section>
 <section class="hero" id="watch" data-chip="watch"><div class="wrap hgrid">
-  <div class="pband">
-    
-    <img src="img/apurv.webp" width="720" height="720" alt="Apurv Raj, host of Prompt 2 Profit" loading="lazy">
-    <p class="who"><span class="k">Your host</span><b>Prompt <i>2</i> Profit</b><span class="nm">Apurv Raj</span><small>For the thoughtful Indian investor</small></p>
-  </div>
-  <div class="h1box">
-    <h1 data-tu>Indian companies, researched from <em>their own filings.</em></h1>
-  </div>
-
   <div class="screen" id="stepper" role="region" aria-roledescription="episode guide" aria-label="Latest episodes">
     <div class="mwrap">
     <a class="media" id="media" href="https://www.youtube.com/watch?v=SlY49B9kPXs" target="_blank" rel="noopener" aria-describedby="ttl">
@@ -633,39 +523,25 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
     <button class="edge l" id="eprev" type="button" aria-label="Previous episode" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
     <button class="edge r" id="enext" type="button" aria-label="Next episode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
     </div>
-    <div class="prog"><div class="bars" id="bars" aria-hidden="true"></div><span class="pos" id="pos">1 of 6</span></div>
+    <div class="prog"><div class="bars" id="bars" aria-hidden="true"></div></div>
     <div class="info" id="info">
       <div class="meta" id="meta"><span class="new">NEW</span> Dec 2026 · Sector deep dive</div>
       <p class="ttl" id="ttl">Defence Industry Deep Dive, Part 2: HAL, BEL, PTC, Sunita Tools. 25 companies, 5 tests</p>
     </div>
     <div class="ctl">
-      <button class="step" id="prev" type="button" aria-label="Previous episode" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
       <a class="btn b-yt" id="watchbtn" href="https://www.youtube.com/watch?v=SlY49B9kPXs" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Watch on YouTube</a>
-      <button class="step" id="next" type="button" aria-label="Next episode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
     </div>
     <ol class="guide" id="guide" aria-label="Jump to an episode"></ol>
     <p class="sr" id="live" aria-live="polite"></p>
   </div>
 
-  <div class="creed">
-    <q lang="hi-Latn">Research meri. Faisla aapka. <span>Boss aap ho.</span></q>
-    <span class="gloss">My research. Your decision. You're the boss.</span>
-    <a class="status" href="#disclaimer"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>Education only · Not SEBI-registered · No&nbsp;buy/sell&nbsp;tips</span></a>
-    <div class="side-act">
-      <a class="btn b-line b-yv" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#FF0000"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#fff"/></svg>Visit YouTube channel</a>
-      <a class="btn b-yt" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Subscribe on YouTube</a>
-    </div>
-  </div>
-
-<div class="doors" role="region" aria-label="Where to start">
-  <p class="eyebrow">Where to start</p>
-  <ul class="doorlist">
-    <li><a href="#l0"><span><span class="q">I'm new. Where do I start?</span></span><span class="rd" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></li>
-    <li><a href="#shows"><span><span class="q">Show me a company deep dive</span></span><span class="rd" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></li>
-    <li><a href="#prompt"><span><span class="q">Give me a prompt to try</span></span><span class="rd" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span></a></li>
-  </ul>
-  <p class="counts" data-tu><b>27</b> episodes on this page · <b>3</b> shows · <b>4</b> Fundamental Analysis with AI course videos</p>
-</div>
+  <a class="l0card" href="https://youtu.be/2FYqasqu1E4" target="_blank" rel="noopener">
+    <span class="k">New here? Start with Lesson 0</span>
+    <span class="tn"><img data-src="img/t/2FYqasqu1E4.webp" width="768" height="432" alt=""></span>
+    <b>Series introduction</b>
+    <small>ROCE, P/E, annual reports, and how AI fits in</small>
+    <span class="go"><span>Fundamental Analysis with AI</span><i aria-hidden="true">›</i></span>
+  </a>
 </div></section>
 
 <section class="method" id="method" data-chip="method"><div class="wrap">
@@ -694,7 +570,9 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
     </li>
     <li>
       <div class="k"><i>02</i>AI does the heavy lifting</div>
-      <div class="msg">How many shares did Vodafone Idea have on 31 March 2016 and 31 March 2026? Give the note and page number.</div>
+      <div class="msg" id="ptext">How many shares did Vodafone Idea have on 31 March 2016 and 31 March 2026? Give the note and page number.</div>
+      <button class="btn copy" type="button" id="copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span>Copy prompt</span></button>
+      <p class="copied" id="copied" aria-live="polite"></p>
       <div class="tiles">
         <div class="flip"><div class="flip-in">
           <button class="face front tcard tbtn" type="button" data-flip aria-label="3,600,509,378 shares on 31 March 2016. Show the source"><span class="tk">FY16 · Idea Cellular</span><mark>3,600,509,378</mark><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></span></button>
@@ -706,13 +584,10 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
         </div></div>
         <p class="cmp">About 360 crore shares → about 10,834 crore</p>
       </div>
-    </li>
-    <li>
-      <div class="k"><i>03</i>Checked on the page</div>
-      <p class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Checked against page 195 before it goes on screen.<small class="ph-hide">The page behind every key number, named with its document, period and page.</small></span></p>
+      <p class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Checked against page 195 before it goes on screen.</span></p>
     </li>
     <li class="s4">
-      <div class="k"><i>04</i>You make the call</div>
+      <div class="k"><i>03</i>You make the call</div>
       <div class="flip"><div class="flip-in">
         <button class="face front tcard tbtn" type="button" data-flip aria-label="About 30X more shares. Show how it is worked out"><span class="tk" style="color:#CBEBD8">FY16 → FY26</span><mark>~30X</mark><span class="tu">more shares in ten years</span><span class="ic" style="border-color:rgba(255,255,255,.4);color:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></span></button>
         <div class="face back tcard src" inert><div class="row"><p class="stamp"><span class="tk">The sum · both counts from the filings above</span>1,08,34,30,35,001 ÷ 3,600,509,378 ≈ 30</p><button class="rbtn" type="button" data-flip aria-label="Flip back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2.3 5.7"/><path d="M4 4v7h7"/></svg></button></div></div>
@@ -722,103 +597,67 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
     </li>
   </ol>
   <div class="mfoot">
-    <a class="btn b-yt" href="https://youtu.be/VetqxBSQ_Rk" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Watch Lesson 2</a>
+    <a class="wlk" href="https://youtu.be/VetqxBSQ_Rk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5l13 7.5-13 7.5z" fill="#FF0000"/></svg><span>Watch Lesson 2</span><i aria-hidden="true">›</i></a>
     <p>Teaching example only, not a recommendation.</p>
   </div>
 </div></section>
 
-<section id="shows" data-chip="shows"><div class="wrap">
-  <div class="shows-head">
-    <div><p class="eyebrow">The shows</p><h2>What we make</h2></div>
-    <p class="lede">Watch one company or sector taken apart, and come away knowing which numbers to check yourself. In Hinglish; tap a show to open it.</p>
-  </div>
-  <div class="listing" id="listing"></div>
-  <div class="shows-foot">
-    <a class="btn b-line b-yv" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#FF0000"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#fff"/></svg>Visit YouTube channel</a>
-      <a class="btn b-yt" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Subscribe on YouTube</a>
-  </div>
-</div></section>
-
-<section class="scale" id="scale" data-chip="scale"><div class="wrap">
-  <div class="scale-head">
-    <div><p class="eyebrow">The framework</p><h2>SCALE: five pillars every company has to stand on</h2></div>
-    <p class="lede ph-hide">Every company deep dive runs the same five checks, with the filing evidence for each one on screen.</p>
-  </div>
-  <div class="strip" id="strip" aria-label="Tap a letter to open its pillar"></div>
-  <div class="pane" id="pane" aria-live="polite"></div>
-  <ul class="allp" id="allp"></ul>
-  <button class="tog" id="tog" type="button" aria-expanded="false">Show all five at once <span aria-hidden="true">+</span></button>
-  <ul class="pillars" id="pillars"></ul>
-  <div class="words" aria-label="Rating words, from worst to best"><span style="background:#B4462F">Negative</span><span style="background:#99590F">Weak</span><span style="background:#77755C">Mixed</span><span style="background:#2A7A4D">Positive</span><span style="background:#1E7A4B">Strong</span></div>
-  <p>Each pillar gets a word, never a score out of ten. A word forces the question: what is the evidence, and how sure are we?</p>
-</div></section>
-
 <section class="course" id="course" data-chip="course"><div class="wrap">
-  <div>
-    <p class="eyebrow">Module 1</p>
+  <div class="chead">
     <h2>Fundamental Analysis with AI Course</h2>
     <p class="lede">Learn to read any business through its own filings, one lesson at a time, with AI as your research assistant.</p>
+  </div>
+  <div>
     <ol class="season">
-      <li id="l0"><a href="https://youtu.be/2FYqasqu1E4" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/2FYqasqu1E4.webp" width="768" height="432" alt=""></span><span><span class="code">L0 · INTRODUCTION</span><b class="tl">Series introduction</b><small class="ph-hide">ROCE, P/E, annual reports, and how AI fits in</small></span><span class="go" aria-hidden="true">›</span></a></li>
+      <li id="l0" class="first"><a href="https://youtu.be/2FYqasqu1E4" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/2FYqasqu1E4.webp" width="768" height="432" alt=""></span><span><span class="code">New here? Start with Lesson 0</span><b class="tl">Series introduction</b><small class="ph-hide">ROCE, P/E, annual reports, and how AI fits in</small></span><span class="go" aria-hidden="true">›</span></a></li>
       <li><a href="https://youtu.be/yPJM1zuvWTk" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/yPJM1zuvWTk.webp" width="768" height="432" alt=""></span><span><span class="code">L1 · LESSON 1</span><b class="tl">What you own, and where your return comes from</b><small class="ph-hide">MRF vs Yes Bank, Asian Paints, IDFC FIRST Bank, Page, Exide</small></span><span class="go" aria-hidden="true">›</span></a></li>
       <li><a href="https://youtu.be/VetqxBSQ_Rk" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/VetqxBSQ_Rk.webp" width="768" height="432" alt=""></span><span><span class="code">L2 · LESSON 2</span><b class="tl">Investing, trading and permanent loss</b><small class="ph-hide">Airtel vs Vodafone Idea, Valiant Organics, DMart</small></span><span class="go" aria-hidden="true">›</span></a></li>
       <li><a href="https://youtu.be/zFiFGy3LED0" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/zFiFGy3LED0.webp" width="768" height="432" alt=""></span><span><span class="code">L3 · LESSON 3</span><b class="tl">Tips, narratives and the evidence ladder</b><small class="ph-hide">Kaynes, Ola Electric, Trent, Vodafone Idea, SEBI</small></span><span class="go" aria-hidden="true">›</span></a></li>
       <li><a href="https://prompt2profit.apurvraj.com/module-1/" target="_blank" rel="noopener"><span class="tn m1"><b>M1</b></span><span><span class="code">REVISION SITE</span><b class="tl">Module 1 revision site</b><small class="ph-hide">Concepts, examples and the filing pages, one screen at a time</small></span><span class="go" aria-hidden="true">›</span></a></li>
     </ol>
-      </div>
-  <div id="prompt">
-    <q>Ask AI. Then check it in the filing.</q>
-    <div class="pcard" id="pcard">
-      <span class="tk">The prompt from Lesson 2</span>
-      <blockquote><span id="ptext">How many shares did Vodafone Idea have on 31 March 2016 and 31 March 2026? Give the note and page number.</span></blockquote>
-      <p class="then" data-tu>Then check the answer in the filing: <b>Vodafone Idea · AR FY26 · Note 21 · p.195</b></p>
-      <button class="btn copy" type="button" id="copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span>Copy prompt</span></button>
-      <div class="pbtns" id="pbtns"></div>
-      <p class="copied" id="copied" aria-live="polite"></p>
-    </div>
-    <div class="pb">
-      <p>Every tested prompt is in the Prompt Book:</p>
-      <div class="row">
-        <a class="btn b-line" href="https://docs.google.com/document/d/1pFZ2fzDVfK8Lg6jbbmJwnLDHA8XANS-d4TR3CtLPPgg" target="_blank" rel="noopener">English</a>
-        <a class="btn b-line" href="https://docs.google.com/document/d/1K3g0ScCBgr7Ha3PaDHLwUEYRv7CrYtkEXaOYFZUNVWU" target="_blank" rel="noopener">Hindi (Hinglish)</a>
-      </div>
-    </div>
+    <p class="pbk"><span>Every tested prompt is in the Prompt Book:</span> <a href="https://docs.google.com/document/d/1pFZ2fzDVfK8Lg6jbbmJwnLDHA8XANS-d4TR3CtLPPgg" target="_blank" rel="noopener">English</a> · <a href="https://docs.google.com/document/d/1K3g0ScCBgr7Ha3PaDHLwUEYRv7CrYtkEXaOYFZUNVWU" target="_blank" rel="noopener">Hindi (Hinglish)</a></p>
   </div>
 </div></section>
 
-<section id="principles" data-chip="about"><div class="wrap">
-  <p class="eyebrow">Principles</p>
-  <h2>How we work, and what you won't get here</h2>
-  <div class="pr">
-    <div class="yes"><h3>What you get</h3><ul>
-      <li>The page behind every key number, named with its document, period and page.</li>
-      <li>Plans kept apart from proof. An order announced is not cash received.</li>
-      <li>The risks shown beside the opportunity, in the same episode.</li>
-      <li>A method you can repeat on any company, with the AI prompts to do it.</li>
-    </ul></div>
-    <div class="no"><h3>What you won't</h3><ul>
-      <li>Buy, sell or hold tips, or target prices.</li>
-      <li>One-prompt stock picks or magic answers from AI.</li>
-      <li>Promises of guaranteed wealth or the next sure multibagger.</li>
-      <li>Calls on where the market goes next.</li>
-    </ul></div>
+<section id="shows" data-chip="shows"><div class="wrap">
+  <div class="shows-head">
+    <h2>What we make</h2>
+    <p class="lede">Watch one company or sector taken apart, and come away knowing which numbers to check yourself. In Hinglish; tap a show to open it.</p>
   </div>
-  <p class="pq">Explanation is not proof. <span>Everyone has a story; the proof is in the filing.</span></p>
+  <div class="scl" id="scale">
+    <p><b>SCALE</b> <span>Every company deep dive runs the same five checks, with the filing evidence for each one on screen.</span></p>
+    <ol class="sc5">
+      <li><b>S</b><span>Small but Seasoned</span></li>
+      <li><b>C</b><span>Category Tailwind</span></li>
+      <li><b>A</b><span>Addressable Opportunity</span></li>
+      <li><b>L</b><span>Leadership Quality</span></li>
+      <li><b>E</b><span>Economics and Entry</span></li>
+    </ol>
+  </div>
+  <div class="listing" id="listing"></div>
 </div></section>
 
 <section class="about" id="about" data-chip="about"><div class="wrap agrid">
   <figure class="ph"><img data-src="img/apurv.webp" width="720" height="720" alt="Apurv Raj"></figure>
   <div class="whd">
-    <p class="eyebrow">Welcome</p>
     <h2>Welcome to Prompt 2 Profit.</h2>
   </div>
   <div class="tx">
     <p class="hi">I'm Apurv Raj. I have walked this road myself, and today this is what I do full time.</p>
+    <ul class="prom">
+      <li class="y">The page behind every key number, named with its document, period and page.</li>
+      <li class="y">The risks shown beside the opportunity, in the same episode.</li>
+      <li class="n">Buy, sell or hold tips, or target prices.</li>
+    </ul>
   </div>
   <div class="act">
     <a class="btn b-line b-yv" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#FF0000"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#fff"/></svg>Visit YouTube channel</a>
       <a class="btn b-yt" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Subscribe on YouTube</a>
     <p>Questions go in the comments under each video.</p>
+  </div>
+  <div class="creed">
+    <q lang="hi-Latn">Research meri. Faisla aapka. <span>Boss aap ho.</span></q>
+    <span class="gloss">My research. Your decision. You're the boss.</span>
   </div>
 </div></section>
 </main>
@@ -900,7 +739,7 @@ const guide = $("#guide");
 guide.innerHTML = LATEST.map((e,i) => `<li><button type="button" data-i="${i}" aria-label="Show episode ${i+1} of ${N}: ${esc(e.title)}"${i ? "" : ' aria-current="true"'}><span class="gt"><img loading="lazy" src="${T(e.id)}" width="768" height="432" alt=""></span><small>${esc(e.kind)}</small></button></li>`).join("");
 // keep the server-rendered first card in step with LATEST[0]
 (() => { const e = LATEST[0]; if (!imgs[0].src.endsWith(e.id + ".webp")) imgs[0].src = T(e.id);
-  media.href = YT(e.id); $("#watchbtn").href = YT(e.id); $("#meta").innerHTML = metaHTML(e,0); $("#ttl").textContent = e.title; $("#pos").textContent = `1 of ${N}`; })();
+  media.href = YT(e.id); $("#watchbtn").href = YT(e.id); $("#meta").innerHTML = metaHTML(e,0); $("#ttl").textContent = e.title; })();
 let cur = 0, busy = 0, warmed = false;
 const preload = i => { if (LATEST[i]) { const im = new Image(); im.src = T(LATEST[i].id); } };
 const warm = () => { if (warmed) return; warmed = true; preload(1); preload(N-1); };
@@ -923,17 +762,14 @@ function go(i){
   };
   (back.decode ? back.decode() : Promise.resolve()).catch(()=>{}).then(() => setTimeout(swap, RM.matches ? 0 : 90));
   media.href = YT(e.id); $("#watchbtn").href = YT(e.id);
-  $("#pos").textContent = `${i+1} of ${N}`;
-  $("#prev").disabled = $("#eprev").disabled = i === 0; $("#next").disabled = $("#enext").disabled = i === N - 1;
+  $("#eprev").disabled = i === 0; $("#enext").disabled = i === N - 1;
   bars.forEach((b,k) => { b.className = k < i ? "done" : k === i ? "on" : ""; });
   guide.querySelectorAll("button").forEach((b,k) => b.setAttribute("aria-current", k === i));
   $("#live").textContent = `Episode ${i+1} of ${N}: ${e.title}`;
   preload(i+1); preload(i-1);
 }
-$("#prev").addEventListener("click", () => go(cur-1));
 $("#eprev").addEventListener("click", () => go(cur-1));
 $("#enext").addEventListener("click", () => go(cur+1));
-$("#next").addEventListener("click", () => go(cur+1));
 guide.addEventListener("click", ev => { const b = ev.target.closest("button[data-i]"); if (b) go(+b.dataset.i); });
 $("#stepper").addEventListener("keydown", ev => {
   if (ev.key === "ArrowLeft") { go(cur-1); ev.preventDefault(); }
@@ -1004,18 +840,17 @@ const card = v => v[3] ? `<div class="vid vw"><a class="vl" href="${YT(v[0])}" $
 const seeAll = n => `<a class="vid all" href="https://www.youtube.com/@Prompt2Profit-AR/videos" ${ext}><span class="th"><b>${n > RAIL_MAX ? "And " + (n-RAIL_MAX) + " more" : "Every episode"}</b><span><i aria-hidden="true">›</i>See all on YouTube</span></span><span class="m">Channel · Videos</span></a>`;
 const OPEN0 = matchMedia("(min-width:700px)").matches;
 $("#listing").innerHTML = SHELVES.map((s,i) => {
-  const n = s.vids.length, rest = s.vids.slice(RAIL_MAX);
+  const n = s.vids.length;
   const op = i===0 && OPEN0;
   return `<div class="show${op?" open":""}">
   <h3><button class="sh" type="button" aria-expanded="${op}" aria-controls="sb${i}">
-    <span><span class="no">0${i+1} · ${n} videos</span><span class="nm">${esc(s.name)}</span></span>
-    <span class="tg">${s.hi?esc(s.tagEn):`${esc(s.tag)}<span class="gloss" lang="en">${esc(s.tagEn)}</span>`}</span>
+    <span><span class="nm">${esc(s.name)}</span></span>
+    <span class="tg">${esc(s.hi?s.tagEn:s.tag)}</span>
     <span class="rd" aria-hidden="true">${PLUS}</span></button></h3>
   <div class="sb" id="sb${i}"${op?"":" inert"}><div><div class="inner">
     <p class="lede">${esc(s.text)}</p>
     <div class="rail-ctl"><button type="button" data-r="${i}" data-d="-1" aria-label="Scroll ${esc(s.name)} back">‹</button><button type="button" data-r="${i}" data-d="1" aria-label="Scroll ${esc(s.name)} on">›</button></div>
     <div class="track" id="tr${i}">${s.vids.slice(0,RAIL_MAX).map(card).join("")}${seeAll(n)}</div>
-    ${rest.length ? `<details class="rest"><summary>The other ${rest.length} in this show</summary><ol>${rest.map(v => `<li><a href="${YT(v[0])}" ${ext}>${esc(v[1])}</a></li>`).join("")}</ol></details>` : ""}
   </div></div></div></div>`;}).join("");
 $("#listing").addEventListener("click", ev => {
   const r = ev.target.closest("button[data-r]");
@@ -1027,31 +862,8 @@ $("#listing").addEventListener("click", ev => {
   if (open) { const tr = body.querySelector(".track"); if (tr) tr.scrollLeft = 0; }
 });
 
-/* ---------- 4. SCALE ---------- */
-const P = [
-  ["S","Small but Seasoned","Is the company small, but experienced and capable?","var(--s)"],
-  ["C","Category Tailwind","Is the sector or industry growing?","var(--c)"],
-  ["A","Addressable Opportunity","Is there enough future growth runway?","var(--a)"],
-  ["L","Leadership Quality","Is management credible and execution-focused?","var(--l)"],
-  ["E","Economics and Entry","Do the numbers, cash flow, margins, risks and valuation make sense?","var(--e)"]];
-$("#strip").innerHTML = P.map((p,i) => `<button type="button" style="background:${p[3]};color:${p[3]}" aria-expanded="${i===0}" aria-controls="pane" data-p="${i}" aria-label="${p[0]}: ${p[1]}"><b>${p[0]}</b><small>${i+1}/5</small></button>`).join("");
-const pane = $("#pane");
-const setP = i => { pane.innerHTML = `<span class="pn">Pillar ${i+1} of 5 · ${P[i][0]}</span><h3>${esc(P[i][1])}</h3><p>${esc(P[i][2])}</p>`; pane.style.setProperty("--hue", P[i][3]);
-  $("#strip").querySelectorAll("button").forEach((b,k) => b.setAttribute("aria-expanded", k === i)); };
-setP(0);
-$("#strip").addEventListener("click", ev => { const b = ev.target.closest("button[data-p]"); if (b) setP(+b.dataset.p); });
-$("#allp").innerHTML = P.map(p => `<li><b class="L" style="background:${p[3]}">${p[0]}</b><div><h3>${esc(p[1])}</h3><p>${esc(p[2])}</p></div></li>`).join("");
-$("#tog").addEventListener("click", ev => {
-  const s = $("#scale"), on = !s.classList.contains("all"); s.classList.toggle("all", on);
-  const b = ev.currentTarget; b.setAttribute("aria-expanded", on);
-  b.innerHTML = on ? 'Back to one at a time <span aria-hidden="true">–</span>' : 'Show all five at once <span aria-hidden="true">+</span>';
-});
-$("#pillars").innerHTML = P.map(p => `<li style="background:${p[3]}"><b class="L">${p[0]}</b><h3>${esc(p[1])}</h3><p>${esc(p[2])}</p></li>`).join("");
-
-/* ---------- 5. prompt card (from Direction B) ---------- */
-/* the prompt follows the visitor's language (lang.js swaps #ptext), so read it at the moment of use */
+/* ---------- 4. copy the Method prompt (it follows the visitor's language: lang.js swaps #ptext, so read it at the moment of use) ---------- */
 const promptNow = () => $("#ptext").textContent.trim();
-$("#pbtns").innerHTML = `<a class="btn" data-ai="https://chatgpt.com/?q=" href="https://chatgpt.com/" ${ext}>ChatGPT</a><a class="btn" data-ai="https://claude.ai/new?q=" href="https://claude.ai/new" ${ext}>Claude</a><a class="btn" href="https://gemini.google.com/app" ${ext} data-gemini>Gemini</a>`;
 async function copyText(t){
   try { await navigator.clipboard.writeText(t); return true; }
   catch(e){ const ta = document.createElement("textarea"); ta.value = t; ta.setAttribute("readonly",""); ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta); ta.select();
@@ -1063,18 +875,10 @@ $("#copy").addEventListener("click", async ev => {
   $("#copied").textContent = ok ? "Prompt copied. Paste it into your AI tool." : "Could not copy. Select the prompt text and copy it.";
   setTimeout(() => { b.querySelector("span").textContent = "Copy prompt"; }, 2200);
 });
-const setAi = () => document.querySelectorAll("#pbtns [data-ai]").forEach(x => { x.href = x.dataset.ai + encodeURIComponent(promptNow()); });
-setAi();
-["pointerdown","focusin","click"].forEach(t => $("#pbtns").addEventListener(t, setAi, true));
-$("#pbtns").addEventListener("click", async ev => {
-  if (!ev.target.closest("[data-gemini]")) return;
-  const ok = await copyText(promptNow());
-  $("#copied").textContent = ok ? "Prompt copied. Gemini opens empty: paste it in." : "Copy the prompt above, then paste it in Gemini.";
-});
 
 lazy();
 /* first-visit language strip: under the header on laptops; at the foot of the hero on phones, so the hero starts sooner (W16) */
-if (window.P2PLANG) { P2PLANG.mount($(".hd"), $(".hsub")); P2PLANG.strip(matchMedia("(min-width:1000px)").matches || !$(".xban .xurl") || !$(".xban").offsetParent ? $("#bar") : $(".xban .xurl")); }
+if (window.P2PLANG) { P2PLANG.mount($(".hd"), $(".hsub")); P2PLANG.strip(matchMedia("(min-width:1000px)").matches || !$(".xban .xdisc") || !$(".xban").offsetParent ? $("#bar") : $(".xban .xdisc")); }
 
 /* ---------- 6. header hides on scroll-down, returns on scroll-up ---------- */
 const bar = $("#bar"); let lastY = scrollY, ticking = false, lockUntil = 0;
@@ -1092,7 +896,7 @@ addEventListener("scroll", () => {
   });
 }, {passive:true});
 
-/* ---------- 7. chips + doors: jump, then follow the reader ---------- */
+/* ---------- 7. chips: jump, then follow the reader ---------- */
 const chips = $("#chips"), links = [...chips.querySelectorAll("a")];
 document.addEventListener("click", ev => { const a = ev.target.closest('a[href^="#"]'); if (!a || a.getAttribute("href").length < 2) return; setHide(true); lockUntil = performance.now() + 900; });
 const mark = id => {

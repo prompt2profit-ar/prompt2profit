@@ -7,7 +7,7 @@
   "use strict";
   var LANGS = [
     { code: "en", name: "English", s: "EN", en: "English", html: "en" },
-    { code: "hl", name: "Hinglish", s: "HIN", en: "Hindi in English letters", html: "hi-Latn" },
+    { code: "hl", name: "Hindi (Hinglish)", s: "HIN", en: "Hindi in English letters", html: "hi-Latn" },
     { code: "gu", name: "ગુજરાતી", s: "ગુજ", en: "Gujarati", html: "gu" },
     { code: "mr", name: "मराठी", s: "मरा", en: "Marathi", html: "mr" },
     { code: "bn", name: "বাংলা", s: "বাং", en: "Bengali", html: "bn" }
@@ -165,7 +165,7 @@
       GLOBE + '<span class="lp-cur">' + L.name + '</span><span class="lp-s" aria-hidden="true">' + L.s + "</span>" + CHEV + "</button>" +
       '<ul class="lp-menu" role="menu" hidden>' + LANGS.map(function (x) {
         return '<li role="none"><button type="button" role="menuitemradio" aria-checked="' + (x.code === code) + '" data-lang="' + x.code + '" lang="' + x.html + '">' +
-          '<span class="lp-n">' + x.name + "</span>" + (x.code !== "en" && x.code !== "hl" ? '<span class="lp-e" lang="en">' + x.en + "</span>" : x.code === "hl" ? '<span class="lp-e" lang="en">Roman Hindi</span>' : "") +
+          '<span class="lp-n">' + x.name + "</span>" + (x.code !== "en" && x.code !== "hl" ? '<span class="lp-e" lang="en">' + x.en + "</span>" : "") +
           (x.code === code ? '<span class="lp-t">' + TICK + "</span>" : "") + "</button></li>";
       }).join("") + "</ul>";
     if (before) host.insertBefore(wrap, before); else host.appendChild(wrap);

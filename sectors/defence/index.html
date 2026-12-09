@@ -92,9 +92,9 @@ figure{margin:0}
 .logo i,.wm b i{font-style:normal;color:var(--green)}
 .wm b{font-family:var(--serif);font-size:19px;font-weight:700;white-space:nowrap}
 .hvis{display:inline-flex;align-items:center;min-height:48px;padding:0 4px;text-decoration:none}
-.hvis span{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px 0 11px;border-radius:999px;font-size:14px;font-weight:600;background:var(--yt);color:#fff}
+.hvis span{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px 0 11px;border-radius:999px;font-size:14px;font-weight:600;background:transparent;box-shadow:inset 0 0 0 1.5px #4A564D;color:var(--ivory)}
 .hvis .yti{width:20px;height:14px}
-.hvis:hover span{background:#D90000}
+.hvis:hover span{box-shadow:inset 0 0 0 1.5px var(--ivory)}
 .chips{height:var(--ch);background:var(--paper);border-bottom:1px solid var(--line);display:flex;align-items:center;overflow-x:auto;scrollbar-width:none;padding:0 calc(var(--pad) - 6px)}
 .chips::-webkit-scrollbar{display:none}
 .chips a{flex:none;display:flex;align-items:center;height:48px;padding:0 3px;text-decoration:none}
@@ -132,30 +132,18 @@ figure{margin:0}
 .hero .eyebrow{color:#9FE0BA}
 .hero h1{font-family:var(--anton);font-weight:400;text-transform:uppercase;font-size:clamp(50px,15vw,104px);line-height:.92;letter-spacing:.005em;margin:0 0 14px}
 .gain{font-size:19px;line-height:1.45;font-weight:600;margin:0 0 18px;max-width:34ch}
-.below{margin-top:26px;border-top:1px solid #26302A;padding-top:18px}
-.bl-h{font:600 13px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#9FE0BA;margin:0 0 6px}
-.below ol{list-style:none;margin:0 0 16px;padding:0}
-.below li a{display:flex;align-items:center;gap:12px;min-height:46px;color:var(--ivory);text-decoration:none;border-bottom:1px solid #1F2823;font-size:16.5px;font-weight:500}
-.below li a:hover span{text-decoration:underline;text-underline-offset:3px}
-.below li b{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:#1E2721;color:#9FE0BA;font:600 13px/1 var(--mono)}
-.godown{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px 0 22px;border-radius:999px;background:var(--hl);color:#17160F;font-weight:700;font-size:16px;text-decoration:none}
-.godown i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#17160F;color:var(--hl)}
-.godown svg{width:18px;height:18px;animation:nudge 1.6s ease-in-out infinite}
-@keyframes nudge{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
-@media(prefers-reduced-motion:reduce){.godown svg{animation:none}}
-@media(min-width:1000px){.hero .hgrid{row-gap:0}.hgrid>div:first-child{grid-column:1;grid-row:1}.hgrid>div:nth-child(2){grid-column:2;grid-row:1/span 2}.below{grid-column:1;grid-row:2;align-self:start;margin-top:14px;padding-top:12px;display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:16px}.bl-h{grid-column:1;grid-row:1;margin:0;font-size:12px;letter-spacing:.04em}.below .godown{grid-column:2;grid-row:1;min-height:40px;font-size:15px;padding:0 14px 0 18px}.below .godown i{width:24px;height:24px}.below .godown svg{width:15px;height:15px}.below ol{grid-column:1/-1;grid-row:2;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,auto);grid-auto-flow:column;column-gap:18px;margin:8px 0 0}.below li a{min-height:29px;font-size:14.5px;border-bottom:0;gap:9px;line-height:1.3}.below li b{width:22px;height:22px;font-size:11px}}
+@media(min-width:1000px){.hero .hgrid{row-gap:0}.hgrid>div:first-child{grid-column:1;grid-row:1}.hgrid>div:nth-child(2){grid-column:2;grid-row:1/span 2}.hmeta{grid-column:1;grid-row:2;align-self:start;margin-top:6px}}
 .gain mark{background:var(--hl);color:#17160F;padding:2px 6px;-webkit-box-decoration-break:clone;box-decoration-break:clone;border-radius:3px}
 .tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}
 .tab{display:flex;flex-direction:column;gap:7px;padding:0;border:0;background:none;color:var(--ivory);text-align:left;cursor:pointer;min-height:44px}
 .tab .th{position:relative;border-radius:12px;overflow:hidden;aspect-ratio:16/9;box-shadow:0 0 0 2px #2A332D;background:#1C231E}
 .tab img{width:100%;height:100%;object-fit:cover;opacity:.7;transition:opacity .2s}
 .tab b{font-size:14.5px;line-height:1.3;color:#C9C3B2}
-.tab[aria-selected="true"] .th{box-shadow:0 0 0 3px var(--hl)}
+.tab[aria-selected="true"] .th{box-shadow:0 0 0 3px var(--ivory)}
 .tab[aria-selected="true"] img{opacity:1}
 .tab[aria-selected="true"] b{color:#fff}
-.ptitle{font-size:15px;color:#D8D2C2;margin:0 0 12px}
 .watchrow{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
-.chap{background:var(--term2);border:1px solid #26302A;border-radius:14px;margin:0 0 16px}
+.chap{background:var(--term2);border:1px solid #26302A;border-radius:14px;margin:0 0 12px}
 .chap summary{cursor:pointer;list-style:none;min-height:46px;display:flex;align-items:center;justify-content:space-between;padding:0 14px;font-weight:600;color:#E8E2D2}
 .chap summary::-webkit-details-marker{display:none}
 .chap summary:after{content:"+";font:600 20px/1 var(--mono);color:var(--mint)}
@@ -163,13 +151,13 @@ figure{margin:0}
 .chap ol{list-style:none;margin:0;padding:0 8px 10px}
 .chap a{display:flex;gap:12px;min-height:44px;align-items:center;padding:4px 6px;text-decoration:none;border-radius:8px;color:#E8E2D2}
 .chap a:hover{background:#1E2721}
-.chap a span{font:500 13.5px/1 var(--mono);color:var(--hl);min-width:44px}
-.who{display:flex;align-items:center;gap:12px;margin:4px 0 14px}
-.who img{width:56px;height:56px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 2px #3A463E}
-.who p{margin:0;font-size:15px;line-height:1.4;color:#D8D2C2}
-.who b{color:#fff}
-.dataon{font:500 13px/1.5 var(--mono);color:#B9C3BA;margin:0 0 10px}
-.edu{display:inline-flex;flex-wrap:wrap;gap:4px 10px;font-size:14px;font-weight:600;color:#17160F;background:var(--hl);padding:7px 12px;border-radius:10px}
+.chap a span{font:500 13.5px/1 var(--mono);color:var(--mint);min-width:44px}
+.who{display:flex;align-items:center;gap:10px;margin:0 0 6px}
+.who img{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 1.5px #3A463E}
+.who p{margin:0;font-size:14.5px;line-height:1.4;color:#D8D2C2}
+.who b{color:#fff;font-weight:600}
+.edu{margin:0;font-size:13.5px;line-height:1.45;color:#B9C3BA}
+.edu a{color:inherit;text-decoration:none}
 
 /* ===== layers ===== */
 .ltabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:16px calc(-1 * var(--pad)) 14px;padding:2px var(--pad)}
@@ -177,17 +165,17 @@ figure{margin:0}
 .ltab{flex:none;min-height:46px;padding:0 15px;border:0;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--line2);font-weight:600;font-size:15px;cursor:pointer;display:flex;align-items:center;gap:8px;white-space:nowrap}
 .ltab i{font:500 12px/1 var(--mono);font-style:normal;color:var(--soft)}
 .ltab[aria-selected="true"]{background:var(--ink);color:var(--paper);box-shadow:none}
-.ltab[aria-selected="true"] i{color:var(--hl)}
+.ltab[aria-selected="true"] i{color:var(--mint)}
 .lpanel{display:grid;gap:16px}
 .lpanel h3{font-size:21px}
-.cochips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
-.cochip{min-height:44px;padding:0 14px;border-radius:10px;border:0;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line2);font-weight:600;cursor:pointer;display:inline-flex;align-items:center}
-.cochip:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.lcos{margin:10px 0 12px;border-top:1px solid var(--line)}
+@media(max-width:999px){figure.wide{display:none}}
+.mkey{font-size:13.5px;color:var(--soft);margin:-4px 0 0}
 .none{color:var(--soft);font-style:italic}
-.ask{background:var(--term);color:var(--ivory);border-radius:16px;padding:16px 18px;margin-top:18px;border-left:5px solid var(--hl)}
-.ask .k{font:500 12.5px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--hl);margin:0 0 6px}
+.ask{background:var(--term);color:var(--ivory);border-radius:16px;padding:16px 18px;margin-top:18px;border-left:5px solid var(--green)}
+.ask .k{font:500 12.5px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#9FE0BA;margin:0 0 6px}
 .ask p{margin:0;font-size:17px;line-height:1.5}
-.share{font-size:14.5px;color:var(--soft);margin-top:12px}
+.share{font-size:14.5px;color:var(--soft);margin:14px 0 0}
 
 /* ===== money ===== */
 .money{background:var(--card);border-block:1px solid var(--line)}
@@ -203,7 +191,13 @@ figure{margin:0}
 .funnel{list-style:none;margin:6px 0 10px;padding:0;display:grid;gap:6px}
 .funnel li{background:var(--paper);border-radius:10px;padding:9px 12px;display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:15px}
 .funnel li b{font:600 14px/1.2 var(--mono);white-space:nowrap;flex:none}
-.funnel li:last-child{background:var(--hl)}
+.key{background:var(--hl);color:#17160F;border-radius:10px;padding:10px 12px;display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-size:15.5px;font-weight:600;margin:4px 0 8px}
+.key b{font:600 15px/1.2 var(--mono);white-space:nowrap;flex:none}
+.fold{margin:6px 0 4px;border-top:1px solid var(--line)}
+.fold>summary{cursor:pointer;list-style:none;min-height:44px;display:flex;align-items:center;gap:8px;font-weight:600;color:var(--forest)}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary:before{content:"+";font:600 18px/1 var(--mono);width:16px}
+.fold[open]>summary:before{content:"–"}
 .ladder{list-style:none;margin:8px 0 12px;padding:0;display:grid;gap:5px;counter-reset:lv}
 .ladder li{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center;font-size:15px}
 .ladder li span{width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:600 14px/1 var(--mono);background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--line2)}
@@ -213,9 +207,11 @@ figure{margin:0}
 .facts{list-style:none;margin:0 0 8px;padding:0;display:grid;gap:8px}
 .facts li{font-size:15px;line-height:1.5;padding-left:14px;border-left:3px solid var(--line2)}
 .docs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 2px}
-.doc{min-height:44px;display:inline-flex;align-items:center;gap:7px;padding:0 12px;border:0;border-radius:8px;background:#EEF6F0;box-shadow:inset 0 0 0 1.5px #B8D6C3;font:500 13px/1.25 var(--mono);color:#173D29;cursor:pointer;text-align:left}
-.doc:before{content:"";width:11px;height:13px;flex:none;border:1.5px solid currentColor;border-radius:2px}
-.doc[aria-expanded="true"]{background:#173D29;color:#fff;box-shadow:none}
+.docs{gap:0 14px}
+.doc{min-height:44px;display:inline-flex;align-items:center;gap:7px;padding:0 2px;border:0;border-radius:6px;background:none;font:500 13px/1.25 var(--mono);color:#1E5A3A;cursor:pointer;text-align:left;text-decoration:underline;text-decoration-color:#B8D6C3;text-underline-offset:4px}
+.doc:hover{text-decoration-color:currentColor}
+.doc:before{content:"";width:14px;height:14px;flex:none;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 2v6h6M8 13h8M8 17h6'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/%3E%3Cpath d='M14 2v6h6M8 13h8M8 17h6'/%3E%3C/svg%3E") center/contain no-repeat}
+.doc[aria-expanded="true"]{color:var(--ink);text-decoration-color:var(--ink);text-decoration-thickness:2px}
 .crop{margin:10px 0 4px;background:#fff;border:1px solid var(--line2);border-radius:12px;overflow:hidden}
 .crop a{display:block;min-height:44px}
 .crop img{width:100%}
@@ -223,16 +219,14 @@ figure{margin:0}
 .crop figcaption a{color:var(--forest);font-weight:600}
 .stuck4{list-style:none;padding:0;margin:8px 0 10px;display:grid;gap:8px;counter-reset:s}
 .stuck4 li{counter-increment:s;display:grid;grid-template-columns:30px 1fr;gap:10px;font-size:15.5px;line-height:1.45}
-.stuck4 li:before{content:counter(s);width:30px;height:30px;border-radius:8px;background:var(--ink);color:var(--hl);display:flex;align-items:center;justify-content:center;font:600 14px/1 var(--mono)}
+.stuck4 li:before{content:counter(s);width:30px;height:30px;border-radius:8px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font:600 14px/1 var(--mono)}
 
 /* ===== board ===== */
 .still{display:none;margin:16px 0 20px}
-.lay{margin-top:18px}
-.lay h3{font:500 13px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin:0 0 6px;padding-bottom:6px;border-bottom:1px solid var(--line)}
 .co{border-bottom:1px solid var(--line)}
-.cohd{width:100%;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;padding:10px 2px;min-height:56px;border:0;background:none;text-align:left;cursor:pointer}
+.cohd{width:100%;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;padding:8px 2px;min-height:50px;border:0;background:none;text-align:left;cursor:pointer}
 .cohd b{font-size:16.5px}
-.cohd small{grid-column:1/-1;font:500 12.5px/1.3 var(--mono);color:var(--soft)}
+.lvl{font:500 12.5px/1.3 var(--mono);color:var(--soft);margin:0 0 10px}
 .meter{display:flex;gap:4px;align-items:center}
 .meter i{width:11px;height:11px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--line2);background:transparent}
 .meter i.on{background:var(--forest);box-shadow:none}
@@ -249,48 +243,64 @@ figure{margin:0}
 .card .num{font-weight:600;font-size:16.5px}
 .card dd.stk{border-left:3px solid var(--yt);padding-left:10px}
 .exo{font-size:13px;color:var(--soft);margin:10px 0 0;font-style:italic}
-.tag{display:inline-block;font:500 12px/1 var(--mono);background:#FFE9E9;color:#9B1C1C;padding:4px 7px;border-radius:5px;margin-left:6px;vertical-align:2px}
 
 /* ===== tests ===== */
-.tests{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px}
-.test{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
-.test .q{display:flex;gap:12px;align-items:flex-start;margin-bottom:8px}
-.test .q span{flex:none;width:36px;height:36px;border-radius:10px;background:var(--ink);color:var(--hl);display:flex;align-items:center;justify-content:center;font:600 16px/1 var(--mono)}
-.test h3{margin:4px 0 0;font-size:19px}
+.tests{list-style:none;margin:16px 0 12px;padding:0;display:grid;gap:10px;max-width:820px}
+.test{background:#fff;border:1px solid var(--line);border-radius:14px}
+.test summary{list-style:none;cursor:pointer}
+.test summary::-webkit-details-marker{display:none}
+.test .q{display:flex;gap:12px;align-items:center;padding:12px 14px;min-height:56px}
+.test .q:after{content:"+";margin-left:auto;font:600 20px/1 var(--mono);color:var(--soft)}
+.test details[open] .q:after{content:"–"}
+.test .q span{flex:none;width:32px;height:32px;border-radius:9px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font:600 15px/1 var(--mono)}
+.test h3{margin:0;font-size:18px}
+.tbody{padding:0 14px 14px}
+.stag{display:inline-block;font:500 12px/1.3 var(--mono);color:var(--soft);border:1px solid var(--line2);border-radius:6px;padding:4px 7px;margin:10px 0 0}
 .test p{font-size:15.5px}
 .look{font-size:15px;background:var(--paper);border-radius:10px;padding:10px 12px;margin:0 0 10px}
 .look b{font:500 12px/1.2 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--forest);display:block;margin-bottom:3px}
-.pill{display:inline-flex;align-items:center;gap:6px;font:600 13px/1 var(--sans);padding:6px 10px;border-radius:999px;color:#fff}
 
 /* ===== AI ===== */
 .ai{background:var(--term);color:var(--ivory)}
 .ai .eyebrow{color:#9FE0BA}
 .ai .lede{color:#C9C3B2}
-.pcard{background:#0A0E0B;border:1px solid #27322A;border-left:3px solid var(--hl);border-radius:14px;padding:14px;margin:16px 0 12px}
-.pcard pre{margin:0;white-space:pre-wrap;font:14px/1.55 var(--mono);color:#E8E2D2;max-height:340px;overflow:auto}
+.pcard{position:relative;background:#0A0E0B;border:1px solid #27322A;border-left:3px solid var(--green);border-radius:14px;padding:14px;margin:16px 0 12px}
+.pcard pre{margin:0;white-space:pre-wrap;font:14px/1.55 var(--mono);color:#E8E2D2;max-height:132px;overflow:hidden;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.pcard.full pre{max-height:none;-webkit-mask-image:none;mask-image:none}
+.pmore{display:inline-flex;align-items:center;min-height:44px;padding:0;border:0;background:none;color:#9FE0BA;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
 .pnote{font-size:14px;color:#A9BFB0;margin:8px 0 0}
 .copy{width:100%;background:var(--ivory);color:#0E1310}
 .copy:hover{background:#fff}
 .check{background:var(--hl);color:#17160F;border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0}
-.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:999px;box-shadow:inset 0 0 0 1.5px #4A564D;text-decoration:none;font-weight:600;font-size:15px}
-.links a:hover{box-shadow:inset 0 0 0 1.5px var(--ivory)}
+.links{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:6px}
+.links a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px;color:#E3DED0;text-decoration:underline;text-decoration-color:#4A564D;text-underline-offset:4px}
+.links a:hover{text-decoration-color:var(--ivory)}
 
 /* ===== you ===== */
 .decide{background:var(--card);border:2px solid var(--ink);border-radius:18px;padding:18px}
 .decide .k{font:500 12.5px/1.3 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--forest);margin:0 0 8px}
 .decide blockquote{margin:0 0 12px;font-size:18px;line-height:1.45;font-weight:600}
-.trig{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:10px}
-.trig li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:grid;gap:4px}
-.trig .st{justify-self:start;font:600 12.5px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;padding:5px 8px;border-radius:6px;background:#EFE9DA;color:#5A564A}
-.trig b{font-size:16.5px}
-.trig small{font-size:13.5px;color:var(--soft);line-height:1.45}
+.trig{list-style:none;margin:10px 0 4px;padding:0;border-top:1px solid var(--line)}
+.trig li{border-bottom:1px solid var(--line)}
+.trig summary{list-style:none;cursor:pointer;min-height:50px;display:flex;align-items:center;gap:10px;padding:6px 2px}
+.trig summary::-webkit-details-marker{display:none}
+.trig summary:after{content:"›";margin-left:auto;font:600 20px/1 var(--mono);color:var(--soft);transition:transform .2s}
+.trig details[open] summary:after{transform:rotate(90deg)}
+.trig .st{flex:none;font:500 12px/1 var(--mono);color:var(--soft)}
+.trig b{font-size:15.5px;font-weight:600;line-height:1.35}
+.trig small{display:block;font-size:13.5px;color:var(--soft);line-height:1.45;padding:0 2px 12px}
 .trig a{color:var(--forest);font-weight:600}
 .shorts{display:flex;gap:10px;overflow-x:auto;scrollbar-width:thin;padding:4px 0 10px;margin-top:12px}
 .shorts a{flex:none;width:136px;text-decoration:none}
 .shorts img{width:136px;height:242px;object-fit:cover;border-radius:12px;background:#ddd}
 .shorts small{display:block;font:500 12px/1.3 var(--mono);color:var(--soft);margin-top:5px}
-.gl{display:grid;gap:8px;margin-top:12px}
+.glx{margin-top:18px;border-top:1px solid var(--line)}
+.glx>summary{cursor:pointer;list-style:none;min-height:50px;display:flex;align-items:center;gap:8px;font-size:18px;font-weight:700}
+.glx>summary::-webkit-details-marker{display:none}
+.glx>summary i{font:500 13px/1 var(--mono);font-style:normal;color:var(--soft)}
+.glx>summary:after{content:"+";margin-left:auto;font:600 20px/1 var(--mono);color:var(--soft)}
+.glx[open]>summary:after{content:"–"}
+.gl{display:grid;gap:8px;margin:4px 0 0}
 .gl div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
 .gl dt{font-weight:700}
 .gl dd{margin:2px 0 0;font-size:15px;color:#3C392F}
@@ -299,13 +309,19 @@ figure{margin:0}
 .sign{background:var(--hl);color:#17160F;text-align:center;padding:26px 0}
 .sign p{font-family:var(--anton);text-transform:uppercase;font-size:clamp(28px,7.4vw,46px);line-height:1.05;margin:0 0 16px}
 .sign .row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
-.sign .b-yt{min-width:220px}
+.sign .btn{min-width:220px}
+.sign .b-line{box-shadow:inset 0 0 0 1.5px #17160F}
 .disc{background:var(--term);color:#C9C3B2;padding:28px 0}
 .disc h2{color:var(--ivory);font-size:24px}
-.disc h3{color:var(--ivory);font-size:16px;margin-top:18px}
+.disc h3{color:var(--ivory);font-size:16px;margin-top:16px}
 .disc p,.disc li{font-size:14.5px;line-height:1.6;max-width:92ch}
 .disc ul{padding-left:18px;margin:0 0 10px}
 .disc a{color:#E3DED0}
+.srcs{border-bottom:1px solid #26302A;margin:0 0 8px}
+.srcs>summary{cursor:pointer;list-style:none;min-height:50px;display:flex;align-items:center;font-family:var(--anton);text-transform:uppercase;font-size:22px;color:var(--ivory)}
+.srcs>summary::-webkit-details-marker{display:none}
+.srcs>summary:after{content:"+";margin-left:auto;font:600 20px/1 var(--mono);color:var(--mint)}
+.srcs[open]>summary:after{content:"–"}
 .disc li a{display:inline-flex;align-items:center;min-height:44px}
 .foot{background:var(--term);color:#A8A28F;font-size:14.5px;border-top:1px solid #222A24;padding:10px 0 26px}
 .foot .wrap{display:flex;flex-wrap:wrap;gap:0 18px;align-items:center}
@@ -315,8 +331,6 @@ figure{margin:0}
 
 @media(min-width:760px){
   .gl{grid-template-columns:1fr 1fr}
-  .tests{grid-template-columns:1fr 1fr}
-  .tests li:last-child{grid-column:1/-1}
 }
 @media(min-width:1000px){
   :root{--pad:28px}
@@ -328,8 +342,6 @@ figure{margin:0}
   .lpanel{grid-template-columns:1fr 1fr;align-items:start}
   .mgrid{grid-template-columns:1fr 1fr}
   .still{display:block}
-  .board-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px}
-  .lay{break-inside:avoid}
   .aigrid{display:grid;grid-template-columns:1.2fr .8fr;gap:36px;align-items:start}
   .yougrid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
 }
@@ -344,7 +356,7 @@ figure{margin:0}
     <a class="hvis" id="hvis" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener" aria-label="Visit YouTube channel"><span><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg><b>Visit</b></span></a>
   </header>
   <nav class="chips" id="chips" aria-label="On this page">
-    <a href="#watch" class="on"><span>Watch</span></a><a href="#layers"><span>Layers</span></a><a href="#money"><span>Money flow</span></a><a href="#board"><span>Companies</span></a><a href="#tests"><span>Five tests</span></a><a href="#ai"><span>AI prompt</span></a><a href="#you"><span>Your call</span></a>
+    <a href="#watch" class="on"><span>Watch</span></a><a href="#money"><span>Money</span></a><a href="#board"><span>Companies</span></a><a href="#tests"><span>Tests</span></a><a href="#ai"><span>AI</span></a><a href="#you"><span>Your call</span></a>
   </nav>
 </div>
 
@@ -362,41 +374,14 @@ figure{margin:0}
       <button class="tab" role="tab" id="tab2" aria-selected="false" aria-controls="ppanel" data-part="1" tabindex="-1"><span class="th"><img src="../../img/t/SlY49B9kPXs.webp" width="768" height="432" alt="Part 2 thumbnail"></span><b>Part 2 · 25 companies</b></button>
     </div>
     <div id="ppanel" role="tabpanel" aria-labelledby="tab1">
-      <p class="ptitle" id="ptitle" lang="hi-Latn">Defence Industry Deep Dive - Part 1: HAL ka Tejas Ready, Engine Nahi | BEL, Data Patterns &amp; Zen Tech</p>
       <div class="watchrow"><a class="btn b-yt" id="watchbtn" href="https://www.youtube.com/watch?v=NnvS6RzGhtw" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Watch on YouTube</a></div>
       <details class="chap"><summary>Chapters</summary><ol id="chaps"></ol></details>
     </div>
-    <div class="who"><img src="../../img/apurv.webp" width="56" height="56" alt="" data-i18n-skip><p><b>Researched and explained by Apurv Raj</b></p></div>
-    <p class="dataon"><span>Data as on 24 Nov 2026</span> · <span>company documents and government data</span></p>
-    <p class="edu">Education only · Not SEBI-registered · No buy/sell tips</p>
   </div>
-  <nav class="below" aria-label="What is below">
-    <p class="bl-h">Everything from both parts, on this page</p>
-    <ol><li><a href="#layers"><b>1</b><span>Who makes what, in five layers</span></a></li><li><a href="#money"><b>2</b><span>A defence rupee, from budget to bank</span></a></li><li><a href="#board"><b>3</b><span>25 companies on one board</span></a></li><li><a href="#tests"><b>4</b><span>Five tests for any defence company</span></a></li><li><a href="#ai"><b>5</b><span>A ready AI research prompt</span></a></li><li><a href="#you"><b>6</b><span>What to watch next, and your call</span></a></li></ol>
-    <a class="godown" href="#layers"><span>Scroll down and start</span><i><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></i></a>
-  </nav>
-</div></section>
-
-<!-- ===== LAYERS ===== -->
-<section id="layers" data-chip="layers"><div class="wrap">
-  <p class="eyebrow">Who makes what</p>
-  <h2>Five layers</h2>
-  <p class="lede">A fighter jet is not one company's product. Tap a layer to see which of the episode's companies sit there.</p>
-  <div class="ltabs" role="tablist" aria-label="Supply-chain layers" id="ltabs"></div>
-  <div class="lpanel" id="lpanel" role="tabpanel">
-    <figure><div class="fig"><img id="limg" src="img/layer-1-buyer.webp" loading="lazy" width="960" height="540" alt="Layer 1 of 5 from the episode: the buyer"><span class="ill">Illustrative</span></div><figcaption class="cap">Frame from Part 1. The objects are illustrative.</figcaption></figure>
-    <div>
-      <h3 id="lname"></h3>
-      <p id="ldesc"></p>
-      <div class="cochips" id="lcos"></div>
-      <p id="lnote" class="note"></p>
-      <div class="docs" id="ldocs"></div>
-      <a class="tlink" id="lwatch" href="#" target="_blank" rel="noopener">Watch this moment</a>
-    </div>
+  <div class="hmeta">
+    <div class="who"><img src="../../img/apurv.webp" width="34" height="34" alt="" data-i18n-skip><p><b translate="no" data-i18n-skip>Apurv Raj</b> · <span>Data as on 24 Nov 2026</span></p></div>
+    <p class="edu"><a href="#sources">Education only · Not SEBI-registered · No buy/sell tips</a></p>
   </div>
-  <p class="share">Who makes it today: in FY26, 16 Defence PSUs made about ₹1.3 lakh crore of about ₹1.8 lakh crore of defence production. Private companies made 24%, about ₹42,000 crore.</p>
-  <div class="docs"><button class="doc" type="button" translate="no" data-i18n-skip data-doc="d43" data-src="PIB · 1 Sep 2026" data-url="">PIB · 1 Sep 2026</button><button class="doc" type="button" translate="no" data-i18n-skip data-doc="d44" data-src="PIB · 17 Jun 2026" data-url="https://pib.gov.in/PressReleasePage.aspx?PRID=2273824">PIB · 17 Jun 2026</button></div>
-  <div class="ask"><p class="k" lang="hi-Latn">Investor ka sawaal</p><p lang="hi-Latn">Ek car sochiye. Car company car assemble karti hai, lekin seats, lights, wiring aur brakes alag alag companies banati hain. Investor ke liye sawaal yeh hai ki contract ka paisa kis layer tak pahunchta hai.</p></div>
 </div></section>
 
 <!-- ===== MONEY FLOW ===== -->
@@ -417,9 +402,8 @@ figure{margin:0}
       </ul>
       <p class="note">About half the budget goes to salary and pension, not to any company.</p>
       <div class="docs"><button class="doc" type="button" translate="no" data-i18n-skip data-doc="d24" data-src="PIB · 1 Feb 2026 · Union Budget 2026-27" data-url="https://pib.gov.in/PressReleasePage.aspx?PRID=2221612">PIB · 1 Feb 2026</button></div>
-      <a class="tlink" href="https://youtu.be/NnvS6RzGhtw?t=435" target="_blank" rel="noopener">Watch this moment · Part 1 at 7:15</a>
-    </div>
-    <div class="blk">
+      <p class="key"><span>Set aside for private companies: about 4% of the budget</span><b>~₹35,000 cr</b></p>
+      <details class="fold"><summary>See the steps</summary>
       <h3>How much is set aside for private companies</h3>
       <ol class="funnel">
         <li><span>Defence budget, FY27 estimate (about 2% of GDP)</span><b>₹7.85 lakh cr</b></li>
@@ -430,6 +414,7 @@ figure{margin:0}
       <p class="note">FY26: private companies had a buying target of about ₹28,000 crore. By January 2026, about ₹16,000 crore had been bought.</p>
       <div class="docs"><button class="doc" type="button" translate="no" data-i18n-skip data-doc="d21" data-src="PIB · 1 Feb 2026 · Union Budget 2026-27" data-url="https://pib.gov.in/PressReleasePage.aspx?PRID=2221612">PIB · 1 Feb 2026 · budget</button><button class="doc" type="button" translate="no" data-i18n-skip data-doc="d22" data-src="PIB · 1 Feb 2026 · Union Budget 2026-27" data-url="https://pib.gov.in/PressReleasePage.aspx?PRID=2221612">PIB · 1 Feb 2026 · 75% Indian</button></div>
       <a class="tlink" href="https://youtu.be/NnvS6RzGhtw?t=386" target="_blank" rel="noopener">Watch this moment · Part 1 at 6:26</a>
+      </details>
     </div>
     <div class="blk">
       <h3>Approval to cash: the eight-level ladder</h3>
@@ -444,41 +429,59 @@ figure{margin:0}
         <li class="ob"><span>8</span><div><b>Cash</b></div></li>
       </ol>
       <ul class="facts">
-        <li>DAP 2020 plans about 1.2 to 2 years from approval to contract.</li>
         <li>FY26: purchases worth ₹6.81 lakh crore were approved; contracts signed were ₹2.28 lakh crore.</li>
         <li>QRSAM air defence: approved in July 2025, still no contract 16 months later.</li>
+      </ul>
+      <div class="docs"><button class="doc" type="button" translate="no" data-i18n-skip data-doc="d08" data-src="PIB · 1 Apr 2026 · FY26 approvals and contracts" data-url="https://pib.gov.in/PressReleasePage.aspx?PRID=2247977">PIB · 1 Apr 2026</button><button class="doc" type="button" translate="no" data-i18n-skip data-doc="d30" data-src="MoD Annual Report 2025-26" data-url="">MoD Annual Report 2025-26</button></div>
+      <details class="fold"><summary>Two more facts</summary>
+      <ul class="facts">
+        <li>DAP 2020 plans about 1.2 to 2 years from approval to contract.</li>
         <li>26 Oct 2026: ₹2.12 lakh crore approved in one day, about 82% from Indian industry.</li>
       </ul>
-      <div class="docs"><button class="doc" type="button" translate="no" data-i18n-skip data-doc="d08" data-src="PIB · 1 Apr 2026 · FY26 approvals and contracts" data-url="https://pib.gov.in/PressReleasePage.aspx?PRID=2247977">PIB · 1 Apr 2026</button><button class="doc" type="button" translate="no" data-i18n-skip data-doc="d27" data-src="DAP 2020 · Ministry of Defence" data-url="">DAP 2020</button><button class="doc" type="button" translate="no" data-i18n-skip data-doc="d30" data-src="MoD Annual Report 2025-26" data-url="">MoD Annual Report 2025-26</button><button class="doc" type="button" translate="no" data-i18n-skip data-doc="d05" data-src="PIB · 26 Oct 2026 · DAC approvals" data-url="https://pib.gov.in/PressReleasePage.aspx?PRID=2328486">PIB · 26 Oct 2026</button></div>
-      <a class="tlink" href="https://youtu.be/NnvS6RzGhtw?t=528" target="_blank" rel="noopener">Watch this moment · Part 1 at 8:48</a><br>
+      <div class="docs"><button class="doc" type="button" translate="no" data-i18n-skip data-doc="d27" data-src="DAP 2020 · Ministry of Defence" data-url="">DAP 2020</button><button class="doc" type="button" translate="no" data-i18n-skip data-doc="d05" data-src="PIB · 26 Oct 2026 · DAC approvals" data-url="https://pib.gov.in/PressReleasePage.aspx?PRID=2328486">PIB · 26 Oct 2026</button></div>
       <a class="tlink" href="https://youtu.be/NnvS6RzGhtw?t=604" target="_blank" rel="noopener">Watch the QRSAM story · Part 1 at 10:04</a>
+      </details>
+      <a class="tlink" href="https://youtu.be/NnvS6RzGhtw?t=528" target="_blank" rel="noopener">Watch this moment · Part 1 at 8:48</a>
     </div>
     <div class="blk">
       <h3>Where the money gets stuck: four places</h3>
-      <figure><div class="fig"><img src="img/stuck.webp" loading="lazy" width="960" height="540" alt="Frame from Part 1: where does the money get stuck, in four places"></div><figcaption class="cap">Frame from Part 1. Photos: Nikhilb239 / Wikimedia, CC BY-SA 4.0; Ankur Panchbudhe / Wikimedia, CC BY 2.0.</figcaption></figure>
+      <figure class="wide"><div class="fig"><img src="img/stuck.webp" loading="lazy" width="960" height="540" alt="Frame from Part 1: where does the money get stuck, in four places"></div><figcaption class="cap">Frame from Part 1. Photos: Nikhilb239 / Wikimedia, CC BY-SA 4.0; Ankur Panchbudhe / Wikimedia, CC BY 2.0.</figcaption></figure>
       <ol class="stuck4">
         <li>In the budget, where a big share goes to salary, pension and old contracts.</li>
         <li>Between approval and contract.</li>
         <li>On parts that come from abroad.</li>
         <li>After delivery, with the customer, before the cash comes in.</li>
       </ol>
-      <a class="tlink" href="https://youtu.be/NnvS6RzGhtw?t=1492" target="_blank" rel="noopener">Watch this moment · Part 1 at 24:52</a>
     </div>
   </div>
 </div></section>
 
-<!-- ===== BOARD ===== -->
+<!-- ===== WHO MAKES WHAT (layers + company board) ===== -->
 <section id="board" data-chip="board"><div class="wrap">
-  <p class="eyebrow">25 companies</p>
-  <h2>The company board</h2>
-  <p class="lede">Rows are the five layers, columns are the eight ladder levels. Tap a company to see what it makes, one number with its source, and where its money can get stuck.</p>
-  <figure class="still"><div class="fig"><img data-src="img/board-1600.webp" width="1600" height="900" alt="The full company board from Part 2: 25 companies placed by layer and ladder level"></div><figcaption class="cap">The board as shown in Part 2. <a class="tlink" href="https://youtu.be/SlY49B9kPXs?t=1512" target="_blank" rel="noopener">Watch at 25:12</a></figcaption></figure>
-  <div class="board-list" id="blist"></div>
+  <h2>Who makes what</h2>
+  <p class="lede">A fighter jet is not one company's product. Tap a layer to see which of the episode's companies sit there.</p>
+  <figure class="still"><div class="fig"><img data-src="img/board-1600.webp" width="1600" height="900" alt="The full company board from Part 2: 25 companies placed by layer and ladder level"></div><figcaption class="cap">The board as shown in Part 2.</figcaption></figure>
+  <div class="ltabs" role="tablist" aria-label="Supply-chain layers" id="ltabs"></div>
+  <span id="layers"></span>
+  <div class="lpanel" id="lpanel" role="tabpanel">
+    <figure class="wide"><div class="fig"><img id="limg" src="img/layer-2-platform.webp" loading="lazy" width="960" height="540" alt="Layer 2 of 5 from the episode: Platform"><span class="ill">Illustrative</span></div><figcaption class="cap">Frame from Part 1. The objects are illustrative.</figcaption></figure>
+    <div>
+      <h3 id="lname"></h3>
+      <p id="ldesc"></p>
+      <p class="mkey">Dots: where each company stands on the eight-level ladder.</p>
+      <div class="lcos" id="lcos"></div>
+      <p id="lnote" class="note"></p>
+      <div class="docs" id="ldocs"></div>
+      <a class="tlink" id="lwatch" href="#" target="_blank" rel="noopener">Watch this moment</a>
+    </div>
+  </div>
+  <p class="share">Who makes it today: in FY26, 16 Defence PSUs made about ₹1.3 lakh crore of about ₹1.8 lakh crore of defence production. Private companies made 24%, about ₹42,000 crore.</p>
+  <div class="docs"><button class="doc" type="button" translate="no" data-i18n-skip data-doc="d43" data-src="PIB · 1 Sep 2026" data-url="">PIB · 1 Sep 2026</button><button class="doc" type="button" translate="no" data-i18n-skip data-doc="d44" data-src="PIB · 17 Jun 2026" data-url="https://pib.gov.in/PressReleasePage.aspx?PRID=2273824">PIB · 17 Jun 2026</button></div>
+  <div class="ask"><p class="k" lang="hi-Latn">Investor ka sawaal</p><p lang="hi-Latn">Ek car sochiye. Car company car assemble karti hai, lekin seats, lights, wiring aur brakes alag alag companies banati hain. Investor ke liye sawaal yeh hai ki contract ka paisa kis layer tak pahunchta hai.</p></div>
 </div></section>
 
 <!-- ===== TESTS ===== -->
 <section class="money" id="tests" data-chip="tests"><div class="wrap">
-  <p class="eyebrow">One checklist</p>
   <h2>Five tests for any defence company</h2>
   <p class="lede">Each test comes from one stop on the rupee's journey. Use them on any company, not just these 25.</p>
   <ol class="tests" id="tlist"></ol>
@@ -491,7 +494,7 @@ figure{margin:0}
     <p class="eyebrow">Then AI</p>
     <h2>Let AI do the digging</h2>
     <p class="lede">This is the research prompt from the Part 2 research pack. Paste it into ChatGPT, Claude or Gemini with web search on, and add the companies you want covered.</p>
-    <div class="pcard"><pre id="prompt" data-i18n-skip translate="no"></pre><p class="pnote">The prompt is in English, as in the research pack.</p></div>
+    <div class="pcard" id="pcard"><pre id="prompt" data-i18n-skip translate="no"></pre><button class="pmore" type="button" id="pmore" aria-expanded="false" aria-controls="prompt">Show the whole prompt</button><p class="pnote">The prompt is in English, as in the research pack.</p></div>
     <button class="btn copy" type="button" id="copy"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span id="copyl">Copy the prompt</span></button>
     <p class="sr" id="copied" aria-live="polite"></p>
   </div>
@@ -517,18 +520,17 @@ figure{margin:0}
       <div class="decide">
         <p class="k" lang="hi-Latn">Aapka faisla</p>
         <blockquote lang="hi-Latn">Aapke hisaab se paanch mein se kaunsa test sabse zaroori hai? Comment mein bataiye.</blockquote>
-        <p lang="hi-Latn" class="note">Part 1 ka sawaal: Operation Sindoor ke baad sabse zyada fayda kis layer ki companies ko hoga?</p>
         <a class="btn b-yt" href="https://www.youtube.com/watch?v=SlY49B9kPXs" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Answer in the comments</a>
       </div>
       <h3 style="margin-top:26px">Since the episode</h3>
       <p class="note">The five triggers from Part 2, checked on 8 Dec 2026. Each stays pending until a public source confirms it.</p>
       <ol class="trig" id="trig"></ol>
+      <a class="tlink" id="trigw" href="#" target="_blank" rel="noopener">Watch the triggers</a>
     </div>
     <div>
       <h3>Shorts from the two parts</h3>
       <div class="shorts" id="shorts"></div>
-      <h3 style="margin-top:20px">Words in this sector</h3>
-      <dl class="gl" id="gloss"></dl>
+      <details class="glx"><summary><span>Words in this sector</span> <i>10</i></summary><dl class="gl" id="gloss"></dl></details>
     </div>
   </div>
 </div></section>
@@ -537,13 +539,13 @@ figure{margin:0}
 <section class="sign" aria-label="Sign-off"><div class="wrap">
   <p lang="hi-Latn">Research meri. Faisla aapka. Boss aap ho.</p>
   <div class="row">
-    <a class="btn b-yt" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Visit YouTube channel</a>
+    <a class="btn b-line" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Visit YouTube channel</a>
     <a class="btn b-yt" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Subscribe on YouTube</a>
   </div>
 </div></section>
 
 <section class="disc" id="sources"><div class="wrap">
-  <h2>Sources and credits</h2>
+  <details class="srcs"><summary>Sources and credits</summary>
   <p>Company results, annual reports, investor presentations, earnings calls and BSE/NSE filings; Ministry of Defence and PIB; Union Budget 2026-27; MoD Annual Report 2025-26; DAP 2020; Standing Committee on Defence; CAG; PRS; SIPRI; CRISIL; NSE Indices. Every number on this page is as on 24 Nov 2026 unless another date is given. Document crops are from public filings and government releases.</p>
   <ul>
     <li><a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2221612" target="_blank" rel="noopener">Defence budget FY27 (PIB, 1 Feb 2026)</a></li>
@@ -557,6 +559,7 @@ figure{margin:0}
   </ul>
   <h3>Photo credits</h3>
   <p>Frames from the episodes. Photos: Ministry of Defence, Government of India, PIB, Indian Army, Indian Navy and DRDO (GODL-India); Wikimedia Commons contributors as credited in each episode description. Company images courtesy of the companies named. AI images are illustrative. Shorts covers and episode thumbnails: Prompt 2 Profit.</p>
+  </details>
   <h3>Disclosure</h3>
   <p>I may buy or sell shares of any of these defence companies at any time. Smaller companies carry even more risk. Use your own judgement, or ask a SEBI-registered adviser.</p>
   <h3>Disclaimer</h3>
@@ -589,9 +592,9 @@ $$("img[data-src]").forEach(im => lazyIO.observe(im));
 
 /* ---------- hero: the two parts ---------- */
 const PARTS = [
-  {id: P1, title: "Defence Industry Deep Dive - Part 1: HAL ka Tejas Ready, Engine Nahi | BEL, Data Patterns & Zen Tech",
+  {id: P1,
    ch: [[0,"Kargil 1999: \"Jo hai, usi se ladenge\""],[153,"Kargil se aaj tak: sabse bade importer se aage"],[349,"Defence ka rupaya: budget ka kitna company tak?"],[527,"Approval se cash tak: aath level ka ladder"],[790,"Kaun kya banata hai: supply chain ki paanch layers"],[993,"Operation Sindoor: kya badla, kya prove nahi hua"],[1149,"Made in India ke andar: Tejas ka engine"],[1277,"Paanch test: defence company kaise padhein"],[1490,"Paisa kahan atakta hai, aur Part 2"]]},
-  {id: P2, title: "Defence Industry Deep Dive - Part 2: HAL, BEL Se PTC, Sunita Tools Tak | 25 Companies, 5 Test",
+  {id: P2,
    ch: [[0,"Teen ulti baatein, aur ek minute ka recap"],[197,"HAL: Tejas tayyar, engine nahi"],[431,"Shipyards: GRSE, Mazagon Dock, Cochin"],[627,"Missiles aur munitions: BDL, Solar, Premier Explosives"],[860,"Defence electronics: BEL, Astra, Data Patterns, DCX"],[1092,"L&T, BEML, Bharat Forge, Adani, Bondada"],[1238,"Drones aur simulators: ideaForge, Zen, NIBE"],[1352,"Parts aur materials: MIDHANI, PTC, Sunita Tools, Goodluck"],[1511,"Poora board, aur agle 2-3 saal ke triggers"]]}
 ];
 const tabs = $$(".tab");
@@ -599,7 +602,6 @@ function showPart(i) {
   const p = PARTS[i];
   tabs.forEach((t, k) => { t.setAttribute("aria-selected", k === i); t.tabIndex = k === i ? 0 : -1; });
   $("#ppanel").setAttribute("aria-labelledby", tabs[i].id);
-  $("#ptitle").textContent = p.title;
   $("#watchbtn").href = "https://www.youtube.com/watch?v=" + p.id;
   $("#chaps").innerHTML = p.ch.map(([t, s]) => `<li><a href="${at(p.id, t)}" ${ext}><span>${mmss(t)}</span><b lang="hi-Latn">${esc(s)}</b></a></li>`).join("");
 }
@@ -663,40 +665,26 @@ function meter(lv) {
   return `<span class="meter${lv === 0 ? " pre" : ""}" aria-hidden="true">${h}</span>`;
 }
 const docBtn = (d) => `<button class="doc" type="button" translate="no" data-i18n-skip data-doc="${d[0]}" data-src="${esc(d[1])}" data-url="${esc(d[2] || "")}" translate="no" data-i18n-skip>${esc(d[1])}</button>`;
-$("#blist").innerHTML = LAYERS.map((L, li) => {
-  const cos = CO.filter(c => c.L === li + 1);
-  if (!cos.length) return `<div class="lay"><h3>${esc(L.n)}</h3><p class="none">${esc(L.none)}</p></div>`;
-  return `<div class="lay"><h3>${esc(L.n)}</h3>` + cos.map(c => `<div class="co" id="co-${c.id}">
-    <button class="cohd" type="button" aria-expanded="false" aria-controls="cb-${c.id}"><b translate="no" data-i18n-skip>${esc(c.n)}</b>${meter(c.lv)}<small>${esc(levelText(c.lv))}</small></button>
-    <div class="cobody" id="cb-${c.id}"><div class="card"><dl>
+const coRow = c => `<div class="co" id="co-${c.id}">
+    <button class="cohd" type="button" aria-expanded="false" aria-controls="cb-${c.id}"><b translate="no" data-i18n-skip>${esc(c.n)}</b>${meter(c.lv)}<span class="sr">${esc(levelText(c.lv))}</span></button>
+    <div class="cobody" id="cb-${c.id}"><div class="card"><p class="lvl">${esc(levelText(c.lv))}</p><dl>
       <div><dt>What it makes</dt><dd>${esc(c.mk)}</dd></div>
       <div><dt>One number</dt><dd class="num">${esc(c.num)}</dd><dd><div class="docs">${c.doc ? docBtn(c.doc) : `<span class="note" data-i18n-skip translate="no">${esc(c.src)}</span>`}</div></dd></div>
       <div><dt>Where it can get stuck</dt><dd class="stk">${esc(c.st)}</dd></div>
     </dl>
     <a class="tlink" href="${at(P2, c.w)}" ${ext}>Watch at ${mmss(c.w)}</a>
-    <p class="exo">Example only, not a buy/sell recommendation.</p></div></div></div>`).join("") + `</div>`;
-}).join("");
-$("#blist").addEventListener("click", e => {
-  const b = e.target.closest(".cohd"); if (!b) return;
-  const co = b.parentElement, on = !co.classList.contains("open");
-  co.classList.toggle("open", on); b.setAttribute("aria-expanded", on);
-});
-function openCo(id) {
-  const co = document.getElementById("co-" + id); if (!co) return;
-  co.classList.add("open"); co.querySelector(".cohd").setAttribute("aria-expanded", "true");
-  co.scrollIntoView({block: "start"}); co.querySelector(".cohd").focus({preventScroll: true});
-}
+    <p class="exo">Example only, not a buy/sell recommendation.</p></div></div></div>`;
 
 /* ---------- layers ---------- */
 const lt = $("#ltabs");
-lt.innerHTML = LAYERS.map((L, i) => `<button class="ltab" role="tab" type="button" aria-selected="${i === 0}" data-l="${i}"${i ? ' tabindex="-1"' : ""}><i>${i + 1}</i><span>${esc(L.n)}</span></button>`).join("");
+lt.innerHTML = LAYERS.map((L, i) => `<button class="ltab" role="tab" type="button" aria-selected="${i === 1}" data-l="${i}"${i !== 1 ? ' tabindex="-1"' : ""}><i>${i + 1}</i><span>${esc(L.n)}</span></button>`).join("");
 function showLayer(i) {
   const L = LAYERS[i], cos = CO.filter(c => c.L === i + 1);
   $$(".ltab").forEach((b, k) => { b.setAttribute("aria-selected", k === i); b.tabIndex = k === i ? 0 : -1; });
   const im = $("#limg"); im.src = `img/${L.img}.webp`; im.alt = `Layer ${i + 1} of 5 from the episode: ${L.n}`;
   $("#lname").textContent = `Layer ${i + 1} of 5 · ${L.n}`;
   $("#ldesc").textContent = L.d;
-  $("#lcos").innerHTML = cos.length ? cos.map(c => `<button class="cochip" type="button" data-co="${c.id}" translate="no" data-i18n-skip>${esc(c.n)}</button>`).join("") : `<p class="none">${esc(L.none)}</p>`;
+  $("#lcos").innerHTML = cos.length ? cos.map(coRow).join("") : `<p class="none">${esc(L.none)}</p>`;
   $("#lnote").textContent = L.note; $("#lnote").hidden = !L.note;
   $("#ldocs").innerHTML = L.docs.map(docBtn).join("");
   const w = $("#lwatch"); w.href = at(L.w[0], L.w[1]); w.textContent = `Watch this moment · Part 1 at ${mmss(L.w[1])}`;
@@ -707,8 +695,12 @@ lt.addEventListener("keydown", e => {
   const cur = +document.activeElement.dataset.l, n = (cur + (e.key === "ArrowRight" ? 1 : 4)) % 5;
   showLayer(n); lt.children[n].focus(); e.preventDefault();
 });
-$("#lcos").addEventListener("click", e => { const b = e.target.closest("[data-co]"); if (b) openCo(b.dataset.co); });
-showLayer(0);
+$("#lcos").addEventListener("click", e => {
+  const b = e.target.closest(".cohd"); if (!b) return;
+  const co = b.parentElement, on = !co.classList.contains("open");
+  co.classList.toggle("open", on); b.setAttribute("aria-expanded", on);
+});
+showLayer(1);
 
 /* ---------- document chips: open the crop in place ---------- */
 document.addEventListener("click", e => {
@@ -726,7 +718,7 @@ document.addEventListener("click", e => {
 $$(".doc").forEach(b => b.setAttribute("aria-expanded", "false"));
 
 /* ---------- five tests ---------- */
-const PIL = {A: ["A · Addressable Opportunity", "var(--a)"], E: ["E · Economics and Entry", "var(--e)"], L: ["L · Leadership Quality", "var(--l)"]};
+const PIL = {A: "A · Addressable Opportunity", E: "E · Economics and Entry", L: "L · Leadership Quality"};
 const TESTS = [
   {q: "Platform or product?", look: "The order book and segment split in the investor presentation: a few big multi-year contracts, or many smaller orders?", ex: "Mazagon Dock's order book fell from about ₹32,000 crore (March 2025) to about ₹16,000 crore (September 2026), as new big orders had not come. Bharat Electronics' order book was about ₹69,000 crore in October 2026, about 2.5 years of sale.", p: "A", docs: [["d114","Mazagon Dock · Q2 FY27 investor presentation",""],["d133","Bharat Electronics · Q2 FY27 earnings call",""]], w: 1288},
   {q: "When is revenue booked?", look: "The revenue recognition policy in the annual report's notes, and customer advances in the balance sheet.", ex: "HAL books its manufacturing revenue on delivery, so sale jumps from quarter to quarter. In March 2026 it held about ₹74,000 crore of customer advances and milestone payments.", p: "E", docs: [["d104","HAL · Annual Report FY26",""]], w: 1319},
@@ -734,12 +726,12 @@ const TESTS = [
   {q: "Order book: firm or headline?", look: "The earnings call and presentation: signed contracts on hand, against orders under negotiation or at L1.", ex: "Data Patterns' firm order book was about ₹1,700 crore in September 2026. The headline number was about ₹2,700 crore, as it included about ₹950 crore negotiated but not signed.", p: "L", docs: [["d142","Data Patterns · Q2 FY27 earnings call",""]], w: 1384},
   {q: "Profit or cash?", look: "The cash flow statement: operating cash flow against profit, plus receivable and inventory days.", ex: "Bharat Electronics: FY26 profit about ₹6,100 crore, operating cash only about ₹1,500 crore. Solar Industries: operating cash about ₹620 crore against profit of about ₹1,700 crore.", p: "E", docs: [["d85","Bharat Electronics · Annual Report FY26",""],["d87","Solar Industries · Annual Report FY26",""]], w: 1403}
 ];
-$("#tlist").innerHTML = TESTS.map((t, i) => `<li class="test"><div class="q"><span>${i + 1}</span><h3>${esc(t.q)}</h3></div>
+$("#tlist").innerHTML = TESTS.map((t, i) => `<li class="test"><details${i ? "" : " open"}><summary class="q"><span>${i + 1}</span><h3>${esc(t.q)}</h3></summary><div class="tbody">
   <p class="look"><b>Where to look in a filing</b>${esc(t.look)}</p>
   <p>${esc(t.ex)}</p>
   ${t.docs.length ? `<div class="docs">${t.docs.map(docBtn).join("")}</div>` : ""}
-  <p style="margin:10px 0 0;display:flex;flex-wrap:wrap;gap:8px;align-items:center"><span class="pill" style="background:${PIL[t.p][1]}">SCALE pillar</span><span class="pill" style="background:${PIL[t.p][1]}" translate="no">${esc(PIL[t.p][0])}</span></p>
-  <a class="tlink" href="${at(P1, t.w)}" ${ext}>Watch at ${mmss(t.w)}</a></li>`).join("");
+  <span class="stag">SCALE · ${esc(PIL[t.p])}</span><br>
+  <a class="tlink" href="${at(P1, t.w)}" ${ext}>Watch at ${mmss(t.w)}</a></div></details></li>`).join("");
 
 /* ---------- the prompt (Part 2 research pack, English) ---------- */
 const PROMPT = `Research Prompt: India's Defence Companies
@@ -777,6 +769,11 @@ Output
 2. Then one page per company with a table of the five tests, and a final board placing every company on the approval-to-cash path.
 3. End with every source used: title, publisher, date, URL.`;
 $("#prompt").textContent = PROMPT;
+$("#pmore").addEventListener("click", () => {
+  const full = $("#pcard").classList.toggle("full");
+  $("#pmore").setAttribute("aria-expanded", full);
+  $("#pmore").textContent = full ? "Show less" : "Show the whole prompt";
+});
 async function copyText(t) {
   try { await navigator.clipboard.writeText(t); return true; } catch (_) {
     const ta = document.createElement("textarea"); ta.value = t; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select();
@@ -797,8 +794,8 @@ const TRIG = [
   ["Union Budget, February 2027", "The next defence budget and its capital share.", "https://www.indiabudget.gov.in/", "India Budget"],
   ["Data Patterns' Oct-Mar revenue against its guidance", "Guidance of 20-25% growth for FY27 needs about ₹850-900 crore of sale in Oct-Mar.", "https://www.bseindia.com/corporates/ann.html", "BSE announcements (Data Patterns)"]
 ];
-$("#trig").innerHTML = TRIG.map(t => `<li><span class="st">Pending · 8 Dec 2026</span><b>${esc(t[0])}</b><small>${esc(t[1])} <a href="${t[2]}" ${ext}>${esc(t[3])}</a></small></li>`).join("") +
-  `<li><small><a class="tlink" href="${at(P2, 1563)}" ${ext}>Watch the triggers · Part 2 at ${mmss(1563)}</a></small></li>`;
+$("#trig").innerHTML = TRIG.map(t => `<li><details><summary><span class="st">Pending</span><b>${esc(t[0])}</b></summary><small>${esc(t[1])} <a href="${t[2]}" ${ext}>${esc(t[3])}</a></small></details></li>`).join("");
+$("#trigw").href = at(P2, 1563); $("#trigw").textContent = `Watch the triggers · Part 2 at ${mmss(1563)}`;
 
 /* ---------- Shorts ---------- */
 const SH = [["31",1,"NG37WQNEQvY","₹7.85 Lakh Crore Defence Budget, Private Companies Ke Liye Sirf 4%?"],["31",2,"WG_8ixsia7g","Approval Mila, Order Nahi: QRSAM Ka Contract 16 Mahine Baad Bhi Nahi"],["31",3,"Ud15aXCmVRQ","Tejas Jets Taiyaar, Phir Bhi Air Force Ko Nahi Mile. Engine Kahan Hai?"],["31",4,"MQYs8wr9KHk","Operation Sindoor Ke Baad Defence Ka Paisa Kahan Ja Raha Hai?"],["31",5,"aKm4KAQuuUU","Kargil Se Aaj Tak: Defence Production ₹1.8 Lakh Cr, Exports 56 Times"],
