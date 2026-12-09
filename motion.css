@@ -1,0 +1,43 @@
+/* Prompt 2 Profit · shared site motion (Motion Review 8 Dec 2026, M1-M4; re-fitted to the minimal pages 9 Dec 2026).
+   Everything plays once, moves only opacity / transform / clip-path, and is off for
+   visitors who ask for less motion (motion.js adds .mo to <html> only when motion is allowed). */
+:root{--m-ease:cubic-bezier(.2,.7,.2,1);--m-pen:cubic-bezier(.65,.05,.25,1)}
+
+/* M1 · home headline lines rise in on load, once; highlighter sweep on the defence gain line (and,
+   on scroll, the yellow private-company line in the money flow) */
+.mo .m-up{opacity:0;transform:translateY(14px)}
+.mo .m-up.go{opacity:1;transform:none;transition:opacity .55s var(--m-ease) calc(var(--i,0)*110ms),transform .55s var(--m-ease) calc(var(--i,0)*110ms)}
+.mo .m-pen{clip-path:inset(0 100% 0 0)}
+.mo .m-pen.go{clip-path:inset(0 0 0 0);transition:clip-path .65s var(--m-pen)}
+
+/* the yellow private-company line: a highlighter sweeps in behind the text when it scrolls into view */
+.mo .m-hl{background:linear-gradient(var(--hl),var(--hl)) no-repeat 0 0/0% 100%}
+.mo .m-hl.go{background-size:100% 100%;transition:background-size .7s var(--m-pen) .1s}
+
+/* M2 · quiet reveal of section heads and card groups below the first screen */
+.mo .rv{opacity:0;transform:translateY(12px)}
+.mo .rv.in{opacity:1;transform:none;transition:opacity .45s var(--m-ease) calc(var(--i,0)*60ms),transform .45s var(--m-ease) calc(var(--i,0)*60ms)}
+
+/* M3 · defence money flow builds itself when it comes into view */
+.mo .split.m3 i{clip-path:inset(0 100% 0 0)}
+.mo .split.m3.go i{clip-path:inset(0 0 0 0);transition:clip-path .5s var(--m-ease) calc(var(--i,0)*90ms)}
+.mo .funnel.m3 li{opacity:0;transform:translateY(8px)}
+.mo .funnel.m3.go li{opacity:1;transform:none;transition:opacity .4s var(--m-ease) calc(var(--i,0)*80ms),transform .4s var(--m-ease) calc(var(--i,0)*80ms)}
+.mo .ladder.m3{position:relative}
+.mo .ladder.m3:before{content:"";position:absolute;left:16px;top:17px;bottom:17px;width:2px;background:var(--line2);transform:scaleY(0);transform-origin:top}
+.mo .ladder.m3.go:before{transform:none;transition:transform .7s var(--m-ease)}
+.mo .ladder.m3 li{position:relative;opacity:.25}
+.mo .ladder.m3 li span{position:relative;z-index:1}
+.mo .ladder.m3.go li{opacity:1;transition:opacity .3s var(--m-ease) calc(var(--i,0)*80ms)}
+.mo .ladder.m3 li.ob span{background:var(--paper);color:inherit;box-shadow:inset 0 0 0 1.5px var(--line2)}
+.mo .ladder.m3.go li.ob span{background:var(--forest);color:#fff;box-shadow:none;transition:background-color .3s var(--m-ease) calc(var(--i,0)*80ms + 150ms),color .3s var(--m-ease) calc(var(--i,0)*80ms + 150ms)}
+
+/* M4 · a soft change when a tab or panel is tapped */
+@keyframes m-swap{from{opacity:.15}to{opacity:1}}
+@keyframes m-chip{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+.mo .m-swap{animation:m-swap .22s var(--m-ease)}
+.mo .m-swap .co{animation:m-chip .22s var(--m-ease) both}
+.mo .m-swap .co:nth-child(2){animation-delay:30ms}.mo .m-swap .co:nth-child(3){animation-delay:60ms}
+.mo .m-swap .co:nth-child(4){animation-delay:90ms}.mo .m-swap .co:nth-child(n+5){animation-delay:120ms}
+
+@media print{.mo .rv,.mo .m-pen,.mo .m-up,.mo .m-hl,.mo .m3 *{opacity:1!important;transform:none!important;clip-path:none!important}.mo .m-hl{background-size:100% 100%!important}}

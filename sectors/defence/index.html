@@ -348,6 +348,8 @@ figure{margin:0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 <script src="../../lang.js" data-dict="../../i18n/"></script>
+<link rel="stylesheet" href="../../motion.css">
+<link rel="stylesheet" href="../../depth.css">
 </head>
 <body>
 <div class="bar" id="bar">
@@ -362,12 +364,17 @@ figure{margin:0}
 
 <main>
 <!-- ===== HERO ===== -->
+<section class="dh dhd" aria-label="Defence Industry" data-img="2000x1125" data-anchor="0.675,0.075,0.12,0.42" data-end="0.55,0.35" data-line="0.75,0.75" data-keep="0.9" data-pscale="2.05" data-pclear="1.8" data-lines="1,2">
+<div class="L lbg" aria-hidden="true"><img src="img/depth/ship-bg.webp" width="2000" height="1125" alt="" fetchpriority="high"></div>
+<div class="L lword"><div class="wi"><h1 class="xn dword" translate="no" data-i18n-skip>Defence Industry</h1></div></div>
+<div class="L lfg"><img src="img/depth/ship-fg.webp" width="2000" height="1125" alt="Illustrative picture: a naval frigate at sea at dusk" fetchpriority="high"></div>
+<div class="L lfront" aria-hidden="true"><img src="img/depth/ship-sea.webp" width="2000" height="1125" alt=""></div>
+<div class="dshade"></div>
+<div class="in"><p class="eyebrow">Sector deep dive · 2 parts</p><p class="gain"><mark>See where a defence rupee gets stuck, and check any defence company yourself, in its own filings.</mark></p></div>
+<span class="ill">Illustrative</span>
+</section>
 <section class="hero" id="watch" data-chip="watch"><div class="wrap hgrid">
-  <div>
-    <p class="eyebrow">Sector deep dive · 2 parts</p>
-    <h1 translate="no" data-i18n-skip>Defence Industry</h1>
-    <p class="gain"><mark>See where a defence rupee gets stuck, and check any defence company yourself, in its own filings.</mark></p>
-  </div>
+  
   <div>
     <div class="tabs" role="tablist" aria-label="Choose a part">
       <button class="tab" role="tab" id="tab1" aria-selected="true" aria-controls="ppanel" data-part="0"><span class="th"><img src="../../img/t/NnvS6RzGhtw.webp" width="768" height="432" alt="Part 1 thumbnail" fetchpriority="high"></span><b>Part 1 · Follow the rupee</b></button>
@@ -828,5 +835,7 @@ const secIO = new IntersectionObserver(es => es.forEach(e => {
 $$("[data-chip]").forEach(s => secIO.observe(s));
 }
 </script>
+<script src="../../motion.js"></script>
+<script src="../../depth.js"></script>
 </body>
 </html>
