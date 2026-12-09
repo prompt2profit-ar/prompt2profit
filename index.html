@@ -1,8 +1,8 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Prompt 2 Profit · Apurv Raj</title>
 <meta name="description" content="Learn to check any Indian company&#39;s story in its own filings, with AI doing the heavy lifting and the decision left to you. Hinglish deep dives and a step-by-step course.">
 <meta property="og:type" content="website">
@@ -30,659 +30,280 @@
  {"@type":"WebSite","@id":"https://prompt2profit.apurvraj.com/#site","name":"Prompt 2 Profit","url":"https://prompt2profit.apurvraj.com/","inLanguage":["en","hi-Latn","gu","mr","bn"],"author":{"@id":"https://prompt2profit.apurvraj.com/#apurv"},"publisher":{"@id":"https://prompt2profit.apurvraj.com/#apurv"}}
 ]}
 </script>
-<link rel="preload" as="font" type="font/woff2" href="fonts/spectral-700.woff2" crossorigin><link rel="preload" as="font" type="font/woff2" href="fonts/plex-sans-400.woff2" crossorigin>
-<style id="selfhosted">
-/* Self-hosted fonts (OFL, fonts/). Switched on by fetch_fonts.py once the files are in place. */
-@font-face{font-family:Spectral;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/spectral-700.woff2) format("woff2")}
-@font-face{font-family:Spectral;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/spectral-500.woff2) format("woff2")}
-@font-face{font-family:Spectral;font-style:italic;font-weight:500;font-display:swap;src:url(fonts/spectral-500i.woff2) format("woff2")}
-@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/plex-sans-400.woff2) format("woff2")}
-@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/plex-sans-600.woff2) format("woff2")}
-@font-face{font-family:"IBM Plex Mono";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/plex-mono-500.woff2) format("woff2")}
-</style>
-<style>
-/* BLEND: Direction C (the programme guide) carrying A's filing flip and B's prompt card.
-   Phone first at 360 px; wide guide layout from 1000 px. Fonts are self-hosted (OFL) in fonts/. */
-/* metric-matched fallbacks so the swap does not shift the layout */
-@font-face{font-family:"Spectral fb";src:local("Georgia");size-adjust:104%;ascent-override:92%;descent-override:36%;line-gap-override:0%}
-@font-face{font-family:"Plex fb";src:local("Arial");size-adjust:102%;ascent-override:100%;descent-override:27%;line-gap-override:0%}
-:root{color-scheme:light dark;
-  --serif:Spectral,"Spectral fb",Georgia,serif;--sans:"IBM Plex Sans","Plex fb",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
-  --paper:light-dark(#F6F1E6,#11130F);--card:light-dark(#FFFCF4,#191C17);--ink:light-dark(#17160F,#EEE8DA);
-  --soft:light-dark(#5A564A,#ADA795);--line:light-dark(#E1D8C6,#2B2F28);--line2:light-dark(#CFC5B0,#3A3F37);
-  --forest:light-dark(#1E7A4B,#4CC283);--term:#0E1310;--term2:#161D18;--ivory:#F4EEDF;--green:#2FB36B;--hl:#FFE45C;
-  --mint:#A9CDB7;--clay:light-dark(#B4462F,#E07A62);
-  --s:#1E7A4B;--c:#2F5D7C;--a:#995A0E;--l:#6B3F6E;--e:#1F6F73;
-  --pad:16px;--hh:52px;--ch:48px;--ease:cubic-bezier(.2,.7,.2,1)}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:60px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
-img{max-width:100%;height:auto;display:block}
-a{color:inherit}
-button{font:inherit;color:inherit}
-:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
-.wrap{max-width:1280px;margin:0 auto;padding:0 var(--pad)}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.eyebrow{font:500 13px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--forest);margin:0 0 10px;display:flex;align-items:center;gap:10px}
-.eyebrow:before{content:"";width:18px;height:2px;background:currentColor}
-h2{font-family:var(--serif);font-weight:700;letter-spacing:-.02em;line-height:1.08;font-size:27px;margin:0 0 8px;text-wrap:balance}
-h3{font-family:var(--serif);font-weight:700}
-p{margin:0 0 14px}
-.lede{color:var(--soft);font-size:16px;max-width:60ch}
-.gloss{display:block;font-family:var(--sans);font-style:normal;font-weight:400;letter-spacing:0;font-size:14px;line-height:1.45;color:var(--soft);margin-top:4px}
-section{padding:24px 0}
-
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16px;line-height:1.2;text-decoration:none;border:0;cursor:pointer;transition:transform .15s,background-color .15s,box-shadow .15s}
-.btn svg{width:18px;height:18px;flex:none}
-.btn:active{transform:scale(.98)}
-.b-green{background:var(--green);color:#06120B}
-.b-green:hover{background:#38C477}
-.b-line{box-shadow:inset 0 0 0 1.5px var(--line2);color:var(--ink);background:transparent}
-.b-line:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
-.b-ivory{background:transparent;color:var(--ivory);box-shadow:inset 0 0 0 1.5px #5B6A5F}.b-ivory:hover{box-shadow:inset 0 0 0 1.5px var(--ivory)}
-
-.proto-nav{position:absolute;z-index:3;left:12px;top:12px;font:600 12px/1 var(--sans);text-decoration:none;color:#F4EEDF;background:rgba(14,19,16,.7);padding:6px 10px;border-radius:999px;letter-spacing:.02em;border:1px solid rgba(244,238,223,.35)}
-
-/* ===== BAR ===== */
-.bar{position:sticky;top:0;z-index:30;transition:transform .32s var(--ease)}
-.bar.hide{transform:translateY(calc(-1 * var(--hh)))}
-.hd{height:var(--hh);background:var(--term);color:var(--ivory);display:flex;align-items:center;gap:10px;padding:0 6px 0 var(--pad)}
-.wm{display:flex;align-items:center;gap:10px;text-decoration:none;min-height:48px;min-width:48px;margin-right:auto}
-.logo{width:34px;height:34px;border-radius:50%;background:var(--term);box-shadow:inset 0 0 0 1.5px #3A463E;display:flex;align-items:center;justify-content:center;white-space:nowrap;font:700 12px/1 var(--serif);color:var(--ivory);letter-spacing:-.02em}
-.logo i,.wm b i{font-style:normal;color:var(--green)}
-.wm b{font-family:var(--serif);font-size:20px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
-.hsub{display:inline-flex;align-items:center;min-height:48px;padding:0 6px;text-decoration:none}
-.hsub span{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 14px;border-radius:999px;font-size:14px;font-weight:600;box-shadow:inset 0 0 0 1.5px #4A564D;color:var(--ivory)}
-.hsub span:before{content:"";width:8px;height:8px;border-radius:50%;background:#FF3D3D}
-.hsub:hover span{box-shadow:inset 0 0 0 1.5px var(--ivory)}
-.chips{height:var(--ch);background:var(--paper);border-bottom:1px solid var(--line);display:flex;align-items:center;overflow-x:auto;scrollbar-width:none;padding:0 calc(var(--pad) - 6px)}
-.chips::-webkit-scrollbar{display:none}
-.chips a{flex:none;display:flex;align-items:center;height:48px;padding:0 3px;text-decoration:none}
-.chips span{display:block;padding:7px 14px;border-radius:999px;font-size:15px;font-weight:600;color:var(--soft);transition:background-color .2s,color .2s}
-.chips a:hover span{color:var(--ink)}
-.chips a.on span{background:var(--ink);color:var(--paper)}
-
-/* ===== HERO ===== */
-.hero{padding:14px 0 20px;position:relative}
-.hgrid{display:grid;grid-template-columns:minmax(0,1fr);grid-template-areas:"screen";gap:14px}
-.ph-hide,.season small.ph-hide,.chk small.ph-hide{display:none}
-/* the screen (stepper) */
-.screen{grid-area:screen;position:relative;background:var(--term);color:var(--ivory);border-radius:18px;padding:10px 10px 12px;border:1px solid light-dark(transparent,#2C372F);box-shadow:0 1px 2px rgba(0,0,0,.08),0 18px 40px -18px rgba(14,19,16,.55)}
-.media{position:relative;display:block;aspect-ratio:16/9;border-radius:11px;overflow:hidden;background:#000;touch-action:pan-y;user-select:none;-webkit-user-select:none}
-.media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .38s ease,transform .5s var(--ease);-webkit-user-drag:none;pointer-events:none}
-.media img.front{opacity:1;transform:none}
-.media .play{position:absolute;left:10px;bottom:10px;width:44px;height:44px;border-radius:50%;background:rgba(14,19,16,.82);display:grid;place-items:center;pointer-events:none}
-.media .play svg{width:17px;height:17px;fill:#fff;margin-left:3px}
-.prog{display:flex;align-items:center;gap:12px;margin:10px 2px 0}
-.bars{flex:1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
-.bars i{height:3px;border-radius:2px;background:#2E3A31;overflow:hidden;position:relative}
-.bars i:after{content:"";position:absolute;inset:0;background:var(--green);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
-.bars i.done:after{transform:scaleX(1);background:#557560}
-.bars i.on:after{transform:scaleX(1)}
-.info{padding:8px 4px 0;transition:opacity .16s ease}
-.info.fade{opacity:0}
-.meta{display:block;font:500 12.5px/1.4 var(--mono);letter-spacing:.04em;text-transform:uppercase;color:var(--mint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.meta .new{color:#06120B;background:var(--green);border-radius:4px;padding:0 5px;margin-right:2px}
-.ttl{font-family:var(--serif);font-weight:700;font-size:19px;line-height:1.2;letter-spacing:-.01em;margin:5px 0 0;min-height:2.4em}
-.ctl{display:flex;margin-top:12px}
-.ctl .btn{width:100%;white-space:nowrap;padding:0 12px}
-.guide{display:none}
-.creed{grid-column:1/-1;border-top:1px solid var(--line);padding-top:16px;margin-top:4px}
-.creed q{display:block;quotes:none;font-family:var(--serif);font-size:24px;font-weight:700;line-height:1.15;letter-spacing:-.01em}
-.creed q span{color:var(--forest)}
-.creed .gloss{font-size:15px}
-/* the course card beside the stepper (laptop only) */
-.l0card{display:none}
-
-/* ===== METHOD (A's filing flip, in C's dark band) ===== */
-.method{background:var(--term);color:var(--ivory);border-block:1px solid light-dark(transparent,#262D27)}
-.method .eyebrow{color:var(--green)}
-.method .lede{color:#C9C3B2}
-.steps{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:12px}
-.steps>li{position:relative;background:var(--term2);border:1px solid #27322A;border-radius:16px;padding:12px 12px 14px}
-.steps .k{display:flex;align-items:center;gap:10px;font-weight:600;font-size:16px;margin-bottom:12px;color:#E8E3D3}
-.steps .k i{font:500 13px/1 var(--mono);font-style:normal;color:#06120B;background:var(--green);border-radius:5px;padding:5px 6px}
-.flip{perspective:1600px}
-.flip-in{display:grid;transition:transform .75s cubic-bezier(.3,.7,.2,1);transform-style:preserve-3d}
-.face{grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden}
-.back{transform:rotateY(180deg)}
-.flip.on .flip-in{transform:rotateY(180deg)}
-.paperc{background:#F4EEDF;color:#17160F;border-radius:12px;padding:8px 8px 4px}
-.sheet{position:relative;display:block;width:100%;border:1px solid #D9D0BD;border-radius:7px;overflow:hidden;background:#fff;aspect-ratio:780/295}
-.sheet img{width:100%;height:100%;object-fit:cover}
-.hl{position:absolute;background:var(--hl);mix-blend-mode:multiply;border-radius:3px;transform-origin:left center;transform:scaleX(0)}
-.inview .hl{animation:sweep .85s cubic-bezier(.65,.05,.25,1) forwards}
-.hl-l{left:3.6%;top:35%;width:92.5%;height:18.5%;opacity:.55}
-.inview .hl-l{animation-delay:.2s;animation-duration:.6s}
-.hl-n{left:28.4%;top:59.5%;width:67.2%;height:24.5%}
-.inview .hl-n{animation-delay:.8s}
-@keyframes sweep{to{transform:scaleX(1)}}
-.hit{position:absolute;inset:0;background:transparent;border:0;cursor:pointer}
-.hit:focus-visible{outline-offset:-3px}
-.tap{position:absolute;left:3%;bottom:9%;font:600 13px/1 var(--sans);background:#17160F;color:var(--hl);border-radius:999px;padding:6px 9px;pointer-events:none;letter-spacing:.04em;transition:opacity .3s}
-.flip.seen .tap{opacity:0}
-.stamprow{display:flex;align-items:center;gap:10px;min-height:48px;padding:4px 2px 2px 4px}
-.stamp{flex:1;font:500 13.5px/1.4 var(--mono);color:#3A372E;margin:0}
-.stamp b{font-weight:500;color:#17160F;background:linear-gradient(transparent 55%,rgba(255,228,92,.9) 55%)}
-.rbtn{flex:none;width:48px;height:48px;border-radius:50%;border:0;background:#17160F;color:#F4EEDF;display:grid;place-items:center;cursor:pointer}
-.rbtn svg{width:20px;height:20px}
-.pagecrop{position:relative;display:block;overflow:hidden;border:1px solid #D9D0BD;border-radius:7px;background:#fff;aspect-ratio:780/295}
-.pagecrop img{position:absolute;width:166.7%;max-width:none;left:-66.7%;top:-90.75%;height:auto}
-.pagecrop.tight img{width:266.7%;left:-163.3%;top:-148%}
-.pagecrop .open{position:absolute;right:6px;bottom:6px;font:600 13px/1 var(--sans);background:#17160F;color:#F4EEDF;border-radius:999px;padding:7px 10px}
-.msg{border-radius:12px;padding:11px 13px;font-size:15px;line-height:1.5;margin-bottom:10px;background:#223027;color:#E8E3D3}
-.msg small{display:block;color:#A9BFB0;font-size:13.5px;margin-top:5px}
-.tiles{display:grid;gap:10px}
-.tcard{border-radius:12px;padding:10px 14px 6px;background:#0B0F0C;border:1px solid #2A352D;height:100%;color:#E8E3D3}
-.tk{display:block;font:500 12.5px/1.3 var(--mono);color:var(--mint);letter-spacing:.06em;text-transform:uppercase;margin:0 0 6px}
-.tbtn{padding-bottom:10px;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;width:100%;text-align:left;cursor:pointer;min-height:48px;padding-right:58px;transition:border-color .2s}
-.tbtn:hover{border-color:var(--green)}
-.tbtn mark{display:inline-block;font-family:var(--serif);font-weight:700;font-size:clamp(24px,7vw,28px);line-height:1.15;letter-spacing:-.01em;color:#17160F;background:linear-gradient(transparent 8%,var(--hl) 8%,var(--hl) 94%,transparent 94%);padding:0 .14em;border-radius:3px}
-.tbtn .ic{position:absolute;right:12px;top:50%;margin-top:-18px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:1.5px solid #3A473E;color:#C9C3B2}
-.tbtn .ic svg{width:17px;height:17px}
-.tu{display:block;font-size:14.5px;color:#C9C3B2;margin:4px 0 0}
-/* W10: the long share counts shrink to their tile instead of running into the flip icon */
-.tiles .tbtn{container-type:inline-size}
-.tiles .tbtn mark{font-size:min(28px,calc(100cqw / 9.4));white-space:nowrap;background:none;color:#F4EEDF;padding:0}
-.cmp{margin:2px 2px 0;font:500 13.5px/1.45 var(--mono);color:var(--mint)}
-.tcard.src{background:#F4EEDF;color:#17160F;border-color:#F4EEDF}
-.tcard.src .tk{color:#1E7A4B}
-.tcard.src p{font-size:15px;margin:0}
-.tcard.src .stamp{font-size:13.5px}
-.tcard.src .row{display:flex;align-items:center;justify-content:space-between;gap:10px;height:100%}
-.tcard.src{padding:10px 10px 10px 14px}
-.tcard.src a{font-weight:600;font-size:15px;display:inline-flex;align-items:center;min-height:48px;color:#1E7A4B}
-.tcard.src .pagecrop{margin:2px 0 6px}
-.chk{display:flex;gap:12px;align-items:center;margin:12px 0 0}
-.chk svg{width:28px;height:28px;flex:none;color:#06120B;background:var(--green);border-radius:50%;padding:6px}
-.chk span{font-size:15px;color:#E8E3D3}
-.s4{background:linear-gradient(160deg,#1E7A4B,#14553A)!important;border-color:#1E7A4B!important}
-.s4 .k i{background:#F4EEDF}
-.s4 .tcard:not(.src){background:rgba(6,18,11,.35);border-color:rgba(255,255,255,.25)}
-.s4 .tu,.s4 p{color:#E3F3EA}
-.s4 p{font-size:15.5px;margin:10px 0}
-.s4 .blank{border-top:1px dashed rgba(255,255,255,.5);padding-top:12px;font-family:var(--serif);font-size:24px;font-weight:700}
-.s4 .blank .gloss{color:#CBEBD8}
-.mfoot{margin-top:16px;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}
-.wlk{display:inline-flex;align-items:center;gap:8px;min-height:48px;color:var(--ivory);font-weight:600;font-size:16px;text-decoration:none}
-.wlk svg{width:20px;height:20px;flex:none}
-.wlk i{font-style:normal;font-size:20px;line-height:1;color:#FF4D4D}
-.wlk:hover span{text-decoration:underline}
-.method .copy{margin:0 0 10px;min-height:44px;padding:0 16px;font-size:15px;background:var(--ivory);color:#0E1310}
-.method .copy:hover{background:#fff}
-.method .copied{font-size:14px;color:#8FD9AE;min-height:0;margin:0 2px 8px}
-.method .copied:empty{display:none}
-.mfoot p{margin:0;font-size:14px;color:#ADA795;max-width:52ch}
-
-/* ===== SHOWS ===== */
-.listing{border-top:1px solid var(--line2);margin-top:16px}
-.show{border-bottom:1px solid var(--line2)}
-.show h3{margin:0;font-family:var(--sans)}
-.sh{display:grid;grid-template-columns:minmax(0,1fr) 48px;grid-template-areas:"nm rd" "tg rd";gap:0 14px;align-items:center;width:100%;text-align:left;background:none;border:0;padding:16px 0 14px;cursor:pointer}
-.sh>span:first-child{grid-area:nm}.sh .tg{grid-area:tg}.sh .rd{grid-area:rd}
-.sh .nm{display:block;font-family:var(--serif);font-weight:700;font-size:26px;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
-.sh .tg{display:block;font-family:var(--serif);font-style:italic;font-weight:500;font-size:18px;line-height:1.3;color:var(--forest);margin-top:6px}
-.sh .rd{width:48px;height:48px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--line2);display:grid;place-items:center;transition:transform .3s var(--ease),background-color .2s}
-.sh .rd svg{width:20px;height:20px}
-.sh[aria-expanded=true] .rd{transform:rotate(45deg);background:var(--ink);color:var(--paper);box-shadow:none}
-.sh:hover .rd{box-shadow:inset 0 0 0 1.5px var(--ink)}
-.sb{display:grid;grid-template-rows:0fr;transition:grid-template-rows .42s var(--ease)}
-.sb>div{overflow:hidden}
-.show.open .sb{grid-template-rows:1fr}
-.sb p.lede{margin:0 0 12px;font-size:15.5px}
-.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px var(--pad) 14px;margin:0 calc(-1 * var(--pad));scroll-padding:0 var(--pad);scrollbar-width:thin;scrollbar-color:var(--line2) transparent}
-.vid{flex:0 0 min(74vw,290px);scroll-snap-align:start;text-decoration:none;color:var(--ink);display:block}
-.vid .th{display:block;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:var(--term);box-shadow:0 1px 2px rgba(0,0,0,.08),0 8px 20px -10px rgba(23,22,15,.35)}
-.vid img{width:100%;height:100%;object-fit:cover;transition:transform .35s var(--ease)}
-.vid:hover img{transform:scale(1.03)}
-.vw .vl{display:block;text-decoration:none;color:inherit}
-.vw .rp{display:inline-flex;align-items:center;gap:6px;min-height:44px;margin-top:4px;padding:0 14px;border-radius:999px;background:transparent;box-shadow:inset 0 0 0 1.5px var(--forest);color:var(--forest);font-weight:600;font-size:14.5px;text-decoration:none}
-.vw .rp:hover{background:var(--forest);color:#fff}
-.vw .rp i{font-style:normal;font-size:18px;line-height:1}
-.vid .m{display:block;font:500 12.5px/1.3 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--soft);margin-top:9px}
-.vid .t{display:block;font-size:15px;line-height:1.4;font-weight:600;margin-top:3px}
-.vid.all .th{display:flex;flex-direction:column;justify-content:space-between;padding:16px;color:var(--ivory);background:radial-gradient(120% 100% at 100% 0,#1E7A4B 0,transparent 60%),var(--term)}
-.vid.all .th b{font-family:var(--serif);font-size:23px;line-height:1.1}
-.vid.all .th span{display:flex;align-items:center;gap:8px;font-weight:600;font-size:15px}
-.vid.all .th span i{width:34px;height:34px;border-radius:50%;background:var(--green);color:#06120B;display:grid;place-items:center;font-style:normal;font-size:18px}
-.rail-ctl{display:none}
-.scl{margin-top:14px;padding:12px 0 2px;border-top:1px solid var(--line2)}
-.scl p{margin:0 0 8px;font-size:15px;color:var(--soft)}
-.scl p b{font:700 15px/1 var(--mono);letter-spacing:.12em;color:var(--ink);margin-right:6px}
-.sc5{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:4px 18px}
-.sc5 li{display:flex;align-items:baseline;gap:7px;font-size:15px;font-weight:600}
-.sc5 b{font-family:var(--serif);font-size:20px;line-height:1;color:var(--forest)}
-
-/* ===== COURSE ===== */
-.course{border-top:1px solid var(--line)}
-.season{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
-.season a{display:grid;grid-template-columns:96px minmax(0,1fr) 20px;gap:12px;align-items:center;padding:8px;border-radius:14px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);text-decoration:none;color:var(--ink);transition:box-shadow .2s}
-.season a:hover{box-shadow:inset 0 0 0 1.5px var(--forest)}
-.season .first a{box-shadow:inset 0 0 0 1.5px var(--forest)}
-.season .tn{display:block;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:var(--term)}
-.season .tn img{width:100%;height:100%;object-fit:cover}
-.season .tn.m1{display:grid;place-items:center;background:radial-gradient(100% 100% at 0 0,#2FB36B,#14553A)}
-.season .tn.m1 b{font-family:var(--serif);font-size:28px;color:#fff}
-.season .code{font:500 12.5px/1.2 var(--mono);letter-spacing:.08em;color:var(--forest);text-transform:uppercase}
-.season b.tl{display:block;font-weight:600;font-size:15.5px;line-height:1.3;margin-top:3px}
-.season small{display:block;color:var(--soft);font-size:14px;line-height:1.35;margin-top:2px}
-.season .go{color:var(--soft);font-size:22px;text-align:center}
-.pbk{margin:14px 0 0;font-size:15px;color:var(--soft)}
-.pbk a{color:var(--forest);font-weight:600;display:inline-flex;align-items:center;min-height:44px}
-
-/* ===== WELCOME ===== */
-.about{border-top:1px solid var(--line)}
-.agrid{display:grid;grid-template-columns:84px minmax(0,1fr);grid-template-areas:"ph hd" "tx tx" "act act" "cr cr";gap:12px 16px;align-items:center}
-.agrid .creed{grid-area:cr}
-.agrid .ph{grid-area:ph}.agrid .whd{grid-area:hd}.agrid .tx{grid-area:tx}.agrid .act{grid-area:act}
-.ph{border-radius:16px;overflow:hidden;aspect-ratio:4/5;background:#262C28;margin:0}
-.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
-.about h2{font-size:23px;margin:0}
-.hi{font-family:var(--serif);font-size:19px;font-weight:700;line-height:1.3;margin:0}
-.about .gloss{font-size:15px;margin:4px 0 0}
-.about .act{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
-.about .act p{margin:0;color:var(--soft);font-size:15px}
-.prom{list-style:none;margin:12px 0 0;padding:0}
-.prom li{position:relative;padding:4px 0 4px 30px;font-size:15px;line-height:1.4}
-.prom li:before{position:absolute;left:0;top:5px;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
-.prom .y:before{content:"\2713";background:var(--green);color:#06120B}
-.prom .n:before{content:"\2715";background:color-mix(in srgb,var(--clay) 16%,transparent);color:var(--clay)}
-
-/* ===== DISCLAIMER + FOOTER ===== */
-.disc{background:var(--term);color:#C9C3B2;padding:32px 0 26px}
-.disc h2{color:var(--ivory);font-size:22px}
-.disc p{font-size:15px;max-width:88ch;margin:0}
-.foot{background:var(--term);color:#A8A28F;font-size:14.5px;border-top:1px solid #222A24;padding:14px 0 26px}
-.foot .wrap{display:flex;flex-wrap:wrap;gap:0 18px;align-items:center}
-.foot a{color:#E3DED0;text-decoration:none;display:inline-flex;align-items:center;min-height:48px}
-.foot a:hover{text-decoration:underline}
-.foot .wm{margin-right:auto}
-.foot .wm b{font-size:22px}
-.foot .meta-line{flex-basis:100%;font:500 13px/1.5 var(--mono);color:#A8A28F;margin-top:4px}
-
-@media (min-width:700px){
-  :root{--pad:28px}
-  .vid{flex-basis:300px}
-  .ph-hide{display:block}
-  .season small.ph-hide,.chk small.ph-hide{display:block}
-  .steps{grid-template-columns:1fr 1fr}
-  .agrid{grid-template-columns:200px minmax(0,1fr);grid-template-areas:"ph hd" "ph tx" "ph act" "ph cr";gap:12px 32px;align-items:end}
-  .agrid .creed{align-self:start}
-  .agrid .tx{align-self:start}.agrid .act{align-self:start}
-}
-@media (min-width:1000px){
-  :root{--pad:max(40px,4vw);--hh:68px}
-  body{font-size:17px}
-  html{scroll-padding-top:84px}
-  section{padding:76px 0}
-  h2{font-size:clamp(36px,3.2vw,48px)}
-  .lede{font-size:18px}
-  .bar{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;background:var(--term);height:var(--hh);padding:0 var(--pad)}
-  .bar.hide{transform:none}
-  .hd{display:contents}
-  .wm b{font-size:23px}.logo{width:36px;height:36px;font-size:13px}
-  .hsub{grid-column:4;grid-row:1}
-  .bar{grid-template-columns:auto minmax(0,1fr) auto auto;column-gap:10px}
-  .lpick{grid-column:3;grid-row:1}
-  .chips{grid-column:2;grid-row:1;justify-content:center;background:transparent;border:0;height:auto}
-  .chips span{color:#C9C3B2}
-  .chips a:hover span{color:#fff;background:#1E2721}
-  .chips a.on span{background:#F4EEDF;color:#0E1310}
-  .hero{padding:36px 0 52px}
-  .hgrid{grid-template-columns:minmax(0,8fr) minmax(0,4fr);grid-template-areas:"screen card";column-gap:clamp(28px,3vw,48px)}
-  .creed q{font-size:clamp(26px,2.1vw,31px)}
-  .l0card{grid-area:card;align-self:start;display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:22px;background:var(--card);box-shadow:inset 0 0 0 1px var(--line);text-decoration:none;color:var(--ink);transition:box-shadow .2s}
-  .l0card:hover{box-shadow:inset 0 0 0 1.5px var(--forest)}
-  .l0card .k{font:500 13px/1.3 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--forest)}
-  .l0card .tn{display:block;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--term);margin:4px 0}
-  .l0card .tn img{width:100%;height:100%;object-fit:cover}
-  .l0card b{font-family:var(--serif);font-size:24px;line-height:1.15}
-  .l0card small{color:var(--soft);font-size:15px;line-height:1.4}
-  .l0card .go{display:flex;align-items:center;gap:8px;margin-top:6px;font-weight:600;color:var(--forest)}
-  .l0card .go i{font-style:normal;font-size:20px}
-  .screen{padding:14px 14px 16px;border-radius:22px;align-self:start}
-  .media{border-radius:13px}
-  .ttl{font-size:26px;min-height:0}
-  .info{padding:10px 6px 0}
-  .meta{font-size:13.5px}
-  .ctl{justify-content:flex-start}
-  .ctl .btn{width:auto;padding:0 26px;min-height:52px}
-  .prog{display:none}
-  .guide{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:14px 0 0;padding:14px 0 0;border-top:1px solid #222A24;list-style:none}
-  .guide button{display:block;width:100%;background:none;border:0;padding:0;cursor:pointer;text-align:left;color:#C9C3B2;opacity:.62;transition:opacity .2s}
-  .guide button:hover,.guide button[aria-current=true]{opacity:1}
-  .guide .gt{display:block;aspect-ratio:16/9;border-radius:7px;overflow:hidden;background:#1B231E;box-shadow:0 0 0 2px transparent;transition:box-shadow .2s}
-  .guide button[aria-current=true] .gt{box-shadow:0 0 0 2px var(--green)}
-  .guide img{width:100%;height:100%;object-fit:cover}
-  .guide small{display:block;font:500 12px/1.3 var(--mono);letter-spacing:.05em;text-transform:uppercase;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  .method-head,.shows-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:end}
-  .steps{grid-template-columns:1.3fr 1.3fr 1fr;align-items:stretch}
-  .sh{grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr) 56px;grid-template-areas:"nm tg rd";gap:32px;padding:26px 0}
-  .sh .nm{font-size:clamp(34px,3vw,44px)}
-  .sh .tg{margin:0;font-size:20px}
-  .sh .rd{width:56px;height:56px}
-  .rail-ctl{display:flex;gap:8px;justify-content:flex-end;margin:-6px 0 10px}
-  .rail-ctl button{width:48px;height:48px;border-radius:50%;border:0;box-shadow:inset 0 0 0 1.5px var(--line2);background:var(--paper);cursor:pointer;font-size:20px}
-  .rail-ctl button:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
-  .track{margin:0;padding:2px 0 18px;scroll-padding:0}
-  .course .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:64px;align-items:start}
-  .season{margin-top:0}
-  .season a{grid-template-columns:140px minmax(0,1fr) 24px;padding:10px}
-  .agrid{grid-template-columns:260px minmax(0,1fr);column-gap:48px}
-  .about h2{margin:0 0 6px}
-  .about h2{font-size:clamp(32px,2.8vw,42px)}
-  .hi{font-size:24px}
-  .disc .wrap{display:grid;grid-template-columns:240px minmax(0,1fr);gap:28px}
-}
-@media (max-width:359px){
-  :root{--pad:12px}
-  .ttl{font-size:18px}
-  .ctl .btn{padding:0 10px;font-size:15px}
-}
-@media (prefers-reduced-motion:reduce){
-  *,*:before,*:after{animation:none!important;transition:none!important}
-  .hl{transform:scaleX(1)}
-  html{scroll-behavior:auto}
-}
-
-/* ---------- v3: arrows on the newest-episode picture (#444) ---------- */
-.mwrap{position:relative}
-.edge{position:absolute;top:50%;z-index:2;width:46px;height:46px;margin-top:-23px;border:0;border-radius:50%;background:rgba(14,19,16,.74);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 2px 12px rgba(0,0,0,.35),inset 0 0 0 1.5px rgba(255,255,255,.28);transition:background-color .15s,opacity .2s,transform .15s;-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
-.edge:hover{background:rgba(14,19,16,.92)}.edge:active{transform:scale(.94)}
-.edge.l{left:8px}.edge.r{right:8px}
-.edge svg{width:22px;height:22px}
-.edge[disabled]{opacity:0;pointer-events:none}
-/* ---------- v3: YouTube-style buttons (#445) ---------- */
-.b-yt{background:#FF0000;color:#fff;box-shadow:none}
-.b-yt:hover{background:#D90000}
-.b-yv{background:transparent}
-.b-yv:hover{box-shadow:inset 0 0 0 1.5px #FF0000}
-.btn .yti{width:24px;height:17px}
-.hsub span{background:#FF0000;color:#fff;box-shadow:none;padding:0 13px 0 10px;gap:7px}
-.hsub span:before{display:none}
-.hsub .yti{width:20px;height:14px}
-.hsub:hover span{background:#D90000;box-shadow:none}
-/* ---------- v3: languages (#446-447, lang.js) ---------- */
-html.i18n-wait body{opacity:0}
-.lpick{position:relative;flex:none}
-.lp-btn{display:flex;align-items:center;gap:6px;height:36px;padding:0 10px 0 9px;border:0;border-radius:999px;background:#1F2A23;box-shadow:inset 0 0 0 1.5px #3E5547;color:var(--ivory);font:600 14px/1 var(--sans);cursor:pointer}
-.lp-btn:hover,.lpick.open .lp-btn{box-shadow:inset 0 0 0 1.5px var(--green)}
-.lp-btn svg{width:18px;height:18px;flex:none;color:var(--mint)}
-.lp-btn .ch{width:14px;height:14px;color:#B9C7BD;transition:transform .2s}
-.lpick.open .ch{transform:rotate(180deg)}
-.lp-menu{position:absolute;right:0;top:calc(100% + 8px);z-index:60;list-style:none;margin:0;padding:6px;min-width:210px;background:var(--card);border-radius:14px;box-shadow:0 14px 40px rgba(14,19,16,.3),inset 0 0 0 1.5px var(--line)}
-.lp-menu button{width:100%;display:flex;align-items:center;gap:10px;min-height:46px;padding:0 12px;border:0;border-radius:10px;background:none;color:var(--ink);font:600 16px/1.2 var(--sans);text-align:left;cursor:pointer}
-.lp-menu button:hover,.lp-menu button:focus-visible{background:light-dark(#EEF6F0,#1F2A23);outline:none}
-.lp-menu [aria-checked="true"]{background:light-dark(#E3F1E8,#22332A)}
-.lp-e{font:500 12px/1 var(--sans);color:var(--soft)}
-.lp-t{margin-left:auto;color:var(--green);display:flex}.lp-t svg{width:18px;height:18px}
-.lstrip{background:light-dark(#E3F1E8,#16241C);border-bottom:1px solid light-dark(#C9DFD1,#263A2E)}
-.ls-in{max-width:1180px;margin:0 auto;padding:8px var(--pad);display:flex;align-items:center;gap:6px;overflow-x:auto;scrollbar-width:none}
-.ls-in::-webkit-scrollbar{display:none}
-.ls-k{display:flex;align-items:center;gap:6px;font:600 13.5px/1.2 var(--sans);color:var(--forest);white-space:nowrap;margin-right:4px}
-.ls-k svg{width:18px;height:18px}
-.lstrip button{flex:none;min-height:38px;padding:0 13px;border:0;border-radius:999px;background:var(--card);box-shadow:inset 0 0 0 1.5px light-dark(#B8D6C3,#335443);color:var(--ink);font:600 15px/1 var(--sans);cursor:pointer;white-space:nowrap}
-.lstrip button[aria-pressed="true"]{background:var(--forest);color:light-dark(#fff,#0E1310);box-shadow:none}
-.lstrip .ls-x{margin-left:auto;background:none;box-shadow:none;font-size:22px;color:var(--forest);padding:0 8px}
-.lp-s{display:none}
-@media(max-width:560px){.lp-btn .lp-cur,.lp-btn .ch{display:none}.lp-s{display:inline;font:600 13px/1 var(--sans)}.lp-btn{padding:0 9px 0 8px;gap:5px}.ls-k span{display:none}.hsub span{padding:0 11px 0 9px}}
-.hvis{display:none;align-items:center;min-height:48px;padding:0 6px;text-decoration:none}
-.hvis span{display:inline-flex;align-items:center;gap:7px;height:36px;padding:0 13px 0 10px;border-radius:999px;font-size:14px;font-weight:600;color:var(--ivory);box-shadow:inset 0 0 0 1.5px #4A564D}
-.hvis .yti{width:20px;height:14px}
-.hvis:hover span{box-shadow:inset 0 0 0 1.5px #FF0000}
-@media(max-width:420px){.hsub{display:none}.hvis{display:inline-flex}.wm b{font-size:18.5px}}
-/* W17: language strip targets at least 44 px */
-.lstrip button{min-height:44px}
-.lstrip .ls-x{min-width:44px;padding:0}
-/* W16: on phones the first-visit strip sits at the foot of the hero, not under the header */
-.xban .lstrip{background:none;border:0;margin:4px calc(-1 * var(--pad)) 0}
-.xban .ls-in{padding:2px var(--pad) 0}
-.xban .ls-k{color:#C9D4B8}
-.xban .lstrip button{background:rgba(255,255,255,.08);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.4)}
-.xban .lstrip button[aria-pressed="true"]{background:#F4EEDF;color:#0E1310;box-shadow:none}
-.xban .lstrip .ls-x{background:none;box-shadow:none;color:#F4EEDF}
-html.l-hl .gloss{display:none}
-html:lang(gu) body{--serif:Spectral,"Noto Serif Gujarati","Noto Sans Gujarati","Nirmala UI","Gujarati Sangam MN",serif;--sans:"IBM Plex Sans","Noto Sans Gujarati","Nirmala UI","Gujarati Sangam MN",system-ui,sans-serif;--mono:"IBM Plex Mono","Noto Sans Gujarati","Nirmala UI",monospace}
-html:lang(mr) body{--serif:Spectral,"Noto Serif Devanagari","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",serif;--sans:"IBM Plex Sans","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,sans-serif;--mono:"IBM Plex Mono","Noto Sans Devanagari","Nirmala UI",monospace}
-html:lang(bn) body{--serif:Spectral,"Noto Serif Bengali","Noto Sans Bengali","Nirmala UI","Kohinoor Bangla",serif;--sans:"IBM Plex Sans","Noto Sans Bengali","Nirmala UI","Kohinoor Bangla",system-ui,sans-serif;--mono:"IBM Plex Mono","Noto Sans Bengali","Nirmala UI",monospace}
-html:is(:lang(gu),:lang(mr),:lang(bn)) body *{letter-spacing:0!important}
-html:is(:lang(gu),:lang(mr),:lang(bn)) body{line-height:1.7}
-html:is(:lang(gu),:lang(mr),:lang(bn)) :is(h1,h2,h3){line-height:1.28}
-</style>
-<style id="herox">
-@font-face{font-family:Anton;src:url(fonts/anton-latin.woff) format("woff");font-display:swap}
-.xban{display:none}
-.xn{font-family:Anton,Impact,"Arial Narrow",sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.004em;line-height:.93;margin:0;color:#fff}
-.xn .ai{color:#3DDC84}
-.xeb{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:#C9D4B8;font-size:15px}
-.xby{margin-top:10px}
-.xbox{display:inline-block;background:#FFD21F;color:#111;font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1.05;padding:.36em .55em .3em}
-.xdisc{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;min-height:44px;font:500 14px/1.35 var(--sans);color:#D9D3C2;text-decoration:none;margin-top:2px}
-.xdisc svg{width:16px;height:16px;flex:none;opacity:.85}
-.xdisc:hover span{text-decoration:underline}
-/* ---------- A + C: full-width banner ---------- */
-html[data-hero=A] .xban,html[data-hero=C] .xban{display:block}
-section.xban{position:relative;overflow:hidden;background:#22251b;color:#fff;padding:0}
-.xban picture,.xban img{position:absolute;inset:0;width:100%;height:100%}
-.xban img{object-fit:cover;object-position:78% 32%}
-.xban:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,20,15,.96) 0%,rgba(18,20,15,.85) 38%,rgba(18,20,15,.15) 66%,rgba(18,20,15,0) 80%)}
-.xban .in{position:relative;z-index:1;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;min-height:520px;padding:24px var(--pad) 26px}
-.xban h1{font-size:clamp(46px,13.5vw,62px)}
-.xban .h2{font-size:clamp(28px,8vw,36px);margin-top:2px}
-.xban .xbox{font-size:15px;align-self:flex-start;margin-top:6px}
-.xcta{display:none;gap:4px 18px;flex-wrap:wrap;align-items:center;margin-top:8px}
-html[data-hero=C] .xcta{display:flex}
-.xcta a{display:inline-flex;align-items:center;gap:9px;min-height:50px;padding:8px 20px;border-radius:999px;font:600 16px/1.2 var(--sans);text-decoration:none}
-.xcta .p{background:#FF0000;color:#fff}.xcta .s{display:block;padding:10px 2px;min-height:44px;color:#fff;font-weight:600;font-size:15.5px;line-height:1.35}.xcta .s i{font-style:normal;font-size:20px;line-height:1;color:#3DDC84;margin-left:7px;vertical-align:-1px}.xcta .s:hover span{text-decoration:underline}
-.xcta svg{width:22px;height:16px}
-html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30px);max-height:none}
-@media (min-width:1000px){
- .xban img{object-position:100% 30%}
- .xban:after{background:linear-gradient(90deg,#22251b 0%,#22251b 30%,rgba(34,37,27,.86) 40%,rgba(34,37,27,.25) 56%,rgba(34,37,27,0) 66%),linear-gradient(0deg,rgba(14,15,11,.45) 0%,rgba(14,15,11,0) 35%)}
- .xban .in{min-height:clamp(380px,31vw,470px);justify-content:center;padding:40px var(--pad);max-width:1440px;margin:0 auto}
- .xban h1{font-size:clamp(76px,6.6vw,104px)}
- .xban .h2{font-size:clamp(44px,3.8vw,60px)}
- .xban .xeb{font-size:18px}
- .xban .xbox{font-size:clamp(19px,1.5vw,24px)}
- .xdisc{font-size:15px}
- html[data-hero=C] .xban .in{min-height:0;justify-content:flex-start;padding:50px var(--pad) 34px}
- html[data-hero=C] .xban img{object-position:100% 42%}
- html[data-hero=A] .hero,html[data-hero=C] .hero{padding-top:44px}
-}
-</style>
-<script>document.documentElement.dataset.hero='C'</script>
+<link rel="preload" href="fonts/anton-latin.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/spectral-500i.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.className=matchMedia("(prefers-reduced-motion: reduce)").matches?"still":"move"</script>
+<link rel="stylesheet" href="rd.css">
 <script src="lang.js"></script>
-<link rel="stylesheet" href="motion.css">
-<link rel="stylesheet" href="depth.css">
 </head>
 <body>
-<div class="bar" id="bar">
-  <header class="hd">
-    <a class="wm" href="#watch" aria-label="Prompt 2 Profit, back to top"><span class="logo" aria-hidden="true">P<i>2</i>P</span><b>Prompt <i>2</i> Profit</b></a>
-    <a class="hsub" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener" aria-label="Subscribe on YouTube"><span><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg><b>Subscribe</b></span></a>
-    <a class="hvis" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener" aria-label="Visit YouTube channel"><span><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#FF0000"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#fff"/></svg><b>Visit</b></span></a>
-  </header>
-  <nav class="chips" id="chips" aria-label="On this page">
-    <a href="#watch" class="on"><span>Watch</span></a><a href="#method"><span>Method</span></a><a href="#course"><span>Course</span></a><a href="#shows"><span>Shows</span></a><a href="sectors/defence/"><span>Sectors</span></a><a href="#about"><span>About</span></a>
+
+<header class="top" id="hdr">
+  <a class="wm" href="#top" aria-label="Prompt 2 Profit home"><span class="logo" aria-hidden="true">P<i>2</i>P</span><b translate="no">Prompt <i>2</i> Profit</b></a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#method">Method</a><a href="#latest">Latest</a><a href="#shows">Shows</a><a href="#defence">Sectors</a><a href="#course">Courses</a><a href="#about">About</a>
   </nav>
-</div>
+  <a class="btn b-yt" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Subscribe</a>
+  <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false">≡</button>
+</header>
+<nav class="sheet" id="sheet" aria-label="Menu">
+  <button class="menu x" id="menuX" aria-label="Close menu" style="display:grid">×</button>
+  <a href="#method"><span>01</span>Method</a><a href="#latest"><span>02</span>Latest</a><a href="#shows"><span>03</span>Shows</a><a href="#defence"><span>04</span>Sectors</a><a href="#course"><span>05</span>Courses</a><a href="#about"><span>06</span>About</a>
+</nav>
+<div class="count" aria-hidden="true"><b id="cN">01</b><span id="cL">/ 12 · Start</span></div>
 
 <main>
-<section class="xban dh" aria-label="Prompt 2 Profit">
-<div class="L lbg" aria-hidden="true"><picture><img src="img/depth/desk-bg-1600.webp" width="1600" height="1067" alt="" fetchpriority="high"></picture></div>
-<div class="L lword"><div class="wi"><h1 class="xn dword">The filing first.</h1></div></div>
-<div class="L lfg"><picture><img src="img/depth/desk-fg-1600.webp" width="1600" height="1067" alt="Apurv Raj reading a company's annual report at his desk" fetchpriority="high"></picture></div>
-<div class="dshade"></div>
-<div class="in">
-<p class="xn h2" data-tu>Then <span class="ai">AI</span>. Then you.</p>
-<div class="xeb xby" translate="no" data-i18n-skip>Apurv Raj · Prompt 2 Profit</div>
-<div class="xcta"><a class="p" href="#stepper"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Watch the latest episode</a><a class="s" href="#course"><span>Start the Fundamental Analysis with AI course</span><i aria-hidden="true">›</i></a></div>
-<a class="xdisc" href="#disclaimer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg><span>Education only · Not SEBI-registered · No buy/sell tips</span></a></div></section>
-<section class="hero" id="watch" data-chip="watch"><div class="wrap hgrid">
-  <div class="screen" id="stepper" role="region" aria-roledescription="episode guide" aria-label="Latest episodes">
-    <div class="mwrap">
-    <a class="media" id="media" href="https://www.youtube.com/watch?v=SlY49B9kPXs" target="_blank" rel="noopener" aria-describedby="ttl">
-      <img class="front" id="img0" src="img/t/SlY49B9kPXs.webp" width="768" height="432" alt="" draggable="false">
-      <img alt="" width="768" height="432" draggable="false">
-      <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>
-    </a>
-    <button class="edge l" id="eprev" type="button" aria-label="Previous episode" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-    <button class="edge r" id="enext" type="button" aria-label="Next episode"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
-    </div>
-    <div class="prog"><div class="bars" id="bars" aria-hidden="true"></div></div>
-    <div class="info" id="info">
-      <div class="meta" id="meta"><span class="new">NEW</span> Dec 2026 · Sector deep dive</div>
-      <p class="ttl" id="ttl">Defence Industry Deep Dive, Part 2: HAL, BEL, PTC, Sunita Tools. 25 companies, 5 tests</p>
-    </div>
-    <div class="ctl">
-      <a class="btn b-yt" id="watchbtn" href="https://www.youtube.com/watch?v=SlY49B9kPXs" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Watch on YouTube</a>
-    </div>
-    <ol class="guide" id="guide" aria-label="Jump to an episode"></ol>
-    <p class="sr" id="live" aria-live="polite"></p>
-  </div>
 
-  <a class="l0card" href="https://youtu.be/2FYqasqu1E4" target="_blank" rel="noopener">
-    <span class="k">New here? Start with Lesson 0</span>
-    <span class="tn"><img data-src="img/t/2FYqasqu1E4.webp" width="768" height="432" alt=""></span>
-    <b>Series introduction</b>
-    <small>ROCE, P/E, annual reports, and how AI fits in</small>
-    <span class="go"><span>Fundamental Analysis with AI</span><i aria-hidden="true">›</i></span>
-  </a>
-</div></section>
-
-<section class="method" id="method" data-chip="method"><div class="wrap">
-  <div class="method-head">
-    <div><p class="eyebrow">How an episode is made</p><h2>Check any number the way we do</h2></div>
-    <p class="lede ph-hide">A real example from Lesson 2 of Fundamental Analysis with AI. Tap a highlighted number to see its source.</p>
-  </div>
-  <ol class="steps">
-    <li>
-      <div class="k"><i>01</i>The filing comes first</div>
-      <figure class="flip" id="fcase" style="margin:0"><div class="flip-in">
-        <div class="face front paperc">
-          <div class="sheet">
-            <img loading="lazy" src="img/evidence-phone.webp" width="780" height="295" alt="Vodafone Idea Annual Report FY26, Note 21: Equity Shares of ₹10 each fully paid up, 1,08,34,30,35,001">
-            <span class="hl hl-l" aria-hidden="true"></span><span class="hl hl-n" aria-hidden="true"></span>
-            <span class="tap" aria-hidden="true">TAP ↻</span>
-            <button class="hit" type="button" data-flip aria-label="Show the filing page behind 1,08,34,30,35,001"></button>
-          </div>
-          <figcaption class="stamprow"><p class="stamp" data-tu>Vodafone Idea · Annual Report FY26 · <b>Note&nbsp;21&nbsp;·&nbsp;p.195</b></p></figcaption>
-        </div>
-        <div class="face back paperc" inert>
-          <a class="pagecrop" href="img/evidence.webp" target="_blank" rel="noopener" aria-label="Open the full filing page image"><img data-src="img/evidence.webp" width="1600" height="900" alt="The page itself: Vodafone Idea Annual Report 2025-26, Note 21 Share Capital, with the share count highlighted"><span class="open">Full page ↗</span></a>
-          <div class="stamprow"><p class="stamp" data-tu>The page itself · Note&nbsp;21, Share Capital · <b>p.195</b></p><button class="rbtn" type="button" data-flip aria-label="Flip back to the phone crop"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2.3 5.7"/><path d="M4 4v7h7"/></svg></button></div>
-        </div>
-      </div></figure>
-    </li>
-    <li>
-      <div class="k"><i>02</i>AI does the heavy lifting</div>
-      <div class="msg" id="ptext">How many shares did Vodafone Idea have on 31 March 2016 and 31 March 2026? Give the note and page number.</div>
-      <button class="btn copy" type="button" id="copy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/></svg><span>Copy prompt</span></button>
-      <p class="copied" id="copied" aria-live="polite"></p>
-      <div class="tiles">
-        <div class="flip"><div class="flip-in">
-          <button class="face front tcard tbtn" type="button" data-flip aria-label="3,600,509,378 shares on 31 March 2016. Show the source"><span class="tk">FY16 · Idea Cellular</span><mark>3,600,509,378</mark><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></span></button>
-          <div class="face back tcard src" inert><div class="row"><p class="stamp"><span class="tk">Source</span>Idea Cellular · Annual Report FY16 · Note&nbsp;3 · p.107</p><button class="rbtn" type="button" data-flip aria-label="Flip back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2.3 5.7"/><path d="M4 4v7h7"/></svg></button></div></div>
-        </div></div>
-        <div class="flip"><div class="flip-in">
-          <button class="face front tcard tbtn" type="button" data-flip aria-label="1,08,34,30,35,001 shares on 31 March 2026. Show the filing page"><span class="tk">FY26 · Vodafone Idea</span><mark>1,08,34,30,35,001</mark><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></span></button>
-          <div class="face back tcard src" inert><div class="row"><p class="stamp"><span class="tk">Source</span>Vodafone Idea · Annual Report FY26 · Note&nbsp;21 · p.195</p><button class="rbtn" type="button" data-flip aria-label="Flip back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2.3 5.7"/><path d="M4 4v7h7"/></svg></button></div></div>
-        </div></div>
-        <p class="cmp">About 360 crore shares → about 10,834 crore</p>
+<!-- 01 HERO: layered photo, headline behind the head -->
+<section class="pin" id="top" data-len="2.3" data-label="Start">
+  <div class="stage scene" id="hero" data-img="1600x1067" data-anchor="0.706,0.106,0.253,0.244" data-end="0.62,0.55" data-line="0.47,0.32" data-keep="0.8" data-pscale="2.3" data-pclear="0.95" data-lines="2,3">
+    <div class="L lbg" aria-hidden="true"><img src="img/desk-bg-1600.webp" width="1600" height="1067" alt="" fetchpriority="high"></div>
+    <div class="L lword"><div class="wi"><h1 class="word disp">The filing first.</h1></div></div>
+    <div class="L lfg"><img src="img/desk-fg-1600.webp" width="1600" height="1067" alt="Apurv Raj reading a company's annual report at his desk" fetchpriority="high"></div>
+    <div class="shade"></div>
+    <div class="copy" data-t="-1,-1,.2,.34">
+      <p class="mono by">Apurv Raj · Prompt 2 Profit</p>
+      <p class="line" data-tu>Then <span class="ai">AI</span>. Then you.</p>
+      <div class="ctas">
+        <a class="btn b-yt" id="latestBtn" href="https://www.youtube.com/watch?v=SlY49B9kPXs" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Watch the latest episode</a>
+        <a class="btn b-gh b-course" href="#course">Start <b class="cname" translate="no">Fundamental Analysis with AI</b> <span class="arrow">→</span></a>
       </div>
-      <p class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Checked against page 195 before it goes on screen.</span></p>
-    </li>
-    <li class="s4">
-      <div class="k"><i>03</i>You make the call</div>
-      <div class="flip"><div class="flip-in">
-        <button class="face front tcard tbtn" type="button" data-flip aria-label="About 30X more shares. Show how it is worked out"><span class="tk" style="color:#CBEBD8">FY16 → FY26</span><mark>~30X</mark><span class="tu">more shares in ten years</span><span class="ic" style="border-color:rgba(255,255,255,.4);color:#fff"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 5.7"/><path d="M20 4v7h-7"/></svg></span></button>
-        <div class="face back tcard src" inert><div class="row"><p class="stamp"><span class="tk">The sum · both counts from the filings above</span>1,08,34,30,35,001 ÷ 3,600,509,378 ≈ 30</p><button class="rbtn" type="button" data-flip aria-label="Flip back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a8 8 0 1 1 2.3 5.7"/><path d="M4 4v7h7"/></svg></button></div></div>
-      </div></div>
-      <p>More shares, the same one company. Each old share now owns a far smaller slice. Is the business worth owning at today's price?</p>
-      <div class="blank" lang="hi-Latn">Faisla aapka.<span class="gloss" lang="en">That part is always yours.</span></div>
-    </li>
-  </ol>
-  <div class="mfoot">
-    <a class="wlk" href="https://youtu.be/VetqxBSQ_Rk" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5l13 7.5-13 7.5z" fill="#FF0000"/></svg><span>Watch Lesson 2</span><i aria-hidden="true">›</i></a>
-    <p>Teaching example only, not a recommendation.</p>
+      <a class="disc-s" href="#disclaimer">Education only · Not SEBI-registered · No buy/sell tips</a>
+    </div>
+    <div class="say" data-t=".4,.52,.8,.9"><p data-tu>Every number you hear here has a <em>page</em> behind it.</p></div>
+    <div class="scroll-hint" data-t="-1,-1,.06,.14">Scroll</div>
+    <div class="veil" data-v=".86,1"></div>
   </div>
-</div></section>
+</section>
 
-<section class="course" id="course" data-chip="course"><div class="wrap">
-  <div class="chead">
-    <h2>Fundamental Analysis with AI Course</h2>
-    <p class="lede">Learn to read any business through its own filings, one lesson at a time, with AI as your research assistant.</p>
+<!-- 02 THE PAGE: layered Flow picture, headline behind the magnifier -->
+<section class="pin" id="page" data-len="2" data-label="The page">
+  <div class="stage scene" id="lens" data-img="2000x1125" data-anchor="0.693,0.172,0.114,0.666" data-end="0.12,0.06" data-line="0.3,0.3" data-keep="0.94" data-pscale="2.5" data-pclear="0.6" data-lines="2,3">
+    <div class="L lbg" aria-hidden="true"><img src="img/lens-bg.webp" width="2000" height="1125" alt="" loading="lazy"></div>
+    <div class="L lword"><div class="wi"><h2 class="word disp">The page behind the number.</h2></div></div>
+    <div class="L lfg"><img src="img/lens-fg.webp" width="2000" height="1125" alt="Illustrative picture: a magnifying glass over an open annual report" loading="lazy"></div>
+    <div class="shade"></div>
+    <div class="copy" data-t="-1,-1,.72,.84">
+      <p class="mono eb">The method · 3 steps</p>
+      <p class="gain" data-tu>Learn to find the page behind any number, and check it yourself <mark>before you trust it.</mark></p>
+    </div>
+    <span class="ill">Illustrative</span>
+    <div class="veil" data-v=".84,1"></div>
   </div>
-  <div>
-    <ol class="season">
-      <li id="l0" class="first"><a href="https://youtu.be/2FYqasqu1E4" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/2FYqasqu1E4.webp" width="768" height="432" alt=""></span><span><span class="code">New here? Start with Lesson 0</span><b class="tl">Series introduction</b><small class="ph-hide">ROCE, P/E, annual reports, and how AI fits in</small></span><span class="go" aria-hidden="true">›</span></a></li>
-      <li><a href="https://youtu.be/yPJM1zuvWTk" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/yPJM1zuvWTk.webp" width="768" height="432" alt=""></span><span><span class="code">L1 · LESSON 1</span><b class="tl">What you own, and where your return comes from</b><small class="ph-hide">MRF vs Yes Bank, Asian Paints, IDFC FIRST Bank, Page, Exide</small></span><span class="go" aria-hidden="true">›</span></a></li>
-      <li><a href="https://youtu.be/VetqxBSQ_Rk" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/VetqxBSQ_Rk.webp" width="768" height="432" alt=""></span><span><span class="code">L2 · LESSON 2</span><b class="tl">Investing, trading and permanent loss</b><small class="ph-hide">Airtel vs Vodafone Idea, Valiant Organics, DMart</small></span><span class="go" aria-hidden="true">›</span></a></li>
-      <li><a href="https://youtu.be/zFiFGy3LED0" target="_blank" rel="noopener"><span class="tn"><img data-src="img/t/zFiFGy3LED0.webp" width="768" height="432" alt=""></span><span><span class="code">L3 · LESSON 3</span><b class="tl">Tips, narratives and the evidence ladder</b><small class="ph-hide">Kaynes, Ola Electric, Trent, Vodafone Idea, SEBI</small></span><span class="go" aria-hidden="true">›</span></a></li>
-      <li><a href="https://prompt2profit.apurvraj.com/module-1/" target="_blank" rel="noopener"><span class="tn m1"><b>M1</b></span><span><span class="code">REVISION SITE</span><b class="tl">Module 1 revision site</b><small class="ph-hide">Concepts, examples and the filing pages, one screen at a time</small></span><span class="go" aria-hidden="true">›</span></a></li>
-    </ol>
-    <p class="pbk"><span>Every tested prompt is in the Prompt Book:</span> <a href="https://docs.google.com/document/d/1pFZ2fzDVfK8Lg6jbbmJwnLDHA8XANS-d4TR3CtLPPgg" target="_blank" rel="noopener">English</a> · <a href="https://docs.google.com/document/d/1K3g0ScCBgr7Ha3PaDHLwUEYRv7CrYtkEXaOYFZUNVWU" target="_blank" rel="noopener">Hindi (Hinglish)</a></p>
-  </div>
-</div></section>
+</section>
 
-<section id="shows" data-chip="shows"><div class="wrap">
-  <div class="shows-head">
+<!-- 03 METHOD: pinned three-step story -->
+<section class="pin" id="method" data-len="3.4" data-label="Method">
+  <div class="stage">
+    <div class="m-left">
+      <p class="mono m-kick">How an episode is made</p>
+      <div class="m-num"><span class="big disp" id="mBig"><span>01</span></span><span class="of">/ 03</span></div>
+      <div class="m-steps">
+        <div class="m-step" data-t="-1,-1,.28,.34">
+          <h3>The filing comes first</h3>
+          <p>Every key number starts on the company's own page. Here: how many shares Vodafone Idea has.</p>
+          <p class="src">Vodafone Idea · Annual Report FY26 · Note 21 · p.195</p>
+        </div>
+        <div class="m-step" data-t=".36,.42,.62,.68">
+          <h3>AI does the heavy lifting</h3>
+          <p>You ask the question; AI finds both counts in the reports and names the note and page for each.</p>
+          <p class="src">Checked against page 195 before it goes on screen.</p>
+        </div>
+        <div class="m-step" data-t=".7,.76,2,2">
+          <h3>You make the call</h3>
+          <p>More shares, the same one company. Each old share now owns a far smaller slice. Is the business worth owning at today's price?</p>
+          <p class="src"><a href="https://youtu.be/VetqxBSQ_Rk" target="_blank" rel="noopener" data-tu>Watch Lesson 2 of <b class="cname" translate="no">Fundamental Analysis with AI</b> <span class="arrow">→</span></a></p>
+        </div>
+      </div>
+      <div class="m-bar" aria-hidden="true"><i><b id="mb1"></b></i><i><b id="mb2"></b></i><i><b id="mb3"></b></i></div>
+    </div>
+    <div class="m-right" aria-label="A real example from Lesson 2 of Fundamental Analysis with AI">
+      <div class="vis" id="vDoc" data-t="-1,-1,.28,.34">
+        <figure class="doc" style="margin:0">
+          <div class="cap"><span>Vodafone Idea · Annual Report FY26</span><b>Note 21 · p.195</b></div>
+          <div class="pg"><img id="docImg" src="img/evidence.webp" width="1600" height="900" alt="Note 21 of Vodafone Idea's FY26 annual report: 1,08,34,30,35,001 equity shares of Rs 10 each fully paid up, highlighted"></div>
+        </figure>
+      </div>
+      <div class="vis" data-t=".36,.42,.62,.68">
+        <div class="chat">
+          <div class="bub q"><div class="who">You ask AI</div><div class="typed" id="typed" data-text="How many shares did Vodafone Idea have on 31 March 2016 and 31 March 2026? Give the note and page number."></div></div>
+          <div class="bub" id="ansBub"><div class="who">AI answers · with sources</div>
+            <div class="ans">
+              <div><small>FY16 · Idea Cellular</small><b>3,600,509,378</b><span>Annual Report FY16 · Note 3 · p.107</span></div>
+              <div><small>FY26 · Vodafone Idea</small><b>1,08,34,30,35,001</b><span>Annual Report FY26 · Note 21 · p.195</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="vis" data-t=".7,.76,2,2">
+        <div class="x30">
+          <div class="n"><small>~</small><span id="x30">30</span>X</div>
+          <p class="u">more shares in ten years, FY16 → FY26</p>
+          <p class="sum">1,08,34,30,35,001 ÷ 3,600,509,378 ≈ 30</p>
+          <p class="call" data-tu>Faisla aapka.<em>That part is always yours.</em></p>
+          <p class="note" style="margin-top:14px">Teaching example only, not a recommendation.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 LATEST: pinned horizontal rail -->
+<section class="pin" id="latest" data-len="2.6" data-label="Latest">
+  <div class="stage">
+    <div class="r-head">
+      <h2 data-tu><em>Fresh from the channel</em>Latest episodes</h2>
+      <a class="btn b-ink" href="https://www.youtube.com/@Prompt2Profit-AR/videos" target="_blank" rel="noopener">All videos <span class="arrow">→</span></a>
+    </div>
+    <div class="rail" id="rail"></div>
+    <div class="r-prog"><b id="rProg"></b></div>
+  </div>
+</section>
+
+<!-- 04 SHOWS: colour-block panels -->
+<section id="shows" data-label="Shows">
+  <div class="s-head rv">
     <h2>What we make</h2>
-    <p class="lede">Watch one company or sector taken apart, and come away knowing which numbers to check yourself. In Hinglish; tap a show to open it.</p>
+    <p>Watch one company or sector taken apart, and come away knowing which numbers to check yourself. In Hinglish.</p>
   </div>
-  <div class="scl" id="scale">
-    <p><b>SCALE</b> <span>Every company deep dive runs the same five checks, with the filing evidence for each one on screen.</span></p>
-    <ol class="sc5">
-      <li><b>S</b><span>Small but Seasoned</span></li>
-      <li><b>C</b><span>Category Tailwind</span></li>
-      <li><b>A</b><span>Addressable Opportunity</span></li>
-      <li><b>L</b><span>Leadership Quality</span></li>
-      <li><b>E</b><span>Economics and Entry</span></li>
-    </ol>
-  </div>
-  <div class="listing" id="listing"></div>
-</div></section>
+  <div class="panels" id="panels"></div>
+</section>
 
-<section class="about" id="about" data-chip="about"><div class="wrap agrid">
-  <figure class="ph"><img data-src="img/apurv.webp" width="720" height="720" alt="Apurv Raj"></figure>
-  <div class="whd">
-    <h2>Welcome to Prompt 2 Profit.</h2>
+<!-- 05 SCALE: pinned letters -->
+<section class="pin" id="scale" data-len="2.6" data-label="SCALE">
+  <div class="stage">
+    <p class="mono sc-k">The SCALE test</p>
+    <p class="sc-t">Every company deep dive runs the same five checks, with the filing evidence for each one on screen.</p>
+    <div class="sc-row" aria-hidden="true"><b>S</b><b>C</b><b>A</b><b>L</b><b>E</b></div>
+    <div class="sc-cap">
+      <span>Small but Seasoned<small>Is the company small, but experienced and capable?</small></span>
+      <span>Category Tailwind<small>Is the sector or industry growing?</small></span>
+      <span>Addressable Opportunity<small>Is there enough future growth runway?</small></span>
+      <span>Leadership Quality<small>Is management credible and execution-focused?</small></span>
+      <span>Economics and Entry<small>Do the numbers, cash flow, margins, risks and valuation make sense?</small></span>
+    </div>
   </div>
-  <div class="tx">
-    <p class="hi">I'm Apurv Raj. I have walked this road myself, and today this is what I do full time.</p>
-    <ul class="prom">
-      <li class="y">The page behind every key number, named with its document, period and page.</li>
-      <li class="y">The risks shown beside the opportunity, in the same episode.</li>
-      <li class="n">Buy, sell or hold tips, or target prices.</li>
-    </ul>
+</section>
+
+<!-- 06 DEFENCE: layered sector scene -->
+<section class="pin" id="defence" data-len="2" data-label="Sectors">
+  <div class="stage scene" id="ship" data-img="2000x1125" data-anchor="0.675,0.075,0.12,0.42" data-end="0.55,0.35" data-line="0.75,0.75" data-keep="0.9" data-pscale="2.05" data-pclear="1.8" data-lines="1,2" data-front="1">
+    <div class="L lbg" aria-hidden="true"><img src="img/ship-bg.webp" width="2000" height="1125" alt="" loading="lazy"></div>
+    <div class="L lword"><div class="wi"><h2 class="word disp" translate="no">Defence Industry</h2></div></div>
+    <div class="L lfg"><img src="img/ship-fg.webp" width="2000" height="1125" alt="Illustrative picture: a naval frigate at sea at dusk" loading="lazy"></div>
+    <div class="L lfront" aria-hidden="true"><img src="img/ship-sea.webp" width="2000" height="1125" alt="" loading="lazy"></div>
+    <div class="shade"></div>
+    <div class="copy" data-t="-1,-1,.7,.82">
+      <p class="mono eb">Sector deep dive · 2 parts</p>
+      <p class="gain" data-tu>See where a defence rupee gets stuck, and check any defence company yourself, <mark>in its own filings.</mark></p>
+      <div class="ctas"><a class="btn b-gh" href="https://prompt2profit.apurvraj.com/sectors/defence/" target="_blank" rel="noopener">Open the Defence page <span class="arrow">→</span></a></div>
+    </div>
+    <span class="ill">Illustrative</span>
+    <div class="veil" data-v=".84,1"></div>
   </div>
-  <div class="act">
-    <a class="btn b-line b-yv" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#FF0000"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#fff"/></svg>Visit YouTube channel</a>
-      <a class="btn b-yt" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Subscribe on YouTube</a>
-    <p>Questions go in the comments under each video.</p>
+</section>
+
+<!-- 08 COURSE: layered Flow picture, the course name behind the report stack -->
+<section class="pin" id="course" data-len="2" data-label="Courses">
+  <div class="stage scene" id="stack" data-img="2000x1125" data-anchor="0.566,0.28,0.40,0.49" data-end="0.1,0" data-line="0.16,-0.02" data-keep="0.95" data-pscale="2.6" data-pclear="1" data-lines="2,3">
+    <div class="L lbg" aria-hidden="true"><img src="img/stack-bg.webp" width="2000" height="1125" alt="" loading="lazy"></div>
+    <div class="L lword"><div class="wi"><h2 class="word disp cword" translate="no" data-i18n-skip>Fundamental Analysis <span class="ai">with AI</span></h2></div></div>
+    <div class="L lfg"><img src="img/stack-fg.webp" width="2000" height="1125" alt="Illustrative picture: a stack of annual reports beside a laptop" loading="lazy"></div>
+    <div class="shade"></div>
+    <div class="copy" data-t="-1,-1,.74,.86">
+      <p class="mono eb">Course 01 · New lessons every week</p>
+      <p class="gain" data-tu>Learn to read any business through its own filings, <mark>with AI as your research assistant.</mark></p>
+      <div class="ctas"><a class="btn b-gh b-course" href="https://youtu.be/2FYqasqu1E4" target="_blank" rel="noopener">Start <b class="cname" translate="no">Fundamental Analysis with AI</b> <span class="arrow">→</span></a><a class="btn b-ln" href="#lessons">See all lessons <span class="arrow">↓</span></a></div>
+    </div>
+    <span class="ill">Illustrative</span>
+    <div class="veil" data-v=".86,1"></div>
   </div>
-  <div class="creed">
-    <q lang="hi-Latn">Research meri. Faisla aapka. <span>Boss aap ho.</span></q>
-    <span class="gloss">My research. Your decision. You're the boss.</span>
+</section>
+
+<!-- 08b LESSONS: editorial paper -->
+<section id="lessons" data-label="Lessons">
+  <div class="c-head rv">
+    <div><p class="mono">Course 01 · Lessons</p>
+    <p class="c-name cname" translate="no" data-i18n-skip>Fundamental Analysis with AI</p></div>
+    <p>AI is your research assistant; the judgement stays yours. Every concept is shown on a real company.</p>
   </div>
-</div></section>
+  <ol class="lessons">
+    <li class="lesson l0"><a href="https://youtu.be/2FYqasqu1E4" target="_blank" rel="noopener"><span class="n">L0</span><div><h3>New here? Start with the series introduction</h3><p>ROCE, P/E, annual reports, and how AI fits in</p></div><span class="go">→</span></a></li>
+    <li class="lesson"><a href="https://youtu.be/yPJM1zuvWTk" target="_blank" rel="noopener"><span class="n">L1</span><div><h3>What you own, and where your return comes from</h3><p>MRF vs Yes Bank · Asian Paints · IDFC FIRST Bank · Page · Exide</p></div><span class="go">→</span></a></li>
+    <li class="lesson"><a href="https://youtu.be/VetqxBSQ_Rk" target="_blank" rel="noopener"><span class="n">L2</span><div><h3>Investing, trading and permanent loss</h3><p>Airtel vs Vodafone Idea · Valiant Organics · DMart</p></div><span class="go">→</span></a></li>
+    <li class="lesson"><a href="https://youtu.be/zFiFGy3LED0" target="_blank" rel="noopener"><span class="n">L3</span><div><span class="new">NEW</span><h3>Tips, narratives and the evidence ladder</h3><p>Kaynes · Ola Electric · Trent · Vodafone Idea · SEBI</p></div><span class="go">→</span></a></li>
+  </ol>
+  <div class="c-more">
+    <a class="tile t1 rv" href="https://prompt2profit.apurvraj.com/module-1/" target="_blank" rel="noopener"><span class="mono" style="color:var(--green)">M1 · Revision site</span><b>Module 1 revision</b><span data-tu>Concepts, examples and the filing pages of <b class="cname" style="color:var(--green)" translate="no">Fundamental Analysis with AI</b>, one screen at a time.</span><span class="arrow" style="margin-top:auto;font-size:22px">→</span></a>
+    <div class="tile t2 rv"><span class="mono" style="color:#1E7A4B">Prompt Book</span><b>Every tested prompt</b><span data-tu>Copy the exact prompts used in each lesson of <b class="cname" translate="no">Fundamental Analysis with AI</b>.</span>
+      <div class="links"><a href="https://docs.google.com/document/d/1pFZ2fzDVfK8Lg6jbbmJwnLDHA8XANS-d4TR3CtLPPgg" target="_blank" rel="noopener">English →</a><a href="https://docs.google.com/document/d/1K3g0ScCBgr7Ha3PaDHLwUEYRv7CrYtkEXaOYFZUNVWU" target="_blank" rel="noopener">Hindi (Hinglish) →</a></div></div>
+  </div>
+</section>
+
+<!-- 09 ABOUT: giant name behind the portrait -->
+<section id="about" data-label="About">
+  <div class="a-name disp" id="aName" aria-hidden="true">Apurv Raj</div>
+  <div class="a-grid">
+    <div class="a-pic" id="aPic"><img src="img/apurv-cut.webp" width="1440" height="1440" alt="Apurv Raj" loading="lazy"></div>
+    <div class="a-txt rv">
+      <p class="mono" style="color:var(--green)">Welcome to Prompt 2 Profit</p>
+      <p class="hi" data-tu>I'm Apurv Raj. I have walked this road myself, and today this is <em>what I do full time.</em></p>
+      <div class="promise">
+        <div class="yes"><h4>What you get</h4><ul><li>The page behind every key number, named with its document, period and page.</li><li>The risks shown beside the opportunity, in the same episode.</li></ul></div>
+        <div class="no"><h4>What you won't get</h4><ul><li>Buy, sell or hold tips, or target prices.</li></ul></div>
+      </div>
+      <div class="ctas">
+        <a class="btn b-yt" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Subscribe on YouTube</a>
+        <a class="btn b-gh" href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener">Visit the channel</a>
+      </div>
+      <p style="font-size:14px">Questions go in the comments under each video.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 10 YOUR CALL: layered Flow picture, headline behind the tower -->
+<section class="pin" id="yours" data-len="2" data-label="Your call">
+  <div class="stage scene" id="city" data-img="2000x1125" data-anchor="0.604,0.067,0.197,0.5" data-end="0.28,-0.05" data-line="0.8,0.36" data-keep="0.92" data-pscale="2.6" data-pclear="1.05" data-lines="2,3" data-front="1">
+    <div class="L lbg" aria-hidden="true"><img src="img/skyline-bg.webp" width="2000" height="1125" alt="" loading="lazy"></div>
+    <div class="L lword"><div class="wi"><h2 class="word disp">Your money. Your call.</h2></div></div>
+    <div class="L lfg"><img src="img/skyline-fg.webp" width="2000" height="1125" alt="Illustrative picture: a city skyline across the sea at dusk" loading="lazy"></div>
+    <div class="L lfront" aria-hidden="true"><img src="img/skyline-rail.webp" width="2000" height="1125" alt="" loading="lazy"></div>
+    <div class="shade"></div>
+    <div class="copy" data-t="-1,-1,.74,.86">
+      <p class="mono eb">Why this channel exists</p>
+      <p class="gain" data-tu>So you never have to act on someone else's tip again. <mark>Read the filing, then decide for yourself.</mark></p>
+      <div class="ctas"><a class="btn b-yt" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Subscribe on YouTube</a></div>
+    </div>
+    <span class="ill">Illustrative</span>
+    <div class="veil" data-v=".86,1"></div>
+  </div>
+</section>
+
+<!-- 11 CLOSE -->
+<section id="close" data-label="Faisla aapka">
+  <p class="cl c1" data-dir="1" translate="no">Research meri.</p>
+  <p class="cl c2" data-dir="-1" translate="no">Faisla aapka.</p>
+  <p class="cl c3" data-dir="1" translate="no">Boss aap ho.</p>
+  <p class="cl-en">My research. Your decision. You're the boss.</p>
+  <div class="cl-cta">
+    <a class="btn b-yt" href="https://www.youtube.com/@Prompt2Profit-AR?sub_confirmation=1" target="_blank" rel="noopener"><svg class="yti" viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#fff"/><path d="M11.2 5.6v8.8l7.6-4.4z" fill="#FF0000"/></svg>Subscribe on YouTube</a>
+  </div>
+  <div class="disc" id="disclaimer">
+    <h2>Disclaimer</h2>
+    <p>I am not a SEBI-registered Investment Adviser or Research Analyst. This channel and site are for education and personal journaling only. They are not investment advice or a recommendation to buy, sell, or hold any security. I may have positions in the stocks discussed. Markets involve risk, including loss of capital. Please consult a SEBI-registered adviser before making investment decisions. Every company named here is a teaching example.</p>
+  </div>
+  <footer>
+    <a href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://prompt2profit.apurvraj.com/module-1/" target="_blank" rel="noopener">Module 1 revision</a>
+    <a href="https://docs.google.com/document/d/1pFZ2fzDVfK8Lg6jbbmJwnLDHA8XANS-d4TR3CtLPPgg" target="_blank" rel="noopener">Prompt Book (English)</a>
+    <a href="https://docs.google.com/document/d/1K3g0ScCBgr7Ha3PaDHLwUEYRv7CrYtkEXaOYFZUNVWU" target="_blank" rel="noopener">Prompt Book (Hinglish)</a>
+    <a href="https://www.linkedin.com/in/apurvraj/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://www.instagram.com/prompt2profit_ar/" target="_blank" rel="noopener">Instagram</a>
+    <span class="cp">© 2026 Prompt 2 Profit · Apurv Raj</span>
+  </footer>
+</section>
+
 </main>
-
-<section class="disc" id="disclaimer" data-chip="about"><div class="wrap">
-  <h2>Disclaimer</h2>
-  <p>I am not a SEBI-registered Investment Adviser or Research Analyst. This channel and site are for education and personal journaling only. They are not investment advice or a recommendation to buy, sell, or hold any security. I may have positions in the stocks discussed. Markets involve risk, including loss of capital. Please consult a SEBI-registered adviser before making investment decisions. Every company named here is a teaching example.</p>
-</div></section>
-<footer class="foot"><div class="wrap">
-  <a class="wm" href="#watch"><b>P<i>2</i>P</b></a>
-  <a href="https://www.youtube.com/@Prompt2Profit-AR" target="_blank" rel="noopener">YouTube</a>
-  <a href="https://prompt2profit.apurvraj.com/module-1/" target="_blank" rel="noopener">Module 1 revision</a>
-  <a href="https://docs.google.com/document/d/1pFZ2fzDVfK8Lg6jbbmJwnLDHA8XANS-d4TR3CtLPPgg" target="_blank" rel="noopener">Prompt Book (English)</a>
-  <a href="https://docs.google.com/document/d/1K3g0ScCBgr7Ha3PaDHLwUEYRv7CrYtkEXaOYFZUNVWU" target="_blank" rel="noopener">Prompt Book (Hinglish)</a>
-  <a href="https://www.linkedin.com/in/apurvraj/" target="_blank" rel="noopener">LinkedIn</a>
-  <a href="https://www.instagram.com/prompt2profit_ar/" target="_blank" rel="noopener">Instagram</a>
-  <span class="meta-line">© 2026 Prompt 2 Profit · Apurv Raj · Page updated Dec 2026</span>
-</div></footer>
-
 <script>
 /*LATEST-START*/const LATEST = [
  {
@@ -722,92 +343,6 @@ html[data-hero=C] .xban .in{min-height:calc(100svh - var(--hh) - var(--ch) - 30p
   "kind": "Company deep dive"
  }
 ];/*LATEST-END*/
-{
-const $ = s => document.querySelector(s);
-const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const RM = matchMedia("(prefers-reduced-motion: reduce)");
-const T = id => `img/t/${id}.webp`;
-const YT = id => `https://www.youtube.com/watch?v=${id}`;
-const ext = 'target="_blank" rel="noopener"';
-const PLUS = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>';
-
-/* ---------- lazy images: load only near the viewport (data-src) ---------- */
-const lazyIO = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; const im = e.target; im.src = im.dataset.src; im.removeAttribute("data-src"); lazyIO.unobserve(im); }), {rootMargin:"300px 0px"});
-const lazy = root => (root || document).querySelectorAll("img[data-src]").forEach(im => lazyIO.observe(im));
-
-/* ---------- 1. the episode stepper (reads LATEST) ---------- */
-const N = LATEST.length;
-const metaHTML = (e,i) => (i === 0 ? '<span class="new">NEW</span> ' : "") + esc([e.date, e.kind].filter(Boolean).join(" · "));
-const media = $("#media"), info = $("#info"), imgs = [...media.querySelectorAll("img")];
-$("#bars").innerHTML = LATEST.map((_,k) => `<i${k ? "" : ' class="on"'}></i>`).join("");
-const bars = [...$("#bars").children];
-const guide = $("#guide");
-guide.innerHTML = LATEST.map((e,i) => `<li><button type="button" data-i="${i}" aria-label="Show episode ${i+1} of ${N}: ${esc(e.title)}"${i ? "" : ' aria-current="true"'}><span class="gt"><img loading="lazy" src="${T(e.id)}" width="768" height="432" alt=""></span><small>${esc(e.kind)}</small></button></li>`).join("");
-// keep the server-rendered first card in step with LATEST[0]
-(() => { const e = LATEST[0]; if (!imgs[0].src.endsWith(e.id + ".webp")) imgs[0].src = T(e.id);
-  media.href = YT(e.id); $("#watchbtn").href = YT(e.id); $("#meta").innerHTML = metaHTML(e,0); $("#ttl").textContent = e.title; })();
-let cur = 0, busy = 0, warmed = false;
-const preload = i => { if (LATEST[i]) { const im = new Image(); im.src = T(LATEST[i].id); } };
-const warm = () => { if (warmed) return; warmed = true; preload(1); preload(N-1); };
-["pointerenter","touchstart","focusin"].forEach(t => $("#stepper").addEventListener(t, warm, {passive:true, once:true}));
-function go(i){
-  if (i < 0 || i >= N || i === cur) return;
-  const dir = i > cur ? 1 : -1, e = LATEST[i], token = ++busy;
-  cur = i;
-  const front = media.querySelector("img.front"), back = imgs.find(x => x !== front);
-  back.src = T(e.id);
-  back.style.transition = "none"; back.style.transform = RM.matches ? "none" : `translateX(${dir*14}px) scale(1.01)`; back.classList.remove("front");
-  info.classList.add("fade");
-  const swap = () => {
-    if (token !== busy) return;
-    back.offsetWidth; back.style.transition = ""; back.style.transform = "";
-    back.classList.add("front"); front.classList.remove("front");
-    if (!RM.matches) front.style.transform = `translateX(${-dir*14}px)`;
-    setTimeout(() => { front.style.transform = ""; }, 420);
-    $("#meta").innerHTML = metaHTML(e,i); $("#ttl").textContent = e.title; info.classList.remove("fade");
-  };
-  (back.decode ? back.decode() : Promise.resolve()).catch(()=>{}).then(() => setTimeout(swap, RM.matches ? 0 : 90));
-  media.href = YT(e.id); $("#watchbtn").href = YT(e.id);
-  $("#eprev").disabled = i === 0; $("#enext").disabled = i === N - 1;
-  bars.forEach((b,k) => { b.className = k < i ? "done" : k === i ? "on" : ""; });
-  guide.querySelectorAll("button").forEach((b,k) => b.setAttribute("aria-current", k === i));
-  $("#live").textContent = `Episode ${i+1} of ${N}: ${e.title}`;
-  preload(i+1); preload(i-1);
-}
-$("#eprev").addEventListener("click", () => go(cur-1));
-$("#enext").addEventListener("click", () => go(cur+1));
-guide.addEventListener("click", ev => { const b = ev.target.closest("button[data-i]"); if (b) go(+b.dataset.i); });
-$("#stepper").addEventListener("keydown", ev => {
-  if (ev.key === "ArrowLeft") { go(cur-1); ev.preventDefault(); }
-  if (ev.key === "ArrowRight") { go(cur+1); ev.preventDefault(); }
-});
-let sx = 0, sy = 0, swiped = false, down = false;
-media.addEventListener("pointerdown", ev => { down = true; swiped = false; sx = ev.clientX; sy = ev.clientY; warm(); });
-media.addEventListener("pointermove", ev => {
-  if (!down || swiped) return;
-  const dx = ev.clientX - sx, dy = ev.clientY - sy;
-  if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.4) { swiped = true; go(cur + (dx < 0 ? 1 : -1)); }
-});
-["pointerup","pointercancel","pointerleave"].forEach(t => media.addEventListener(t, () => { down = false; }));
-media.addEventListener("click", ev => { if (swiped) { ev.preventDefault(); swiped = false; } });
-media.addEventListener("dragstart", ev => ev.preventDefault());
-
-/* ---------- 2. flip to source (from Direction A) ---------- */
-document.addEventListener("click", e => {
-  const b = e.target.closest("[data-flip]"); if (!b) return;
-  const card = b.closest(".flip"), on = !card.classList.contains("on");
-  card.classList.toggle("on", on); card.classList.add("seen");
-  const [front, back] = card.querySelector(".flip-in").children;
-  lazy(back); back.querySelectorAll("img[data-src]").forEach(im => { im.src = im.dataset.src; im.removeAttribute("data-src"); });
-  front.inert = on; back.inert = !on;
-  const target = (on ? back : front).querySelector("[data-flip]");
-  if (target) setTimeout(() => target.focus({preventScroll:true}), RM.matches ? 0 : 380);
-  if (!on) card.querySelectorAll(".hl").forEach(h => { h.style.animation = "none"; h.offsetWidth; h.style.animation = ""; });
-});
-// the highlighter sweeps once, when the filing card first comes into view
-new IntersectionObserver((es, o) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("inview"); o.unobserve(e.target); } }), {threshold:.5}).observe($("#fcase"));
-
-/* ---------- 3. shows: programme listing ---------- */
 const SHELVES = [
   {name:"Company deep dives and sector discoveries", text:"One company, or one whole sector, at a time. Every company goes through SCALE with its filings on screen; sector episodes map the value chain and who earns at each step.", tag:"Proof to cash", tagEn:"We follow the story until it shows up as cash.", vids:[
     ["SlY49B9kPXs","Defence Industry Deep Dive, Part 2: HAL, BEL, PTC, Sunita Tools. 25 companies, 5 tests","Sector · Dec 2026","sectors/defence/#board"],
@@ -840,81 +375,8 @@ const SHELVES = [
     ["rt-AQpqL7PA","Will 2008 happen again? America ka crash, India ka darr. The Great Crashes Ep 2","Ep 2"],
     ["wzUEgmbPxHM","Nvidia ka dip: Sasta share ya trap? Kharidne se pehle 3 sawaal. Special","Special"]]}
 ];
-const RAIL_MAX = 7;
-const cardIn = v => `<span class="th"><img data-src="${T(v[0])}" width="768" height="432" alt=""></span><span class="m">${esc(v[2])}</span><span class="t">${esc(v[1])}</span>`;
-const card = v => v[3] ? `<div class="vid vw"><a class="vl" href="${YT(v[0])}" ${ext}>${cardIn(v)}</a><a class="rp" href="${v[3]}"><span>Research page</span><i aria-hidden="true">›</i></a></div>` : `<a class="vid" href="${YT(v[0])}" ${ext}>${cardIn(v)}</a>`;
-const seeAll = n => `<a class="vid all" href="https://www.youtube.com/@Prompt2Profit-AR/videos" ${ext}><span class="th"><b>${n > RAIL_MAX ? "And " + (n-RAIL_MAX) + " more" : "Every episode"}</b><span><i aria-hidden="true">›</i>See all on YouTube</span></span><span class="m">Channel · Videos</span></a>`;
-const OPEN0 = matchMedia("(min-width:700px)").matches;
-$("#listing").innerHTML = SHELVES.map((s,i) => {
-  const n = s.vids.length;
-  const op = i===0 && OPEN0;
-  return `<div class="show${op?" open":""}">
-  <h3><button class="sh" type="button" aria-expanded="${op}" aria-controls="sb${i}">
-    <span><span class="nm">${esc(s.name)}</span></span>
-    <span class="tg">${esc(s.hi?s.tagEn:s.tag)}</span>
-    <span class="rd" aria-hidden="true">${PLUS}</span></button></h3>
-  <div class="sb" id="sb${i}"${op?"":" inert"}><div><div class="inner">
-    <p class="lede">${esc(s.text)}</p>
-    <div class="rail-ctl"><button type="button" data-r="${i}" data-d="-1" aria-label="Scroll ${esc(s.name)} back">‹</button><button type="button" data-r="${i}" data-d="1" aria-label="Scroll ${esc(s.name)} on">›</button></div>
-    <div class="track" id="tr${i}">${s.vids.slice(0,RAIL_MAX).map(card).join("")}${seeAll(n)}</div>
-  </div></div></div></div>`;}).join("");
-$("#listing").addEventListener("click", ev => {
-  const r = ev.target.closest("button[data-r]");
-  if (r) { const tr = $("#tr" + r.dataset.r); tr.scrollBy({left: +r.dataset.d * tr.clientWidth * .8, behavior: RM.matches ? "auto" : "smooth"}); return; }
-  const b = ev.target.closest(".sh"); if (!b) return;
-  const show = b.closest(".show"), open = b.getAttribute("aria-expanded") !== "true";
-  b.setAttribute("aria-expanded", open); show.classList.toggle("open", open);
-  const body = show.querySelector(".sb"); open ? body.removeAttribute("inert") : body.setAttribute("inert", "");
-  if (open) { const tr = body.querySelector(".track"); if (tr) tr.scrollLeft = 0; }
-});
-
-/* ---------- 4. copy the Method prompt (it follows the visitor's language: lang.js swaps #ptext, so read it at the moment of use) ---------- */
-const promptNow = () => $("#ptext").textContent.trim();
-async function copyText(t){
-  try { await navigator.clipboard.writeText(t); return true; }
-  catch(e){ const ta = document.createElement("textarea"); ta.value = t; ta.setAttribute("readonly",""); ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta); ta.select();
-    let ok = false; try { ok = document.execCommand("copy"); } catch(_){} ta.remove(); return ok; }
-}
-$("#copy").addEventListener("click", async ev => {
-  const b = ev.currentTarget, ok = await copyText(promptNow());
-  b.querySelector("span").textContent = ok ? "Copied" : "Copy prompt";
-  $("#copied").textContent = ok ? "Prompt copied. Paste it into your AI tool." : "Could not copy. Select the prompt text and copy it.";
-  setTimeout(() => { b.querySelector("span").textContent = "Copy prompt"; }, 2200);
-});
-
-lazy();
-/* first-visit language strip: under the header on laptops; at the foot of the hero on phones, so the hero starts sooner (W16) */
-if (window.P2PLANG) { P2PLANG.mount($(".hd"), $(".hsub")); P2PLANG.strip(matchMedia("(min-width:1000px)").matches || !$(".xban .xdisc") || !$(".xban").offsetParent ? $("#bar") : $(".xban .xdisc")); }
-
-/* ---------- 6. header hides on scroll-down, returns on scroll-up ---------- */
-const bar = $("#bar"); let lastY = scrollY, ticking = false, lockUntil = 0;
-const setHide = h => bar.classList.toggle("hide", h);
-addEventListener("scroll", () => {
-  if (ticking) return; ticking = true;
-  requestAnimationFrame(() => {
-    const y = scrollY, dy = y - lastY;
-    if (performance.now() > lockUntil) {
-      if (y < 80) setHide(false);
-      else if (dy > 6) setHide(true);
-      else if (dy < -6) setHide(false);
-    }
-    lastY = y; ticking = false;
-  });
-}, {passive:true});
-
-/* ---------- 7. chips: jump, then follow the reader ---------- */
-const chips = $("#chips"), links = [...chips.querySelectorAll("a")];
-document.addEventListener("click", ev => { const a = ev.target.closest('a[href^="#"]'); if (!a || a.getAttribute("href").length < 2) return; setHide(true); lockUntil = performance.now() + 900; });
-const mark = id => {
-  links.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + id));
-  const on = links.find(a => a.classList.contains("on"));
-  if (on && chips.scrollWidth > chips.clientWidth) chips.scrollTo({left: on.offsetLeft - 12, behavior: RM.matches ? "auto" : "smooth"});
-};
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) mark(e.target.dataset.chip); }), {rootMargin:"-40% 0px -55% 0px"});
-document.querySelectorAll("[data-chip]").forEach(s => io.observe(s));
-}
 </script>
-<script src="motion.js"></script>
-<script src="depth.js"></script>
+<script src="rd.js"></script>
+<script>if (window.P2PLANG) P2PLANG.mount(document.getElementById("hdr"), document.querySelector("#hdr .b-yt"));</script>
 </body>
 </html>
