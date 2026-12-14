@@ -1,0 +1,3311 @@
+{
+ "id": "l4",
+ "number": 4,
+ "module": 2,
+ "title": "Profit and loss, line by line",
+ "video": "https://youtu.be/VM4ULHiH8Aw",
+ "hook": "Sharma ji the darji took in ₹10 lakh this year. How much reached his pocket? About ₹3.5 lakh. Every company's P&L answers the same question, line by line, and a 'Record profit!' headline does not.",
+ "bigIdea": "The P&L is a staircase from sales to profit. Read every line per ₹100 of sales, with one check per line, and you can tell whether a profit came from the business or from somewhere else.",
+ "rule": {
+  "en": "Not the total. The path.",
+  "hi": "Total nahi, raasta dekhiye."
+ },
+ "recapOfPrev": {
+  "from": 3,
+  "challenge": "A company's profit jumps many times in one year: \"record profit!\" Did the business really get that much better, or did the profit come from somewhere else? Hint: Tata Motors Passenger Vehicles, whose FY26 profit was about 3X FY25's.",
+  "answer": "No. Tata Motors Passenger Vehicles' FY26 profit was about ₹82,645 crore, but about ₹82,616 crore of it came from one line: a one-time gain on the business separated in the demerger (discontinued operations). The continuing business made a loss of about ₹1,377 crore, and by the company's own note the gain was not counted for EPS: basic EPS was minus 61 paise. Santosh ji (@Santoshkumaaaar) caught it in the comments: the profit came from the one-time line, and from the demerger and restructuring. The full working is in this lesson's AI Workbench, Task 3."
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "chapter": "Sharma ji's Pocket",
+   "summary": "Sharma ji, the darji of the mohalla, took in ₹10 lakh this year. How much reached his pocket? Not ₹10 lakh: cloth for his own kurtas, two karigars' salaries, rent and power, a yearly share of his sewing machine's cost, and tax came out first. About ₹3.5 lakh was left. Every company's profit and loss statement asks the same question, and a 'Record profit!' headline does not answer it.",
+   "concepts": [
+    {
+     "term": "P&L",
+     "full": "Profit and loss statement",
+     "plain": "The page that tells you, for one year, how much the company sold, how much it spent, and how much was left. Read top to bottom, line by line, it also tells you whether the profit came from the business or from somewhere else.",
+     "hi": "P&L yaani woh page, jo batata hai ki saal bhar mein company ne kitna samaan becha, kitna kharcha hua, aur kitna bacha.",
+     "formula": "",
+     "pic": "cut01",
+     "watch": 54
+    }
+   ],
+   "cases": [],
+   "notes": [
+    "Sharma ji and his numbers are an illustration, not a real shop.",
+    "A headline like 'Record profit!' is one number. This lesson reads the path behind it.",
+    "Every company in this lesson is only an example. Nothing here is a recommendation."
+   ],
+   "pic": "pic01",
+   "thumb": "pic01",
+   "notesPic": "cut03",
+   "anim": {
+    "type": "stairs",
+    "head": "See it step by step",
+    "title": "₹10 lakh in, about ₹3.5 lakh in the pocket",
+    "views": [
+     {
+      "k": "Sharma ji's year (₹ lakh)",
+      "rows": [
+       {
+        "label": "Money that came in",
+        "v": 10,
+        "show": "₹10 lakh",
+        "k": "top"
+       },
+       {
+        "label": "Cloth for his own kurtas",
+        "v": 2,
+        "show": "−₹2 lakh",
+        "k": "minus"
+       },
+       {
+        "label": "Two karigars' salaries",
+        "v": 3,
+        "show": "−₹3 lakh",
+        "k": "minus"
+       },
+       {
+        "label": "Rent and power",
+        "v": 1,
+        "show": "−₹1 lakh",
+        "k": "minus"
+       },
+       {
+        "label": "Machine wear (its yearly cost)",
+        "v": 0.2,
+        "show": "−₹20,000",
+        "k": "minus"
+       },
+       {
+        "label": "Tax",
+        "v": 0.3,
+        "show": "−₹30,000",
+        "k": "minus"
+       },
+       {
+        "label": "Left in his pocket",
+        "v": 3.5,
+        "show": "₹3.5 lakh",
+        "k": "end"
+       }
+      ]
+     }
+    ],
+    "note": "Illustration from the lesson. The same question works on any company: of the money that came in, how much was left, and where did the rest go?"
+   },
+   "watch": 0
+  },
+  {
+   "id": "s2",
+   "chapter": "Chapter 1 · The Same Chai Stall",
+   "summary": "The chai stall from Lesson 1 made ₹1 lakh of profit in a year. Here is how. It sold ₹6 lakh of chai and biscuits (revenue). Materials, the helper's salary, and rent, gas and power came out first, leaving ₹1.5 lakh: EBITDA. Then the stove's yearly wear (depreciation) and the loan's interest (finance cost), leaving ₹1.32 lakh before tax. After ₹32,000 of tax, the owner kept ₹1 lakh: net profit. The P&L is a staircase, and the owner's turn comes last.",
+   "concepts": [
+    {
+     "term": "Revenue",
+     "full": "Revenue from operations (sales)",
+     "plain": "The first line of the P&L: the money the business made from its own work. The chai stall sold ₹6 lakh of chai and biscuits in the year.",
+     "hi": "Yeh P&L ki pehli line hai: revenue, yaani sales.",
+     "formula": "",
+     "pic": "cut04",
+     "watch": 166
+    },
+    {
+     "term": "EBITDA",
+     "full": "Earnings before interest, tax, depreciation and amortisation",
+     "plain": "What is left from selling, after materials, people and other expenses, but before the loan's interest, tax, and the cost of things growing old. The chai stall: ₹6 lakh − ₹2.7 lakh − ₹1.2 lakh − ₹60,000 = ₹1.5 lakh.",
+     "hi": "Matlab loan ka interest, tax, aur cheezon ke purane hone ka cost ghatane se pehle ka profit.",
+     "formula": "EBITDA = revenue − materials − employee cost − other expenses",
+     "pic": "pic05",
+     "watch": 207
+    },
+    {
+     "term": "Depreciation and finance cost",
+     "full": "Depreciation · finance cost",
+     "plain": "Depreciation is the yearly cost of equipment wearing out: the stall's stove and counter, ₹12,000 a year. Finance cost is the interest on loans: ₹6,000 a year on the small stove loan.",
+     "hi": "Uski har saal ki cost: 12,000 rupaye. Yeh depreciation hai.",
+     "formula": "",
+     "pic": "pic03",
+     "watch": 222
+    },
+    {
+     "term": "PBT and PAT",
+     "full": "Profit before tax · profit after tax (net profit)",
+     "plain": "Profit before tax is what is left after depreciation and interest: ₹1.32 lakh at the stall. After ₹32,000 of tax, profit after tax, the net profit, is ₹1 lakh: the same ₹1 lakh as in Lesson 1.",
+     "hi": "Aur owner ke haath mein? Poore 1 lakh rupaye. Wahi 1 lakh, jo Lesson 1 mein tha. Yeh hai PAT, profit after tax.",
+     "formula": "PAT = PBT − tax",
+     "pic": "",
+     "watch": 243
+    },
+    {
+     "term": "Per ₹100 of sales",
+     "full": "Out of every ₹100 of sales, how much went where",
+     "plain": "The trick that runs through the whole lesson. At the stall: 45 to materials, 20 to the helper, 10 to rent and power, 25 left as EBITDA, and about 17 left for the owner. Every P&L asks this question.",
+     "hi": "Ise note kar lijiye: 100 rupaye mein se kahan kitna gaya. Har P&L ka yahi sawaal hai.",
+     "formula": "Line ÷ revenue × 100",
+     "pic": "",
+     "watch": 286
+    }
+   ],
+   "cases": [],
+   "notes": [
+    "Everyone takes a share on the way down: the milkman, the helper, the landlord, the bank, the government. The owner's turn comes last, which is why the bottom number is the most sensitive.",
+    "The chai stall's numbers are an illustration from the lesson."
+   ],
+   "pic": "pic05",
+   "thumb": "pic05",
+   "notesPic": "pic16",
+   "anim": {
+    "type": "stairs",
+    "head": "See it step by step",
+    "title": "The chai stall's year, top to bottom",
+    "views": [
+     {
+      "k": "In rupees",
+      "rows": [
+       {
+        "label": "Revenue (sales)",
+        "v": 600000,
+        "show": "₹6 lakh",
+        "k": "top"
+       },
+       {
+        "label": "Raw material",
+        "v": 270000,
+        "show": "−₹2.7 lakh",
+        "k": "minus"
+       },
+       {
+        "label": "Employee cost (helper)",
+        "v": 120000,
+        "show": "−₹1.2 lakh",
+        "k": "minus"
+       },
+       {
+        "label": "Other expenses (rent, gas, power)",
+        "v": 60000,
+        "show": "−₹60,000",
+        "k": "minus"
+       },
+       {
+        "label": "EBITDA",
+        "v": 150000,
+        "show": "₹1.5 lakh",
+        "k": "sub"
+       },
+       {
+        "label": "Depreciation (the stove ages)",
+        "v": 12000,
+        "show": "−₹12,000",
+        "k": "minus"
+       },
+       {
+        "label": "Finance cost (loan interest)",
+        "v": 6000,
+        "show": "−₹6,000",
+        "k": "minus"
+       },
+       {
+        "label": "Profit before tax",
+        "v": 132000,
+        "show": "₹1.32 lakh",
+        "k": "sub"
+       },
+       {
+        "label": "Tax",
+        "v": 32000,
+        "show": "−₹32,000",
+        "k": "minus"
+       },
+       {
+        "label": "PAT (net profit)",
+        "v": 100000,
+        "show": "₹1 lakh",
+        "k": "end"
+       }
+      ]
+     },
+     {
+      "k": "Per ₹100 of sales",
+      "rows": [
+       {
+        "label": "Sales",
+        "v": 100,
+        "show": "₹100",
+        "k": "top"
+       },
+       {
+        "label": "Materials",
+        "v": 45,
+        "show": "−45",
+        "k": "minus"
+       },
+       {
+        "label": "Helper",
+        "v": 20,
+        "show": "−20",
+        "k": "minus"
+       },
+       {
+        "label": "Rent and power",
+        "v": 10,
+        "show": "−10",
+        "k": "minus"
+       },
+       {
+        "label": "EBITDA",
+        "v": 25,
+        "show": "25",
+        "k": "sub"
+       },
+       {
+        "label": "Net profit, after everything",
+        "v": 17,
+        "show": "about 17",
+        "k": "end"
+       }
+      ]
+     }
+    ],
+    "note": "Illustration from the lesson: the same stall as Lesson 1, the same ₹1 lakh of profit. Tap 'Per ₹100 of sales' for the lesson's running trick."
+   },
+   "watch": 148
+  },
+  {
+   "id": "s3",
+   "chapter": "Chapter 2 · Find the Right Page",
+   "summary": "A listed company's P&L is in two places: the quarterly results PDF (every three months) and the annual report (once a year), both on BSE, NSE and the company's website. Both carry the 'statement of profit and loss'. Start with the results PDF; open the annual report's note when a line raises a question. When the page opens, check three things: the column, the unit and the note number. Then pick the consolidated P&L.",
+   "concepts": [
+    {
+     "term": "FY",
+     "full": "Financial year",
+     "plain": "1 April to 31 March. FY26 means 1 April 2025 to 31 March 2026.",
+     "hi": "FY, yaani financial year: 1 April 2025 se 31 March 2026 tak.",
+     "formula": "",
+     "pic": "",
+     "watch": 352
+    },
+    {
+     "term": "Column",
+     "full": "Quarter or full year",
+     "plain": "Results PDFs carry quarter columns and full-year columns. Pick the wrong column and the number is about 4X smaller.",
+     "hi": "Galat column uthaya, toh number kareeb 4X chhota.",
+     "formula": "",
+     "pic": "",
+     "watch": 368
+    },
+    {
+     "term": "Unit",
+     "full": "Crore, lakh or million",
+     "plain": "The same number can be written in different units. Asian Paints writes in ₹ crore, PG Electroplast in ₹ lakh, GE Vernova T&D India in ₹ million. 100 lakh = 1 crore; 10 lakh = 1 million. Read a number without its unit and the mistake can be 100X.",
+     "hi": "Yaad rakhiye: 100 lakh yaani 1 crore, aur 10 lakh yaani 1 million.",
+     "formula": "100 lakh = 1 crore · 10 lakh = 1 million",
+     "pic": "",
+     "watch": 379
+    },
+    {
+     "term": "Note",
+     "full": "The note number beside each line",
+     "plain": "The part at the back of the report where a line's full breakup and reasons are written.",
+     "hi": "Note yaani report ke peeche ka woh hissa, jahan us line ka poora breakup aur wajah likhi hoti hai.",
+     "formula": "",
+     "pic": "",
+     "watch": 403
+    },
+    {
+     "term": "Standalone and consolidated",
+     "full": "Standalone P&L · consolidated P&L",
+     "plain": "Standalone is the company alone. Consolidated is the company together with its subsidiaries, the companies it controls. This lesson reads the consolidated P&L.",
+     "hi": "Standalone P&L, yaani sirf company khud. Aur consolidated P&L, yaani company aur uski subsidiaries mila kar.",
+     "formula": "",
+     "pic": "",
+     "watch": 413
+    }
+   ],
+   "cases": [],
+   "notes": [
+    "Results PDF: fast, weeks after the year ends. Annual report: the full notes.",
+    "Lesson 3 showed the official places: the website for a shortcut, the filing for proof."
+   ],
+   "pic": "scr01",
+   "thumb": "scr01",
+   "watch": 319
+  },
+  {
+   "id": "s4",
+   "chapter": "Chapter 3 · A Normal Year, Top to Bottom",
+   "summary": "First, a normal year: a company whose P&L has no strange or very big line, so that later you spot the strange ones at once. Asian Paints, the first card on Lesson 1's company wall. In FY26 its sales were about ₹35,584 crore, about 5% more than FY25. Per ₹100 of sales: about 56 to materials, 8 to employees, 17 to other expenses, 19 left as EBITDA, and about 12 as net profit. The same story as the chai stall, only bigger numbers.",
+   "concepts": [
+    {
+     "term": "The rule",
+     "full": "Total nahi, raasta dekhiye",
+     "plain": "Not the total, the path. Not one number at the bottom, but the whole path from top to bottom, with one check on every line.",
+     "hi": "Isi liye, is lesson ka rule likh lijiye. Total nahi, raasta dekhiye.",
+     "formula": "",
+     "pic": "cut07",
+     "watch": 570
+    }
+   ],
+   "cases": [
+    {
+     "company": "Asian Paints Limited",
+     "pic": "pic07",
+     "question": "Sales grew about 5% in FY26. How did profit grow about 18.5%?",
+     "found": "Two lines changed the story. The materials share fell: from about ₹57.6 to ₹56.2 of every ₹100 of sales. When the whole net profit is about ₹12 of every ₹100, ₹1.4 is a big difference. And the one-time charge (exceptional items) fell from about ₹363 crore in FY25 to about ₹158 crore in FY26.",
+     "numbers": [
+      {
+       "label": "Revenue from operations",
+       "value": "₹35,583.54 crore (+4.9%)",
+       "period": "FY26 (FY25: ₹33,905.62 crore)",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Note 23A Revenue from Operations, PDF p. 260"
+      },
+      {
+       "label": "Profit after tax",
+       "value": "₹4,394.69 crore (+18.5%)",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, PDF p. 233"
+      },
+      {
+       "label": "Materials per ₹100 of sales",
+       "value": "57.6 → 56.2",
+       "period": "FY25 → FY26",
+       "source": "Derived from the consolidated P&L, Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, PDF p. 233"
+      },
+      {
+       "label": "Exceptional items",
+       "value": "₹363.10 crore → ₹157.61 crore",
+       "period": "FY25 → FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, PDF p. 233"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Note 23A: revenue from operations, total 35,583.54 (FY26) vs 33,905.62 (FY25), ₹ crore.",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Note 23A Revenue from Operations, PDF p. 260",
+       "img": "img/l4/scr04.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1zlgAu8ojnwPumM-jbvdphkM_KRtI3C_t/view"
+      },
+      {
+       "caption": "The consolidated P&L: Exceptional Items 157.61 (FY26) vs 363.10 (FY25), ₹ crore.",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, PDF p. 233",
+       "img": "img/l4/scr06.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1zlgAu8ojnwPumM-jbvdphkM_KRtI3C_t/view"
+      }
+     ],
+     "inference": "No magic happened in the business. A smaller materials share and a smaller one-time charge turned 5% more sales into 18.5% more profit.",
+     "watch": 477,
+     "stepPics": {
+      "found": {
+       "t": 544
+      },
+      "nums": {
+       "t": 504
+      },
+      "infer": {
+       "t": 566
+      }
+     }
+    }
+   ],
+   "notes": [
+    "Look at the whole page once: sales and income at the top, then expenses, then profit, and EPS at the end.",
+    "It may feel new the first time; that is normal. Each line opens one by one in the chapters ahead."
+   ],
+   "pic": "pic07",
+   "thumb": "cut07",
+   "notesPic": "scr01",
+   "anim": {
+    "type": "stairs",
+    "head": "See it step by step",
+    "title": "Asian Paints, FY26, per ₹100 of sales",
+    "views": [
+     {
+      "k": "Per ₹100 of sales",
+      "rows": [
+       {
+        "label": "Sales",
+        "v": 100,
+        "show": "₹100",
+        "k": "top"
+       },
+       {
+        "label": "Materials",
+        "v": 56,
+        "show": "−56",
+        "k": "minus"
+       },
+       {
+        "label": "Employees",
+        "v": 8,
+        "show": "−8",
+        "k": "minus"
+       },
+       {
+        "label": "Other expenses",
+        "v": 17,
+        "show": "−17",
+        "k": "minus"
+       },
+       {
+        "label": "EBITDA",
+        "v": 19,
+        "show": "19",
+        "k": "sub"
+       },
+       {
+        "label": "Net profit, after depreciation, interest and tax",
+        "v": 12,
+        "show": "about 12",
+        "k": "end"
+       }
+      ]
+     }
+    ],
+    "note": "Rounded, from Asian Paints' consolidated P&L for FY26 (Integrated Annual Report 2025-26, PDF p. 233). The same staircase as the chai stall."
+   },
+   "watch": 452
+  },
+  {
+   "id": "s5",
+   "chapter": "Chapter 4 · The Top Lines: Revenue",
+   "summary": "Revenue from operations is the money the business makes from its own work. Sharma ji's ₹10 lakh came from two places: ₹6 lakh from stitching customers' cloth and ₹4 lakh from selling his own kurtas. Both are revenue. In a normal company the line moves slowly, like Asian Paints' 5% in FY26. Eternal's revenue jumped about 2.7X in a year, but partly because it changed what it counts.",
+   "concepts": [
+    {
+     "term": "Revenue from operations",
+     "full": "Revenue from operations",
+     "plain": "Money from the business's own work. At Asian Paints it has three parts: sale of products (₹35,416.25 crore), services (₹100.12 crore) and a little other operating revenue (₹67.17 crore), total ₹35,583.54 crore in FY26.",
+     "hi": "Pehli line: revenue from operations. Yaani business ne apna kaam karke kitna paisa banaya.",
+     "formula": "",
+     "pic": "cut06",
+     "watch": 595
+    }
+   ],
+   "cases": [
+    {
+     "company": "Eternal Limited (Zomato and Blinkit)",
+     "pic": "pic09",
+     "question": "Revenue grew about 2.7X in one year. Did the business really get that big?",
+     "found": "The company said it itself: revenue used to count only the commission, its own fee on each order. Now it counts the full value of the goods sold. Sharma ji's bill shows why that matters: stitching a customer's cloth, his sales show ₹500. Make the same kurta from his own ₹2,000 cloth and the bill is ₹2,500: sales 5X, but his own earning is still the ₹500 for stitching. Eternal's business grew too, but not as much as this line shows.",
+     "numbers": [
+      {
+       "label": "Revenue from operations",
+       "value": "₹20,243 crore → ₹54,364 crore (about 2.7X)",
+       "period": "FY25 → FY26",
+       "source": "Eternal Ltd, Q4 FY26 financial results, consolidated, PDF p. 9"
+      },
+      {
+       "label": "Sharma ji's bill (illustration)",
+       "value": "₹500 → ₹2,500",
+       "period": "Same stitching, own cloth added",
+       "source": "Illustration from the lesson"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "'...revenue now includes the full value of goods sold rather than just marketplace commission'.",
+       "source": "Eternal Ltd, Q4 FY26 shareholders' letter, PDF p. 7",
+       "img": "img/l4/evd-01a.webp",
+       "w": 1600,
+       "h": 901,
+       "link": "https://drive.google.com/file/d/1o4kVxQNrl_9qcLFXvaTP4gMjdbAzCgtb/view"
+      }
+     ],
+     "inference": "When sales jump, open that line's note before you believe the growth: did the business grow, or the counting?",
+     "watch": 633,
+     "stepPics": {
+      "found": {
+       "t": 651
+      },
+      "nums": {
+       "t": 636
+      },
+      "infer": {
+       "t": 701
+      }
+     }
+    }
+   ],
+   "notes": [
+    "The check for this line: did the growth come from the business, or only from a new way of counting?"
+   ],
+   "pic": "pic08",
+   "thumb": "pic10",
+   "notesPic": "pic10",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Same kurta, bigger bill",
+    "views": [
+     {
+      "k": "Eternal's revenue (₹ crore)",
+      "rows": [
+       {
+        "label": "FY25",
+        "v": 20243,
+        "show": "20,243"
+       },
+       {
+        "label": "FY26",
+        "v": 54364,
+        "show": "54,364 (about 2.7X)",
+        "tone": "b"
+       }
+      ]
+     },
+     {
+      "k": "Sharma ji's bill (₹)",
+      "rows": [
+       {
+        "label": "Customer's cloth: stitching only",
+        "v": 500,
+        "show": "₹500"
+       },
+       {
+        "label": "His own cloth (₹2,000) + stitching (₹500)",
+        "v": 2500,
+        "show": "₹2,500",
+        "tone": "b"
+       },
+       {
+        "label": "What he earns for his work, both times",
+        "v": 500,
+        "show": "₹500",
+        "tone": "c"
+       }
+      ]
+     }
+    ],
+    "note": "Eternal: consolidated revenue from its Q4 FY26 results; the counting change in the company's own words (shareholders' letter, p. 7). Sharma ji's bill is an illustration."
+   },
+   "watch": 591
+  },
+  {
+   "id": "s6",
+   "chapter": "Chapter 4 · The Top Lines: Other Income",
+   "summary": "Other income is like extras in cricket: the team made 250 runs, 30 of them wides, no-balls and byes. They count on the scoreboard, but they did not come off the bat. Interest on bank deposits and gains on investments are money, but not from the business's own work. At Asian Paints it was about ₹724 crore in FY26, about ₹2 of every ₹100 of sales. At Dixon it was about a third of pre-tax profit; at Biocon, when the extras fell away, profit fell hard.",
+   "concepts": [
+    {
+     "term": "Other income",
+     "full": "Other income",
+     "plain": "Money that is not from the business's own work: interest on deposits, dividends, gains on investments. Normal other income is small next to sales and easy to understand.",
+     "hi": "Paisa hai, lekin business ke apne kaam se nahi.",
+     "formula": "",
+     "pic": "",
+     "watch": 725
+    },
+    {
+     "term": "Two kinds of other income",
+     "full": "Every year · now and then",
+     "plain": "Some comes every year: bank interest, dividends. You can trust it a little. Some comes now and then: gains on selling investments, or on their value going up. Don't count on it: it may not come next year.",
+     "hi": "Pehli par thoda trust kar sakte hain. Doosri par nahi. Woh agle saal aaye, zaroori nahi.",
+     "formula": "",
+     "pic": "",
+     "watch": 770
+    }
+   ],
+   "cases": [
+    {
+     "company": "Dixon Technologies (India) Limited",
+     "pic": "pic11",
+     "question": "How much of Dixon's FY26 pre-tax profit came from extras?",
+     "found": "Inside Dixon's other income was one line: gain on disposal or fair value of investments, about ₹671 crore in FY26. That is the now-and-then kind. It was about 32% of Dixon's FY26 profit before tax: about one rupee in every three of pre-tax profit.",
+     "numbers": [
+      {
+       "label": "Gain on disposal / fair value of investments",
+       "value": "₹670.75 crore",
+       "period": "FY26",
+       "source": "Dixon Technologies (India) Ltd, Annual Report 2025-26, consolidated Note 37 Other Income, PDF p. 468"
+      },
+      {
+       "label": "Profit before tax",
+       "value": "₹2,070.56 crore",
+       "period": "FY26",
+       "source": "Dixon Technologies (India) Ltd, consolidated results, year ended 31 March 2026, PDF p. 16"
+      },
+      {
+       "label": "Share of pre-tax profit",
+       "value": "about 32%",
+       "period": "FY26",
+       "source": "Derived: 670.75 ÷ 2,070.56"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Note 37 Other Income: 'Gain on disposal/ fair value of investments' 67,075 (₹ lakh = ₹670.75 crore).",
+       "source": "Dixon Technologies (India) Ltd, Annual Report 2025-26, Note 37, printed p. 458 (PDF p. 468)",
+       "img": "img/l4/evd-03a.webp",
+       "w": 1600,
+       "h": 901,
+       "link": "https://drive.google.com/file/d/1qguKstcc4TYDu8iLYjrymKizsdaiNaN8/view"
+      },
+      {
+       "caption": "Profit before tax 2,07,056 (₹ lakh = ₹2,070.56 crore), year ended 31 March 2026.",
+       "source": "Dixon Technologies (India) Ltd, consolidated results, PDF p. 16",
+       "img": "img/l4/evd-03b.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1u2DRo4PVKclhzD-tAVb3GsFjM8zRryBc/view"
+      }
+     ],
+     "inference": "Profit that leans on extras is not the business's profit. Check whether the extras are the every-year kind or the now-and-then kind.",
+     "watch": 794,
+     "stepPics": {
+      "found": {
+       "t": 809
+      },
+      "nums": {
+       "t": 806
+      },
+      "infer": {
+       "t": 818
+      }
+     }
+    },
+    {
+     "company": "Biocon Limited",
+     "pic": "pic12",
+     "question": "What happens when the extras go away?",
+     "found": "Biocon's other income was about ₹1,208 crore in FY25 and only about ₹343 crore in FY26. Fewer extras, plus a big one-time charge, and Biocon's profit went from about ₹1,429 crore in FY25 to about ₹369 crore in FY26.",
+     "numbers": [
+      {
+       "label": "Other income",
+       "value": "₹1,208 crore → ₹343 crore",
+       "period": "FY25 → FY26",
+       "source": "Biocon Ltd, consolidated results, PDF p. 32 (₹ crore, converted from the filing's ₹ million)"
+      },
+      {
+       "label": "Profit for the year",
+       "value": "₹1,429 crore → ₹369 crore",
+       "period": "FY25 → FY26",
+       "source": "Biocon Ltd, consolidated results, PDF p. 32 (₹ crore, converted from ₹ million)"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Other income: 3,425 (year ended 31.03.2026) vs 12,082 (previous year), Rs. in million.",
+       "source": "Biocon Ltd, consolidated results, year ended 31 March 2026, PDF p. 32",
+       "img": "img/l4/evd-04a.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1Hf0df-k-5ecBGFOUZETWCK5adIPkZP2D/view"
+      },
+      {
+       "caption": "Profit for the year: 3,688 vs 14,294, Rs. in million.",
+       "source": "Biocon Ltd, consolidated results, year ended 31 March 2026, PDF p. 32",
+       "img": "img/l4/evd-04b.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1Hf0df-k-5ecBGFOUZETWCK5adIPkZP2D/view"
+      }
+     ],
+     "inference": "Extras can lift profit one year and leave the next. Read profit with and without them.",
+     "watch": 828,
+     "stepPics": {
+      "found": {
+       "t": 841
+      },
+      "nums": {
+       "t": 832
+      },
+      "infer": {
+       "t": 854
+      }
+     }
+    }
+   ],
+   "notes": [
+    "The check for this line: how much of the profit is extras, and are they every-year or now-and-then?",
+    "Lesson 3 saw the same with Ola Electric: total income included other income, not only scooter sales."
+   ],
+   "pic": "pic11",
+   "thumb": "pic11",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Extras inside the profit",
+    "views": [
+     {
+      "k": "Dixon, FY26 (₹ crore)",
+      "rows": [
+       {
+        "label": "Profit before tax",
+        "v": 2070.56,
+        "show": "2,070.56"
+       },
+       {
+        "label": "of which: gain on investments",
+        "v": 670.75,
+        "show": "670.75 (about 32%)",
+        "tone": "b"
+       }
+      ]
+     },
+     {
+      "k": "Biocon (₹ crore)",
+      "rows": [
+       {
+        "label": "Other income, FY25",
+        "v": 1208,
+        "show": "1,208"
+       },
+       {
+        "label": "Other income, FY26",
+        "v": 343,
+        "show": "343",
+        "tone": "b"
+       },
+       {
+        "label": "Profit, FY25",
+        "v": 1429,
+        "show": "1,429"
+       },
+       {
+        "label": "Profit, FY26",
+        "v": 369,
+        "show": "369",
+        "tone": "b"
+       }
+      ]
+     }
+    ],
+    "note": "Dixon: Annual Report 2025-26 Note 37 and its consolidated results. Biocon: consolidated results, converted from ₹ million."
+   },
+   "watch": 720
+  },
+  {
+   "id": "s7",
+   "chapter": "Chapter 5 · Cost Lines: The Business's DNA",
+   "summary": "Costs show a business's DNA. In Sharma ji's stitching work the cloth is the customer's, so his cost is mostly karigars; for his own kurtas, cloth is the biggest cost. One shop, two DNAs. Some costs move with sales (cloth); some must be paid anyway (salaries, rent), so when sales dip, profit falls much harder. Per ₹100 of sales in FY26, materials were about 56 at Asian Paints, 82 at PG Electroplast, and very little at TCS, where people took about 58.",
+   "concepts": [
+    {
+     "term": "Cost structure",
+     "full": "Cost structure (the business's DNA)",
+     "plain": "Which cost is biggest, per ₹100 of sales. Asian Paints: materials. TCS: people. HUL: ads. Each is normal for its own business.",
+     "hi": "Ise note kar lijiye: cost ka DNA dekh kar aap samajh jaate hain ki business chalta kaise hai.",
+     "formula": "",
+     "pic": "cut08",
+     "watch": 881
+    },
+    {
+     "term": "Fixed and variable cost",
+     "full": "Fixed cost · variable cost",
+     "plain": "Variable costs move with sales, like cloth. Fixed costs are paid anyway, like karigars' salaries and rent. That is why a small fall in sales makes profit fall much more.",
+     "hi": "Isi liye sales thodi giri, toh profit usse kahin zyada girta hai. Yeh baat aage bahut kaam aayegi.",
+     "formula": "",
+     "pic": "cut02",
+     "watch": 901
+    },
+    {
+     "term": "Change in inventories",
+     "full": "Changes in inventories of finished goods, stock-in-trade and work in progress",
+     "plain": "Goods not sold this year are not this year's cost. At year end the chai stall had about ₹5,000 of biscuit packets unsold. If unsold stock rises, this line shows a minus and lowers cost; if stock falls (old stock also sold), it shows a plus and raises cost.",
+     "hi": "Yaad rakhiye: jo saamaan saal mein bika nahi, woh is saal ka cost nahi.",
+     "formula": "",
+     "pic": "pic16",
+     "watch": 1028
+    },
+    {
+     "term": "The real material cost",
+     "full": "Materials used + stock-in-trade + change in inventories",
+     "plain": "Add the three: materials consumed, ready goods bought and sold as they are (stock-in-trade), and the change in inventories. Asian Paints FY26: 15,384.05 + 4,014.05 + 603.68 = ₹20,001.78 crore.",
+     "hi": "Material ke teeno hisse jod dijiye... Wahi asli material cost hai.",
+     "formula": "Materials = consumed + stock-in-trade + change in inventories",
+     "pic": "",
+     "watch": 1057
+    }
+   ],
+   "cases": [
+    {
+     "company": "PG Electroplast Limited",
+     "pic": "pic14",
+     "question": "PG Electroplast makes ACs and washing machines for big brands. Why did its costs rise in FY26, in its own words?",
+     "found": "It buys the parts itself, which is why materials take about ₹82 of every ₹100 of sales. In its FY26 earnings call (concall) on 28 May 2026, the company said the room AC industry fell about 15%, copper, aluminium and plastics got costlier, and it could not fully pass the higher costs on to its customers. Its other expenses rose from about ₹159 crore in FY25 to about ₹249 crore in FY26: from about 3.3 to 4.7 per ₹100 of sales.",
+     "numbers": [
+      {
+       "label": "Materials per ₹100 of sales",
+       "value": "about 82",
+       "period": "FY26",
+       "source": "PG Electroplast Ltd, Q4 FY26 results, PDF p. 13 (derived)"
+      },
+      {
+       "label": "Other expenses",
+       "value": "₹159.5 crore → ₹248.6 crore",
+       "period": "FY25 → FY26",
+       "source": "PG Electroplast Ltd, consolidated results, year ended 31 March 2026 (Rs. in lakhs), PDF p. 13"
+      },
+      {
+       "label": "Other expenses per ₹100 of sales",
+       "value": "3.28 → 4.70",
+       "period": "FY25 → FY26",
+       "source": "Derived from PG Electroplast Ltd, consolidated results, year ended 31 March 2026 (Rs. in lakhs), PDF p. 13"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "'The RAC industry ... experienced a decline of approximately 15% during FY26.'",
+       "source": "PG Electroplast Ltd, Q4 FY26 earnings call transcript, 28 May 2026, PDF p. 4 (printed p. 3)",
+       "img": "img/l4/evd-06a.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1prShZpLrXE1bCm0v32C8nV2sxHAnC8_I/view"
+      },
+      {
+       "caption": "'...commodity prices, copper, aluminum, plastics and key components rose sharply.'",
+       "source": "PG Electroplast Ltd, Q4 FY26 earnings call transcript, 28 May 2026, PDF p. 4 (printed p. 3)",
+       "img": "img/l4/evd-06b.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1prShZpLrXE1bCm0v32C8nV2sxHAnC8_I/view"
+      },
+      {
+       "caption": "'...the ability to fully pass through these increases remain constrained...'",
+       "source": "PG Electroplast Ltd, Q4 FY26 earnings call transcript, 28 May 2026, PDF p. 4 (printed p. 3)",
+       "img": "img/l4/evd-06c.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1prShZpLrXE1bCm0v32C8nV2sxHAnC8_I/view"
+      },
+      {
+       "caption": "Other expenses: 24,861.10 (FY26) vs 15,953.29 (FY25), Rs. in lakhs (= ₹248.6 crore vs ₹159.5 crore).",
+       "source": "PG Electroplast Ltd, consolidated results, year ended 31 March 2026 (Rs. in lakhs), PDF p. 13",
+       "img": "img/l4/evd-06g.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1IhrqwZS0gLmr45gxSCoBJQMniuTsKliS/view"
+      }
+     ],
+     "inference": "When a cost rises, read what the company itself says about it, then check the number in the filing.",
+     "watch": 932,
+     "stepPics": {
+      "found": {
+       "t": 963
+      },
+      "nums": {
+       "t": 982
+      },
+      "infer": {
+       "t": 1019
+      }
+     }
+    },
+    {
+     "company": "Tata Consultancy Services Limited (TCS)",
+     "pic": "pic15",
+     "question": "TCS makes nothing. What is its biggest cost?",
+     "found": "People. In FY26 about ₹58 of every ₹100 of TCS's revenue went to employees. At Asian Paints the same line was only about ₹8. TCS has no materials line at all; its equipment and software licences were about 1.6 per ₹100. Asian Paints' DNA is materials; TCS's DNA is people. Both are normal for their own business.",
+     "numbers": [
+      {
+       "label": "Employee benefit expenses",
+       "value": "₹1,54,994 crore",
+       "period": "FY26",
+       "source": "Tata Consultancy Services Ltd, audited consolidated results, year ended 31 March 2026, PDF p. 9"
+      },
+      {
+       "label": "Revenue from operations",
+       "value": "₹2,67,021 crore",
+       "period": "FY26",
+       "source": "Tata Consultancy Services Ltd, audited consolidated results, year ended 31 March 2026, PDF p. 9"
+      },
+      {
+       "label": "Employee cost per ₹100 of revenue",
+       "value": "about 58",
+       "period": "FY26 (Asian Paints: about 8)",
+       "source": "Derived: 154,994 ÷ 267,021"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Revenue from operations 267,021 and Employee benefit expenses 154,994, year ended 31 March 2026, ₹ crore.",
+       "source": "Tata Consultancy Services Ltd, audited consolidated results, year ended 31 March 2026, PDF p. 9",
+       "img": "img/l4/scr15.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1hLRJfwACAh3Guo8wplfJ_byT9Ugbiyu5/view"
+      }
+     ],
+     "inference": "Look at the biggest cost per ₹100 and you see how the business runs.",
+     "watch": 998,
+     "stepPics": {
+      "found": {
+       "t": 998
+      },
+      "nums": {
+       "t": 1000
+      },
+      "infer": {
+       "t": 1011
+      }
+     }
+    },
+    {
+     "company": "Hindustan Unilever Limited (HUL)",
+     "pic": "cut10",
+     "question": "Surf, Lifebuoy, Brooke Bond: what does a brand business spend on?",
+     "found": "In FY26 HUL spent about ₹10 of every ₹100 of sales on advertising alone: about ₹6,261 crore, roughly double its employees' whole salary bill of about ₹3,175 crore. For a brand business, ads matter as much as the factory.",
+     "numbers": [
+      {
+       "label": "Advertising and promotion",
+       "value": "₹6,261 crore (about 9.7 per ₹100)",
+       "period": "FY26",
+       "source": "Hindustan Unilever Ltd, consolidated results, year ended 31 March 2026, PDF p. 8"
+      },
+      {
+       "label": "Employee benefits expense",
+       "value": "₹3,175 crore",
+       "period": "FY26",
+       "source": "Hindustan Unilever Ltd, consolidated results, PDF p. 8"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Employee benefits expense 3,175; Advertising and promotion 6,261 (year ended 31 March 2026), Rs in crores.",
+       "source": "Hindustan Unilever Ltd, consolidated results, PDF p. 8",
+       "img": "img/l4/evd-05a.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1KUGUqo9nO6O6C1-ZZ76x6fU92EIciOmf/view"
+      }
+     ],
+     "inference": "Ads are HUL's DNA, as normal for it as materials are for Asian Paints.",
+     "watch": 1079,
+     "stepPics": {
+      "found": {
+       "t": 1091
+      },
+      "nums": {
+       "t": 1085
+      },
+      "infer": {
+       "t": 1096
+      }
+     }
+    }
+   ],
+   "notes": [
+    "The check for costs: which is the biggest, and is it growing per ₹100 of sales? That is the business's DNA."
+   ],
+   "pic": "pic13",
+   "thumb": "cut08",
+   "notesPic": "cut09",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Every business has a cost DNA",
+    "views": [
+     {
+      "k": "Materials per ₹100 of sales, FY26",
+      "rows": [
+       {
+        "label": "Asian Paints",
+        "v": 56,
+        "show": "about 56"
+       },
+       {
+        "label": "PG Electroplast",
+        "v": 82,
+        "show": "about 82",
+        "tone": "b"
+       },
+       {
+        "label": "TCS (no materials line; equipment and software licences)",
+        "v": 1.6,
+        "show": "about 1.6"
+       }
+      ]
+     },
+     {
+      "k": "People per ₹100, FY26",
+      "rows": [
+       {
+        "label": "TCS",
+        "v": 58,
+        "show": "about 58",
+        "tone": "b"
+       },
+       {
+        "label": "Asian Paints",
+        "v": 8,
+        "show": "about 8"
+       }
+      ]
+     },
+     {
+      "k": "HUL, FY26 (₹ crore)",
+      "rows": [
+       {
+        "label": "Advertising and promotion",
+        "v": 6261,
+        "show": "6,261",
+        "tone": "b"
+       },
+       {
+        "label": "Employee benefits",
+        "v": 3175,
+        "show": "3,175"
+       }
+      ]
+     }
+    ],
+    "note": "From each company's FY26 consolidated results (TCS's share uses revenue; the others use sales)."
+   },
+   "watch": 875
+  },
+  {
+   "id": "s8",
+   "chapter": "Chapter 6 · EBITDA and Margin",
+   "summary": "Raju the auto wala took in ₹4.8 lakh of fares; CNG and service cost ₹1.8 lakh; ₹3 lakh was left: his EBITDA. His ₹3 lakh auto lasts 6 years, so a sensible Raju counts ₹50,000 of its cost each year: depreciation. EBITDA is like the CTC on a salary slip: a big, nice number, but not the whole story. Watch what a company's printed EBITDA includes, and read the margin per ₹100: it explains why GE Vernova T&D's profit doubled while PG Electroplast's fell, though both grew sales.",
+   "concepts": [
+    {
+     "term": "Depreciation",
+     "full": "Depreciation: a machine's cost spread over its life",
+     "plain": "Raju's auto costs ₹3 lakh and runs 6 years. Divide ₹3 lakh by 6: about ₹50,000 is taken from each year's profit, even in a year when nothing is spent on the auto. If he ignored it and spent everything, in year 7 he would have no auto and no money for a new one.",
+     "hi": "Yahi hai depreciation. Machine ka cost, uski poori life mein thoda thoda.",
+     "formula": "₹3 lakh ÷ 6 years = ₹50,000 a year",
+     "pic": "pic17",
+     "watch": 1165
+    },
+    {
+     "term": "EBITDA is like CTC",
+     "full": "EBITDA ≈ CTC; net profit ≈ in-hand",
+     "plain": "Your salary slip shows CTC (cost to company) on top, but less reaches your hand. EBITDA is like that CTC: interest, depreciation and tax are still to come.",
+     "hi": "EBITDA us CTC jaisa hai. Bada aur sundar number. Lekin poori kahani nahi.",
+     "formula": "",
+     "pic": "pic19",
+     "watch": 1208
+    },
+    {
+     "term": "Margin",
+     "full": "Margin (EBITDA margin)",
+     "plain": "How much of every ₹100 of sales is left at a step. At EBITDA, it is the EBITDA margin: Asian Paints about 18.8 in FY26, 17.7 in FY25. A small change per ₹100 can push profit up or down.",
+     "hi": "Har 100 rupaye ki sales par jitna bachta hai, use margin kehte hain.",
+     "formula": "EBITDA margin = EBITDA ÷ revenue × 100",
+     "pic": "",
+     "watch": 1239
+    },
+    {
+     "term": "Second-level thinking",
+     "full": "Second-level thinking: the next question after the first answer",
+     "plain": "AI finds the report, pulls the numbers and arranges them. The judgement stays with you: which profit is the business's, which is one-time, and whether to invest. Profit rose: why? Will it come again next year?",
+     "hi": "Yahi second-level thinking hai: pehle jawab ke baad agla sawaal.",
+     "formula": "",
+     "pic": "",
+     "watch": 1416
+    }
+   ],
+   "cases": [
+    {
+     "company": "Asian Paints Limited: the printed EBITDA",
+     "pic": "cut07",
+     "question": "Asian Paints prints its own EBITDA line. What is inside it?",
+     "found": "Its P&L prints 'EBITDA (I-II)' of about ₹7,420 crore for FY26. That includes other income. Take other income out and the business's own EBITDA is about ₹6,696 crore: the 18.8 of every ₹100 of sales. Whatever EBITDA a company prints, first see what it has added in.",
+     "numbers": [
+      {
+       "label": "Printed 'EBITDA (I-II)'",
+       "value": "₹7,419.72 crore",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, PDF p. 233"
+      },
+      {
+       "label": "Other income (inside Total Income I)",
+       "value": "₹723.80 crore",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, PDF p. 233"
+      },
+      {
+       "label": "EBITDA without other income",
+       "value": "₹6,695.92 crore (about 18.8 per ₹100)",
+       "period": "FY26 (FY25: about 17.7)",
+       "source": "Derived: 7,419.72 − 723.80"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Other Income 723.80 inside Total Income (I), and the printed 'EBITDA (I-II)' 7,419.72, ₹ crore.",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, PDF p. 233",
+       "img": "img/l4/scr10.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1zlgAu8ojnwPumM-jbvdphkM_KRtI3C_t/view"
+      }
+     ],
+     "inference": "The trap: a printed EBITDA can include other income. Remove it before you judge the business.",
+     "watch": 1245,
+     "stepPics": {
+      "found": {
+       "t": 1253
+      },
+      "nums": {
+       "t": 1249
+      },
+      "infer": {
+       "t": 1265
+      }
+     }
+    },
+    {
+     "company": "GE Vernova T&D India Limited and PG Electroplast Limited",
+     "pic": "pic20",
+     "question": "Both grew sales in FY26: GE Vernova T&D about 45%, PG Electroplast about 9%. Why did one's profit double and the other's fall about 33%?",
+     "found": "The answer is in the ₹100. GE Vernova T&D made about ₹19 of EBITDA per ₹100 of sales in FY25 and about ₹27 in FY26: sales grew and so did the margin, so profit doubled. PG Electroplast went the other way: keeping other income aside, its EBITDA per ₹100 was about 9.9 in FY25 and about 7.3 in FY26.",
+     "numbers": [
+      {
+       "label": "GE Vernova T&D: revenue",
+       "value": "₹42,923.0 mn → ₹62,063.1 mn (+44.6%)",
+       "period": "FY25 → FY26",
+       "source": "GE Vernova T&D India Ltd, FY26 results, PDF p. 2"
+      },
+      {
+       "label": "GE Vernova T&D: net profit",
+       "value": "₹6,083.3 mn → ₹12,332.5 mn (2.03X)",
+       "period": "FY25 → FY26",
+       "source": "GE Vernova T&D India Ltd, FY26 results, PDF p. 2"
+      },
+      {
+       "label": "GE Vernova T&D: EBITDA per ₹100",
+       "value": "19.1 → 27.1",
+       "period": "FY25 → FY26",
+       "source": "L04 Number Checks (derived from the FY26 results)"
+      },
+      {
+       "label": "PG Electroplast: sales and profit",
+       "value": "Sales +8.6%, profit −33.5%",
+       "period": "FY26 vs FY25",
+       "source": "PG Electroplast Ltd, consolidated results, year ended 31 March 2026 (Rs. in lakhs), PDF p. 13"
+      },
+      {
+       "label": "PG Electroplast: EBITDA per ₹100, without other income",
+       "value": "9.9 → 7.3",
+       "period": "FY25 → FY26",
+       "source": "Derived from PG Electroplast Ltd, consolidated results, year ended 31 March 2026 (Rs. in lakhs), PDF p. 13"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Revenue from operations 62,063.1 vs 42,923.0 (year ended 31-03-2026 vs 31-03-2025), Rs. million.",
+       "source": "GE Vernova T&D India Ltd, results, year ended 31 March 2026, PDF p. 2",
+       "img": "img/l4/evd-12a.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/12yg9PbncrJPhSjk7n7dV2cl0ovOWEhl-/view"
+      },
+      {
+       "caption": "Net profit 12,332.5 vs 6,083.3, Rs. million.",
+       "source": "GE Vernova T&D India Ltd, results, year ended 31 March 2026, PDF p. 2",
+       "img": "img/l4/evd-12b.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/12yg9PbncrJPhSjk7n7dV2cl0ovOWEhl-/view"
+      }
+     ],
+     "inference": "A small change in the margin per ₹100 can take profit up, or down.",
+     "watch": 1272,
+     "stepPics": {
+      "found": {
+       "t": 1301
+      },
+      "nums": {
+       "t": 1305
+      },
+      "infer": {
+       "t": 1328
+      }
+     }
+    },
+    {
+     "company": "Warren Buffett on EBITDA",
+     "pic": "cut11",
+     "question": "Why did Warren Buffett not like EBITDA?",
+     "found": "In his 2000 shareholder letter he questioned EBITDA directly. In plain words: does management think the money for new machines will fall from the sky? Machines grow old and must be replaced, like Raju's auto in year 7, and that cost does not show in EBITDA.",
+     "numbers": [],
+     "evidence": [
+      {
+       "caption": "'References to EBITDA make us shudder — does management think the tooth fairy pays for capital expenditures?'",
+       "source": "Berkshire Hathaway Inc., 2000 shareholder letter, printed p. 17 (PDF p. 16)",
+       "img": "img/l4/evd-16a.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://www.berkshirehathaway.com/letters/2000pdf.pdf"
+      }
+     ],
+     "inference": "EBITDA leaves out the cost of replacing machines. Read it next to depreciation.",
+     "watch": 1336,
+     "stepPics": {
+      "found": {
+       "t": 1339
+      },
+      "nums": {
+       "t": 1339
+      },
+      "infer": {
+       "t": 1350
+      }
+     }
+    }
+   ],
+   "notes": [
+    "The check for EBITDA: how much is kept per ₹100, and which way is it moving?",
+    "Why margins change gets its own lesson later: Module 4, Lesson 17 (growth, margins and operating leverage)."
+   ],
+   "pic": "pic02",
+   "thumb": "pic02",
+   "notesPic": "cut17",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Margin per ₹100 explains why profit moves",
+    "views": [
+     {
+      "k": "EBITDA per ₹100 of sales",
+      "rows": [
+       {
+        "label": "GE Vernova T&D India, FY25",
+        "v": 19.1,
+        "show": "19.1"
+       },
+       {
+        "label": "GE Vernova T&D India, FY26",
+        "v": 27.1,
+        "show": "27.1",
+        "tone": "b"
+       },
+       {
+        "label": "PG Electroplast, FY25 (without other income)",
+        "v": 9.9,
+        "show": "9.9"
+       },
+       {
+        "label": "PG Electroplast, FY26 (without other income)",
+        "v": 7.3,
+        "show": "7.3",
+        "tone": "c"
+       }
+      ]
+     },
+     {
+      "k": "Asian Paints' printed EBITDA, FY26 (₹ crore)",
+      "rows": [
+       {
+        "label": "Printed 'EBITDA (I-II)'",
+        "v": 7419.72,
+        "show": "7,419.72"
+       },
+       {
+        "label": "of which: other income",
+        "v": 723.8,
+        "show": "723.80",
+        "tone": "c"
+       },
+       {
+        "label": "EBITDA from the business",
+        "v": 6695.92,
+        "show": "6,695.92 (about 18.8 per ₹100)",
+        "tone": "b"
+       }
+      ]
+     },
+     {
+      "k": "Raju's year (₹)",
+      "rows": [
+       {
+        "label": "Fares",
+        "v": 480000,
+        "show": "₹4.8 lakh"
+       },
+       {
+        "label": "CNG and service",
+        "v": 180000,
+        "show": "₹1.8 lakh",
+        "tone": "c"
+       },
+       {
+        "label": "EBITDA",
+        "v": 300000,
+        "show": "₹3 lakh",
+        "tone": "b"
+       }
+      ]
+     }
+    ],
+    "note": "GE Vernova T&D India and PG Electroplast from their FY26 results (L04 Number Checks); Asian Paints from its FY26 consolidated P&L. Raju is an illustration."
+   },
+   "watch": 1118
+  },
+  {
+   "id": "s9",
+   "chapter": "Chapter 7 · Below EBITDA",
+   "summary": "Below EBITDA come depreciation, amortisation and interest. Raju's auto: ₹50,000 of depreciation a year, and ₹30,000 of interest on its loan. ₹3 lakh of EBITDA becomes ₹2.2 lakh. If a metro line comes and fares fall, the bank still wants its ₹30,000: the bigger the loan, the bigger this fixed cost. At Asian Paints, FY26 depreciation rose about 20% while sales grew about 5%, and interest was only about 50 paise per ₹100. At Neogen Chemicals, interest took most of the growth.",
+   "concepts": [
+    {
+     "term": "Amortisation",
+     "full": "Amortisation",
+     "plain": "The same idea as depreciation, for things you cannot touch: an auto's permit, software, a licence. Their cost is also spread over the years.",
+     "hi": "Use amortisation kehte hain.",
+     "formula": "",
+     "pic": "cut12",
+     "watch": 1444
+    },
+    {
+     "term": "Finance cost",
+     "full": "Finance cost (interest)",
+     "plain": "Interest on loans. It stays the same even when sales fall, so the bigger the loan, the bigger this fixed cost. Raju: ₹3 lakh − ₹50,000 − ₹30,000 = ₹2.2 lakh.",
+     "hi": "Jitna bada loan, utna bada yeh fixed cost.",
+     "formula": "",
+     "pic": "pic28",
+     "watch": 1451
+    },
+    {
+     "term": "Share of profit of associates",
+     "full": "Share of profit of associates",
+     "plain": "Associates are companies in which the company owns a part but has no control. Its share of their profit comes in on this line: about ₹166 crore at Asian Paints in FY26. Our Concord Control Systems video (EP29) showed how to use this in practice.",
+     "hi": "Associates yaani woh companies, jinmein Asian Paints ka kuch hissa hai, lekin control nahi.",
+     "formula": "",
+     "pic": "",
+     "watch": 1527
+    }
+   ],
+   "cases": [
+    {
+     "company": "Asian Paints Limited",
+     "pic": "pic21",
+     "question": "What sits below Asian Paints' EBITDA in FY26?",
+     "found": "Depreciation rose about 20% while sales grew only about 5%. Often that means new machines or plants have started, and their cost will now show every year. Interest was only about 50 paise per ₹100 of sales: a very light load. The share of profit of associates was about ₹166 crore.",
+     "numbers": [
+      {
+       "label": "Depreciation and amortisation",
+       "value": "₹1,026.34 crore → ₹1,228.85 crore (+20%)",
+       "period": "FY25 → FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, PDF p. 233"
+      },
+      {
+       "label": "Finance costs",
+       "value": "₹195.41 crore (about ₹0.5 per ₹100)",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, PDF p. 233"
+      },
+      {
+       "label": "Share of profit of associates",
+       "value": "₹165.59 crore",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, PDF p. 233"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Finance Costs 195.41 and Depreciation and Amortisation Expense 1,228.85 (FY26) vs 1,026.34 (FY25), ₹ crore.",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, PDF p. 233",
+       "img": "img/l4/scr11.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1zlgAu8ojnwPumM-jbvdphkM_KRtI3C_t/view"
+      }
+     ],
+     "inference": "Depreciation growing faster than sales often points to new capacity; a light interest line means a light loan load.",
+     "watch": 1472,
+     "stepPics": {
+      "found": {
+       "t": 1479
+      },
+      "nums": {
+       "t": 1472
+      },
+      "infer": {
+       "t": 1491
+      }
+     }
+    },
+    {
+     "company": "Neogen Chemicals Limited",
+     "question": "Sales grew about 11% in FY26. Where did the profit go?",
+     "found": "Finance cost rose from about ₹49 crore in FY25 to about ₹75 crore in FY26, about 55% up. Profit fell from about ₹35 crore to ₹29 crore, about 18% less. Most of the benefit of higher sales went into interest and higher expenses.",
+     "numbers": [
+      {
+       "label": "Finance cost",
+       "value": "₹48.50 crore → ₹75.11 crore (+55%)",
+       "period": "FY25 → FY26",
+       "source": "Neogen Chemicals Ltd, consolidated results, PDF p. 21"
+      },
+      {
+       "label": "Profit for the year",
+       "value": "₹34.83 crore → ₹28.75 crore (−17.5%)",
+       "period": "FY25 → FY26",
+       "source": "Neogen Chemicals Ltd, consolidated results, PDF p. 21"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Finance cost 75.11 vs 48.50; profit for the period 28.75 vs 34.83 (year ended 31 March 2026 vs 2025), ₹ crore.",
+       "source": "Neogen Chemicals Ltd, consolidated results, year ended 31 March 2026, PDF p. 21",
+       "img": "img/l4/evd-07a.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1TImZ6Nm8_F1AM2gczUHN367g2w7W29Ws/view"
+      }
+     ],
+     "inference": "Interest is a fixed cost: when it grows faster than sales, profit shrinks.",
+     "watch": 1495,
+     "stepPics": {
+      "found": {
+       "t": 1509
+      },
+      "nums": {
+       "t": 1500
+      },
+      "infer": {
+       "t": 1519
+      }
+     }
+    }
+   ],
+   "notes": [
+    "The check below EBITDA: how much went to machines, and how much to loans? That shows the load on the business.",
+    "Raju's numbers are an illustration."
+   ],
+   "pic": "pic21",
+   "thumb": "pic28",
+   "notesPic": "cut12",
+   "anim": {
+    "type": "stairs",
+    "head": "See it step by step",
+    "title": "Raju's year, below EBITDA",
+    "views": [
+     {
+      "k": "Raju (₹)",
+      "rows": [
+       {
+        "label": "EBITDA",
+        "v": 300000,
+        "show": "₹3 lakh",
+        "k": "top"
+       },
+       {
+        "label": "Depreciation (the auto ages)",
+        "v": 50000,
+        "show": "−₹50,000",
+        "k": "minus"
+       },
+       {
+        "label": "Interest on the auto loan",
+        "v": 30000,
+        "show": "−₹30,000",
+        "k": "minus"
+       },
+       {
+        "label": "Left with Raju",
+        "v": 220000,
+        "show": "₹2.2 lakh",
+        "k": "end"
+       }
+      ]
+     }
+    ],
+    "note": "Illustration from the lesson. If fares fall, the ₹30,000 of interest stays the same, so what is left shrinks faster."
+   },
+   "watch": 1429
+  },
+  {
+   "id": "s10",
+   "chapter": "Chapter 8 · One-offs and Exits",
+   "summary": "One year Raju sold his old auto for ₹50,000 more than its value in his books. That year his profit shows ₹2.7 lakh, not ₹2.2 lakh. Did his work grow? No: an old auto is sold only once. Lines like this are exceptional items. Asian Paints had a small one in FY26, TCS a bigger one from the same new labour codes; Tata Chemicals' write-down turned profit into loss, and HUL's 41% profit jump came from a business it separated.",
+   "concepts": [
+    {
+     "term": "Exceptional items",
+     "full": "Exceptional items",
+     "plain": "One-time gains or charges. They change the year's profit, not the business. Open the note beside the line: the company says what is inside.",
+     "hi": "P&L mein aisi line ka naam hai: exceptional items.",
+     "formula": "",
+     "pic": "pic22",
+     "watch": 1603
+    },
+    {
+     "term": "Goodwill",
+     "full": "Goodwill (and its impairment)",
+     "plain": "When a company buys a business, the extra it pays above the value of that business's things. If it is no longer worth that much, the company writes it down. Goodwill is taught fully in Lesson 5.",
+     "hi": "Goodwill yaani kisi business ko khareedte samay, uski cheezon ki value se upar diya gaya extra paisa.",
+     "formula": "",
+     "pic": "",
+     "watch": 1647
+    },
+    {
+     "term": "Discontinued operations",
+     "full": "Discontinued operations",
+     "plain": "A business the company sold or separated, shown on its own lines. Read profit from continuing operations to see the business that remains.",
+     "hi": "Discontinued operations. Yaani woh business, jo company ne alag kar diya.",
+     "formula": "",
+     "pic": "cut13",
+     "watch": 1682
+    },
+    {
+     "term": "The every-year test",
+     "full": "If it shows up every year, it is not exceptional",
+     "plain": "If Raju bought and sold an old auto every year and called it a one-time gain, it would really be his second business. In a company too: an 'exceptional' item that comes every year is not exceptional.",
+     "hi": "Jo exceptional item har saal aaye, woh exceptional nahi.",
+     "formula": "",
+     "pic": "",
+     "watch": 1739
+    }
+   ],
+   "cases": [
+    {
+     "company": "Asian Paints Limited and TCS: the new labour codes",
+     "pic": "cut14",
+     "question": "One new law: where does it show in the P&L?",
+     "found": "Asian Paints' FY26 exceptional charge of about ₹158 crore included about ₹64 crore from the new labour codes, the new laws on employees' wages and benefits. TCS booked about ₹2,128 crore for the same labour codes in FY26. Its exceptional items line held three stories: restructuring (₹1,388 crore), the labour codes (₹2,128 crore) and a provision for a legal claim (₹1,010 crore), a cost that may come later, counted now.",
+     "numbers": [
+      {
+       "label": "Asian Paints: 'Impact of new labour codes'",
+       "value": "₹63.74 crore (inside exceptional items of ₹157.61 crore)",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Note 40 Exceptional Items, PDF p. 281"
+      },
+      {
+       "label": "TCS: labour codes",
+       "value": "₹2,128 crore",
+       "period": "FY26",
+       "source": "Tata Consultancy Services Ltd, audited consolidated results, year ended 31 March 2026, PDF p. 9"
+      },
+      {
+       "label": "TCS: exceptional items",
+       "value": "Restructuring 1,388 · labour codes 2,128 · legal claim provision 1,010 (total ₹4,526 crore)",
+       "period": "FY26",
+       "source": "Tata Consultancy Services Ltd, audited consolidated results, year ended 31 March 2026, PDF p. 9"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Note 40 Exceptional Items: 'Impact of new labour codes' 63.74, total 157.61, ₹ crore.",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Note 40 Exceptional Items, PDF p. 281",
+       "img": "img/l4/scr13a.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1zlgAu8ojnwPumM-jbvdphkM_KRtI3C_t/view"
+      },
+      {
+       "caption": "Exceptional items: Re-structuring expenses 1,388; Statutory impact of new Labour Codes 2,128; Provision towards legal claim 1,010, ₹ crore.",
+       "source": "Tata Consultancy Services Ltd, audited consolidated results, year ended 31 March 2026, PDF p. 9",
+       "img": "img/l4/scr14.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1hLRJfwACAh3Guo8wplfJ_byT9Ugbiyu5/view"
+      }
+     ],
+     "inference": "Same new law, same line. Open the note beside exceptional items to see the stories inside.",
+     "watch": 1610,
+     "stepPics": {
+      "found": {
+       "t": 1610
+      },
+      "nums": {
+       "t": 1610
+      },
+      "infer": {
+       "t": 1631
+      }
+     }
+    },
+    {
+     "company": "Tata Chemicals Limited",
+     "pic": "pic23",
+     "question": "Profit in FY25, loss in FY26. What happened?",
+     "found": "Tata Chemicals' FY26 exceptional items held a charge of about ₹1,956 crore, mostly one thing: goodwill. It wrote down the goodwill of its US business by about ₹1,837 crore. Result: a profit of about ₹387 crore in FY25 became a loss of about ₹1,715 crore in FY26. This is not a verdict: most of the loss came from one entry.",
+     "numbers": [
+      {
+       "label": "Exceptional items (net)",
+       "value": "(₹1,956 crore)",
+       "period": "FY26",
+       "source": "Tata Chemicals Ltd, consolidated results, year ended 31 March 2026, PDF p. 9"
+      },
+      {
+       "label": "Goodwill impairment, US operations",
+       "value": "₹1,837 crore",
+       "period": "FY26",
+       "source": "Tata Chemicals Ltd, notes to the consolidated results, note 2(b), PDF p. 14"
+      },
+      {
+       "label": "Profit / (loss) for the year",
+       "value": "₹387 crore → (₹1,715 crore)",
+       "period": "FY25 → FY26",
+       "source": "Tata Chemicals Ltd, consolidated results, year ended 31 March 2026, PDF p. 9"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Exceptional items (net) (note 2): (1,956), year ended 31 March 2026, ₹ crore.",
+       "source": "Tata Chemicals Ltd, consolidated results, year ended 31 March 2026, PDF p. 9",
+       "img": "img/l4/evd-08a.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1Xt9bq_SHu7i4rtZPmF2J94dJr2bmQIYj/view"
+      },
+      {
+       "caption": "'...an impairment charge of ₹1,837 crores towards Goodwill as an exceptional item...'",
+       "source": "Tata Chemicals Ltd, notes to the consolidated results, note 2(b), PDF p. 14",
+       "img": "img/l4/evd-08b.webp",
+       "w": 1600,
+       "h": 901,
+       "link": "https://drive.google.com/file/d/1Xt9bq_SHu7i4rtZPmF2J94dJr2bmQIYj/view"
+      }
+     ],
+     "inference": "Not a verdict on the company: most of the loss came from a one-time entry.",
+     "watch": 1636,
+     "stepPics": {
+      "found": {
+       "t": 1654
+      },
+      "nums": {
+       "t": 1661
+      },
+      "infer": {
+       "t": 1670
+      }
+     }
+    },
+    {
+     "company": "Hindustan Unilever Limited (HUL)",
+     "pic": "pic24",
+     "question": "HUL's FY26 profit rose about 41%. Did the business grow 41%?",
+     "found": "HUL separated its ice-cream business in FY26, and the gain came on a separate line. Total profit rose from about ₹10,671 crore to ₹15,059 crore. But profit from continuing operations went from about ₹10,680 crore in FY25 to ₹10,652 crore in FY26: almost the same.",
+     "numbers": [
+      {
+       "label": "Profit for the year",
+       "value": "₹10,671 crore → ₹15,059 crore (+41%)",
+       "period": "FY25 → FY26",
+       "source": "Hindustan Unilever Ltd, consolidated results, PDF p. 8"
+      },
+      {
+       "label": "Profit from continuing operations",
+       "value": "₹10,680 crore → ₹10,652 crore",
+       "period": "FY25 → FY26",
+       "source": "Hindustan Unilever Ltd, consolidated results, PDF p. 8"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Exceptional items of discontinued operations 4,471; profit for the year 15,059 vs 10,671, Rs in crores.",
+       "source": "Hindustan Unilever Ltd, consolidated results, PDF p. 8",
+       "img": "img/l4/evd-05b.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1KUGUqo9nO6O6C1-ZZ76x6fU92EIciOmf/view"
+      },
+      {
+       "caption": "Profit for the year from continuing operations: 10,652 vs 10,680, Rs in crores.",
+       "source": "Hindustan Unilever Ltd, consolidated results, PDF p. 8",
+       "img": "img/l4/evd-05c.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1KUGUqo9nO6O6C1-ZZ76x6fU92EIciOmf/view"
+      }
+     ],
+     "inference": "The headline grew; the continuing business stayed flat. Read profit from continuing operations.",
+     "watch": 1687,
+     "stepPics": {
+      "found": {
+       "t": 1697
+      },
+      "nums": {
+       "t": 1693
+      },
+      "infer": {
+       "t": 1707
+      }
+     }
+    }
+   ],
+   "notes": [
+    "The check: how much of the profit is one-time, and did the 'one-time' item also come last year?",
+    "This test comes back in more detail in Lesson 20 (red flags)."
+   ],
+   "pic": "pic22",
+   "thumb": "pic22",
+   "notesPic": "cut14",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "One-time lines move the headline",
+    "views": [
+     {
+      "k": "HUL (₹ crore)",
+      "rows": [
+       {
+        "label": "Profit for the year, FY25",
+        "v": 10671,
+        "show": "10,671"
+       },
+       {
+        "label": "Profit for the year, FY26",
+        "v": 15059,
+        "show": "15,059 (+41%)",
+        "tone": "b"
+       },
+       {
+        "label": "Continuing operations, FY25",
+        "v": 10680,
+        "show": "10,680"
+       },
+       {
+        "label": "Continuing operations, FY26",
+        "v": 10652,
+        "show": "10,652 (flat)",
+        "tone": "c"
+       }
+      ]
+     },
+     {
+      "k": "Tata Chemicals (₹ crore)",
+      "rows": [
+       {
+        "label": "Profit, FY25",
+        "v": 387,
+        "show": "387"
+       },
+       {
+        "label": "Exceptional items, FY26",
+        "v": -1956,
+        "show": "(1,956)",
+        "tone": "neg"
+       },
+       {
+        "label": "Loss, FY26",
+        "v": -1715,
+        "show": "(1,715)",
+        "tone": "neg"
+       }
+      ]
+     },
+     {
+      "k": "Raju sells his old auto (₹)",
+      "rows": [
+       {
+        "label": "A normal year",
+        "v": 220000,
+        "show": "₹2.2 lakh"
+       },
+       {
+        "label": "The year he sells the old auto",
+        "v": 270000,
+        "show": "₹2.7 lakh (₹50,000 once)",
+        "tone": "b"
+       }
+      ]
+     }
+    ],
+    "note": "HUL and Tata Chemicals from their FY26 consolidated results. Raju is an illustration."
+   },
+   "watch": 1575
+  },
+  {
+   "id": "s11",
+   "chapter": "Chapter 9 · Tax",
+   "summary": "Tax is the government's share. In normal companies it is about 23-27% of profit before tax; the chai stall paid ₹32,000 of ₹1.32 lakh, about 24%. In FY26 Asian Paints, GE Vernova T&D, TCS and HUL were all around this range. Profit after tax is what belongs to shareholders, so an unusual tax line changes profit. PRISM, OYO's parent, shows the opposite case: a tax entry pushed its profit up.",
+   "concepts": [
+    {
+     "term": "Deferred tax",
+     "full": "Deferred tax",
+     "plain": "Tax that shows in this year's accounts but is paid or recovered later. In PRISM's case: because of past losses it will pay less tax in future, and expecting profits ahead, it booked that saving now as a credit.",
+     "hi": "Deferred tax yaani woh tax, jo is saal ke hisaab mein dikhta hai, lekin bharna ya wapas milna baad mein hai.",
+     "formula": "",
+     "pic": "",
+     "watch": 1845
+    },
+    {
+     "term": "IPO and RHP",
+     "full": "Initial public offering · Red Herring Prospectus",
+     "plain": "An IPO is selling shares to the public for the first time. The RHP is the company's full document before the IPO.",
+     "hi": "IPO yaani pehli baar public ko shares bechna. RHP yaani Red Herring Prospectus: IPO se pehle company ka poora document.",
+     "formula": "",
+     "pic": "",
+     "watch": 1818
+    }
+   ],
+   "cases": [
+    {
+     "company": "PRISM (Oravel Stays Limited, OYO's parent)",
+     "pic": "pic25",
+     "question": "How can profit after tax be bigger than profit before tax?",
+     "found": "From its Red Herring Prospectus of 5 December 2026 (no view on the IPO here; only the tax line). FY25: a pre-tax loss of about ₹489 crore, a deferred tax credit of about ₹768 crore, and the loss became a profit of about ₹245 crore. FY26: profit before tax about ₹399 crore, profit after tax about ₹994 crore, after another deferred tax credit of about ₹678 crore. About 68% of FY26 profit came from a tax entry, not the business. All within the rules, no mistake; the company itself writes in its risk factors that such credits may not recur.",
+     "numbers": [
+      {
+       "label": "FY25: profit before tax → profit",
+       "value": "(₹489 crore) → ₹245 crore",
+       "period": "FY25 (deferred tax credit about ₹768 crore)",
+       "source": "Oravel Stays Ltd (PRISM), Red Herring Prospectus dated 5 December 2026, restated P&L summary, printed p. 133"
+      },
+      {
+       "label": "FY26: profit before tax → profit",
+       "value": "₹399 crore → ₹994 crore",
+       "period": "FY26 (deferred tax credit about ₹678 crore)",
+       "source": "Oravel Stays Ltd (PRISM), Red Herring Prospectus dated 5 December 2026, restated P&L summary, printed p. 133"
+      },
+      {
+       "label": "Tax credit as a share of FY26 profit",
+       "value": "about 68%",
+       "period": "FY26",
+       "source": "Derived: 678 ÷ 994"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Red Herring Prospectus, dated December 5, 2026, Oravel Stays Limited (cover, upper part).",
+       "source": "Oravel Stays Ltd (PRISM), Red Herring Prospectus dated 5 December 2026, PDF p. 1",
+       "img": "img/l4/evd-13a.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1qv8c_JjkRsVOO4I3Ng86mAXYjMFdh7t2/view"
+      },
+      {
+       "caption": "Restated profit before tax 3,989.33 (FY26) vs (4,893.16) (FY25); deferred tax (6,776.44) vs (7,675.58); restated profit 9,941.84 vs 2,448.22, ₹ million.",
+       "source": "Oravel Stays Ltd (PRISM), Red Herring Prospectus dated 5 December 2026, printed p. 133 (PDF p. 139)",
+       "img": "img/l4/evd-14a.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1qv8c_JjkRsVOO4I3Ng86mAXYjMFdh7t2/view"
+      },
+      {
+       "caption": "Risk factor 7: profit for Fiscal 2026 'was significantly increased by a tax credit consisting of deferred tax'; such credits 'may not recur'.",
+       "source": "Oravel Stays Ltd (PRISM), Red Herring Prospectus dated 5 December 2026, printed p. 37 (PDF p. 43)",
+       "img": "img/l4/evd-15a.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1qv8c_JjkRsVOO4I3Ng86mAXYjMFdh7t2/view"
+      }
+     ],
+     "inference": "Check whether a profit came from the business or from an accounting entry. This lens works on every company, IPO or old company.",
+     "watch": 1811,
+     "stepPics": {
+      "found": {
+       "t": 1836
+      },
+      "nums": {
+       "t": 1879
+      },
+      "infer": {
+       "t": 1895
+      }
+     }
+    }
+   ],
+   "notes": [
+    "The check for tax: is this year's rate in the normal range? If it is very different, read the reason in the note.",
+    "No view on PRISM's IPO: it is only an example of the tax line."
+   ],
+   "pic": "pic25",
+   "thumb": "pic25",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Tax: normal, and the opposite",
+    "views": [
+     {
+      "k": "Tax rate, FY26 (% of profit before tax)",
+      "band": [
+       23,
+       27
+      ],
+      "bandLabel": "Normal range, about 23-27%",
+      "max": 30,
+      "rows": [
+       {
+        "label": "Asian Paints",
+        "v": 26.8,
+        "show": "26.8%"
+       },
+       {
+        "label": "GE Vernova T&D India",
+        "v": 25.2,
+        "show": "25.2%"
+       },
+       {
+        "label": "TCS",
+        "v": 24.5,
+        "show": "24.5%"
+       },
+       {
+        "label": "HUL",
+        "v": 22.9,
+        "show": "22.9%"
+       }
+      ]
+     },
+     {
+      "k": "PRISM, FY26 (₹ crore)",
+      "rows": [
+       {
+        "label": "Profit before tax",
+        "v": 399,
+        "show": "about 399"
+       },
+       {
+        "label": "Deferred tax credit",
+        "v": 678,
+        "show": "about 678",
+        "tone": "c"
+       },
+       {
+        "label": "Profit after tax",
+        "v": 994,
+        "show": "about 994",
+        "tone": "b"
+       }
+      ]
+     }
+    ],
+    "note": "Tax rates from each company's FY26 results. PRISM from its Red Herring Prospectus of 5 December 2026 (restated). No view on the IPO."
+   },
+   "watch": 1770
+  },
+  {
+   "id": "s12",
+   "chapter": "Chapter 10 · Whose Profit, Which Number",
+   "summary": "The three lines at the bottom. First: whose profit? Sharma ji's second shop has his chacha's 20% in it, so not all its profit is Sharma ji's. In a company, other owners' share of subsidiaries' profit is the non-controlling interest; your line is 'owners of the company'. Second: other comprehensive income (OCI), gains and losses only on paper, like a house whose price went up but was not sold. Third: EPS, profit per share; new shares shrink each slice.",
+   "concepts": [
+    {
+     "term": "Non-controlling interest",
+     "full": "Non-controlling interest",
+     "plain": "The share of profit that belongs to other owners of subsidiaries the company does not fully own. Your share, as a shareholder, is the line 'owners of the company'.",
+     "hi": "Jin subsidiaries mein company ka poora hissa nahi, unke profit ka ek hissa dusre owners ka. Ise kehte hain non-controlling interest.",
+     "formula": "",
+     "pic": "pic26",
+     "watch": 1971
+    },
+    {
+     "term": "OCI",
+     "full": "Other comprehensive income · total comprehensive income",
+     "plain": "Gains and losses that are only on paper so far, like your house's value going up when you have not sold it. Profit plus OCI is total comprehensive income.",
+     "hi": "OCI aise hi faayde aur loss hain, jo abhi sirf paper par hain.",
+     "formula": "Total comprehensive income = profit + OCI",
+     "pic": "",
+     "watch": 2027
+    },
+    {
+     "term": "EPS",
+     "full": "Earnings per share (basic and diluted)",
+     "plain": "Shareholders' profit divided by the number of shares: the profit for one share. Basic EPS uses today's shares; diluted EPS also counts shares that may be created later. Lesson 1's dilution: the chai stall had 100 hisse, the owner sold 25 new ones, and your 1% became 0.8%.",
+     "hi": "Matlab shareholders ke profit ko shares ki ginti se divide kijiye: ek share ke hisse mein kitna profit aaya.",
+     "formula": "EPS = shareholders' profit ÷ number of shares",
+     "pic": "",
+     "watch": 2105
+    }
+   ],
+   "cases": [
+    {
+     "company": "Asian Paints Limited",
+     "pic": "cut07",
+     "question": "Whose is Asian Paints' FY26 profit?",
+     "found": "Total profit was about ₹4,395 crore: about ₹4,325 crore for the company's shareholders, and about ₹69 crore for other owners (non-controlling interest). Its FY26 EPS was about ₹45: basic ₹45.12, diluted ₹45.11, almost no difference.",
+     "numbers": [
+      {
+       "label": "Owners of the Company",
+       "value": "₹4,325.35 crore",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, PDF p. 233 (contd.)"
+      },
+      {
+       "label": "Non-Controlling interest",
+       "value": "₹69.34 crore",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, PDF p. 233 (contd.)"
+      },
+      {
+       "label": "EPS, basic / diluted",
+       "value": "₹45.12 / ₹45.11",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, PDF p. 233 (contd.)"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Profit for the year attributable to: Owners of the Company 4,325.35; Non-Controlling interest 69.34; EPS basic 45.12, diluted 45.11.",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Profit and Loss, PDF p. 233 (contd.)",
+       "img": "img/l4/scr16.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1zlgAu8ojnwPumM-jbvdphkM_KRtI3C_t/view"
+      }
+     ],
+     "inference": "Your line is 'owners of the company'.",
+     "watch": 1976,
+     "stepPics": {
+      "found": {
+       "t": 1981
+      },
+      "nums": {
+       "t": 1976
+      },
+      "infer": {
+       "t": 2015
+      }
+     }
+    },
+    {
+     "company": "Tata Chemicals Limited",
+     "pic": "pic23",
+     "question": "The group lost about ₹1,715 crore in FY26. How much did its own shareholders lose, and what is the +₹75 crore below it?",
+     "found": "Some of the group's subsidiaries have other owners, and their share was a profit of about ₹181 crore. That profit is theirs, not Tata Chemicals' shareholders'. So the shareholders' own loss was bigger: about ₹1,896 crore. The same year, about ₹1,790 crore of OCI was added: the shares it holds in other companies rose about ₹853 crore in value, and its overseas businesses showed about ₹818 crore more in rupees. Both on paper. Loss plus OCI gives total comprehensive income of about +₹75 crore, but in the shareholders' share it was about −₹108 crore.",
+     "numbers": [
+      {
+       "label": "Loss for the year (group)",
+       "value": "(₹1,715 crore)",
+       "period": "FY26",
+       "source": "Tata Chemicals Ltd, consolidated results, year ended 31 March 2026, PDF p. 9"
+      },
+      {
+       "label": "Equity shareholders of the Company / non-controlling interests",
+       "value": "(₹1,896 crore) / ₹181 crore",
+       "period": "FY26",
+       "source": "Tata Chemicals Ltd, consolidated results, year ended 31 March 2026, PDF p. 9"
+      },
+      {
+       "label": "Other comprehensive income",
+       "value": "+₹1,790 crore (equity investments through OCI 853; foreign currency translation 818)",
+       "period": "FY26",
+       "source": "Tata Chemicals Ltd, consolidated results, year ended 31 March 2026, PDF p. 9"
+      },
+      {
+       "label": "Total comprehensive income",
+       "value": "₹75 crore (owners of the company: (₹108 crore))",
+       "period": "FY26",
+       "source": "Tata Chemicals Ltd, consolidated results, year ended 31 March 2026, PDF p. 9"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "(Loss)/profit for the period: Equity shareholders of the Company (1,896); Non-controlling interests 181; total (1,715), ₹ crore.",
+       "source": "Tata Chemicals Ltd, consolidated results, year ended 31 March 2026, PDF p. 9",
+       "img": "img/l4/evd-08c.webp",
+       "w": 1600,
+       "h": 901,
+       "link": "https://drive.google.com/file/d/1Xt9bq_SHu7i4rtZPmF2J94dJr2bmQIYj/view"
+      },
+      {
+       "caption": "Loss for the period (1,715); total other comprehensive income 1,790; total comprehensive income 75, ₹ crore.",
+       "source": "Tata Chemicals Ltd, consolidated results, year ended 31 March 2026, PDF p. 9",
+       "img": "img/l4/evd-08d.webp",
+       "w": 1600,
+       "h": 901,
+       "link": "https://drive.google.com/file/d/1Xt9bq_SHu7i4rtZPmF2J94dJr2bmQIYj/view"
+      }
+     ],
+     "inference": "Read the owners' line, and treat OCI like the house's price: on paper, not in hand.",
+     "watch": 1988,
+     "stepPics": {
+      "found": {
+       "t": 1991
+      },
+      "nums": {
+       "t": 2000
+      },
+      "infer": {
+       "t": 2008
+      }
+     }
+    },
+    {
+     "company": "PG Electroplast Limited: EPS",
+     "pic": "pic14",
+     "question": "FY26 profit fell about 33.5%. Why did EPS fall more?",
+     "found": "EPS fell about 35.7%, from ₹10.74 to ₹6.91, because the number of shares had grown and the profit was split over more shares.",
+     "numbers": [
+      {
+       "label": "Profit",
+       "value": "−33.5%",
+       "period": "FY26 vs FY25",
+       "source": "PG Electroplast Ltd, consolidated results, year ended 31 March 2026 (Rs. in lakhs), PDF p. 13"
+      },
+      {
+       "label": "Basic EPS",
+       "value": "₹10.74 → ₹6.91 (−35.7%)",
+       "period": "FY25 → FY26",
+       "source": "PG Electroplast Ltd, consolidated results, year ended 31 March 2026 (Rs. in lakhs), PDF p. 13"
+      }
+     ],
+     "evidence": [],
+     "inference": "New shares shrink each slice: EPS can fall more than profit.",
+     "watch": 2135,
+     "stepPics": {
+      "found": {
+       "t": 2144
+      },
+      "nums": {
+       "t": 2140
+      },
+      "infer": {
+       "t": 2167
+      }
+     }
+    }
+   ],
+   "notes": [
+    "The check: how much profit reached the shareholders, and what reached one share? The shareholders' line is yours.",
+    "Lesson 1 covered dilution and basic vs diluted EPS; watch it later if you haven't."
+   ],
+   "pic": "pic26",
+   "thumb": "pic26",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Whose profit?",
+    "views": [
+     {
+      "k": "Asian Paints, FY26 (₹ crore)",
+      "rows": [
+       {
+        "label": "Profit for the year",
+        "v": 4394.69,
+        "show": "4,394.69"
+       },
+       {
+        "label": "Owners of the Company (your line)",
+        "v": 4325.35,
+        "show": "4,325.35",
+        "tone": "b"
+       },
+       {
+        "label": "Non-controlling interest",
+        "v": 69.34,
+        "show": "69.34",
+        "tone": "c"
+       }
+      ]
+     },
+     {
+      "k": "Tata Chemicals, FY26 (₹ crore)",
+      "rows": [
+       {
+        "label": "Loss for the year (group)",
+        "v": -1715,
+        "show": "(1,715)",
+        "tone": "neg"
+       },
+       {
+        "label": "Owners of the Company",
+        "v": -1896,
+        "show": "(1,896)",
+        "tone": "neg"
+       },
+       {
+        "label": "Non-controlling interests",
+        "v": 181,
+        "show": "181",
+        "tone": "c"
+       },
+       {
+        "label": "Other comprehensive income (on paper)",
+        "v": 1790,
+        "show": "+1,790"
+       },
+       {
+        "label": "Total comprehensive income",
+        "v": 75,
+        "show": "75 (owners: (108))",
+        "tone": "b"
+       }
+      ]
+     }
+    ],
+    "note": "From each company's FY26 consolidated results."
+   },
+   "watch": 1944
+  },
+  {
+   "id": "s13",
+   "chapter": "Chapter 11 · Standalone or Consolidated?",
+   "summary": "A company gives two P&Ls. Which to read? The consolidated P&L. Think of a joint family: your own kitchen's accounts are one thing, the whole household's another. Standalone is the company alone; consolidated is the whole family, the company and its subsidiaries. And to compare two years, take the consolidated P&L for both. At Eternal the gap is shocking: the company alone made about ₹2,655 crore of profit in FY26, the whole group only about ₹366 crore.",
+   "concepts": [
+    {
+     "term": "Consolidated P&L",
+     "full": "Consolidated P&L: the whole family",
+     "plain": "The company and its subsidiaries together. For the company's full picture, read the consolidated P&L. Compare consolidated with consolidated; mixing one year's consolidated with another year's standalone shows a difference of accounting, not of business.",
+     "hi": "Company ki poori picture chahiye, toh consolidated P&L.",
+     "formula": "",
+     "pic": "pic27",
+     "watch": 2203
+    }
+   ],
+   "cases": [
+    {
+     "company": "Eternal Limited",
+     "pic": "pic09",
+     "question": "Eternal alone, or the whole group?",
+     "found": "In the standalone P&L, Eternal made about ₹2,655 crore of profit in FY26. The whole group, in the consolidated P&L, made only about ₹366 crore. The company alone showed about 7X the group's profit, because the consolidated P&L also includes subsidiaries like Blinkit (Blink Commerce Private Limited), with all their costs.",
+     "numbers": [
+      {
+       "label": "Standalone profit",
+       "value": "₹2,655 crore",
+       "period": "FY26",
+       "source": "Eternal Ltd, Q4 FY26 financial results, standalone, PDF p. 18"
+      },
+      {
+       "label": "Consolidated profit",
+       "value": "₹366 crore",
+       "period": "FY26",
+       "source": "Eternal Ltd, Q4 FY26 financial results, consolidated, PDF p. 9"
+      },
+      {
+       "label": "Standalone ÷ consolidated",
+       "value": "about 7X (7.3X)",
+       "period": "FY26",
+       "source": "Derived: 2,655 ÷ 366"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Standalone: profit for the year 2,655 (year ended March 31, 2026), INR crore.",
+       "source": "Eternal Ltd, Q4 FY26 financial results, standalone, PDF p. 18",
+       "img": "img/l4/evd-02a.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1O6ooUseOgFwedwNnU7KoWgCsaPX8icqD/view"
+      },
+      {
+       "caption": "Consolidated: profit for the year 366 (year ended March 31, 2026), INR crore.",
+       "source": "Eternal Ltd, Q4 FY26 financial results, consolidated, PDF p. 9",
+       "img": "img/l4/evd-02b.webp",
+       "w": 1600,
+       "h": 901,
+       "link": "https://drive.google.com/file/d/1O6ooUseOgFwedwNnU7KoWgCsaPX8icqD/view"
+      },
+      {
+       "caption": "Blink Commerce Private Limited, in the list of the group's subsidiaries.",
+       "source": "Eternal Ltd, Q4 FY26 financial results, PDF p. 8",
+       "img": "img/l4/evd-02c.webp",
+       "w": 1600,
+       "h": 901,
+       "link": "https://drive.google.com/file/d/1O6ooUseOgFwedwNnU7KoWgCsaPX8icqD/view"
+      }
+     ],
+     "inference": "The company's full picture is in the consolidated P&L.",
+     "watch": 2230,
+     "stepPics": {
+      "found": {
+       "t": 2243
+      },
+      "nums": {
+       "t": 2230
+      },
+      "infer": {
+       "t": 2246
+      }
+     }
+    }
+   ],
+   "notes": [
+    "Compare consolidated with consolidated, year to year: Lesson 1's 'compare like with like'."
+   ],
+   "pic": "pic27",
+   "thumb": "pic27",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Alone vs the whole family",
+    "views": [
+     {
+      "k": "Eternal, FY26 profit (₹ crore)",
+      "rows": [
+       {
+        "label": "Standalone (the company alone)",
+        "v": 2655,
+        "show": "2,655"
+       },
+       {
+        "label": "Consolidated (the whole group)",
+        "v": 366,
+        "show": "366",
+        "tone": "b"
+       }
+      ]
+     }
+    ],
+    "note": "From Eternal's Q4 FY26 results: standalone p. 18, consolidated p. 9."
+   },
+   "watch": 2184
+  },
+  {
+   "id": "s14",
+   "chapter": "Your Turn: AI Workbench, Three Tasks",
+   "summary": "In Lesson 3 the AI found one company's filings itself. Now one level up: several years, several documents, and the whole P&L. Three tasks: explain a P&L (Asian Paints), find why profit changed (PG Electroplast), and check whether a profit is clean (Tata Motors Passenger Vehicles), which also answers Lesson 3's challenge. Then check the AI: column, unit, and the page for every number.",
+   "concepts": [
+    {
+     "term": "Check the AI",
+     "full": "Column, unit, page",
+     "plain": "After the AI answers, check three things: the column (full year, consolidated), the unit (crore, lakh or million), and a page for every number. A number without a page is not accepted yet. Open the page the AI names and read the line yourself.",
+     "hi": "Jis number ka page nahi, use abhi mat maaniye.",
+     "formula": "",
+     "pic": "",
+     "watch": 2396
+    }
+   ],
+   "cases": [
+    {
+     "company": "Tata Motors Passenger Vehicles Limited",
+     "question": "Lesson 3's challenge: profit jumped about 3X in FY26. Did the business get that much better?",
+     "found": "FY26 profit was about ₹82,645 crore. Of it, about ₹82,616 crore came from one line: a one-time gain on the business separated in the demerger (discontinued operations). Take it out and look only at the continuing business: a loss of about ₹1,377 crore in FY26. And by the company's own note, this gain was not counted in EPS at all: EPS was minus 61 paise. A profit of ₹82,645 crore, and EPS in the minus.",
+     "numbers": [
+      {
+       "label": "Profit for the year",
+       "value": "₹82,645 crore",
+       "period": "FY26 (FY25: ₹28,149 crore)",
+       "source": "Tata Motors Passenger Vehicles Ltd, consolidated results, year ended 31 March 2026, PDF p. 23"
+      },
+      {
+       "label": "Exceptional gain on disposal of discontinued operations",
+       "value": "₹82,616 crore",
+       "period": "FY26",
+       "source": "Tata Motors Passenger Vehicles Ltd, consolidated results, year ended 31 March 2026, PDF p. 23"
+      },
+      {
+       "label": "Continuing operations",
+       "value": "(₹1,377 crore)",
+       "period": "FY26",
+       "source": "Tata Motors Passenger Vehicles Ltd, consolidated results, year ended 31 March 2026, PDF p. 23"
+      },
+      {
+       "label": "Basic EPS",
+       "value": "₹(0.61)",
+       "period": "FY26",
+       "source": "Tata Motors Passenger Vehicles Ltd, consolidated results, year ended 31 March 2026, PDF p. 23; note 5, PDF p. 28"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Continuing operations (1,377); exceptional gain on disposal of discontinued operations 82,616; profit for the year 82,645, ₹ crore.",
+       "source": "Tata Motors Passenger Vehicles Ltd, consolidated results, year ended 31 March 2026, PDF p. 23",
+       "img": "img/l4/evd-11a.webp",
+       "w": 1600,
+       "h": 901,
+       "link": "https://drive.google.com/file/d/1ThdhVGd4WU6B4kxiFAS1ZWqDraVVXLhJ/view"
+      },
+      {
+       "caption": "Note 5: '...There is no impact on net worth for this gain booked in the consolidated results, accordingly the same is not considered for EPS calculation.'",
+       "source": "Tata Motors Passenger Vehicles Ltd, consolidated results, year ended 31 March 2026, note 5(I)(b), PDF p. 28",
+       "img": "img/l4/evd-11b.webp",
+       "w": 1600,
+       "h": 900,
+       "link": "https://drive.google.com/file/d/1ThdhVGd4WU6B4kxiFAS1ZWqDraVVXLhJ/view"
+      },
+      {
+       "caption": "EPS from continuing and discontinued operations: basic (0.61), diluted (0.61).",
+       "source": "Tata Motors Passenger Vehicles Ltd, consolidated results, year ended 31 March 2026, PDF p. 23",
+       "img": "img/l4/evd-11c.webp",
+       "w": 1600,
+       "h": 901,
+       "link": "https://drive.google.com/file/d/1ThdhVGd4WU6B4kxiFAS1ZWqDraVVXLhJ/view"
+      }
+     ],
+     "inference": "Profit rose about 3X; the business did not get 3X better. One line made the headline. Total nahi, raasta.",
+     "watch": 2493,
+     "stepPics": {
+      "found": {
+       "t": 2502
+      },
+      "nums": {
+       "t": 2511
+      },
+      "infer": {
+       "t": 2553
+      }
+     }
+    }
+   ],
+   "notes": [
+    "All three prompts are on the Prompts screen and in the Prompt Book.",
+    "If your AI tool can't search the web, upload the results PDF and use the same prompt.",
+    "In our runs the AI made no mistake, but it can. A unit mistake, like reading PG Electroplast's lakh as crore, changes the whole story: open the page and read the line."
+   ],
+   "pic": "",
+   "thumb": "cut17",
+   "anim": {
+    "type": "bars",
+    "head": "The answer",
+    "title": "Tata Motors Passenger Vehicles, FY26 (₹ crore)",
+    "views": [
+     {
+      "k": "Where the profit came from",
+      "rows": [
+       {
+        "label": "Profit for the year",
+        "v": 82645,
+        "show": "82,645"
+       },
+       {
+        "label": "One-time gain (discontinued operations)",
+        "v": 82616,
+        "show": "82,616",
+        "tone": "c"
+       },
+       {
+        "label": "Continuing operations",
+        "v": -1377,
+        "show": "(1,377)",
+        "tone": "neg"
+       }
+      ]
+     }
+    ],
+    "note": "From the company's FY26 consolidated results, PDF p. 23. Basic EPS: minus 61 paise (note 5: the gain was not counted for EPS)."
+   },
+   "watch": 2342
+  }
+ ],
+ "takeaways": [
+  "The P&L is a staircase: sales at the top; materials, people and other expenses down to EBITDA; then depreciation, interest and tax down to net profit. Everyone is paid before the owner, so the bottom number is the most sensitive.",
+  "Read every line per ₹100 of sales. Asian Paints in FY26: about 56 to materials, 8 to people, 17 to other expenses, 19 left as EBITDA, about 12 as net profit.",
+  "Before you read a number: the full-year column, not a quarter; the unit (crore, lakh or million); the note beside the line; and the consolidated P&L, compared with consolidated.",
+  "Revenue: did the business grow, or the counting? Other income: how much of the profit is extras, and will they come again?",
+  "Costs are the business's DNA: materials at Asian Paints, people at TCS, ads at HUL. Fixed costs make profit swing harder than sales.",
+  "EBITDA is like CTC: big, not complete. Check what a printed EBITDA includes; the margin per ₹100 explains why profit moves.",
+  "Keep one-time lines apart: exceptional items, discontinued operations, deferred tax credits. If it shows up every year, it is not exceptional.",
+  "Your line is 'owners of the company'. OCI is gains on paper, not in hand. EPS is profit per share, and new shares shrink each slice.",
+  "With AI: let it find, pull and arrange with page numbers. You check the column, unit and page, and the decision stays yours."
+ ],
+ "aiWorkbench": {
+  "title": "AI Workbench 4 (AI level 3)",
+  "steps": [
+   "Use an AI tool that can search the web, one task per new chat. If it can't search, upload the results PDF and use the same prompt.",
+   "Task 1, Explain this P&L (Asian Paints): the AI finds the latest annual results itself and explains every line per ₹100 of sales, with the page for each number.",
+   "Task 2, Why did profit change? (PG Electroplast): three years of results, and a bridge from last year's profit to this year's, step by step, with pages.",
+   "Task 3, Is this profit clean? (Tata Motors Passenger Vehicles): how much of the profit came from the regular business, and how much from one-time items.",
+   "Check every answer: the column (full year, consolidated), the unit (crore, lakh or million), and a page for every number. Open the page the AI names and read the line yourself."
+  ],
+  "prompt": "Find the latest full-year (FY26) consolidated financial results of Asian Paints Limited yourself. Use only the company's own website, BSE or NSE.\nThen explain its consolidated Statement of Profit and Loss to a first-time investor, line by line, in simple language:\n1. For each line (revenue from operations, other income, each expense line, EBITDA, depreciation, finance costs, exceptional items, tax, profit, OCI, owners / non-controlling interests, EPS), say what it means in one sentence.\n2. Make a table: for every 100 rupees of revenue from operations, how many rupees went to each expense line, and how many were left at EBITDA and at net profit. Compare FY26 with FY25.\n3. For every number, give the document link, page number and the exact line name.\n4. State the column (full year, consolidated) and the unit (crore / lakh / million) you used.\nIf something is not in the document, write \"not available\". No recommendation, no price talk.",
+  "tasks": [
+   {
+    "name": "Task 1 · Explain this P&L (Asian Paints)",
+    "en": "Find the latest full-year (FY26) consolidated financial results of Asian Paints Limited yourself. Use only the company's own website, BSE or NSE.\nThen explain its consolidated Statement of Profit and Loss to a first-time investor, line by line, in simple language:\n1. For each line (revenue from operations, other income, each expense line, EBITDA, depreciation, finance costs, exceptional items, tax, profit, OCI, owners / non-controlling interests, EPS), say what it means in one sentence.\n2. Make a table: for every 100 rupees of revenue from operations, how many rupees went to each expense line, and how many were left at EBITDA and at net profit. Compare FY26 with FY25.\n3. For every number, give the document link, page number and the exact line name.\n4. State the column (full year, consolidated) and the unit (crore / lakh / million) you used.\nIf something is not in the document, write \"not available\". No recommendation, no price talk.",
+    "hi": "Asian Paints Limited ke sabse naye full-year (FY26) consolidated financial results khud dhoondhiye. Sirf company ki apni website, BSE ya NSE use kijiye.\nPhir uska consolidated Statement of Profit and Loss ek naye investor ko line by line, simple language mein samjhaiye.\nPehle, har line (revenue from operations, other income, har expense line, EBITDA, depreciation, finance costs, exceptional items, tax, profit, OCI, owners / non-controlling interests, EPS) ka matlab ek sentence mein bataiye.\nPhir ek table banaiye: revenue from operations ke har 100 rupaye mein se kitne rupaye kis expense line par gaye, aur EBITDA aur net profit par kitne bache. FY26 ko FY25 se compare kijiye.\nHar number ke saath document ka link, page number aur line ka exact naam dijiye. Kaunsa column (full year, consolidated) aur kaunsi unit (crore / lakh / million) use ki, woh bhi likhiye.\nDocument mein na ho, toh \"not available\" likhiye. Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+   },
+   {
+    "name": "Task 2 · Why did profit change? (PG Electroplast)",
+    "en": "Find PG Electroplast Limited's consolidated full-year results for FY24, FY25 and FY26 yourself. Use only the company's own website, BSE or NSE.\n1. Make a three-year table: revenue from operations, materials, employee cost, other expenses, EBITDA (without other income), other income, depreciation, finance costs, exceptional items, tax, profit, and each as a share of every 100 rupees of revenue.\n2. Build a bridge from FY25 profit to FY26 profit: how much each line added or took away. Show the steps in order.\n3. For every number, give the document link, page number and the exact line name, and say the unit the company uses.\n4. If the company explained the change in its results or earnings call, quote its own words with the page.\nIf something is not in the documents, write \"not available\". No recommendation, no price talk.",
+    "hi": "PG Electroplast Limited ke FY24, FY25 aur FY26 ke consolidated full-year results khud dhoondhiye. Sirf company ki apni website, BSE ya NSE use kijiye.\nPehle, teen saal ki table banaiye: revenue from operations, materials, employee cost, other expenses, EBITDA (other income ke bina), other income, depreciation, finance costs, exceptional items, tax aur profit, aur har line revenue ke har 100 rupaye ke hisaab se bhi.\nPhir, FY25 ke profit se FY26 ke profit tak ka bridge banaiye: har line ne kitna joda ya kitna kam kiya. Steps order mein dikhaiye.\nHar number ke saath document ka link, page number aur line ka exact naam dijiye, aur company kaunsi unit use karti hai, yeh bhi. Company ne results ya earnings call mein change ki wajah batayi ho, toh uske apne words page ke saath quote kijiye.\nDocuments mein na ho, toh \"not available\" likhiye. Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+   },
+   {
+    "name": "Task 3 · Is this profit clean? (Tata Motors Passenger Vehicles)",
+    "en": "Find Tata Motors Passenger Vehicles Limited's consolidated FY26 full-year results and their notes yourself. Use only the company's own website, BSE or NSE.\nTell me how much of the FY26 profit came from the regular, continuing business and how much from one-time items. Check each of these and give the amount:\nexceptional items, discontinued operations (and any gain on their disposal), a jump in other income, share of profit of associates / joint ventures, non-controlling interests, other comprehensive income, and how EPS was calculated.\nThen write: profit for the year; profit without the one-time items; profit or loss from continuing operations.\nFor every number, give the document link, page number and the exact line name. If something is not in the documents, write \"not available\". No recommendation, no price talk.",
+    "hi": "Tata Motors Passenger Vehicles Limited ke FY26 ke consolidated full-year results aur unke notes khud dhoondhiye. Sirf company ki apni website, BSE ya NSE use kijiye.\nBataiye ki FY26 ke profit mein se kitna regular, chalte hue business se aaya, aur kitna ek baar wali cheezon se. Inmein se har ek check kijiye aur amount dijiye: exceptional items, discontinued operations (aur unhe alag karne ka koi fayda), other income mein bada increase, associates / joint ventures ke profit ka hissa, non-controlling interests, other comprehensive income, aur EPS kaise nikala gaya.\nPhir likhiye: saal ka profit; ek baar wali cheezon ke bina profit; continuing operations ka profit ya loss.\nHar number ke saath document ka link, page number aur line ka exact naam dijiye. Documents mein na ho, toh \"not available\" likhiye. Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+   }
+  ],
+  "ourResult": "Our runs, 9 Dec 2026 (ChatGPT). Task 1: the AI found Asian Paints' annual report itself, opened the P&L page, put every line against ₹100 of sales with its page, and noted that the company's printed EBITDA includes other income. Task 2: it built PG Electroplast's three-year per-₹100 table and the FY25 to FY26 bridge, and caught on its own that the FY26 filing had moved some FY25 numbers from one line to another (materials +6,084 lakh, other expenses −6,084 lakh), so always take last year's numbers from the new filing too. Checked against the filing: at FY25's costs per ₹100, FY26 profit would have been higher; the biggest differences were other expenses (about ₹75 crore) and materials (about ₹62 crore). Task 3: it separated Tata Motors PV's one-time gain from the continuing business and read the EPS note. None of the three runs made a mistake, so none is shown; the check step stays."
+ },
+ "prompts": [
+  {
+   "name": "Task 1 · Explain this P&L (Asian Paints)",
+   "en": "Find the latest full-year (FY26) consolidated financial results of Asian Paints Limited yourself. Use only the company's own website, BSE or NSE.\nThen explain its consolidated Statement of Profit and Loss to a first-time investor, line by line, in simple language:\n1. For each line (revenue from operations, other income, each expense line, EBITDA, depreciation, finance costs, exceptional items, tax, profit, OCI, owners / non-controlling interests, EPS), say what it means in one sentence.\n2. Make a table: for every 100 rupees of revenue from operations, how many rupees went to each expense line, and how many were left at EBITDA and at net profit. Compare FY26 with FY25.\n3. For every number, give the document link, page number and the exact line name.\n4. State the column (full year, consolidated) and the unit (crore / lakh / million) you used.\nIf something is not in the document, write \"not available\". No recommendation, no price talk.",
+   "hi": "Asian Paints Limited ke sabse naye full-year (FY26) consolidated financial results khud dhoondhiye. Sirf company ki apni website, BSE ya NSE use kijiye.\nPhir uska consolidated Statement of Profit and Loss ek naye investor ko line by line, simple language mein samjhaiye.\nPehle, har line (revenue from operations, other income, har expense line, EBITDA, depreciation, finance costs, exceptional items, tax, profit, OCI, owners / non-controlling interests, EPS) ka matlab ek sentence mein bataiye.\nPhir ek table banaiye: revenue from operations ke har 100 rupaye mein se kitne rupaye kis expense line par gaye, aur EBITDA aur net profit par kitne bache. FY26 ko FY25 se compare kijiye.\nHar number ke saath document ka link, page number aur line ka exact naam dijiye. Kaunsa column (full year, consolidated) aur kaunsi unit (crore / lakh / million) use ki, woh bhi likhiye.\nDocument mein na ho, toh \"not available\" likhiye. Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+  },
+  {
+   "name": "Task 2 · Why did profit change? (PG Electroplast)",
+   "en": "Find PG Electroplast Limited's consolidated full-year results for FY24, FY25 and FY26 yourself. Use only the company's own website, BSE or NSE.\n1. Make a three-year table: revenue from operations, materials, employee cost, other expenses, EBITDA (without other income), other income, depreciation, finance costs, exceptional items, tax, profit, and each as a share of every 100 rupees of revenue.\n2. Build a bridge from FY25 profit to FY26 profit: how much each line added or took away. Show the steps in order.\n3. For every number, give the document link, page number and the exact line name, and say the unit the company uses.\n4. If the company explained the change in its results or earnings call, quote its own words with the page.\nIf something is not in the documents, write \"not available\". No recommendation, no price talk.",
+   "hi": "PG Electroplast Limited ke FY24, FY25 aur FY26 ke consolidated full-year results khud dhoondhiye. Sirf company ki apni website, BSE ya NSE use kijiye.\nPehle, teen saal ki table banaiye: revenue from operations, materials, employee cost, other expenses, EBITDA (other income ke bina), other income, depreciation, finance costs, exceptional items, tax aur profit, aur har line revenue ke har 100 rupaye ke hisaab se bhi.\nPhir, FY25 ke profit se FY26 ke profit tak ka bridge banaiye: har line ne kitna joda ya kitna kam kiya. Steps order mein dikhaiye.\nHar number ke saath document ka link, page number aur line ka exact naam dijiye, aur company kaunsi unit use karti hai, yeh bhi. Company ne results ya earnings call mein change ki wajah batayi ho, toh uske apne words page ke saath quote kijiye.\nDocuments mein na ho, toh \"not available\" likhiye. Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+  },
+  {
+   "name": "Task 3 · Is this profit clean? (Tata Motors Passenger Vehicles)",
+   "en": "Find Tata Motors Passenger Vehicles Limited's consolidated FY26 full-year results and their notes yourself. Use only the company's own website, BSE or NSE.\nTell me how much of the FY26 profit came from the regular, continuing business and how much from one-time items. Check each of these and give the amount:\nexceptional items, discontinued operations (and any gain on their disposal), a jump in other income, share of profit of associates / joint ventures, non-controlling interests, other comprehensive income, and how EPS was calculated.\nThen write: profit for the year; profit without the one-time items; profit or loss from continuing operations.\nFor every number, give the document link, page number and the exact line name. If something is not in the documents, write \"not available\". No recommendation, no price talk.",
+   "hi": "Tata Motors Passenger Vehicles Limited ke FY26 ke consolidated full-year results aur unke notes khud dhoondhiye. Sirf company ki apni website, BSE ya NSE use kijiye.\nBataiye ki FY26 ke profit mein se kitna regular, chalte hue business se aaya, aur kitna ek baar wali cheezon se. Inmein se har ek check kijiye aur amount dijiye: exceptional items, discontinued operations (aur unhe alag karne ka koi fayda), other income mein bada increase, associates / joint ventures ke profit ka hissa, non-controlling interests, other comprehensive income, aur EPS kaise nikala gaya.\nPhir likhiye: saal ka profit; ek baar wali cheezon ke bina profit; continuing operations ka profit ya loss.\nHar number ke saath document ka link, page number aur line ka exact naam dijiye. Documents mein na ho, toh \"not available\" likhiye. Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+  }
+ ],
+ "exercisesTitle": "P&L check sheet",
+ "exercisesSub": "One check per line, for any company",
+ "exercisesNote": "Keep it beside any P&L you open, and go line by line.",
+ "extraExercises": [
+  {
+   "title": "Before you start",
+   "task": "Full-year column, not a quarter. The unit: crore, lakh or million. The consolidated P&L, and the same for both years you compare."
+  },
+  {
+   "title": "Revenue",
+   "task": "Did the business grow, or the counting? If sales jump, open that line's note."
+  },
+  {
+   "title": "Other income",
+   "task": "How much of the profit is extras, and are they the every-year kind or the now-and-then kind?"
+  },
+  {
+   "title": "Costs",
+   "task": "Which cost is the biggest, and is it growing or shrinking per ₹100 of sales? That is the business's DNA."
+  },
+  {
+   "title": "EBITDA",
+   "task": "How much is kept per ₹100, and which way is it moving? If the company prints EBITDA, check what it has added in."
+  },
+  {
+   "title": "Below EBITDA",
+   "task": "How much went to machines (depreciation), and how much to loans (interest)?"
+  },
+  {
+   "title": "One-offs",
+   "task": "How much of the profit is one-time, and did the 'one-time' item also come last year? Read profit from continuing operations."
+  },
+  {
+   "title": "Tax",
+   "task": "Is this year's rate in the normal range, about 23-27% of profit before tax? If not, read the reason in the note."
+  },
+  {
+   "title": "Whose profit",
+   "task": "How much reached the owners of the company, and what reached one share (EPS)? OCI is on paper, not in hand."
+  }
+ ],
+ "homework": [
+  "Run AI Workbench Task 3 ('Is this profit clean?') on a company of your choice: how much of its latest full-year profit came from the regular business, and how much from one-time items? Open every page the AI names.",
+  "Take the P&L check sheet to any company's latest full-year consolidated P&L and go line by line, per ₹100 of sales."
+ ],
+ "challenge": {
+  "question": "Find Asian Paints' borrowings (loans), and the value of its factories and machines, on 31 March 2026. Hint: they are not in this P&L, because the P&L is a film of one year. Comment the numbers and the page.",
+  "answerLesson": 5
+ },
+ "quiz": [
+  {
+   "q": "The chai stall sold ₹6 lakh; materials ₹2.7 lakh, the helper ₹1.2 lakh, rent, gas and power ₹60,000. What is its EBITDA?",
+   "options": [
+    "₹1 lakh",
+    "₹1.5 lakh",
+    "₹1.32 lakh"
+   ],
+   "answer": 1,
+   "why": "₹6 lakh − ₹2.7 lakh − ₹1.2 lakh − ₹60,000 = ₹1.5 lakh. ₹1.32 lakh is profit before tax (after depreciation and interest); ₹1 lakh is net profit.",
+   "sec": "s2"
+  },
+  {
+   "q": "A results PDF has quarter columns and full-year columns. Pick the quarter column by mistake, and the number is about…",
+   "options": [
+    "4X smaller",
+    "the same",
+    "100X bigger"
+   ],
+   "answer": 0,
+   "why": "A quarter is three months of a twelve-month year. The 100X mistake comes from units: lakh vs crore.",
+   "sec": "s3"
+  },
+  {
+   "q": "Revenue about 2.7X in a year, but the way of counting also changed. Which line, which company?",
+   "options": [
+    "Revenue from operations, Eternal",
+    "Other income, Biocon",
+    "Exceptional items, HUL"
+   ],
+   "answer": 0,
+   "why": "Eternal's revenue went from about ₹20,243 crore (FY25) to ₹54,364 crore (FY26), partly because it now counts the full value of goods sold, not just its commission.",
+   "sec": "s5"
+  },
+  {
+   "q": "FY26: about ₹671 crore of profit from investments. Which line, which company?",
+   "options": [
+    "Other income, Dixon",
+    "Revenue from operations, Dixon",
+    "Share of profit of associates, Asian Paints"
+   ],
+   "answer": 0,
+   "why": "Dixon's 'gain on disposal / fair value of investments' sat inside other income: about 32% of its FY26 profit before tax.",
+   "sec": "s6"
+  },
+  {
+   "q": "FY26: of every ₹100, about ₹58 went to one line. Which line, which company?",
+   "options": [
+    "Materials, Asian Paints",
+    "Employee cost, TCS",
+    "Advertising, HUL"
+   ],
+   "answer": 1,
+   "why": "TCS's biggest cost is people: about ₹58 of every ₹100 of revenue in FY26. At Asian Paints the same line was about ₹8.",
+   "sec": "s7"
+  },
+  {
+   "q": "Asian Paints prints an 'EBITDA' line of about ₹7,420 crore for FY26. What should you check first?",
+   "options": [
+    "Whether it includes other income",
+    "Whether it includes tax",
+    "Whether it includes the share price"
+   ],
+   "answer": 0,
+   "why": "It includes other income of about ₹724 crore. The business's own EBITDA is about ₹6,696 crore: about 18.8 of every ₹100 of sales.",
+   "sec": "s8"
+  },
+  {
+   "q": "Raju's auto costs ₹3 lakh and runs 6 years. How much depreciation is taken from each year's profit?",
+   "options": [
+    "₹30,000",
+    "₹50,000",
+    "₹3 lakh in year 1, nothing after"
+   ],
+   "answer": 1,
+   "why": "₹3 lakh ÷ 6 years = ₹50,000 a year, even in a year when nothing is spent on the auto. (₹30,000 is the interest on his loan.)",
+   "sec": "s8"
+  },
+  {
+   "q": "HUL's FY26 profit rose about 41%. What happened to profit from continuing operations?",
+   "options": [
+    "It also rose about 41%",
+    "About flat: ₹10,680 crore to ₹10,652 crore",
+    "It halved"
+   ],
+   "answer": 1,
+   "why": "The jump came from the ice-cream business HUL separated (discontinued operations). The business that remains stayed almost the same.",
+   "sec": "s10"
+  },
+  {
+   "q": "FY26: profit after tax far bigger than profit before tax. Which line, which company?",
+   "options": [
+    "Other income, Dixon",
+    "Deferred tax, PRISM",
+    "Exceptional items, Tata Chemicals"
+   ],
+   "answer": 1,
+   "why": "PRISM (Oravel Stays Limited): profit before tax about ₹399 crore, profit after tax about ₹994 crore, with a deferred tax credit of about ₹678 crore (its RHP of 5 December 2026).",
+   "sec": "s11"
+  },
+  {
+   "q": "FY26: headline loss about ₹1,715 crore, but the shareholders' loss about ₹1,896 crore. Which line explains the gap, and which company?",
+   "options": [
+    "Non-controlling interest, Tata Chemicals",
+    "Deferred tax, PRISM",
+    "Discontinued operations, HUL"
+   ],
+   "answer": 0,
+   "why": "Other owners of some subsidiaries had a profit of about ₹181 crore. It is theirs, so Tata Chemicals' own shareholders lost more.",
+   "sec": "s12"
+  },
+  {
+   "q": "Eternal FY26: standalone profit about ₹2,655 crore, consolidated about ₹366 crore. Which P&L gives the company's full picture?",
+   "options": [
+    "Standalone",
+    "Consolidated",
+    "Either: they are the same"
+   ],
+   "answer": 1,
+   "why": "Consolidated is the whole family, with subsidiaries like Blinkit and their costs and losses.",
+   "sec": "s13"
+  },
+  {
+   "q": "Tata Motors Passenger Vehicles, FY26: profit about ₹82,645 crore. What was its basic EPS?",
+   "options": [
+    "A big positive number, like the profit",
+    "Minus 61 paise",
+    "Exactly zero"
+   ],
+   "answer": 1,
+   "why": "About ₹82,616 crore came from a one-time gain on the business separated in the demerger, which the company's note says was not counted for EPS. Continuing operations made a loss of about ₹1,377 crore.",
+   "sec": "s14"
+  }
+ ],
+ "sources": [
+  {
+   "doc": "Asian Paints Ltd, Integrated Annual Report",
+   "period": "FY2025-26",
+   "pages": "Consolidated Statement of Profit and Loss, PDF p. 233; Notes 23A and 24, PDF p. 260-261; Note 40, PDF p. 281",
+   "link": "https://drive.google.com/file/d/1zlgAu8ojnwPumM-jbvdphkM_KRtI3C_t/view"
+  },
+  {
+   "doc": "Tata Consultancy Services Ltd, audited consolidated results",
+   "period": "Year ended 31 March 2026",
+   "pages": "PDF p. 9 (employee cost, exceptional items); notes p. 12",
+   "link": "https://drive.google.com/file/d/1hLRJfwACAh3Guo8wplfJ_byT9Ugbiyu5/view"
+  },
+  {
+   "doc": "GE Vernova T&D India Ltd, results",
+   "period": "Year ended 31 March 2026",
+   "pages": "PDF p. 2 (Rs. million)",
+   "link": "https://drive.google.com/file/d/12yg9PbncrJPhSjk7n7dV2cl0ovOWEhl-/view"
+  },
+  {
+   "doc": "PG Electroplast Ltd, consolidated results",
+   "period": "Year ended 31 March 2026",
+   "pages": "PDF p. 13-14 (Rs. in lakhs)",
+   "link": "https://drive.google.com/file/d/1IhrqwZS0gLmr45gxSCoBJQMniuTsKliS/view"
+  },
+  {
+   "doc": "PG Electroplast Ltd, earnings call transcript",
+   "period": "Q4 FY26, 28 May 2026",
+   "pages": "PDF p. 4-5",
+   "link": "https://drive.google.com/file/d/1prShZpLrXE1bCm0v32C8nV2sxHAnC8_I/view"
+  },
+  {
+   "doc": "Eternal Ltd, financial results",
+   "period": "Q4 FY26",
+   "pages": "PDF p. 8-9 (consolidated, subsidiaries), p. 18 (standalone)",
+   "link": "https://drive.google.com/file/d/1O6ooUseOgFwedwNnU7KoWgCsaPX8icqD/view"
+  },
+  {
+   "doc": "Eternal Ltd, shareholders' letter",
+   "period": "Q4 FY26",
+   "pages": "p. 7",
+   "link": "https://drive.google.com/file/d/1o4kVxQNrl_9qcLFXvaTP4gMjdbAzCgtb/view"
+  },
+  {
+   "doc": "Dixon Technologies (India) Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Note 37 Other Income, PDF p. 468",
+   "link": "https://drive.google.com/file/d/1qguKstcc4TYDu8iLYjrymKizsdaiNaN8/view"
+  },
+  {
+   "doc": "Dixon Technologies (India) Ltd, consolidated results",
+   "period": "FY2025-26",
+   "pages": "PDF p. 16",
+   "link": "https://drive.google.com/file/d/1u2DRo4PVKclhzD-tAVb3GsFjM8zRryBc/view"
+  },
+  {
+   "doc": "Biocon Ltd, consolidated results",
+   "period": "Year ended 31 March 2026",
+   "pages": "PDF p. 32 (Rs. in million)",
+   "link": "https://drive.google.com/file/d/1Hf0df-k-5ecBGFOUZETWCK5adIPkZP2D/view"
+  },
+  {
+   "doc": "Hindustan Unilever Ltd, consolidated results",
+   "period": "Year ended 31 March 2026",
+   "pages": "PDF p. 8, p. 11",
+   "link": "https://drive.google.com/file/d/1KUGUqo9nO6O6C1-ZZ76x6fU92EIciOmf/view"
+  },
+  {
+   "doc": "Neogen Chemicals Ltd, consolidated results",
+   "period": "Year ended 31 March 2026",
+   "pages": "PDF p. 21",
+   "link": "https://drive.google.com/file/d/1TImZ6Nm8_F1AM2gczUHN367g2w7W29Ws/view"
+  },
+  {
+   "doc": "Tata Chemicals Ltd, consolidated results",
+   "period": "Year ended 31 March 2026",
+   "pages": "PDF p. 9; note 2(b), PDF p. 14",
+   "link": "https://drive.google.com/file/d/1Xt9bq_SHu7i4rtZPmF2J94dJr2bmQIYj/view"
+  },
+  {
+   "doc": "Oravel Stays Ltd (PRISM), Red Herring Prospectus",
+   "period": "Dated 5 December 2026",
+   "pages": "Restated P&L summary, printed p. 133 (PDF p. 139); risk factor 7, printed p. 37 (PDF p. 43)",
+   "link": "https://drive.google.com/file/d/1qv8c_JjkRsVOO4I3Ng86mAXYjMFdh7t2/view"
+  },
+  {
+   "doc": "Tata Motors Passenger Vehicles Ltd, consolidated results",
+   "period": "Year ended 31 March 2026",
+   "pages": "PDF p. 23; note 5, PDF p. 28",
+   "link": "https://drive.google.com/file/d/1ThdhVGd4WU6B4kxiFAS1ZWqDraVVXLhJ/view"
+  },
+  {
+   "doc": "Berkshire Hathaway Inc., shareholder letter",
+   "period": "2000 (dated 28 February 2001)",
+   "pages": "Printed p. 17 (PDF p. 16)",
+   "link": "https://www.berkshirehathaway.com/letters/2000pdf.pdf"
+  },
+  {
+   "doc": "Lesson documents: homework kit, P&L check sheet and all the filings (Google Drive)",
+   "link": "https://drive.google.com/drive/folders/100SxWWkkxsUXEhHsEEwHXnQ17dSy-JZx"
+  }
+ ],
+ "closer": {
+  "hi": "Headline nahi, line padhiye.",
+  "en": "Don't read the headline. Read the line."
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "label": "Sharma ji's Pocket: How Much Is Left?",
+   "pic": "pic01"
+  },
+  {
+   "t": 148,
+   "label": "The Chai Stall's P&L",
+   "pic": "pic05"
+  },
+  {
+   "t": 319,
+   "label": "Find the Right Page: Column, Unit, Note",
+   "pic": "scr01"
+  },
+  {
+   "t": 452,
+   "label": "A Normal Year: Asian Paints",
+   "pic": "cut07"
+  },
+  {
+   "t": 591,
+   "label": "Revenue from Operations",
+   "pic": "pic10"
+  },
+  {
+   "t": 720,
+   "label": "Other Income: the Extras",
+   "pic": "pic11"
+  },
+  {
+   "t": 875,
+   "label": "The Cost DNA of a Business",
+   "pic": "cut08"
+  },
+  {
+   "t": 1024,
+   "label": "Inventories and Depreciation",
+   "pic": "cut08"
+  },
+  {
+   "t": 1203,
+   "label": "EBITDA and Margin",
+   "pic": "pic02"
+  },
+  {
+   "t": 1380,
+   "label": "Where AI Helps; Finance Cost",
+   "pic": "pic02"
+  },
+  {
+   "t": 1575,
+   "label": "One-Time Items and Exits",
+   "pic": "pic22"
+  },
+  {
+   "t": 1770,
+   "label": "Tax: When a Credit Makes the Profit",
+   "pic": "pic25"
+  },
+  {
+   "t": 1944,
+   "label": "Whose Profit Is It? OCI",
+   "pic": "pic26"
+  },
+  {
+   "t": 2100,
+   "label": "EPS; Standalone or Consolidated?",
+   "pic": "pic26"
+  },
+  {
+   "t": 2265,
+   "label": "Spot the Line; AI Workbench",
+   "pic": "pic27"
+  },
+  {
+   "t": 2466,
+   "label": "Check the AI: Last Lesson's Answer",
+   "pic": "cut17"
+  },
+  {
+   "t": 2573,
+   "label": "Your Challenge and Module 2's Path",
+   "pic": "cut17"
+  }
+ ],
+ "pics": {
+  "pic01": {
+   "src": "img/l4/pic01.webp",
+   "small": "img/l4/pic01-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Sharma ji the darji at his sewing machine, kurtas on a rack beside him"
+  },
+  "pic02": {
+   "src": "img/l4/pic02.webp",
+   "small": "img/l4/pic02-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Raju the auto wala beside his green-and-yellow CNG auto"
+  },
+  "pic03": {
+   "src": "img/l4/pic03.webp",
+   "small": "img/l4/pic03-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "The chai stall's big gas stove and steel counter"
+  },
+  "pic05": {
+   "src": "img/l4/pic05.webp",
+   "small": "img/l4/pic05-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Early morning at the chai stall: the milkman arrives with his cans"
+  },
+  "pic07": {
+   "src": "img/l4/pic07.webp",
+   "small": "img/l4/pic07-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A neighbourhood paint shop: rows of paint tins and colour swatches"
+  },
+  "pic08": {
+   "src": "img/l4/pic08.webp",
+   "small": "img/l4/pic08-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Sharma ji stitching a customer's cloth"
+  },
+  "pic09": {
+   "src": "img/l4/pic09.webp",
+   "small": "img/l4/pic09-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A delivery scooter at night with a grocery bag"
+  },
+  "pic10": {
+   "src": "img/l4/pic10.webp",
+   "small": "img/l4/pic10-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Sharma ji at his counter with a customer's bill"
+  },
+  "pic11": {
+   "src": "img/l4/pic11.webp",
+   "small": "img/l4/pic11-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "An electronics manufacturing line: TV panels and phone boards"
+  },
+  "pic12": {
+   "src": "img/l4/pic12.webp",
+   "small": "img/l4/pic12-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A biotech laboratory with steel bioreactor vessels"
+  },
+  "pic13": {
+   "src": "img/l4/pic13.webp",
+   "small": "img/l4/pic13-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Sharma ji's shop: the stitching counter on one side, the kurta rack on the other"
+  },
+  "pic14": {
+   "src": "img/l4/pic14.webp",
+   "small": "img/l4/pic14-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A room air-conditioner factory line"
+  },
+  "pic15": {
+   "src": "img/l4/pic15.webp",
+   "small": "img/l4/pic15-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "An IT services office floor: rows of engineers at their desks"
+  },
+  "pic16": {
+   "src": "img/l4/pic16.webp",
+   "small": "img/l4/pic16-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Closing time at the chai stall: unsold biscuit packets on the shelf"
+  },
+  "pic17": {
+   "src": "img/l4/pic17.webp",
+   "small": "img/l4/pic17-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Raju with his auto, brand new"
+  },
+  "pic19": {
+   "src": "img/l4/pic19.webp",
+   "small": "img/l4/pic19-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Opening a salary slip at home"
+  },
+  "pic20": {
+   "src": "img/l4/pic20.webp",
+   "small": "img/l4/pic20-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A large power transformer in an electrical substation"
+  },
+  "pic21": {
+   "src": "img/l4/pic21.webp",
+   "small": "img/l4/pic21-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A new paint manufacturing plant with tall mixing tanks"
+  },
+  "pic22": {
+   "src": "img/l4/pic22.webp",
+   "small": "img/l4/pic22-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Raju hands his old auto's key to a buyer"
+  },
+  "pic23": {
+   "src": "img/l4/pic23.webp",
+   "small": "img/l4/pic23-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A soda ash plant on the coast, salt pans in front"
+  },
+  "pic24": {
+   "src": "img/l4/pic24.webp",
+   "small": "img/l4/pic24-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A shop's ice-cream freezer"
+  },
+  "pic25": {
+   "src": "img/l4/pic25.webp",
+   "small": "img/l4/pic25-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A clean budget hotel room"
+  },
+  "pic26": {
+   "src": "img/l4/pic26.webp",
+   "small": "img/l4/pic26-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Sharma ji with his chacha outside the second shop"
+  },
+  "pic27": {
+   "src": "img/l4/pic27.webp",
+   "small": "img/l4/pic27-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "A big joint-family house at evening, one kitchen window lit"
+  },
+  "pic28": {
+   "src": "img/l4/pic28.webp",
+   "small": "img/l4/pic28-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Raju's auto waiting at a roadside stand"
+  },
+  "pic29": {
+   "src": "img/l4/pic29.webp",
+   "small": "img/l4/pic29-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Early monsoon rain on switched-off AC outdoor units"
+  },
+  "cut01": {
+   "src": "img/l4/cut01.webp",
+   "w": 552,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A cash box with bundles of notes"
+  },
+  "cut02": {
+   "src": "img/l4/cut02.webp",
+   "w": 154,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A bolt of cotton cloth"
+  },
+  "cut03": {
+   "src": "img/l4/cut03.webp",
+   "w": 600,
+   "h": 444,
+   "kind": "cutout",
+   "alt": "A black sewing machine"
+  },
+  "cut04": {
+   "src": "img/l4/cut04.webp",
+   "w": 600,
+   "h": 519,
+   "kind": "cutout",
+   "alt": "Milk can, tea leaves, sugar and paper cups"
+  },
+  "cut06": {
+   "src": "img/l4/cut06.webp",
+   "w": 512,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A rack of colourful cotton kurtas"
+  },
+  "cut07": {
+   "src": "img/l4/cut07.webp",
+   "w": 580,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "An open tin of blue paint"
+  },
+  "cut08": {
+   "src": "img/l4/cut08.webp",
+   "w": 173,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A glass model of a DNA double helix"
+  },
+  "cut09": {
+   "src": "img/l4/cut09.webp",
+   "w": 600,
+   "h": 346,
+   "kind": "cutout",
+   "alt": "A coil of copper wire and an aluminium ingot"
+  },
+  "cut10": {
+   "src": "img/l4/cut10.webp",
+   "w": 544,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A blank roadside billboard"
+  },
+  "cut11": {
+   "src": "img/l4/cut11.webp",
+   "w": 520,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A cloud with gold coins falling out of it"
+  },
+  "cut12": {
+   "src": "img/l4/cut12.webp",
+   "w": 600,
+   "h": 466,
+   "kind": "cutout",
+   "alt": "A permit card and a software box"
+  },
+  "cut13": {
+   "src": "img/l4/cut13.webp",
+   "w": 232,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "An ice-cream cone"
+  },
+  "cut14": {
+   "src": "img/l4/cut14.webp",
+   "w": 600,
+   "h": 575,
+   "kind": "cutout",
+   "alt": "A thick law book"
+  },
+  "cut15": {
+   "src": "img/l4/cut15.webp",
+   "w": 600,
+   "h": 550,
+   "kind": "cutout",
+   "alt": "A strip of film: one year as a film"
+  },
+  "cut16": {
+   "src": "img/l4/cut16.webp",
+   "w": 487,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "An instant photo: one day as a photograph"
+  },
+  "cut17": {
+   "src": "img/l4/cut17.webp",
+   "w": 600,
+   "h": 528,
+   "kind": "cutout",
+   "alt": "A model of Raju's green-and-yellow auto"
+  },
+  "scr01": {
+   "src": "img/l4/scr01.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page from the lesson's screen recording",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr04": {
+   "src": "img/l4/scr04.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page from the lesson's screen recording",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr06": {
+   "src": "img/l4/scr06.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page from the lesson's screen recording",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr10": {
+   "src": "img/l4/scr10.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page from the lesson's screen recording",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr11": {
+   "src": "img/l4/scr11.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page from the lesson's screen recording",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr13a": {
+   "src": "img/l4/scr13a.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page from the lesson's screen recording",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr13b": {
+   "src": "img/l4/scr13b.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page from the lesson's screen recording",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr14": {
+   "src": "img/l4/scr14.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page from the lesson's screen recording",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr15": {
+   "src": "img/l4/scr15.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page from the lesson's screen recording",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr16": {
+   "src": "img/l4/scr16.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page from the lesson's screen recording",
+   "credit": "Filing page, as shown in the lesson"
+  }
+ },
+ "hero": {
+  "pic": "pic01",
+  "t": 0
+ },
+ "extraPics": {
+  "takeaways": "cut07",
+  "challenge": "cut15",
+  "quiz": "cut17",
+  "exercises": "cut08",
+  "homework": "cut01",
+  "recap": "cut17"
+ },
+ "extraWatch": {
+  "recap": 109,
+  "takeaways": 2645,
+  "workbench": 2342,
+  "prompts": 2355,
+  "exercises": 2605,
+  "homework": 2601,
+  "challenge": 2579
+ },
+ "duration": 2754
+}

@@ -6,7 +6,8 @@
 (function () {
   "use strict";
 
-  var MODULE = {
+  /* Module 1 by default. A later module's index.html sets window.P2P_MODULE (same shape) before this file loads. */
+  var MODULE = window.P2P_MODULE || {
     number: 1,
     title: "Where returns come from",
     intro: "After these three lessons you can tell what you really own in a share, where your return will come from, how money is lost for good, and which evidence to trust.",
@@ -16,6 +17,7 @@
       { id: "l2", ready: true, thumb: { src: "img/m1/l2-thumb.webp", w: 640, h: 360, kind: "thumb", alt: "Lesson 2 video thumbnail: Swinging or Sinking?" } },
       { id: "l3", ready: true, thumb: { src: "img/m1/l3-thumb.webp", w: 640, h: 360, kind: "thumb", alt: "Lesson 3 video thumbnail: Tip, Headline or Filing?" } }
     ],
+    others: [{ number: 2, title: "Reading the financial story", sub: "Lesson 4 is open: read any company's profit and loss statement yourself, line by line.", href: "../module-2/" }],
     promptBook: {
       en: "https://docs.google.com/document/d/1pFZ2fzDVfK8Lg6jbbmJwnLDHA8XANS-d4TR3CtLPPgg",
       hi: "https://docs.google.com/document/d/1K3g0ScCBgr7Ha3PaDHLwUEYRv7CrYtkEXaOYFZUNVWU"
@@ -119,7 +121,16 @@
   function chTitle(s) { return s.chapter.replace(/^Chapter \d+\s*[:·]\s*/, ""); }
   function chNum(s) { var m = /^Chapter (\d+)/.exec(s.chapter); return m ? +m[1] : 0; }
   function arr(x) { return x == null ? [] : Array.isArray(x) ? x : [x]; }
-  function recapOf(d) { return d.recapOfL2 || d.recapOfL1; }
+  function recapOf(d) { return d.recapOfPrev || d.recapOfL2 || d.recapOfL1; }
+  /* which lesson's challenge the recap answers: recapOfPrev.from, else the Module 1 fields */
+  function recapFrom(d) { return d.recapOfPrev ? d.recapOfPrev.from : d.recapOfL2 ? 2 : 1; }
+  /* a lesson that is ready on the site before its video is out: every video link says "coming soon" */
+  function soon(d) { return !!(d && d.videoSoon && !vidId(d.video)); }
+  function soonPill(text) { return '<span class="btn soonb" aria-disabled="true">' + ic("play") + esc(text || "Video coming soon") + "</span>"; }
+  function soonClip(d, what) {
+    return '<section class="clip soonclip"><div class="clip-h"><span class="label">' + esc(what) + '</span><span class="pill soon">Coming soon</span></div>' +
+      '<p class="clip-n">A short clip of this part of the lesson plays here once Lesson ' + d.number + "'s video is out on YouTube.</p></section>";
+  }
 
   /* ---------- pictures from the lesson ---------- */
   function P(d, id) { return id && typeof id === "object" ? id : d && d.pics && d.pics[id] || null; }
@@ -173,8 +184,8 @@
       hubs.push(hub);
       var flow = [], leafKeys = [];
       if (recapOf(d)) {
-        var r2 = !!d.recapOfL2, rl = r2 ? "Lesson 2's challenge, answered" : "Lesson 1's challenge, answered";
-        flow.push(add({ key: lid + "-recap", kind: "recap", depth: 2, parent: lid, d: d, crumb: r2 ? "Lesson 2 recap" : "Lesson 1 recap", label: rl, title: rl }));
+        var rf = recapFrom(d), rl = "Lesson " + rf + "'s challenge, answered";
+        flow.push(add({ key: lid + "-recap", kind: "recap", depth: 2, parent: lid, d: d, crumb: "Lesson " + rf + " recap", label: rl, title: rl }));
       }
       d.sections.forEach(function (s, si) {
         var ck = lid + "-" + s.id, num = chNum(s);
@@ -199,7 +210,7 @@
       });
       var sp = [["takeaways", "Key takeaways", "Takeaways", "take"], ["workbench", d.aiWorkbench.title, "AI Workbench", "bench"]];
       if (d.prompts && d.prompts.length) sp.push(["prompts", "Every prompt from the lesson", "Prompts", "copy"]);
-      if (d.extraExercises && d.extraExercises.length) sp.push(["exercises", "Extra exercises", "Exercises", "list"]);
+      if (d.extraExercises && d.extraExercises.length) sp.push(["exercises", d.exercisesTitle || "Extra exercises", d.exercisesTitle ? "Check sheet" : "Exercises", "list"]);
       if (d.homework && d.homework.length) sp.push(["homework", "Homework", "Homework", "hw"]);
       sp.push(["challenge", "Your challenge", "Challenge", "chal"], ["quiz", "Quick quiz", "Quiz", "quiz"], ["sources", "Video chapters and sources", "Sources", "src"]);
       hub.extras = [];
@@ -314,8 +325,14 @@
         '<span class="tb"><span class="eb">Lesson ' + d.number + "</span><b>" + esc(d.title) + '</b><span class="sub">' + esc(d.bigIdea) + "</span>" +
         '<span class="meta">' + d.sections.length + " parts · " + nCases + " examples · " + d.quiz.length + " quiz questions" + (best ? ' · <span class="score">Best quiz: ' + best.score + "/" + best.of + "</span>" : "") + "</span>" +
         (sn ? bar(sn, hub.leafKeys.length) : "") + "</span>", "lmain") +
-        '<div class="lacts">' + link(d.id, (sn ? "Continue revising" : "Start revising") + " " + ic("right"), "btn primary") + ext(d.video, ic("play") + "Watch on YouTube", "btn yt", ' data-t="0"') + "</div></div>";
+        '<div class="lacts">' + link(d.id, (sn ? "Continue revising" : "Start revising") + " " + ic("right"), "btn primary") + (soon(d) ? soonPill() : ext(d.video, ic("play") + "Watch on YouTube", "btn yt", ' data-t="0"')) + "</div></div>";
     });
+    if (MODULE.others && MODULE.others.length) {
+      h += '</div><div class="label">Other modules</div><div class="spread tiles two">' + MODULE.others.map(function (o) {
+        return '<a class="tile" href="' + esc(o.href) + '"><span class="ti">' + ic("book") + '</span><span class="tb"><span class="eb">Module ' + o.number + " · Revision</span><b>" + esc(o.title) + "</b>" +
+          (o.sub ? '<span class="sub">' + esc(o.sub) + "</span>" : "") + '</span><span class="chev">' + ic("right") + "</span></a>";
+      }).join("");
+    }
     h += '</div><div class="spread tiles two">' +
       tile("glossary", "gloss", "Every term", "Glossary", "Each term from the module, one tap from the screen that explains it.") +
       '<div class="tile static"><span class="ti">' + ic("book") + '</span><span class="tb"><span class="eb">Every tested prompt</span><b>Prompt Book</b><span class="sub">' +
@@ -343,7 +360,7 @@
     var h = '<div class="lhero' + (hero ? "" : " nopic") + '"><div class="lh-t">' + vhead("Module " + d.module + " · Lesson " + d.number, d.title,
       '<p class="lead">' + esc(d.hook) + "</p>") +
       '<div class="btns">' + (last && NODES[last] && NODES[last].d === d ? link(last, "Continue: " + esc(trunc(NODES[last].label, 38)) + " " + ic("right"), "btn primary") : link(n.flow[0].key, "Start the lesson " + ic("right"), "btn primary")) +
-      ext(d.video, ic("play") + "Watch the full lesson", "btn yt", ' data-t="0"') + "</div></div>" +
+      (soon(d) ? soonPill("Lesson video coming soon") : ext(d.video, ic("play") + "Watch the full lesson", "btn yt", ' data-t="0"')) + "</div></div>" +
       (hero ? '<div class="lh-p">' + fig(d, d.hero.pic, { eager: true, t: d.hero.t, video: d.video }) + "</div>" : "") + "</div>";
     h += '<div class="rule"><div class="k">The rule</div><div class="hi">“' + esc(d.rule.hi) + '”</div><div class="en">' + esc(d.rule.en) + "</div></div>";
     if (recapOf(d)) h += '<div class="spread">' + tile(d.id + "-recap", "recap", "Before you start", NODES[d.id + "-recap"].title, trunc(recapOf(d).challenge, 90), SEEN[d.id + "-recap"], "recapt") + "</div>";
@@ -353,15 +370,16 @@
       if (c.kind !== "chapter") return;
       var s = c.s, nc = (s.concepts || []).length, nx = (s.cases || []).length, sn = seenOf(c.leaves.map(function (x) { return x.key; })), all = c.leaves.length, done = all && sn === all;
       var meta = [nx ? plural(nx, "example") : "", nc ? plural(nc, "concept") : "", (s.notes || []).length ? plural(s.notes.length, "note") : ""].filter(Boolean).join(" · ");
-      h += "<li>" + link(c.key, '<span class="dot">' + (done ? ic("check") : c.si + 1) + "</span>" + (s.thumb || s.pic ? thumbIn(d, s.thumb || s.pic) : "") + '<span class="tb"><span class="eb">' + (c.num ? "Chapter " + c.num + " · " : "") + "from " + mmss(s.watch) + "</span><b>" + esc(c.title) + "</b>" +
+      h += "<li>" + link(c.key, '<span class="dot">' + (done ? ic("check") : c.si + 1) + "</span>" + (s.thumb || s.pic ? thumbIn(d, s.thumb || s.pic) : "") + '<span class="tb"><span class="eb">' + (c.num ? "Chapter " + c.num : "") + (s.watch != null ? (c.num ? " · " : "") + "from " + mmss(s.watch) : "") + "</span><b>" + esc(c.title) + "</b>" +
         '<span class="sub">' + esc(meta) + "</span>" + (sn && !done ? bar(sn, all) : "") + '</span><span class="chev">' + ic("right") + "</span>", "node" + (done ? " done" : "")) + "</li>";
     });
     h += '</ol><div class="label">After the lesson</div><div class="spread tiles">';
     var xp = d.extraPics || {};
     n.extras.forEach(function (x) {
-      var sub = { takeaways: plural(d.takeaways.length, "key point"), workbench: "Try the prompt yourself", homework: plural((d.homework || []).length, "question") + " to research",
+      var sub = { takeaways: plural(d.takeaways.length, "key point"), workbench: d.aiWorkbench && d.aiWorkbench.tasks ? plural(d.aiWorkbench.tasks.length, "task") + " to try yourself" : "Try the prompt yourself", homework: plural((d.homework || []).length, "question") + " to research",
         challenge: "Answer it in the comments", quiz: plural(d.quiz.length, "question"), sources: "Video chapters and the filings used",
-        prompts: plural((d.prompts || []).length, "prompt") + " to copy · English and Hinglish", exercises: plural((d.extraExercises || []).length, "exercise") + " to try on companies you follow" }[x.kind];
+        prompts: plural((d.prompts || []).length, "prompt") + " to copy" + ((d.prompts || []).some(function (p) { return p.hi; }) ? " · English and Hinglish" : ""),
+        exercises: d.exercisesSub || plural((d.extraExercises || []).length, "exercise") + " to try on companies you follow" }[x.kind];
       if (x.kind === "quiz") { var b = store("quiz." + d.id); if (b) sub += " · best " + b.score + "/" + b.of; }
       h += tile(x.key, x.icon, x.crumb, x.title, sub, SEEN[x.key], "mini", xp[x.kind] ? thumbIn(d, xp[x.kind]) : "");
     });
@@ -374,7 +392,8 @@
     if (!a) return "";
     var f = { puzzle: aPuzzle, slice: aSlice, slices: aSlices, engines: aEngines, solved: aSolved, aicheck: aAicheck,
       storm: aStorm, roads: aRoads, swing: aSwing, dmart: aDmart, zoom: aZoom, games: aGames, cheap: aCheap, aichat: aAichat,
-      messages: aMessages, reports: aReports, ladder: aLadder, walk: aWalk, card: aCard, saidvs: aSaidvs, zudio: aZudio, three: aThree, road: aRoad, aiwb: aAiwb }[a.type];
+      messages: aMessages, reports: aReports, ladder: aLadder, walk: aWalk, card: aCard, saidvs: aSaidvs, zudio: aZudio, three: aThree, road: aRoad, aiwb: aAiwb,
+      stairs: aStairs, bars: aBars }[a.type];
     return f ? '<section class="anim a-' + a.type + '" data-anim="' + a.type + '">' + f(d, a, n.s) + "</section>" : "";
   }
   function replayBtn() { return '<button class="replay" type="button">' + ic("replay") + "Replay</button>"; }
@@ -626,6 +645,42 @@
       '<p class="anote">' + wl(d, a.t, "The ladder") + " " + wl(d, a.tYoutube, "YouTube") + " " + wl(d, a.tAi, "AI") + "</p>";
   }
 
+  /* views toggle shared by the stairs and bars mechanisms (Module 2 on): [data-sx] buttons switch [data-v] panels */
+  function sxSeg(a) {
+    return a.views.length > 1 ? '<div class="seg dark" role="group" aria-label="Choose a view">' + a.views.map(function (v, i) {
+      return '<button type="button" data-sx="' + i + '" aria-pressed="' + (i ? "false" : "true") + '"' + (i ? "" : ' class="on"') + ">" + esc(v.k) + "</button>";
+    }).join("") + "</div>" : "";
+  }
+  /* a waterfall: the top line, each cost stepping down from it, the subtotals and the end left over */
+  function aStairs(d, a) {
+    var panes = a.views.map(function (v, vi) {
+      var top = v.rows[0].v, lvl = 0;
+      var rows = v.rows.map(function (r, i) {
+        var l, w;
+        if (r.k === "minus") { l = lvl - r.v; w = r.v; lvl = l; } else { l = 0; w = r.v; lvl = r.v; }
+        return '<div class="sxr k-' + r.k + '" style="--i:' + i + '"><span class="sxl">' + esc(r.label) + '</span><span class="sxt"><i style="--l:' + (l * 100 / top).toFixed(2) + "%;--w:" + Math.max(0.6, w * 100 / top).toFixed(2) + '%"></i></span><b class="sxv">' + esc(r.show) + "</b></div>";
+      }).join("");
+      return '<div class="sxp" data-v="' + vi + '"' + (vi ? " hidden" : "") + '><div class="sxk">' + (a.views.length > 1 ? "" : esc(v.k)) + "</div>" + rows + "</div>";
+    }).join("");
+    return aHead(a.head || "See it step by step", a.title) + sxSeg(a) + '<div class="stairs">' + panes + '</div><p class="anote">' + esc(a.note) + "</p>";
+  }
+  /* plain bars, one row each; a value below zero runs left from the zero line; an optional shaded band (the normal range) */
+  function aBars(d, a) {
+    var panes = a.views.map(function (v, vi) {
+      var mx = v.max || 0, mn = 0;
+      v.rows.forEach(function (r) { mx = Math.max(mx, r.v); mn = Math.min(mn, r.v); });
+      var span = mx - mn, z = -mn * 100 / span;
+      var band = v.band ? '<span class="bxband" style="--l:' + ((v.band[0] - mn) * 100 / span).toFixed(2) + "%;--w:" + ((v.band[1] - v.band[0]) * 100 / span).toFixed(2) + '%"></span>' : "";
+      var rows = v.rows.map(function (r, i) {
+        var w = Math.max(0.6, Math.abs(r.v) * 100 / span), l = r.v < 0 ? z - w : z;
+        return '<div class="bxr t-' + (r.tone || "a") + (r.v < 0 ? " neg" : "") + '" style="--i:' + i + '"><span class="bxl">' + esc(r.label) + '</span><span class="bxt">' + band + (mn < 0 ? '<span class="bxz" style="--l:' + z.toFixed(2) + '%"></span>' : "") +
+          '<i style="--l:' + l.toFixed(2) + "%;--w:" + w.toFixed(2) + '%"></i></span><b class="bxv">' + esc(r.show) + "</b></div>";
+      }).join("");
+      return '<div class="sxp" data-v="' + vi + '"' + (vi ? " hidden" : "") + '><div class="sxk">' + (a.views.length > 1 ? "" : esc(v.k)) + (v.bandLabel ? '<span class="bxbl">' + esc(v.bandLabel) + "</span>" : "") + "</div>" + rows + "</div>";
+    }).join("");
+    return aHead(a.head || "See it", a.title) + sxSeg(a) + '<div class="bxs">' + panes + '</div><p class="anote">' + esc(a.note) + "</p>";
+  }
+
   /* one real number walking down the ladder */
   function aWalk(d, a) {
     function cr(v) { return "₹" + fmtIN(v, 0, true) + " crore"; }
@@ -732,7 +787,7 @@
     h += '<div class="chgrid' + (s.pic ? "" : " nopic") + '"><div class="cg-t"><div class="label">The big idea</div><p class="lead">' + esc(s.summary) + "</p>" +
       '<div class="btns">' + (first ? link(first.key, "Start this chapter " + ic("right"), "btn primary") : "") + watch(d.video, s.watch, "Watch this chapter") + "</div></div>" +
       (s.pic ? '<div class="cg-p">' + fig(d, s.pic, { eager: true, t: s.watch, video: d.video }) + "</div>" : "") + "</div>";
-    h += player(d, s.watch, "Watch this chapter here", s.pic, true);
+    h += soon(d) ? soonClip(d, "Watch this chapter here") : player(d, s.watch, "Watch this chapter here", s.pic, true);
     h += animBlock(n);
     h += '<div class="label">Inside this chapter · tap any one</div><div class="spread tiles">';
     var g = n.groups;
@@ -784,7 +839,7 @@
         '<div class="card"><div class="label" style="margin-top:0">In this example</div><ol class="outline spread">' + n.steps.slice(1).map(function (x, i) {
         return "<li>" + link(keys[i + 1], ic(x.icon) + "<span>" + esc(x.label) + "</span>" + (SEEN[keys[i + 1]] ? '<span class="tick">' + ic("check") + "</span>" : "") + ic("right", "chev"), "") + "</li>";
       }).join("") + "</ol>" + (c.watch != null ? '<p class="wrow">' + watch(d.video, c.watch, "Watch this example") + "</p>" : "") + "</div></div>";
-      h += player(d, c.watch, "Watch this example here", c.pic, false);
+      h += soon(d) ? soonClip(d, "Watch this example here") : player(d, c.watch, "Watch this example here", c.pic, false);
     } else if (st.t === "found") {
       var f = sp.found || {};
       h += '<div class="sgrid2' + (f.pic ? "" : " nopic") + '">' + (f.pic ? fig(d, f.pic, { eager: true, t: f.t, video: d.video }) : "") +
@@ -834,9 +889,10 @@
 
   function vRecap(n) {
     var d = n.d, first = NODES[n.flowNext], rc = recapOf(d), xw = d.extraWatch || {};
-    return vhead("Lesson " + d.number + " · Before you start", n.title, "", "mid") + (d.recapOfL2 ? sidePic(d, "recap", xw.recap) : "") +
-      '<div class="spread"><div class="challenge"><div class="k">' + (d.recapOfL2 ? "The challenge from Lesson 2" : "The challenge from Lesson 1") + '</div><p class="qq">' + esc(rc.challenge) + "</p></div>" +
-      '<div class="infer big"><b>The answer</b><p>' + esc(rc.answer) + "</p>" + (d.recapOfL2 && xw.recap != null ? '<p class="wrow">' + watch(d.video, xw.recap, "Watch the answer") + "</p>" : "") + "</div></div>" +
+    var rp = d.recapOfL2 || d.recapOfPrev;
+    return vhead("Lesson " + d.number + " · Before you start", n.title, "", "mid") + (rp ? sidePic(d, "recap", xw.recap) : "") +
+      '<div class="spread"><div class="challenge"><div class="k">The challenge from Lesson ' + recapFrom(d) + '</div><p class="qq">' + esc(rc.challenge) + "</p></div>" +
+      '<div class="infer big"><b>The answer</b><p>' + esc(rc.answer) + "</p>" + (rp && xw.recap != null ? '<p class="wrow">' + watch(d.video, xw.recap, "Watch the answer") + "</p>" : "") + "</div></div>" +
       (first ? '<div class="btns endrow">' + link(first.key, "Start Lesson " + d.number + " " + ic("right"), "btn primary") + "</div>" : "") + mini();
   }
 
@@ -861,10 +917,11 @@
 
   function vWorkbench(n) {
     var d = n.d, w = d.aiWorkbench, xw = d.extraWatch || {};
-    var pr = w.promptHi || w.promptLevel2 ? '<div class="pcards">' + promptCard(w.promptLevel2 ? "Step 1: list the claims" : "", w.prompt, w.promptHi) +
+    var pr = w.tasks ? '<div class="pcards">' + w.tasks.map(function (t) { return promptCard(t.name, t.en, t.hi); }).join("") + "</div>" :
+      w.promptHi || w.promptLevel2 ?'<div class="pcards">' + promptCard(w.promptLevel2 ? "Step 1: list the claims" : "", w.prompt, w.promptHi) +
       (w.promptLevel2 ? promptCard("Step 2 (AI level 2), in the same chat: find the filings", w.promptLevel2, w.promptLevel2Hi) : "") + "</div>" :
       '<div class="prompt" id="prompt">' + esc(w.prompt) + '<button class="copy" id="copy">Copy prompt</button></div>';
-    return vhead("Lesson " + d.number + " · Try it yourself", w.title, '<p class="muted">' + (w.promptLevel2 ? "Step 2 needs an AI tool that can browse the web." : "Use any AI tool that can read PDFs.") + "</p>", "mid") + sidePic(d, "workbench", xw.workbench) +
+    return vhead("Lesson " + d.number + " · Try it yourself", w.title, '<p class="muted">' + (w.tasks ? "Use an AI tool that can search the web; one task per new chat." : w.promptLevel2 ? "Step 2 needs an AI tool that can browse the web." : "Use any AI tool that can read PDFs.") + "</p>", "mid") + sidePic(d, "workbench", xw.workbench) +
       '<div class="spread"><ol class="steps card">' + w.steps.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("") + "</ol>" + pr +
       (w.ourResult ? '<div class="result"><b>What happened when we ran it</b><br>' + esc(w.ourResult) + "</div>" : "") +
       (d.prompts && NODES[d.id + "-prompts"] ? '<div class="btns">' + link(d.id + "-prompts", "Every prompt from the lesson " + ic("right"), "btn ghost") + "</div>" : "") +
@@ -885,7 +942,7 @@
 
   function vExercises(n) {
     var d = n.d;
-    return vhead("Lesson " + d.number + " · After the lesson", n.title, '<p class="muted">Try them on companies you follow, with the ladder and the three questions. Always open the page.</p>', "mid") + sidePic(d, "exercises", (d.extraWatch || {}).exercises) +
+    return vhead("Lesson " + d.number + " · After the lesson", n.title, '<p class="muted">' + esc(d.exercisesNote || "Try them on companies you follow, with the ladder and the three questions. Always open the page.") + "</p>", "mid") + sidePic(d, "exercises", (d.extraWatch || {}).exercises) +
       '<ol class="xlist spread">' + d.extraExercises.map(function (x) { return "<li><b>" + esc(x.title) + "</b><span>" + esc(x.task) + "</span></li>"; }).join("") + "</ol>" + mini();
   }
 
@@ -894,7 +951,7 @@
     MODULE.lessons.forEach(function (L) { var num = L.number || (DATA[L.id] && DATA[L.id].number); if (num === d.challenge.answerLesson) ans = L; });
     return vhead("Lesson " + d.number + " · After the lesson", "Your challenge", "", "mid") + sidePic(d, "challenge", xw.challenge) +
       '<div class="challenge spread"><div><div class="k">Think it through</div><p class="qq">' + esc(d.challenge.question) + "</p>" +
-      '<p style="margin:0"><span>Write your answer in the comments under the lesson on YouTube.</span> ' + ext(d.video, "Open the lesson") + "</p>" +
+      '<p style="margin:0"><span>Write your answer in the comments under the lesson on YouTube.</span> ' + (soon(d) ? '<span class="pill soon">Video coming soon</span>' : ext(d.video, "Open the lesson")) + "</p>" +
       '<p style="margin:.5em 0 0"><span>The answer comes in Lesson ' + d.challenge.answerLesson + ".</span>" + (ans && ans.ready ? " " + link(ans.id, "Go to Lesson " + d.challenge.answerLesson) : "") + "</p></div></div>" + mini();
   }
 
@@ -907,7 +964,8 @@
     var d = n.d;
     return vhead("Lesson " + d.number + " · Reference", n.title, "", "mid") +
       '<div class="seg" role="tablist"><button class="on" data-p="pc">Video chapters</button><button data-p="ps">Filings and sources</button></div>' +
-      '<div id="pc" class="panel"><ul class="chapters">' + (d.chapters || []).map(function (c) {
+      '<div id="pc" class="panel">' + (soon(d) ? '<p class="muted small"><span class="pill soon">Video coming soon</span> <span>The chapter times come with the video.</span></p>' : "") + '<ul class="chapters">' + (d.chapters || []).map(function (c) {
+        if (c.t == null) return '<li><span class="nolink">' + (c.pic ? thumbIn(d, c.pic) : "") + "<span>" + esc(c.label) + "</span></span></li>";
         return "<li>" + ext(at(d.video, c.t), (c.pic ? thumbIn(d, c.pic) : "") + "<code>" + mmss(c.t) + "</code> <span>" + esc(c.label) + "</span>", "", ' data-t="' + c.t + '"') + "</li>";
       }).join("") + "</ul></div>" +
       '<div id="ps" class="panel" hidden><ul class="src">' + d.sources.map(function (s) {
@@ -944,7 +1002,7 @@
   /* ---------- frame: trail on top, Prev / Next at the bottom ---------- */
   function frame(n) {
     var c = chain(n);
-    document.title = (n.key ? n.label + " · " : "") + "Module 1 Revision · Fundamental Analysis with AI";
+    document.title = (n.key ? n.label + " · " : "") + "Module " + MODULE.number + " Revision · Fundamental Analysis with AI";
     Array.prototype.forEach.call(document.querySelectorAll("[data-nav]"), function (a) {
       a.classList.toggle("on", a.getAttribute("data-nav") === (n.kind === "glossary" ? "glossary" : n.kind === "home" ? "home" : ""));
     });
@@ -1073,6 +1131,7 @@
       if (type === "three") wireToggle(sec, "tq", ".tq [data-v]", "v", "st-", ".tqs");
       if (type === "road") wireToggle(sec, "rd", ".rstory", "v", "st-", ".rdw");
       if (type === "ladder") wireLadder(sec);
+      if (type === "stairs" || type === "bars") wireToggle(sec, "sx", ".sxp", "v", false);
       if (type === "solved") {
         Array.prototype.forEach.call(sec.querySelectorAll("[data-co]"), function (b) {
           b.addEventListener("click", function () {
