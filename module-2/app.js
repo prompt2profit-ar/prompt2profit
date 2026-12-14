@@ -118,8 +118,8 @@
     return c.replace(/\s*\((from|method)[^)]*\)?.*$/i, "").replace(/\s+(Ltd|Limited)\b\.?/g, "").trim();
   }
   function chipCo(c) { var m = /\(([^)]{2,14})\)/.exec(c); return m && !/^(from|method)/i.test(m[1]) ? m[1] : trunc(shortCo(c), 22); }
-  function chTitle(s) { return s.chapter.replace(/^Chapter \d+\s*[:·]\s*/, ""); }
-  function chNum(s) { var m = /^Chapter (\d+)/.exec(s.chapter); return m ? +m[1] : 0; }
+  function chTitle(s) { return s.chapter.replace(/^(?:Chapter|પ્રકરણ|प्रकरण|অধ্যায়|অধ্যায়) \d+\s*[:·]\s*/, ""); }
+  function chNum(s) { var m = /^(?:Chapter|પ્રકરણ|प्रकरण|অধ্যায়|অধ্যায়) (\d+)/.exec(s.chapter); return m ? +m[1] : 0; }
   function arr(x) { return x == null ? [] : Array.isArray(x) ? x : [x]; }
   function recapOf(d) { return d.recapOfPrev || d.recapOfL2 || d.recapOfL1; }
   /* which lesson's challenge the recap answers: recapOfPrev.from, else the Module 1 fields */

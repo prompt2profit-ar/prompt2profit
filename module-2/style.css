@@ -1219,3 +1219,5 @@ html:is(:lang(gu),:lang(mr),:lang(bn)) :is(h1,h2,h3){line-height:1.28}
 /* 14 Dec 2026: the tap-size rule for plain list links had squashed the video-chapters rows; and on laptops the side picture sat behind the challenge cards */
 #app .chapters a:not([class]){display:flex;padding:6px 10px 6px 6px;margin:0}
 @media(min-width:760px){.xpic + .spread:has(> .challenge),.xpic + .challenge{display:flow-root}}
+/* 14 Dec 2026: lessons with many parts: on phones the dots give way, never the Back button */
+@media(max-width:700px){.crumbs .wrap{grid-template-columns:auto minmax(0,1fr)}.parts{justify-content:flex-end;min-width:0;gap:0}.parts .pd{flex:0 1 18px;width:auto;min-width:0}}

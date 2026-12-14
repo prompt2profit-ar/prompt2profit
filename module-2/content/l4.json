@@ -824,7 +824,7 @@
      "company": "PG Electroplast Limited",
      "pic": "pic14",
      "question": "PG Electroplast makes ACs and washing machines for big brands. Why did its costs rise in FY26, in its own words?",
-     "found": "It buys the parts itself, which is why materials take about ₹82 of every ₹100 of sales. In its FY26 earnings call (concall) on 28 May 2026, the company said the room AC industry fell about 15%, copper, aluminium and plastics got costlier, and it could not fully pass the higher costs on to its customers. Its other expenses rose from about ₹159 crore in FY25 to about ₹249 crore in FY26: from about 3.3 to 4.7 per ₹100 of sales.",
+     "found": "It buys the parts itself, which is why materials take about ₹82 of every ₹100 of sales. In its FY26 earnings call (concall) on 28 May 2026, the company said the room AC industry fell about 15%, copper, aluminium and plastics got costlier, and it could not fully pass the higher costs on to its customers. Its other expenses rose from about ₹159.5 crore in FY25 to about ₹249 crore in FY26: from about 3.3 to 4.7 per ₹100 of sales.",
      "numbers": [
       {
        "label": "Materials per ₹100 of sales",
@@ -1169,7 +1169,7 @@
        "label": "GE Vernova T&D: EBITDA per ₹100",
        "value": "19.1 → 27.1",
        "period": "FY25 → FY26",
-       "source": "L04 Number Checks (derived from the FY26 results)"
+       "source": "Worked out from the company's FY26 results"
       },
       {
        "label": "PG Electroplast: sales and profit",
@@ -1331,7 +1331,7 @@
       ]
      }
     ],
-    "note": "GE Vernova T&D India and PG Electroplast from their FY26 results (L04 Number Checks); Asian Paints from its FY26 consolidated P&L. Raju is an illustration."
+    "note": "GE Vernova T&D India and PG Electroplast from their FY26 results; Asian Paints from its FY26 consolidated P&L. Raju is an illustration."
    },
    "watch": 1118
   },
@@ -1421,7 +1421,7 @@
     {
      "company": "Neogen Chemicals Limited",
      "question": "Sales grew about 11% in FY26. Where did the profit go?",
-     "found": "Finance cost rose from about ₹49 crore in FY25 to about ₹75 crore in FY26, about 55% up. Profit fell from about ₹35 crore to ₹29 crore, about 18% less. Most of the benefit of higher sales went into interest and higher expenses.",
+     "found": "Finance cost rose from about ₹49 crore in FY25 to about ₹75 crore in FY26, about 55% up. Profit fell from about ₹35 crore to ₹29 crore, about 17.5% less. Most of the benefit of higher sales went into interest and higher expenses.",
      "numbers": [
       {
        "label": "Finance cost",
