@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://prompt2profit.apurvraj.com/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://prompt2profit.apurvraj.com/"/>
     <xhtml:link rel="alternate" hreflang="hi-Latn" href="https://prompt2profit.apurvraj.com/?lang=hl"/>
     <xhtml:link rel="alternate" hreflang="gu" href="https://prompt2profit.apurvraj.com/?lang=gu"/>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://prompt2profit.apurvraj.com/module-1/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://prompt2profit.apurvraj.com/module-1/"/>
     <xhtml:link rel="alternate" hreflang="hi-Latn" href="https://prompt2profit.apurvraj.com/module-1/?lang=hl"/>
     <xhtml:link rel="alternate" hreflang="gu" href="https://prompt2profit.apurvraj.com/module-1/?lang=gu"/>
@@ -41,5 +41,13 @@
   <url>
     <loc>https://prompt2profit.apurvraj.com/module-1/l3/</loc>
     <lastmod>2026-12-07</lastmod>
+  </url>
+  <url>
+    <loc>https://prompt2profit.apurvraj.com/module-2/</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
+    <loc>https://prompt2profit.apurvraj.com/module-2/l4/</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
 </urlset>
