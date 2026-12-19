@@ -1,0 +1,2845 @@
+{
+ "id": "l5",
+ "number": 5,
+ "module": 2,
+ "title": "Balance sheet, line by line",
+ "video": "https://youtu.be/iKgluHZGsRg",
+ "duration": 2282,
+ "hook": "A ₹60 lakh flat on a ₹40 lakh home loan: how much of it is yours? Only ₹20 lakh. A company with ₹1 lakh crore of assets raises the same question: whose money paid for them?",
+ "bigIdea": "The balance sheet is a photo of one day: what the company has, and whose money paid for it. Read it per ₹100, one question per line, and compare like with like.",
+ "rule": {
+  "en": "Whatever a company has, someone's money paid for it.",
+  "hi": "Jo bhi hai, kisi ke paise se hai."
+ },
+ "recapOfPrev": {
+  "from": 4,
+  "challenge": "Find Asian Paints' borrowings (loans), and the value of its factories and machines, on 31 March 2026. Hint: they are not in the P&L, because the P&L is a film of one year.",
+  "answer": "Borrowings about ₹2,293 crore (non-current ₹1,247 crore + current ₹1,046 crore), and property, plant and equipment about ₹7,146 crore. Neither is in the P&L: both are on another page, the balance sheet (Asian Paints Integrated Annual Report 2025-26, consolidated balance sheet, report p. 460-461). This lesson opens that page in full."
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "chapter": "Your Home on a Loan",
+   "summary": "You buy a ₹60 lakh flat: ₹40 lakh from a home loan, ₹20 lakh from your savings. How much of the flat is yours? Only ₹20 lakh. Now a headline says a company has ₹1 lakh crore of assets. Sounds strong, but the same question applies: how much of it is the owners' own money, and how much belongs to banks, suppliers and customers? The balance sheet answers that.",
+   "concepts": [
+    {
+     "term": "Owners",
+     "full": "Owners = shareholders",
+     "plain": "Every investor who buys a share is a small owner of the company. The balance sheet shows how much of what the company has is the owners' own money, and how much is other people's.",
+     "hi": "Owners, yaani shareholders: share khareedne wala har investor, company ka chhota sa owner hai.",
+     "formula": "",
+     "pic": "pic01b",
+     "watch": 40
+    }
+   ],
+   "notes": [
+    "The flat and its numbers are an illustration, not a real deal.",
+    "Every company in this lesson is only an example. Nothing here is a recommendation."
+   ],
+   "pic": "pic01",
+   "thumb": "pic01",
+   "notesPic": "cut17",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Your flat: how much is yours?",
+    "views": [
+     {
+      "k": "The flat (₹ lakh)",
+      "rows": [
+       {
+        "label": "Flat",
+        "v": 60,
+        "show": "₹60 lakh"
+       },
+       {
+        "label": "Home loan (the bank's money)",
+        "v": 40,
+        "show": "₹40 lakh",
+        "tone": "c"
+       },
+       {
+        "label": "Your own savings",
+        "v": 20,
+        "show": "₹20 lakh",
+        "tone": "b"
+       }
+      ]
+     }
+    ],
+    "note": "Illustration from the lesson. You live in the whole flat, but ₹40 lakh of it is still the bank's money."
+   },
+   "cases": [],
+   "watch": 0
+  },
+  {
+   "id": "s2",
+   "chapter": "Chapter 1 · A Film and a Photo",
+   "summary": "The P&L is like a film: it shows what happened over a whole year, sales, expenses and the profit left. The balance sheet is like a photo: on one day, such as 31 March 2026, what the company had and whose money paid for it. A company can show a profit every year (a good film) while its loan quietly grows (seen only in the photo). That is why an investor reads both.",
+   "concepts": [
+    {
+     "term": "Balance sheet",
+     "full": "Balance sheet: a photo of one day",
+     "plain": "What the company has on one date, and whose money paid for it. The P&L covers a year; the balance sheet is one day.",
+     "hi": "Balance sheet ek photo jaisi hai. Woh batati hai ki ek din, jaise 31 March 2026 ko, company ke paas kya tha, aur woh kiske paise se aaya tha.",
+     "formula": "",
+     "pic": "cut57",
+     "watch": 183
+    },
+    {
+     "term": "As at / for the year ended",
+     "full": "'As at 31st March' · 'for the year ended'",
+     "plain": "Every balance sheet carries a date at the top: 'as at 31st March'. The P&L says 'for the year ended'. The photo is of that one day; from the next day, it starts to change.",
+     "hi": "Har balance sheet ke upar ek date likhi hoti hai: 'as at 31st March'. P&L par likha hota hai 'for the year ended'.",
+     "formula": "",
+     "pic": "cut03",
+     "watch": 214
+    }
+   ],
+   "notes": [
+    "A profit every year can sit beside a loan that grows every year. The P&L will not show the loan; the balance sheet will."
+   ],
+   "pic": "cut56",
+   "thumb": "cut57",
+   "notesPic": "cut03",
+   "cases": [],
+   "watch": 170
+  },
+  {
+   "id": "s3",
+   "chapter": "Chapter 2 · Owns, Owes, Keeps",
+   "summary": "The flat again: you have a ₹60 lakh flat (assets), you owe ₹40 lakh of loan (liabilities), and ₹20 lakh is your own (equity). 60 = 40 + 20. Every company follows the same formula: assets = liabilities + equity. The two sides are always equal, because every rupee is written in two places: where it went and where it came from. Today's rule: whatever a company has, someone's money paid for it: owners, lenders, suppliers or customers.",
+   "concepts": [
+    {
+     "term": "Assets, liabilities, equity",
+     "full": "What it has · what it owes · what is the owners' own",
+     "plain": "Assets: what the company has. Liabilities: what it has to give to others. Equity: what is the owners' own. The flat: ₹60 lakh = ₹40 lakh + ₹20 lakh.",
+     "hi": "Company par bhi yahi formula lagta hai: assets = liabilities plus equity.",
+     "formula": "Assets = liabilities + equity",
+     "pic": "cut17",
+     "watch": 257
+    },
+    {
+     "term": "Double-entry bookkeeping",
+     "full": "Double-entry bookkeeping",
+     "plain": "Every rupee is written in two places: where the money went (the ₹60 lakh flat) and where it came from (₹40 lakh loan + ₹20 lakh savings). That is why both sides are always equal. The method was first printed in Venice in 1494, in a book by Luca Pacioli; about 530 years later every balance sheet still works this way.",
+     "hi": "Is tareeke ko double-entry bookkeeping kehte hain.",
+     "formula": "",
+     "pic": "pho16",
+     "watch": 298
+    },
+    {
+     "term": "The rule",
+     "full": "Jo bhi hai, kisi ke paise se hai",
+     "plain": "Whatever a company has, someone's money paid for it. That money comes mainly from four places: owners, lenders (banks and others who give loans), suppliers whose bills are still to be paid, and customers who paid in advance.",
+     "hi": "Toh aaj ke lesson ka rule likh lijiye. Jo bhi hai, kisi ke paise se hai.",
+     "formula": "",
+     "pic": "",
+     "watch": 315
+    }
+   ],
+   "notes": [
+    "Pehli baar mein yeh formula thoda naya lagega: keep your flat in mind, it is the same formula.",
+    "Pacioli described the merchants' existing method; he did not invent it."
+   ],
+   "pic": "pic01b",
+   "thumb": "pho16",
+   "notesPic": "cut02a",
+   "anim": {
+    "type": "stairs",
+    "head": "See it step by step",
+    "title": "60 = 40 + 20",
+    "views": [
+     {
+      "k": "Your flat (₹ lakh)",
+      "rows": [
+       {
+        "label": "Assets: the flat",
+        "v": 60,
+        "show": "₹60 lakh",
+        "k": "top"
+       },
+       {
+        "label": "Liabilities: the home loan",
+        "v": 40,
+        "show": "−₹40 lakh",
+        "k": "minus"
+       },
+       {
+        "label": "Equity: your own",
+        "v": 20,
+        "show": "₹20 lakh",
+        "k": "end"
+       }
+      ]
+     }
+    ],
+    "note": "Illustration from the lesson: assets = liabilities + equity, for a flat and for any company."
+   },
+   "cases": [],
+   "watch": 226
+  },
+  {
+   "id": "s4",
+   "chapter": "Chapter 3 · Find the Right Page",
+   "summary": "The balance sheet sits where the P&L does: on BSE and NSE (Bombay Stock Exchange and National Stock Exchange) and on the company's website, and in full, with every line's detail, in the annual report. The page has two halves: assets on top (what it has), equity and liabilities below (whose money). Both totals end on the same number: for Asian Paints on 31 March 2026, about ₹34,500 crore on each side. Each half splits into non-current and current.",
+   "concepts": [
+    {
+     "term": "Non-current and current",
+     "full": "Non-current (beyond 12 months) · current (within 12 months)",
+     "plain": "Non-current assets work for more than 12 months, like factories and machines. Current assets turn into money within 12 months, like stock and money due from customers. On the other side: a long loan is non-current; suppliers' bills are current.",
+     "hi": "Assets mein non-current yaani jo 12 mahine se zyada kaam aayega, jaise factory aur machines.",
+     "formula": "",
+     "pic": "",
+     "watch": 391
+    },
+    {
+     "term": "Three checks",
+     "full": "Unit · note · consolidated",
+     "plain": "The same three checks as the P&L in Lesson 4. The unit: crore, lakh or million. The note number beside each line: the note holds that line's full detail. And the consolidated balance sheet: the company together with its subsidiaries, the companies it controls. Like a joint family, whose whole house is counted together.",
+     "hi": "Jaise joint family mein poore ghar ka hisaab ek saath hota hai.",
+     "formula": "",
+     "pic": "pic58",
+     "watch": 434
+    }
+   ],
+   "cases": [
+    {
+     "company": "Asian Paints Limited: the page itself",
+     "pic": "pho23",
+     "question": "Where is the balance sheet, and how do you know both sides match?",
+     "found": "In the Integrated Annual Report 2025-26, the Consolidated Balance Sheet is on report p. 460-461. Total assets and total equity and liabilities are both ₹34,534.49 crore on 31 March 2026.",
+     "numbers": [
+      {
+       "label": "Total assets = total equity and liabilities",
+       "value": "₹34,534.49 crore",
+       "period": "31 March 2026",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Balance Sheet, report p. 460-461"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Assets side of the consolidated balance sheet, as at 31 March 2026, ₹ crore; total assets 34,534.49.",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Balance Sheet, report p. 460-461",
+       "img": "img/l5/scr02.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "caption": "'Consolidated Balance Sheet, as at 31st March 2026' (₹ in crores).",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Balance Sheet, report p. 460-461",
+       "img": "img/l5/scr03.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "Before any number: check the date, the unit, the note, and that it is the consolidated page.",
+     "watch": 380
+    }
+   ],
+   "notes": [
+    "Lesson 3 showed where to find the annual report."
+   ],
+   "pic": "scr01",
+   "thumb": "scr03",
+   "notesPic": "pho23",
+   "watch": 344
+  },
+  {
+   "id": "s5",
+   "chapter": "Chapter 4 · A Normal Photo: Asian Paints",
+   "summary": "Asian Paints, the base case from Lesson 4: a photo with nothing odd in it, to compare others with. ₹34,500 crore says little, so make the total assets exactly ₹100 (a common-size statement). What it has: about 21 in factories and machines, 6 in rented space (right-of-use assets), 5 in plant being built (CWIP), 17 in stock, 13 due from dealers and 29 in cash, deposits and investments. Whose money: about 64 the owners', 11 suppliers', 7 bank loans, 5 leases. Mostly the owners' own money, and more cash than loans: net cash.",
+   "concepts": [
+    {
+     "term": "Common-size statement",
+     "full": "Common-size statement: every line per ₹100",
+     "plain": "Make the total ₹100 and read every line as rupees out of 100. Big numbers become easy to compare, across companies and years.",
+     "hi": "Maan lijiye, company ke saare assets mila kar sirf 100 rupaye ke hain. Is trick ko common-size statement kehte hain.",
+     "formula": "Line ÷ total assets × 100",
+     "pic": "",
+     "watch": 470
+    },
+    {
+     "term": "Net cash",
+     "full": "Net cash",
+     "plain": "When cash and investments are more than the loans: take the loans away and cash is still left. Asian Paints on 31 March 2026: loans about ₹2,293 crore, cash, deposits and investments about ₹9,918 crore.",
+     "hi": "Ise net cash kehte hain: loan ghata kar bhi cash bach jaata hai. Yeh baat aage bahut kaam aayegi.",
+     "formula": "Net cash = cash and investments − borrowings (when above zero)",
+     "pic": "cut09a",
+     "watch": 543
+    }
+   ],
+   "cases": [
+    {
+     "company": "Asian Paints Limited",
+     "pic": "pho25",
+     "question": "Per ₹100 of assets, what does Asian Paints have, and whose money paid for it?",
+     "found": "Has: about 21 in property, plant and equipment, 6 right-of-use, 5 capital work-in-progress, 17 inventories, 13 trade receivables, 29 cash, bank deposits and investments, 9 other. Paid by: about 64 the owners (including about 2 of other owners in subsidiaries), 11 suppliers, 7 loans, 5 leases, under 1 customer advances, about 13 other bills and provisions.",
+     "numbers": [
+      {
+       "label": "Total assets",
+       "value": "₹34,534.49 crore",
+       "period": "31 March 2026",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Balance Sheet, report p. 460-461"
+      },
+      {
+       "label": "Cash, bank balances, investments and deposits over 12 months",
+       "value": "₹9,917.98 crore (about 29 per ₹100)",
+       "period": "31 March 2026",
+       "source": "Derived from Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Balance Sheet, report p. 460-461; Notes 5, 8, 9A, 9B"
+      },
+      {
+       "label": "Total equity",
+       "value": "₹22,014.98 crore (about 64 per ₹100)",
+       "period": "31 March 2026",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Balance Sheet, report p. 460-461"
+      },
+      {
+       "label": "Borrowings",
+       "value": "₹2,293.26 crore (about 7 per ₹100)",
+       "period": "31 March 2026",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Balance Sheet, report p. 460-461; Note 16"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "The assets side, 31 March 2026: PPE 7,146.23, right-of-use 2,018.77, CWIP 1,848.67, inventories 5,743.69, total 34,534.49 (₹ crore).",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Balance Sheet, report p. 460-461",
+       "img": "img/l5/scr02.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "A normal photo: mostly the owners' own money, a little loan, and more cash and investments than loans.",
+     "watch": 451
+    }
+   ],
+   "notes": [
+    "This photo travels with the whole lesson: every line, Asian Paints first, then a company with a very different photo, then one question for you."
+   ],
+   "pic": "pho25",
+   "thumb": "pho25",
+   "notesPic": "cut09a",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Asian Paints, per ₹100 of assets, 31 March 2026",
+    "views": [
+     {
+      "k": "What it has",
+      "rows": [
+       {
+        "label": "Factories and machines (PPE)",
+        "v": 21,
+        "show": "21"
+       },
+       {
+        "label": "Rented space (right-of-use)",
+        "v": 6,
+        "show": "6"
+       },
+       {
+        "label": "Plant being built (CWIP)",
+        "v": 5,
+        "show": "5"
+       },
+       {
+        "label": "Stock (inventories)",
+        "v": 17,
+        "show": "17"
+       },
+       {
+        "label": "Due from dealers (receivables)",
+        "v": 13,
+        "show": "13"
+       },
+       {
+        "label": "Cash, deposits and investments",
+        "v": 29,
+        "show": "29",
+        "tone": "b"
+       },
+       {
+        "label": "Other",
+        "v": 9,
+        "show": "9"
+       }
+      ]
+     },
+     {
+      "k": "Whose money",
+      "rows": [
+       {
+        "label": "Owners (incl. 2 of other owners in subsidiaries)",
+        "v": 64,
+        "show": "64",
+        "tone": "b"
+       },
+       {
+        "label": "Suppliers (trade payables)",
+        "v": 11,
+        "show": "11"
+       },
+       {
+        "label": "Bank loans (borrowings)",
+        "v": 7,
+        "show": "7"
+       },
+       {
+        "label": "Leases (rent still to pay)",
+        "v": 5,
+        "show": "5"
+       },
+       {
+        "label": "Customer advances",
+        "v": 0.3,
+        "show": "under 1"
+       },
+       {
+        "label": "Other bills and provisions",
+        "v": 13,
+        "show": "13"
+       }
+      ]
+     }
+    ],
+    "note": "Rounded, from Asian Paints' consolidated balance sheet, 31 March 2026 (report p. 460-461). Tap 'Whose money' for the other side."
+   },
+   "watch": 446
+  },
+  {
+   "id": "s6",
+   "chapter": "Chapter 5 · Factories and Machines (PPE)",
+   "summary": "Property, plant and equipment (PPE): land, buildings, factories and machines. Raju's ₹3 lakh auto is his PPE; it runs 6 years, so ₹50,000 of its cost is counted each year (depreciation), and its book value goes ₹3 lakh → ₹2.5 lakh → ₹2 lakh. The job of an asset is to bring sales: Asian Paints made about ₹5 of sales for every ₹1 of PPE in FY26, UltraTech Cement about ₹1.1, Infosys about ₹14. Nothing wrong in any of them: it is the business's DNA.",
+   "concepts": [
+    {
+     "term": "PPE",
+     "full": "Property, plant and equipment",
+     "plain": "Land, buildings, factories and machines, shown after depreciation. Raju's auto is his PPE.",
+     "hi": "Pehli line: property, plant and equipment. Short mein PPE. Yaani zameen, building, factory aur machines.",
+     "formula": "",
+     "pic": "pic21",
+     "watch": 575
+    },
+    {
+     "term": "Book value",
+     "full": "Book value (not the selling price)",
+     "plain": "The value written in the books after depreciation. Raju's auto: ₹3 lakh new, ₹2.5 lakh after one year, ₹2 lakh after two. It is not what the auto would sell for.",
+     "hi": "Yeh bechne ka price nahi. Yeh hisaab mein likhi value hai, jise book value kehte hain.",
+     "formula": "₹3 lakh − ₹50,000 a year",
+     "pic": "",
+     "watch": 607
+    },
+    {
+     "term": "Fixed asset turnover",
+     "full": "Fixed asset turnover: sales per ₹1 of PPE",
+     "plain": "Sales in the year divided by PPE. Asian Paints FY26: ₹35,583.54 crore ÷ ₹7,146.23 crore = about ₹5 of sales for every ₹1 of factories and machines.",
+     "hi": "Is number ko fixed asset turnover kehte hain. Yaad rakhiye: asset ka kaam hai sales laana.",
+     "formula": "Fixed asset turnover = sales ÷ PPE",
+     "pic": "",
+     "watch": 633
+    }
+   ],
+   "cases": [
+    {
+     "company": "UltraTech Cement Limited",
+     "pic": "pho07",
+     "question": "Cement needs huge plants. How much sales does each ₹1 of UltraTech's plant bring?",
+     "found": "FY26 revenue about ₹88,512 crore on PPE of about ₹80,283 crore on 31 March 2026: about ₹1.1 of sales for every ₹1 of factories and machines.",
+     "numbers": [
+      {
+       "label": "Revenue from operations",
+       "value": "₹88,511.53 crore",
+       "period": "FY26",
+       "source": "UltraTech Cement Ltd, Q4 FY26 results, p. 9-10"
+      },
+      {
+       "label": "Property, plant and equipment",
+       "value": "₹80,283.38 crore",
+       "period": "31 March 2026",
+       "source": "UltraTech Cement Ltd, Integrated Annual Report 2025-26, consolidated balance sheet (report p. 462-463) and cash flow (report p. 466)"
+      },
+      {
+       "label": "Sales per ₹1 of PPE",
+       "value": "about 1.1",
+       "period": "FY26",
+       "source": "Derived: 88,511.53 ÷ 80,283.38"
+      }
+     ],
+     "evidence": [],
+     "inference": "Cement needs big plants; a low number here is the business's DNA, not a fault.",
+     "watch": 644
+    },
+    {
+     "company": "Infosys Limited",
+     "pic": "pho21",
+     "question": "A software company's real machine is its people. How much sales per ₹1 of PPE?",
+     "found": "FY26 revenue about ₹1,78,650 crore on PPE of about ₹12,651 crore: about ₹14 of sales for every ₹1 of factories and machines.",
+     "numbers": [
+      {
+       "label": "Revenue",
+       "value": "₹1,78,650 crore",
+       "period": "FY26",
+       "source": "Infosys Ltd, Q4 FY26 results, consolidated, p. 28"
+      },
+      {
+       "label": "Property, plant and equipment",
+       "value": "₹12,651 crore",
+       "period": "31 March 2026",
+       "source": "Infosys Ltd, Q4 FY26 results, consolidated, p. 28"
+      },
+      {
+       "label": "Sales per ₹1 of PPE",
+       "value": "about 14.1",
+       "period": "FY26",
+       "source": "Derived: 1,78,650 ÷ 12,651"
+      }
+     ],
+     "evidence": [],
+     "inference": "Compare a company with others in the same kind of business.",
+     "watch": 659
+    }
+   ],
+   "notes": [
+    "The question for PPE: how much sales does each ₹1 of plant bring, and is that number rising or falling year by year?",
+    "How much profit an asset makes comes later in the course: Lesson 18, ROE, ROCE and incremental returns."
+   ],
+   "pic": "pic21",
+   "thumb": "pho07",
+   "notesPic": "pho21",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Sales from each ₹1 of factories and machines, FY26",
+    "views": [
+     {
+      "k": "Sales per ₹1 of PPE",
+      "rows": [
+       {
+        "label": "UltraTech Cement",
+        "v": 1.1,
+        "show": "₹1.1"
+       },
+       {
+        "label": "Asian Paints",
+        "v": 5.0,
+        "show": "₹5.0",
+        "tone": "b"
+       },
+       {
+        "label": "Infosys",
+        "v": 14.1,
+        "show": "₹14.1"
+       }
+      ]
+     },
+     {
+      "k": "Raju's auto (book value)",
+      "rows": [
+       {
+        "label": "New",
+        "v": 3,
+        "show": "₹3 lakh"
+       },
+       {
+        "label": "After 1 year",
+        "v": 2.5,
+        "show": "₹2.5 lakh"
+       },
+       {
+        "label": "After 2 years",
+        "v": 2,
+        "show": "₹2 lakh"
+       }
+      ]
+     }
+    ],
+    "note": "FY26 sales ÷ PPE on 31 March 2026, from each company's filings. Raju's auto is an illustration from the lesson."
+   },
+   "watch": 569
+  },
+  {
+   "id": "s7",
+   "chapter": "Chapter 6 · Still Being Built (CWIP)",
+   "summary": "Capital work-in-progress (CWIP): plants that are paid for but not yet running, like a house whose walls are up but nobody can live in yet. Asian Paints: about ₹1,850 crore on 31 March 2026, about ₹26 being built for every ₹100 of running plant. Premier Energies (solar cells and modules): about ₹130 being built for every ₹100 running, up from about ₹26 a year earlier, and more than half of its FY26 capex came from new loans. A sign that management sees demand ahead, but not a verdict: these plants have to start bringing sales.",
+   "concepts": [
+    {
+     "term": "CWIP",
+     "full": "Capital work-in-progress",
+     "plain": "Plants being built and paid for, but not yet working. The money is spent; the sales are still to come.",
+     "hi": "Company ke woh plant, jo ban rahe hain, lekin abhi chalu nahi hue, isi line mein hote hain.",
+     "formula": "CWIP ÷ PPE × 100 = how much is being built per ₹100 running",
+     "pic": "pic05a",
+     "watch": 714
+    },
+    {
+     "term": "Capex",
+     "full": "Capital expenditure (capex)",
+     "plain": "Money spent on new plant and machinery. It came up in Lesson 3.",
+     "hi": "Ise capital expenditure, short mein capex, kehte hain.",
+     "formula": "",
+     "pic": "cut18",
+     "watch": 773
+    }
+   ],
+   "cases": [
+    {
+     "company": "Asian Paints Limited",
+     "pic": "pho25",
+     "question": "How much of Asian Paints' plant is still being built?",
+     "found": "CWIP of about ₹1,849 crore: only about 5 of every ₹100 of assets, but about 26 for every ₹100 of running plant. For a company that makes things in factories, some building is always going on.",
+     "numbers": [
+      {
+       "label": "Capital work-in-progress",
+       "value": "₹1,848.67 crore",
+       "period": "31 March 2026",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Balance Sheet, report p. 460-461"
+      },
+      {
+       "label": "CWIP per ₹100 of PPE",
+       "value": "about 26",
+       "period": "31 March 2026",
+       "source": "Derived: 1,848.67 ÷ 7,146.23"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Capital work-in-progress 1,848.67 and Property, Plant and Equipment 7,146.23, 31 March 2026, ₹ crore.",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Balance Sheet, report p. 460-461",
+       "img": "img/l5/scr05.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "About a quarter of the running plant again is being built: normal for a factory business.",
+     "watch": 722
+    },
+    {
+     "company": "Premier Energies Limited",
+     "pic": "pho20",
+     "question": "Premier is building more plant than it runs. Whose money is building it?",
+     "found": "On 31 March 2026 Premier had about ₹130 of plant being built for every ₹100 running (₹2,144 crore of CWIP against ₹1,653 crore of PPE); a year earlier it was about ₹26. In FY26 it spent about ₹3,000 crore on new plant and machinery, and about 57% of that came from new borrowing. The rest came mostly from the business's own operating cash.",
+     "numbers": [
+      {
+       "label": "CWIP per ₹100 of PPE",
+       "value": "26.5 → 130",
+       "period": "31 March 2025 → 31 March 2026",
+       "source": "Premier Energies Ltd, Annual Report 2025-26: balance sheet report p. 230, cash flow report p. 232-233"
+      },
+      {
+       "label": "CWIP · PPE",
+       "value": "₹2,144 crore · ₹1,653 crore",
+       "period": "31 March 2026 (from ₹ million)",
+       "source": "Premier Energies Ltd, Annual Report 2025-26: balance sheet report p. 230, cash flow report p. 232-233"
+      },
+      {
+       "label": "Purchases of PPE (capex)",
+       "value": "₹2,997.7 crore",
+       "period": "FY26",
+       "source": "Premier Energies Ltd, Annual Report 2025-26: balance sheet report p. 230, cash flow report p. 232-233"
+      },
+      {
+       "label": "Net new borrowing",
+       "value": "₹1,723.3 crore (about 57%)",
+       "period": "FY26",
+       "source": "Premier Energies Ltd, Annual Report 2025-26: balance sheet report p. 230, cash flow report p. 232-233; Note 29"
+      },
+      {
+       "label": "Operating cash",
+       "value": "₹1,261.1 crore",
+       "period": "FY26",
+       "source": "Premier Energies Ltd, Annual Report 2025-26: balance sheet report p. 230, cash flow report p. 232-233"
+      }
+     ],
+     "evidence": [],
+     "inference": "Not a verdict. The photo says only this: these plants must start up and bring sales in the next few years.",
+     "watch": 744
+    }
+   ],
+   "notes": [
+    "The question for CWIP: how much of the assets bring sales already, how much is still being built, and whose money is building it?"
+   ],
+   "pic": "pic05a",
+   "thumb": "pho20",
+   "notesPic": "pic05b",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Still being built, per ₹100 of running plant",
+    "views": [
+     {
+      "k": "CWIP per ₹100 of PPE",
+      "rows": [
+       {
+        "label": "Asian Paints, 31 Mar 2026",
+        "v": 26,
+        "show": "about 26"
+       },
+       {
+        "label": "Premier Energies, 31 Mar 2025",
+        "v": 26.5,
+        "show": "about 26"
+       },
+       {
+        "label": "Premier Energies, 31 Mar 2026",
+        "v": 130,
+        "show": "about 130",
+        "tone": "b"
+       }
+      ]
+     },
+     {
+      "k": "Premier's FY26 capex (₹ crore)",
+      "rows": [
+       {
+        "label": "Spent on new plant and machinery",
+        "v": 2998,
+        "show": "about 3,000"
+       },
+       {
+        "label": "From net new borrowing",
+        "v": 1723,
+        "show": "1,723 (about 57%)",
+        "tone": "c"
+       },
+       {
+        "label": "Operating cash in the year",
+        "v": 1261,
+        "show": "1,261"
+       }
+      ]
+     }
+    ],
+    "note": "From the companies' FY26 filings (Premier: annual report, converted from ₹ million)."
+   },
+   "watch": 692
+  },
+  {
+   "id": "s8",
+   "chapter": "Chapter 7 · Name and Trust: Goodwill",
+   "summary": "Buy a running shop in an old market and you pay extra above the value of its stock, for its name and its customers. When a company buys a business and pays more than the value of its things, the extra sits in the balance sheet as goodwill. Asian Paints' goodwill is small: about 0.6 of every ₹100 of assets. At HUL, goodwill and other intangible assets together were slightly more than the owners' whole equity on 31 March 2026. Tata Chemicals wrote its goodwill down from about ₹2,200 crore to about ₹500 crore.",
+   "concepts": [
+    {
+     "term": "Goodwill",
+     "full": "Goodwill",
+     "plain": "The extra a company paid, when it bought a business, above the value of that business's things: for its name and customers.",
+     "hi": "Woh extra paisa balance sheet mein goodwill bankar baithta hai.",
+     "formula": "",
+     "pic": "pic37",
+     "watch": 845
+    },
+    {
+     "term": "Intangible assets",
+     "full": "Intangible assets: value from name and rights",
+     "plain": "Things whose value comes not from a machine but from a name or a right: brands, trademarks, licences. A factory can be rebuilt tomorrow; trust that makes people ask for a brand by name takes years.",
+     "hi": "Woh trust saalon mein banta hai, aur wahi yahan value hai.",
+     "formula": "",
+     "pic": "pic38",
+     "watch": 887
+    },
+    {
+     "term": "Impairment",
+     "full": "Impairment: writing an asset down",
+     "plain": "When a company accepts that an asset, such as goodwill, is worth less than the books say, it writes the value down. The cut shows in the P&L (the film) and in the balance sheet (the photo).",
+     "hi": "Ise impairment kehte hain.",
+     "formula": "",
+     "pic": "",
+     "watch": 929
+    }
+   ],
+   "cases": [
+    {
+     "company": "Hindustan Unilever Limited (HUL)",
+     "pic": "pho15",
+     "question": "How much of HUL's photo is just name and trust?",
+     "found": "On 31 March 2026, goodwill (about ₹18,062 crore) plus other intangible assets (about ₹31,184 crore) came to about ₹49,246 crore, slightly more than the owners' whole equity of about ₹48,739 crore. That does not make HUL weak; the value lasts as long as the brands keep bringing sales.",
+     "numbers": [
+      {
+       "label": "Goodwill + other intangible assets",
+       "value": "₹18,062 + ₹31,184 = ₹49,246 crore",
+       "period": "31 March 2026",
+       "source": "Hindustan Unilever Ltd, Q4 FY26 results, consolidated statement of assets and liabilities, p. 10"
+      },
+      {
+       "label": "Equity attributable to owners",
+       "value": "₹48,739 crore",
+       "period": "31 March 2026",
+       "source": "Hindustan Unilever Ltd, Q4 FY26 results, consolidated statement of assets and liabilities, p. 10"
+      },
+      {
+       "label": "Name and trust vs owners' equity",
+       "value": "about 101%",
+       "period": "31 March 2026",
+       "source": "Derived: 49,246 ÷ 48,739"
+      }
+     ],
+     "evidence": [],
+     "inference": "Brand value is real, but it lives on sales. Know how much of the photo it is.",
+     "watch": 866
+    },
+    {
+     "company": "Tata Chemicals Limited",
+     "pic": "pho26",
+     "question": "Lesson 4 saw a goodwill write-down in Tata Chemicals' P&L. How does it look in the photo?",
+     "found": "In FY26 the P&L carried an impairment of about ₹1,837 crore on the goodwill of its American business. In the photo, goodwill fell from about ₹2,245 crore on 31 March 2025 to about ₹515 crore on 31 March 2026. The same event, in the film and in the photo.",
+     "numbers": [
+      {
+       "label": "Goodwill",
+       "value": "₹2,245 crore → ₹515 crore",
+       "period": "31 March 2025 → 31 March 2026",
+       "source": "Tata Chemicals Ltd, Annual Report 2025-26, Note 7 Goodwill, report p. 300-301"
+      },
+      {
+       "label": "Impairment in FY26",
+       "value": "₹1,837 crore",
+       "period": "FY26",
+       "source": "Tata Chemicals Ltd, Annual Report 2025-26, Note 7 Goodwill, report p. 300-301 (opening 2,245 + addition 9 − impairment 1,837 + exchange 98 = 515)"
+      }
+     ],
+     "evidence": [],
+     "inference": "If a company has written goodwill down before, ask whether the rest is safe.",
+     "watch": 918
+    }
+   ],
+   "notes": [
+    "The question: how much of the photo is just the value of name and trust, and has it ever been written down?",
+    "Asian Paints: goodwill ₹219.08 crore, about 0.6 of every ₹100 of assets."
+   ],
+   "pic": "pic06",
+   "thumb": "pic38",
+   "notesPic": "pho15",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Name and trust in the photo",
+    "views": [
+     {
+      "k": "HUL, 31 Mar 2026 (₹ crore)",
+      "rows": [
+       {
+        "label": "Goodwill + other intangible assets",
+        "v": 49246,
+        "show": "49,246",
+        "tone": "b"
+       },
+       {
+        "label": "Owners' equity",
+        "v": 48739,
+        "show": "48,739"
+       }
+      ]
+     },
+     {
+      "k": "Tata Chemicals' goodwill (₹ crore)",
+      "rows": [
+       {
+        "label": "31 Mar 2025",
+        "v": 2245,
+        "show": "2,245"
+       },
+       {
+        "label": "31 Mar 2026, after the write-down",
+        "v": 515,
+        "show": "515",
+        "tone": "c"
+       }
+      ]
+     }
+    ],
+    "note": "HUL: Q4 FY26 results (consolidated), p. 10. Tata Chemicals: Annual Report 2025-26, Note 7."
+   },
+   "watch": 820
+  },
+  {
+   "id": "s9",
+   "chapter": "Chapter 8 · Stock, Dues and Cash",
+   "summary": "Current assets. Sharma ji's shelf holds his own cloth (his inventory) and a customer's cloth (not his asset). The chai stall's udhaar notebook is money still to come: trade receivables. Count both in days, not crores: Asian Paints holds about 105 days of stock and waits about 46 days for dealers to pay. Titan keeps about 70 of every ₹100 of assets as stock (about 220 days); BEL waits about 170 days for its money. And cash: Infosys had about ₹44,000 crore of cash and investments and no borrowings line; Screener's 'Borrowings' for Infosys is all lease.",
+   "concepts": [
+    {
+     "term": "Inventory",
+     "full": "Inventory (stock)",
+     "plain": "Only what the company owns: raw material and goods for sale. A customer's cloth on Sharma ji's shelf is not his asset.",
+     "hi": "Inventory mein sirf woh aata hai, jo company ka apna hai.",
+     "formula": "",
+     "pic": "pic07",
+     "watch": 984
+    },
+    {
+     "term": "Trade receivables",
+     "full": "Trade receivables (debtors)",
+     "plain": "Money customers still owe: the chai stall's udhaar. On data sites like Screener the line has the same name, and its days show in the ratios as 'Debtor Days'.",
+     "hi": "Balance sheet mein ise trade receivables kehte hain.",
+     "formula": "",
+     "pic": "pic08b",
+     "watch": 1002
+    },
+    {
+     "term": "Inventory days and receivable days",
+     "full": "Inventory days · receivable (debtor) days",
+     "plain": "Count stock and dues in days. Asian Paints on 31 March 2026: its stock equals about 105 days of materials used (about 3.5 months); dealers' dues equal about 46 days of sales (about 1.5 months). More days, more money stuck in between.",
+     "hi": "Ise note kar lijiye: stock aur udhaar ko crore mein nahi, din mein giniye.",
+     "formula": "Inventory days = inventory ÷ cost of materials × 365 · Receivable days = receivables ÷ sales × 365",
+     "pic": "",
+     "watch": 1052
+    },
+    {
+     "term": "Debt-free",
+     "full": "Debt-free: borrowings and leases",
+     "plain": "Look for the borrowings line in the company's own balance sheet. Then check the lease line too: a lease is rent fixed for years ahead, a promise like a loan.",
+     "hi": "Toh debt-free ka check: borrowings ki line, aur lease ki line, dono.",
+     "formula": "",
+     "pic": "",
+     "watch": 1159
+    }
+   ],
+   "cases": [
+    {
+     "company": "Titan Company Limited",
+     "pic": "pho01",
+     "question": "A jewellery shop must keep gold on the shelf. How big is Titan's stock?",
+     "found": "On 31 March 2026 about ₹42,743 crore of Titan's ₹60,561 crore of assets was stock: about 71 of every ₹100. That is about 222 inventory days, more than double Asian Paints' 105.",
+     "numbers": [
+      {
+       "label": "Inventories",
+       "value": "₹42,743 crore of ₹60,561 crore (about 71 per ₹100)",
+       "period": "31 March 2026",
+       "source": "Titan Company Ltd, Annual Report 2025-26, report p. 372, Note 10"
+      },
+      {
+       "label": "Inventory days",
+       "value": "about 222",
+       "period": "31 March 2026",
+       "source": "Derived: on cost of inventories ₹70,307 crore, Titan Company Ltd, Annual Report 2025-26, report p. 372, Note 10"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Titan's inventories, as shown on Screener in the lesson (no price, no market cap).",
+       "source": "Screener.in, Titan Company, balance sheet",
+       "img": "img/l5/scn34.webp",
+       "w": 1600,
+       "h": 545
+      }
+     ],
+     "inference": "Compare a company with others doing the same kind of business.",
+     "watch": 1058
+    },
+    {
+     "company": "Bharat Electronics Limited (BEL)",
+     "pic": "pho03",
+     "question": "BEL makes radar and electronics for defence. How long does it wait for its money?",
+     "found": "Trade receivables of about ₹12,876 crore on FY26 revenue of about ₹27,610 crore: about 170 days, against about 46 at Asian Paints. The work is done and billed, but the money takes about 5.5 months to come.",
+     "numbers": [
+      {
+       "label": "Trade receivables",
+       "value": "₹12,875.76 crore",
+       "period": "31 March 2026",
+       "source": "Bharat Electronics Ltd, Annual Report 2025-26, report p. 286-287 (₹ lakh)"
+      },
+      {
+       "label": "Revenue",
+       "value": "₹27,610.11 crore",
+       "period": "FY26",
+       "source": "Bharat Electronics Ltd, Annual Report 2025-26, report p. 286-287 (₹ lakh)"
+      },
+      {
+       "label": "Receivable days",
+       "value": "about 170",
+       "period": "FY26",
+       "source": "Derived: 12,875.76 ÷ 27,610.11 × 365"
+      }
+     ],
+     "evidence": [],
+     "inference": "Long receivable days mean money stuck with customers until they pay.",
+     "watch": 1084
+    },
+    {
+     "company": "Infosys Limited",
+     "pic": "pho21",
+     "question": "Is Infosys debt-free? What does Screener's 'Borrowings' line show?",
+     "found": "Cash about ₹22,201 crore + current investments about ₹12,950 crore + non-current investments about ₹8,930 crore = about ₹44,081 crore, about 28 of every ₹100 of assets. Its own balance sheet has no borrowings line. Screener shows about ₹9,176 crore under 'Borrowings' for Infosys, but all of it is lease (₹6,016 crore + ₹3,160 crore of lease liabilities).",
+     "numbers": [
+      {
+       "label": "Cash + investments",
+       "value": "₹44,081 crore (about 28 per ₹100)",
+       "period": "31 March 2026",
+       "source": "Infosys Ltd, Q4 FY26 results, consolidated, p. 28"
+      },
+      {
+       "label": "Borrowings line in its own balance sheet",
+       "value": "none (lease liabilities only)",
+       "period": "31 March 2026",
+       "source": "Infosys Ltd, Q4 FY26 results, consolidated, p. 28"
+      },
+      {
+       "label": "Screener 'Borrowings'",
+       "value": "₹9,176 crore = lease liabilities 6,016 + 3,160",
+       "period": "March 2026",
+       "source": "Screener.in, Infosys; Infosys Ltd, Q4 FY26 results, consolidated, p. 28"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Screener's 'Borrowings' for Infosys opens up as lease liabilities (as shown in the lesson).",
+       "source": "Screener.in, Infosys, balance sheet",
+       "img": "img/l5/scn32.webp",
+       "w": 1600,
+       "h": 261
+      },
+      {
+       "caption": "Screener's 'Trade receivables' line for Asian Paints (as shown in the lesson).",
+       "source": "Screener.in, Asian Paints, balance sheet",
+       "img": "img/l5/scn30.webp",
+       "w": 1600,
+       "h": 491
+      }
+     ],
+     "inference": "Debt-free check: the borrowings line, and the lease line, both.",
+     "watch": 1110
+    }
+   ],
+   "notes": [
+    "The question: where is the money stuck, in stock or with customers, and for how many days?",
+    "Why money gets stuck, in full: Lesson 8, working capital and the cash cycle.",
+    "Halfway break in the video at this point: a good place for a cup of chai."
+   ],
+   "pic": "pic08b",
+   "thumb": "pho01",
+   "notesPic": "cut08a",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Count in days, not crores (31 March 2026)",
+    "views": [
+     {
+      "k": "Inventory days",
+      "rows": [
+       {
+        "label": "Asian Paints",
+        "v": 105,
+        "show": "about 105"
+       },
+       {
+        "label": "Titan",
+        "v": 222,
+        "show": "about 222",
+        "tone": "b"
+       }
+      ]
+     },
+     {
+      "k": "Receivable days",
+      "rows": [
+       {
+        "label": "Asian Paints",
+        "v": 46,
+        "show": "about 46"
+       },
+       {
+        "label": "BEL",
+        "v": 170,
+        "show": "about 170",
+        "tone": "b"
+       }
+      ]
+     }
+    ],
+    "note": "Year-end balance ÷ FY26 cost of materials (or sales) × 365, worked out from each company's filings."
+   },
+   "watch": 958
+  },
+  {
+   "id": "s10",
+   "chapter": "Chapter 9 · The Owners' Side: Equity",
+   "summary": "Now the bottom half: whose money. First the owners' share, equity: share capital (what owners put in for shares) and other equity (mostly profit kept in the business over the years, like household savings). Asian Paints: share capital about ₹96 crore, other equity about ₹21,300 crore. The P&L's profit lands in other equity: that is where the film meets the photo. Other owners' share in subsidiaries sits apart (non-controlling interest): about 3% at Asian Paints, about 33% at Adani Green. And Vodafone Idea's equity was below zero.",
+   "concepts": [
+    {
+     "term": "Share capital and other equity",
+     "full": "Share capital · other equity (Reserves on Screener)",
+     "plain": "Share capital: what owners paid for shares, which equals face value × number of shares. Asian Paints: ₹1 face value × about 96 crore shares = about ₹96 crore. Other equity: mostly retained earnings, the profit kept year after year instead of being paid out as dividend. Together they are the net worth.",
+     "hi": "Share capital wahi hai: face value into shares ki ginti.",
+     "formula": "Net worth = share capital + other equity",
+     "pic": "cut09a",
+     "watch": 1304
+    },
+    {
+     "term": "Retained earnings",
+     "full": "Retained earnings: profit kept in the business",
+     "plain": "Like a salary: what is left after spending goes into savings, and over the years the savings grow big. A company's other equity grows the same way, with each year's profit that is kept.",
+     "hi": "Ise retained earnings kehte hain.",
+     "formula": "",
+     "pic": "pic09b",
+     "watch": 1265
+    },
+    {
+     "term": "Where the film meets the photo",
+     "full": "The P&L's profit lands in other equity",
+     "plain": "Profit left after the P&L and not paid to owners is added to other equity in the photo each year. How the P&L, balance sheet and cash flow connect is Lesson 7.",
+     "hi": "Ise note kar lijiye: P&L ka profit, balance sheet ki other equity mein pahunchta hai.",
+     "formula": "",
+     "pic": "cut03",
+     "watch": 1334
+    },
+    {
+     "term": "Non-controlling interest",
+     "full": "Non-controlling interest (older name: minority interest)",
+     "plain": "Where subsidiaries have other owners too, their share sits in a separate line. Like Sharma ji's second shop, where his chacha owns 20%. Screener shows it as 'Non controlling int'. If you own the company's shares, your part is the line called 'owners of the company'.",
+     "hi": "Agar aapke paas company ke shares hain, toh aapka hissa sirf woh line hai, jiska naam hai 'owners of the company'.",
+     "formula": "",
+     "pic": "",
+     "watch": 1397
+    },
+    {
+     "term": "Negative net worth",
+     "full": "Negative net worth",
+     "plain": "Total equity below zero: by the books, what the company owes is more than all its assets. The flat: if its value fell to ₹35 lakh while the loan stays ₹40 lakh, your share is minus ₹5 lakh.",
+     "hi": "Isi ko negative net worth kehte hain.",
+     "formula": "",
+     "pic": "cut53",
+     "watch": 1450
+    }
+   ],
+   "cases": [
+    {
+     "company": "Asian Paints Limited",
+     "pic": "pho25",
+     "question": "How is Asian Paints' owners' share made up?",
+     "found": "Share capital ₹95.92 crore, other equity ₹21,275.67 crore: most of the owners' share was built from profit kept in the business over the years. Non-controlling interests ₹643.39 crore, about 3% of total equity.",
+     "numbers": [
+      {
+       "label": "Equity share capital",
+       "value": "₹95.92 crore (face value ₹1)",
+       "period": "31 March 2026",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Balance Sheet, report p. 460-461"
+      },
+      {
+       "label": "Other equity",
+       "value": "₹21,275.67 crore",
+       "period": "31 March 2026",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Balance Sheet, report p. 460-461"
+      },
+      {
+       "label": "Non-controlling interests",
+       "value": "₹643.39 crore (about 2.9% of total equity)",
+       "period": "31 March 2026",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Balance Sheet, report p. 460-461"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Equity Share Capital 95.92 and Other Equity 21,275.67, 31 March 2026, ₹ crore.",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Balance Sheet, report p. 460-461",
+       "img": "img/l5/scr06.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "caption": "The same lines on Screener: Equity Capital and Reserves (as shown in the lesson).",
+       "source": "Screener.in, Asian Paints, balance sheet",
+       "img": "img/l5/scn37.webp",
+       "w": 1600,
+       "h": 195
+      },
+      {
+       "caption": "Screener's 'Non controlling int' line for Asian Paints (as shown in the lesson).",
+       "source": "Screener.in, Asian Paints, balance sheet",
+       "img": "img/l5/scn33.webp",
+       "w": 1600,
+       "h": 294
+      }
+     ],
+     "inference": "Most of the owners' share is profit kept in the business, like household savings.",
+     "watch": 1296
+    },
+    {
+     "company": "Adani Green Energy Limited",
+     "pic": "pho28",
+     "question": "How much of Adani Green's equity belongs to other owners of its subsidiaries?",
+     "found": "About ₹9,914 crore of total equity of about ₹29,879 crore: about 33 of every ₹100 of equity belongs to other owners of subsidiaries, not to Adani Green's own shareholders.",
+     "numbers": [
+      {
+       "label": "Non-controlling interests",
+       "value": "₹9,914 crore of ₹29,879 crore (33%)",
+       "period": "31 March 2026",
+       "source": "Adani Green Energy Ltd, Annual Report 2025-26, consolidated balance sheet, PDF p. 253"
+      }
+     ],
+     "evidence": [],
+     "inference": "Read 'equity attributable to owners of the company': that is the shareholders' part.",
+     "watch": 1385
+    },
+    {
+     "company": "Vodafone Idea Limited",
+     "pic": "pic01",
+     "question": "What does a balance sheet with equity below zero look like?",
+     "found": "Total equity was about minus ₹35,758 crore on 31 March 2026, up from about minus ₹70,320 crore a year earlier. The change came from FY26 profit of about ₹34,552 crore, which was entirely one exceptional entry: dues to the government were reduced, and the reduction was counted as a gain of about ₹58,607 crore. Without it, FY26 had a loss of about ₹24,059 crore. Even after all this, equity is still below zero.",
+     "numbers": [
+      {
+       "label": "Total equity",
+       "value": "(₹70,320 crore) → (₹35,758 crore)",
+       "period": "31 March 2025 → 31 March 2026",
+       "source": "Vodafone Idea Ltd, Annual Report 2025-26, consolidated balance sheet report p. 252-253; Note 41"
+      },
+      {
+       "label": "FY26 profit",
+       "value": "₹34,552 crore = exceptional gain ₹58,607 crore − loss before it ₹24,059 crore",
+       "period": "FY26",
+       "source": "Vodafone Idea Ltd, Annual Report 2025-26, consolidated balance sheet report p. 252-253; Note 41"
+      }
+     ],
+     "evidence": [],
+     "inference": "Not a verdict. Just the photo: by the books, it owes more than everything it has.",
+     "watch": 1408
+    }
+   ],
+   "notes": [
+    "The question: is equity growing from profit, or from new money from outside? And how much of it is really the owners' line?"
+   ],
+   "pic": "pic09b",
+   "thumb": "cut09a",
+   "notesPic": "pic58",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "The owners' side (31 March 2026)",
+    "views": [
+     {
+      "k": "Asian Paints (₹ crore)",
+      "rows": [
+       {
+        "label": "Share capital",
+        "v": 95.92,
+        "show": "96"
+       },
+       {
+        "label": "Other equity (profit kept)",
+        "v": 21275.67,
+        "show": "21,276",
+        "tone": "b"
+       },
+       {
+        "label": "Non-controlling interests",
+        "v": 643.39,
+        "show": "643 (about 3%)"
+       }
+      ]
+     },
+     {
+      "k": "Vodafone Idea, total equity (₹ crore)",
+      "rows": [
+       {
+        "label": "31 Mar 2025",
+        "v": -70320,
+        "show": "(70,320)",
+        "tone": "neg"
+       },
+       {
+        "label": "31 Mar 2026",
+        "v": -35758,
+        "show": "(35,758)",
+        "tone": "neg"
+       }
+      ]
+     }
+    ],
+    "note": "From each company's consolidated balance sheet. Vodafone Idea's FY26 profit came entirely from one exceptional entry (Note 41)."
+   },
+   "watch": 1218
+  },
+  {
+   "id": "s11",
+   "chapter": "Chapter 10 · Lenders and Leases",
+   "summary": "Other people's money, second source: lenders. A loan is not bad, but its interest is due every month. Compare loans with the owners' money: your flat has ₹2 of loan for every ₹1 of your own; Asian Paints had only about 11 paise of loan per ₹1 of owners' money; Adani Green about ₹5, with FY26 interest about half its sales. Leases show up twice: a right-of-use asset and a lease liability. IndiGo: about 38 of every ₹100 of assets are right-of-use, and lease liabilities were about ₹11 per ₹1 of equity.",
+   "concepts": [
+    {
+     "term": "Debt to equity",
+     "full": "Debt to equity: loan per ₹1 of owners' money",
+     "plain": "Borrowings ÷ owners' equity. Your flat: ₹40 lakh ÷ ₹20 lakh = 2. Asian Paints: ₹2,293 crore ÷ ₹21,372 crore = about 0.11.",
+     "hi": "Ise debt to equity kehte hain.",
+     "formula": "Debt to equity = borrowings ÷ equity",
+     "pic": "cut31",
+     "watch": 1544
+    },
+    {
+     "term": "Right-of-use asset and lease liability",
+     "full": "Right-of-use asset · lease liability",
+     "plain": "One rent agreement written in two places: the right to use the thing (asset side) and the rent still to pay (liability side). A lease must be paid in every case, like a loan.",
+     "hi": "Yaad rakhiye: lease bhi loan jaisa hi ek wada hai. Har haal mein dena hai.",
+     "formula": "",
+     "pic": "cut11",
+     "watch": 1627
+    }
+   ],
+   "cases": [
+    {
+     "company": "Adani Green Energy Limited",
+     "pic": "pho28",
+     "question": "Solar and wind plants are often built on loans. How big is Adani Green's?",
+     "found": "Borrowings about ₹98,373 crore against owners' equity about ₹19,965 crore: about ₹5 of loan per ₹1 of owners' money. In FY26 its finance cost (loan interest) was about ₹6,484 crore, about half its revenue of about ₹12,928 crore. That is how this business is built, not a verdict, but the interest is large.",
+     "numbers": [
+      {
+       "label": "Borrowings ÷ owners' equity",
+       "value": "₹98,373 crore ÷ ₹19,965 crore = 4.9",
+       "period": "31 March 2026",
+       "source": "Adani Green Energy Ltd, Annual Report 2025-26, consolidated balance sheet, PDF p. 253"
+      },
+      {
+       "label": "Finance costs vs revenue",
+       "value": "₹6,484 crore vs ₹12,928 crore (50%)",
+       "period": "FY26",
+       "source": "Adani Green Energy Ltd, Annual Report 2025-26, consolidated balance sheet, PDF p. 253"
+      }
+     ],
+     "evidence": [],
+     "inference": "Big loans mean big interest, due whether sales come or not.",
+     "watch": 1548
+    },
+    {
+     "company": "InterGlobe Aviation Limited (IndiGo)",
+     "pic": "pho11",
+     "question": "Airlines lease many planes. How does that show in IndiGo's photo?",
+     "found": "Right-of-use assets of about ₹52,054 crore: about 38 of every ₹100 of its assets. Lease liabilities of about ₹75,943 crore against total equity of about ₹6,987 crore: about ₹11 of rent still to pay for every ₹1 of owners' money. At Asian Paints both are small: right-of-use about 6 and lease liabilities about 5 of every ₹100.",
+     "numbers": [
+      {
+       "label": "Right-of-use assets",
+       "value": "₹52,054 crore (38 per ₹100 of assets)",
+       "period": "31 March 2026",
+       "source": "InterGlobe Aviation Ltd (IndiGo), Annual Report 2025-26, report p. 242 (₹ million)"
+      },
+      {
+       "label": "Lease liabilities ÷ total equity",
+       "value": "₹75,943 crore ÷ ₹6,987 crore = 10.9",
+       "period": "31 March 2026",
+       "source": "InterGlobe Aviation Ltd (IndiGo), Annual Report 2025-26, report p. 242 (₹ million)"
+      }
+     ],
+     "evidence": [],
+     "inference": "Leases are a promise like a loan. Count them when you judge the debt.",
+     "watch": 1605
+    }
+   ],
+   "notes": [
+    "The question: whose money holds up the assets, and what is owed, to whom, by when?",
+    "When does a loan become too much? Lesson 19, debt and financial resilience."
+   ],
+   "pic": "pho11",
+   "thumb": "cut31",
+   "notesPic": "cut11",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Loan for every ₹1 of owners' money (31 March 2026)",
+    "views": [
+     {
+      "k": "Borrowings ÷ owners' equity",
+      "rows": [
+       {
+        "label": "Asian Paints",
+        "v": 0.11,
+        "show": "0.11"
+       },
+       {
+        "label": "Your flat (illustration)",
+        "v": 2,
+        "show": "2"
+       },
+       {
+        "label": "Adani Green Energy",
+        "v": 4.9,
+        "show": "4.9",
+        "tone": "b"
+       }
+      ]
+     },
+     {
+      "k": "Lease liabilities ÷ total equity",
+      "rows": [
+       {
+        "label": "IndiGo",
+        "v": 10.9,
+        "show": "10.9",
+        "tone": "b"
+       }
+      ]
+     }
+    ],
+    "note": "Derived from each company's FY26 annual report. The flat is an illustration from the lesson."
+   },
+   "watch": 1503
+  },
+  {
+   "id": "s12",
+   "chapter": "Chapter 11 · Suppliers and Customers",
+   "summary": "Third source: suppliers. The chai stall pays the milkman at month end; until then the milk came on the milkman's money (trade payables). Asian Paints: about 11 of every ₹100 of assets is suppliers' money; Dixon about 56, more than its stock and dues together. Fourth source: customers. A customer's advance to Sharma ji is not yet his: the work is still to be done. HAL had about ₹46,000 crore of cash and bank balances, but about ₹74,000 crore of customer advances. Two small lines too: provisions and deferred tax liability.",
+   "concepts": [
+    {
+     "term": "Trade payables",
+     "full": "Trade payables",
+     "plain": "Suppliers' bills not yet paid: the milkman's month-end bill.",
+     "hi": "Doodh wale ka yeh baaki bill, trade payables kehlata hai.",
+     "formula": "",
+     "pic": "pic12",
+     "watch": 1645
+    },
+    {
+     "term": "Customer advances",
+     "full": "Customer advances (contract liability)",
+     "plain": "Money customers paid before the work is delivered. When the work is delivered, the advance becomes sales, and its profit adds to equity.",
+     "hi": "Ise note kar lijiye: HAL ka bada cash, zyaadatar customers ka paisa hai, jiske badle kaam abhi dena hai.",
+     "formula": "",
+     "pic": "pic13a",
+     "watch": 1712
+    },
+    {
+     "term": "Provisions and deferred tax liability",
+     "full": "Provisions · deferred tax liability",
+     "plain": "Provisions: costs likely ahead, booked now, such as warranty. Deferred tax liability: tax already counted in the books, but paid later.",
+     "hi": "Aur deferred tax liability: woh tax, jo hisaab mein ban gaya hai, lekin bharna baad mein hai.",
+     "formula": "",
+     "pic": "",
+     "watch": 1731
+    }
+   ],
+   "cases": [
+    {
+     "company": "Dixon Technologies (India) Limited",
+     "pic": "pic20",
+     "question": "Dixon makes phones and TVs for other brands. How much of its photo is suppliers' money?",
+     "found": "Trade payables of about ₹10,722 crore: about 56 of every ₹100 of assets, against about 11 at Asian Paints. That is more than its whole stock (about ₹3,837 crore) and money due from customers (about ₹6,530 crore) put together, about ₹10,366 crore. Dixon's day-to-day work runs largely on suppliers' money.",
+     "numbers": [
+      {
+       "label": "Trade payables",
+       "value": "₹10,722.18 crore (56 per ₹100)",
+       "period": "31 March 2026",
+       "source": "Dixon Technologies (India) Ltd, Annual Report 2025-26, report p. 408-409 (₹ lakh)"
+      },
+      {
+       "label": "Inventory + trade receivables",
+       "value": "₹3,836.52 + ₹6,529.91 = ₹10,366.43 crore",
+       "period": "31 March 2026",
+       "source": "Dixon Technologies (India) Ltd, Annual Report 2025-26, report p. 408-409 (₹ lakh)"
+      }
+     ],
+     "evidence": [],
+     "inference": "Suppliers' money can run a business. Ask how long they will wait.",
+     "watch": 1655
+    },
+    {
+     "company": "Hindustan Aeronautics Limited (HAL)",
+     "pic": "pho13",
+     "question": "HAL has big cash. Whose money is it?",
+     "found": "Cash and bank balances of about ₹46,197 crore on 31 March 2026. In the same photo, advances from customers and milestone receipts of about ₹73,936 crore: about ₹1.8 for every ₹1 of total equity (about ₹41,045 crore). Most of HAL's big cash is customers' money, for work still to be delivered.",
+     "numbers": [
+      {
+       "label": "Cash + other bank balances",
+       "value": "₹3,767.66 + ₹42,429.13 = ₹46,196.79 crore",
+       "period": "31 March 2026",
+       "source": "Hindustan Aeronautics Ltd, Annual Report 2025-26, report p. 318-319, Notes 29 and 33 (₹ lakh)"
+      },
+      {
+       "label": "Advances from customers + milestone receipts",
+       "value": "₹44,689.09 + ₹29,246.84 = ₹73,935.93 crore",
+       "period": "31 March 2026",
+       "source": "Hindustan Aeronautics Ltd, Annual Report 2025-26, report p. 318-319, Notes 29 and 33 (₹ lakh)"
+      },
+      {
+       "label": "Customer advances ÷ total equity",
+       "value": "about 1.8",
+       "period": "31 March 2026",
+       "source": "Derived: 73,935.93 ÷ 41,044.60"
+      }
+     ],
+     "evidence": [],
+     "inference": "Big cash can be customers' money. Put cash beside customer advances.",
+     "watch": 1691
+    }
+   ],
+   "notes": [
+    "The question: whose money holds up the assets, and when does it have to be given back?"
+   ],
+   "pic": "pic12",
+   "thumb": "pho13",
+   "notesPic": "pic13a",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Other people's money (31 March 2026)",
+    "views": [
+     {
+      "k": "Suppliers per ₹100 of assets",
+      "rows": [
+       {
+        "label": "Asian Paints",
+        "v": 11,
+        "show": "about 11"
+       },
+       {
+        "label": "Dixon",
+        "v": 56,
+        "show": "about 56",
+        "tone": "b"
+       }
+      ]
+     },
+     {
+      "k": "HAL (₹ crore)",
+      "rows": [
+       {
+        "label": "Cash and bank balances",
+        "v": 46197,
+        "show": "46,197"
+       },
+       {
+        "label": "Customer advances + milestone receipts",
+        "v": 73936,
+        "show": "73,936",
+        "tone": "b"
+       },
+       {
+        "label": "Total equity",
+        "v": 41045,
+        "show": "41,045"
+       }
+      ]
+     }
+    ],
+    "note": "Dixon and HAL: FY26 annual reports, converted from ₹ lakh."
+   },
+   "watch": 1632
+  },
+  {
+   "id": "s13",
+   "chapter": "Chapter 12 · What Is Not in the Photo",
+   "summary": "Some things do not show in the photo at all. Contingent liabilities: claims that may come, such as tax or court cases, written in the notes, not the balance sheet. Asian Paints' notes show about ₹565 crore, and a Competition Commission of India investigation whose impact the company says it cannot estimate, so it has no number in the total. In PRISM's (OYO's parent) IPO document the whole list was about ₹700 crore, while one damages claim of about ₹3,500 crore sat outside it. Read the words, not just the total.",
+   "concepts": [
+    {
+     "term": "Contingent liabilities",
+     "full": "Contingent liabilities",
+     "plain": "Claims that may land on the company but are not certain yet, like tax cases or court cases. They are in the notes, not in the balance sheet itself.",
+     "hi": "Yeh balance sheet mein nahi, notes mein likhe hote hain.",
+     "formula": "",
+     "pic": "cut47",
+     "watch": 1772
+    },
+    {
+     "term": "Read the words",
+     "full": "Not only the total: the note's words",
+     "plain": "A note can name a case with no amount, because the company cannot estimate it. An investigation is not a verdict, and a claim is not a decision, but you should know they exist.",
+     "hi": "Dhyaan dijiye: sirf total mat padhiye, note ke words bhi padhiye.",
+     "formula": "",
+     "pic": "",
+     "watch": 1829
+    }
+   ],
+   "cases": [
+    {
+     "company": "Asian Paints Limited",
+     "pic": "pho25",
+     "question": "What sits in Asian Paints' contingent liabilities note?",
+     "found": "A total of about ₹565 crore on 31 March 2026. In the same note, the Competition Commission of India (CCI) is investigating a competitor's complaint. It is only an investigation, not a decision, and the company says it is not possible to estimate the impact, so it carries no number in the total.",
+     "numbers": [
+      {
+       "label": "Contingent liabilities, total",
+       "value": "₹564.97 crore",
+       "period": "31 March 2026",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Note 32(a) Contingent liabilities, report p. 534-535"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Note 32(a): the CCI paragraph, '...it is not possible to estimate...', shown with '-' in the amount column; total 564.97.",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Note 32(a) Contingent liabilities, report p. 534-535",
+       "img": "img/l5/scr08.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "A case with no number can still matter. Read the paragraph.",
+     "watch": 1775
+    },
+    {
+     "company": "PRISM (Oravel Stays Limited, OYO's parent): our IPO episode",
+     "pic": "cut47",
+     "question": "In PRISM's IPO document, was every claim in the contingent liabilities list?",
+     "found": "The list, as on 30 June 2026, came to about ₹700 crore. One damages claim of about ₹3,500 crore, about 5 times the whole list, was not in it; it was written elsewhere in the document. It too was only a claim, not a decision.",
+     "numbers": [
+      {
+       "label": "Contingent liabilities list",
+       "value": "₹7,106.81 million (about ₹711 crore)",
+       "period": "30 June 2026",
+       "source": "Oravel Stays Ltd (PRISM), Red Herring Prospectus dated 5 December 2026, p. 138 and p. 1088"
+      },
+      {
+       "label": "Damages suit outside the list",
+       "value": "₹35,000 million (about ₹3,500 crore), pending",
+       "period": "RHP of 5 December 2026",
+       "source": "Oravel Stays Ltd (PRISM), Red Herring Prospectus dated 5 December 2026, p. 138 and p. 1088"
+      }
+     ],
+     "evidence": [],
+     "inference": "A claim, not a verdict. But read the whole document, not just the list.",
+     "watch": 1803
+    },
+    {
+     "company": "Warren Buffett on balance sheets",
+     "pic": "pho17",
+     "question": "Do big assets mean a strong company?",
+     "found": "Not necessarily. Warren Buffett wrote: 'You only find out who is swimming naked when the tide goes out.' In good times every photo looks good; in hard times the balance sheet shows who was standing on whose money.",
+     "numbers": [
+      {
+       "label": "Source",
+       "value": "Berkshire Hathaway chairman's letter for 2001",
+       "period": "Dated 28 February 2002",
+       "source": "Berkshire Hathaway Inc., chairman's letter for 2001"
+      }
+     ],
+     "evidence": [],
+     "inference": "First see: whose money, how much sales, how much still being built.",
+     "watch": 1846
+    }
+   ],
+   "notes": [
+    "How to read the annual report's notes, in full: Lesson 9.",
+    "PRISM's suit status can change: check the latest filing."
+   ],
+   "pic": "pic16",
+   "thumb": "cut47",
+   "notesPic": "pic16",
+   "watch": 1756
+  },
+  {
+   "id": "s14",
+   "chapter": "Your Turn: AI Workbench, Three Tasks",
+   "summary": "In Lesson 4 the AI read several years of one company. Now one level up: many companies at once. Three tasks: explain Asian Paints' photo per ₹100; work out how much is still being built at five companies (NALCO, KEI, Waaree, Adani Power, Amara Raja); and find what changed at UltraTech Cement, and whose money paid for it. Then check the AI: unit, note number, consolidated, and open the page it names.",
+   "concepts": [
+    {
+     "term": "Check the AI",
+     "full": "Unit · note · consolidated · open the page",
+     "plain": "After every answer: the unit (crore, lakh or million: KEI reports in million), the note number, and that it read the consolidated statement on the right date. Then open the page it names and read one line yourself.",
+     "hi": "Ise note kar lijiye: page kholna aapka kaam hai, AI ka nahi.",
+     "formula": "",
+     "pic": "",
+     "watch": 2081
+    }
+   ],
+   "cases": [
+    {
+     "company": "Task 1: Asian Paints per ₹100",
+     "pic": "pho25",
+     "question": "Did the AI's ₹100 photo match ours?",
+     "found": "Seven of the eight lines matched. Cash, bank and investments came back as about 24 against our 29: not a mistake, a grouping difference. The AI kept bank deposits under 'other' and counted investments in associates, and it said so itself in its answer. That is why you open the page.",
+     "numbers": [
+      {
+       "label": "Cash, bank and investments per ₹100",
+       "value": "AI 23.56 · our board 28.7",
+       "period": "31 March 2026",
+       "source": "Our ChatGPT run, 17 Dec 2026; Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Balance Sheet, report p. 460-461; Note 8, report p. 495"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Our Task 1 run: the AI's per-₹100 table with pages (17 Dec 2026).",
+       "source": "Our AI run, as shown in the lesson",
+       "img": "img/l5/scr20.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "caption": "Asian Paints' Note 8: bank deposits sit under other financial assets.",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Note 8, report p. 495",
+       "img": "img/l5/scr35.webp",
+       "w": 1600,
+       "h": 918
+      }
+     ],
+     "inference": "Different groupings give different numbers. Read the AI's notes and the page.",
+     "watch": 1978
+    },
+    {
+     "company": "Task 2: five companies' CWIP",
+     "pic": "pho32",
+     "question": "Of five companies, which was building the most against its running plant?",
+     "found": "On 31 March 2026, NALCO was highest: about ₹93 being built for every ₹100 of running plant. KEI about 77, Waaree about 57, Adani Power about 52, and Amara Raja (batteries) lowest at about 42. Asian Paints, for comparison: about 26. KEI reports in ₹ million: check the unit.",
+     "numbers": [
+      {
+       "label": "CWIP per ₹100 of PPE",
+       "value": "NALCO 93.27 · KEI 76.69 · Waaree 57.49 · Adani Power 52.46 · Amara Raja 42.04",
+       "period": "31 March 2026",
+       "source": "Our ChatGPT run, 17 Dec 2026, checked against each company's consolidated filing"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Our Task 2 run: the prompt for five companies (17 Dec 2026).",
+       "source": "Our AI run, as shown in the lesson",
+       "img": "img/l5/scr21.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "caption": "KEI's balance-sheet heading: figures in ₹ million.",
+       "source": "KEI Industries Ltd, consolidated balance sheet",
+       "img": "img/l5/scr36.webp",
+       "w": 1600,
+       "h": 523
+      }
+     ],
+     "inference": "One prompt, five companies. Still check each unit and page.",
+     "watch": 2006
+    },
+    {
+     "company": "Task 3: UltraTech Cement, what changed",
+     "pic": "pho07",
+     "question": "UltraTech's assets grew. Whose money paid for it?",
+     "found": "In our run the AI could not open the annual report, so it read the NSE results filing and wrote 'not available' for the note numbers. We opened the annual report ourselves. In FY26 UltraTech spent about ₹9,678 crore on new plant and machinery, while its borrowings fell a little, from about ₹23,031 crore to about ₹22,781 crore. The new plants were built mostly with the business's own money.",
+     "numbers": [
+      {
+       "label": "Purchase of property, plant and equipment",
+       "value": "₹9,677.77 crore",
+       "period": "FY26",
+       "source": "UltraTech Cement Ltd, Integrated Annual Report 2025-26, consolidated balance sheet (report p. 462-463) and cash flow (report p. 466)"
+      },
+      {
+       "label": "Borrowings",
+       "value": "₹23,030.99 crore → ₹22,780.66 crore",
+       "period": "31 March 2025 → 31 March 2026",
+       "source": "UltraTech Cement Ltd, Integrated Annual Report 2025-26, consolidated balance sheet (report p. 462-463) and cash flow (report p. 466)"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Our Task 3 run: 'not available' beside the note numbers (17 Dec 2026).",
+       "source": "Our AI run, as shown in the lesson",
+       "img": "img/l5/scr23.webp",
+       "w": 1600,
+       "h": 900
+      },
+      {
+       "caption": "UltraTech's own cash flow: Purchase of Property, Plant and Equipment (9,677.77), ₹ crore.",
+       "source": "UltraTech Cement Ltd, Integrated Annual Report 2025-26, consolidated balance sheet (report p. 462-463) and cash flow (report p. 466)",
+       "img": "img/l5/scr23b.webp",
+       "w": 1600,
+       "h": 900
+      }
+     ],
+     "inference": "When the AI says 'not available', open the document yourself.",
+     "watch": 2086
+    }
+   ],
+   "notes": [
+    "All three prompts are on the Prompts screen and in the Prompt Book (English and Hindi).",
+    "If your AI tool can't search the web, upload the annual report PDF and use the same prompt.",
+    "Next level, in Lesson 6: the AI writes a checklist prompt for you, for any new company."
+   ],
+   "pic": "scr20",
+   "thumb": "scr20",
+   "anim": {
+    "type": "bars",
+    "head": "The answer",
+    "title": "Task 2: still being built, per ₹100 of running plant (31 March 2026)",
+    "views": [
+     {
+      "k": "CWIP per ₹100 of PPE",
+      "rows": [
+       {
+        "label": "NALCO",
+        "v": 93.27,
+        "show": "93",
+        "tone": "b"
+       },
+       {
+        "label": "KEI Industries",
+        "v": 76.69,
+        "show": "77"
+       },
+       {
+        "label": "Waaree Energies",
+        "v": 57.49,
+        "show": "57"
+       },
+       {
+        "label": "Adani Power",
+        "v": 52.46,
+        "show": "52"
+       },
+       {
+        "label": "Amara Raja",
+        "v": 42.04,
+        "show": "42"
+       },
+       {
+        "label": "Asian Paints (for comparison)",
+        "v": 26,
+        "show": "26",
+        "tone": "c"
+       }
+      ]
+     }
+    ],
+    "note": "Our ChatGPT run of 17 Dec 2026, matched in two runs; all five dated 31 March 2026, consolidated."
+   },
+   "watch": 1873
+  }
+ ],
+ "takeaways": [
+  "The P&L is a film of one year; the balance sheet is a photo of one day ('as at 31st March'). Read both.",
+  "Assets = liabilities + equity. The two sides always match, because every rupee is written twice: where it went and where it came from.",
+  "The rule: whatever a company has, someone's money paid for it: owners, lenders, suppliers or customers.",
+  "Make total assets ₹100 and read every line per ₹100. Asian Paints: about 64 of every ₹100 is the owners' own money.",
+  "PPE: how much sales each ₹1 of plant brings (UltraTech 1.1, Asian Paints 5, Infosys 14). CWIP: how much is paid for but not yet running, and whose money builds it.",
+  "Goodwill and intangibles are the value of name and trust. They last as long as the brand brings sales, and can be written down.",
+  "Count stock and dues in days, not crores. Cash: check whose money it is, beside borrowings, leases and customer advances.",
+  "Your line is 'equity attributable to owners of the company'. The P&L's profit lands in other equity. Equity can go below zero.",
+  "Contingent liabilities live in the notes, not in the photo. Read the words, not just the total.",
+  "With AI: many companies in one prompt. You check the unit, the note, consolidated, and open the page."
+ ],
+ "aiWorkbench": {
+  "title": "AI Workbench 5 (AI level 4)",
+  "steps": [
+   "Use an AI tool that can search the web, one task per new chat. If it can't search, upload the annual report PDF and use the same prompt.",
+   "Task 1, Explain this photo per ₹100 (Asian Paints): the AI finds the latest consolidated balance sheet itself and shows both sides per ₹100, with the page for every number.",
+   "Task 2, Five companies: how much is still being built? (NALCO, KEI, Waaree, Adani Power, Amara Raja): CWIP as a percentage of PPE, in one sorted table with dates, units and pages.",
+   "Task 3, What changed, and whose money? (UltraTech Cement): the three biggest changes on the assets side, and whether loans or the business's own cash paid for them.",
+   "Check every answer: the unit (crore, lakh or million), the note number, consolidated with the right date. Open the page the AI names and read one line yourself."
+  ],
+  "prompt": "Find the latest consolidated balance sheet of Asian Paints Limited (as at 31 March 2026, in its Annual Report 2025-26) yourself. Use only the company's own website, BSE or NSE.\nExplain it to a first-time investor as if the company's total assets were exactly 100 rupees:\n1. What it has: for every 100 rupees of total assets, how many rupees are in property, plant and equipment, right-of-use assets, capital work-in-progress, inventories, trade receivables, and cash + bank balances + investments (current and non-current, together). Put the rest in \"other\".\n2. Whose money paid for it: for every 100 rupees, how many rupees belong to the owners (total equity, including non-controlling interests), suppliers (trade payables), lenders (borrowings, current and non-current), lease liabilities, customer advances, and other liabilities and provisions.\n3. Show it as one table with both sides, and say in one line what kind of photo this is.\n4. For every number, give the document link, page number and the exact line name. State the unit and that you used the consolidated statement.\nIf something is not in the document, write \"not available\". No recommendation, no price talk.",
+  "tasks": [
+   {
+    "name": "Task 1 · Explain this photo, per ₹100 (Asian Paints)",
+    "en": "Find the latest consolidated balance sheet of Asian Paints Limited (as at 31 March 2026, in its Annual Report 2025-26) yourself. Use only the company's own website, BSE or NSE.\nExplain it to a first-time investor as if the company's total assets were exactly 100 rupees:\n1. What it has: for every 100 rupees of total assets, how many rupees are in property, plant and equipment, right-of-use assets, capital work-in-progress, inventories, trade receivables, and cash + bank balances + investments (current and non-current, together). Put the rest in \"other\".\n2. Whose money paid for it: for every 100 rupees, how many rupees belong to the owners (total equity, including non-controlling interests), suppliers (trade payables), lenders (borrowings, current and non-current), lease liabilities, customer advances, and other liabilities and provisions.\n3. Show it as one table with both sides, and say in one line what kind of photo this is.\n4. For every number, give the document link, page number and the exact line name. State the unit and that you used the consolidated statement.\nIf something is not in the document, write \"not available\". No recommendation, no price talk.",
+    "hi": "Asian Paints Limited ki sabse nayi consolidated balance sheet (31 March 2026 tak ki, Annual Report 2025-26 mein) khud dhoondhiye. Sirf company ki apni website, BSE ya NSE use kijiye.\nIse ek naye investor ko aise samjhaiye, jaise company ke total assets theek 100 rupaye hon:\n1. Company ke paas kya hai: total assets ke har 100 rupaye mein se kitne rupaye property, plant and equipment, right-of-use assets, capital work-in-progress, inventories, trade receivables, aur cash + bank balances + investments (current aur non-current, ek saath) mein hain. Baaki sab \"other\" mein rakhiye.\n2. Yeh kiske paise se aaya: har 100 rupaye mein se kitne rupaye owners ke (total equity, non-controlling interests ke saath), suppliers ke (trade payables), lenders ke (borrowings, current aur non-current), lease liabilities, customer advances, aur other liabilities aur provisions ke hain.\n3. Dono taraf ek hi table mein dikhaiye, aur ek line mein bataiye ki yeh kis tarah ki photo hai.\n4. Har number ke saath document ka link, page number aur line ka exact naam dijiye. Unit bataiye, aur yeh bhi ki aapne consolidated statement use kiya.\nDocument mein na ho, toh \"not available\" likhiye. Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+   },
+   {
+    "name": "Task 2 · Five companies: how much is still being built? (NALCO, KEI, Waaree, Adani Power, Amara Raja)",
+    "en": "For each of these five companies, find the latest consolidated balance sheet (as at 31 March 2026) yourself. Use only the company's own website, BSE or NSE:\nNational Aluminium Company Limited (NALCO), KEI Industries Limited, Waaree Energies Limited, Adani Power Limited, Amara Raja Energy & Mobility Limited.\n1. For each company, give capital work-in-progress (CWIP) and property, plant and equipment (PPE) on the same date.\n2. Work out CWIP as a percentage of PPE (for every 100 rupees of plant already running, how many rupees of plant are still being built).\n3. Make one table, sorted from highest to lowest, with the date, the unit the company uses, the document link and the page number for each.\nIf something is not in the documents, write \"not available\". No recommendation, no price talk.",
+    "hi": "In paanch companies mein se har ek ki sabse nayi consolidated balance sheet (31 March 2026 tak ki) khud dhoondhiye. Sirf company ki apni website, BSE ya NSE use kijiye:\nNational Aluminium Company Limited (NALCO), KEI Industries Limited, Waaree Energies Limited, Adani Power Limited, Amara Raja Energy & Mobility Limited.\n1. Har company ka capital work-in-progress (CWIP) aur property, plant and equipment (PPE), ek hi date ka, dijiye.\n2. CWIP ko PPE ke percentage mein nikaliye (chalte plant ke har 100 rupaye par, kitne rupaye ke plant abhi ban rahe hain).\n3. Ek table banaiye, sabse zyada se sabse kam ke order mein, jismein har company ki date, company ki unit, document ka link aur page number ho.\nDocuments mein na ho, toh \"not available\" likhiye. Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+   },
+   {
+    "name": "Task 3 · What changed, and whose money? (UltraTech Cement)",
+    "en": "Find UltraTech Cement Limited's consolidated balance sheet as at 31 March 2026 and as at 31 March 2025 (Annual Report 2025-26) yourself. Use only the company's own website, BSE or NSE.\n1. Compare the two columns. List the three biggest changes on the assets side, with the note number of each line and the amount of the change.\n2. Then tell me whose money paid for the growth: how much the company spent on property, plant and equipment in FY26 (from the cash flow statement), how total borrowings moved, and how much came from the business's own cash.\n3. For every number, give the document link, page number and the exact line name, and say the unit.\nIf something is not in the documents, write \"not available\". No recommendation, no price talk.",
+    "hi": "UltraTech Cement Limited ki consolidated balance sheet, 31 March 2026 aur 31 March 2025 dono ki (Annual Report 2025-26), khud dhoondhiye. Sirf company ki apni website, BSE ya NSE use kijiye.\n1. Dono column milaiye. Assets ki taraf ke teen sabse bade changes likhiye, har line ke note number aur change ke amount ke saath.\n2. Phir bataiye ki is growth ka paisa kiska tha: FY26 mein company ne property, plant and equipment par kitna kharch kiya (cash flow statement se), total borrowings kaise badle, aur kitna business ke apne cash se aaya.\n3. Har number ke saath document ka link, page number aur line ka exact naam dijiye, aur unit bhi bataiye.\nDocuments mein na ho, toh \"not available\" likhiye. Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+   }
+  ],
+  "ourResult": "Our runs, 17 Dec 2026 (ChatGPT). Task 1: the AI found Asian Paints' annual report itself and built the per-₹100 table with pages; seven of eight lines matched our board, and cash, bank and investments came back as 23.56 against our 28.7 because it grouped bank deposits under 'other' and counted investments in associates, which it said in its own answer. Task 2: all five companies dated 31 March 2026 and matched in two runs: NALCO 93.27, KEI 76.69 (₹ million), Waaree 57.49, Adani Power 52.46, Amara Raja 42.04. Task 3: the annual report would not open, so the AI used UltraTech's NSE results filing; its numbers matched (PPE purchase ₹9,677.77 crore; borrowings ₹23,030.99 crore → ₹22,780.66 crore) but the note numbers came back 'not available', so we opened the annual report ourselves. Nothing was staged."
+ },
+ "prompts": [
+  {
+   "name": "Task 1 · Explain this photo, per ₹100 (Asian Paints)",
+   "en": "Find the latest consolidated balance sheet of Asian Paints Limited (as at 31 March 2026, in its Annual Report 2025-26) yourself. Use only the company's own website, BSE or NSE.\nExplain it to a first-time investor as if the company's total assets were exactly 100 rupees:\n1. What it has: for every 100 rupees of total assets, how many rupees are in property, plant and equipment, right-of-use assets, capital work-in-progress, inventories, trade receivables, and cash + bank balances + investments (current and non-current, together). Put the rest in \"other\".\n2. Whose money paid for it: for every 100 rupees, how many rupees belong to the owners (total equity, including non-controlling interests), suppliers (trade payables), lenders (borrowings, current and non-current), lease liabilities, customer advances, and other liabilities and provisions.\n3. Show it as one table with both sides, and say in one line what kind of photo this is.\n4. For every number, give the document link, page number and the exact line name. State the unit and that you used the consolidated statement.\nIf something is not in the document, write \"not available\". No recommendation, no price talk.",
+   "hi": "Asian Paints Limited ki sabse nayi consolidated balance sheet (31 March 2026 tak ki, Annual Report 2025-26 mein) khud dhoondhiye. Sirf company ki apni website, BSE ya NSE use kijiye.\nIse ek naye investor ko aise samjhaiye, jaise company ke total assets theek 100 rupaye hon:\n1. Company ke paas kya hai: total assets ke har 100 rupaye mein se kitne rupaye property, plant and equipment, right-of-use assets, capital work-in-progress, inventories, trade receivables, aur cash + bank balances + investments (current aur non-current, ek saath) mein hain. Baaki sab \"other\" mein rakhiye.\n2. Yeh kiske paise se aaya: har 100 rupaye mein se kitne rupaye owners ke (total equity, non-controlling interests ke saath), suppliers ke (trade payables), lenders ke (borrowings, current aur non-current), lease liabilities, customer advances, aur other liabilities aur provisions ke hain.\n3. Dono taraf ek hi table mein dikhaiye, aur ek line mein bataiye ki yeh kis tarah ki photo hai.\n4. Har number ke saath document ka link, page number aur line ka exact naam dijiye. Unit bataiye, aur yeh bhi ki aapne consolidated statement use kiya.\nDocument mein na ho, toh \"not available\" likhiye. Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+  },
+  {
+   "name": "Task 2 · Five companies: how much is still being built? (NALCO, KEI, Waaree, Adani Power, Amara Raja)",
+   "en": "For each of these five companies, find the latest consolidated balance sheet (as at 31 March 2026) yourself. Use only the company's own website, BSE or NSE:\nNational Aluminium Company Limited (NALCO), KEI Industries Limited, Waaree Energies Limited, Adani Power Limited, Amara Raja Energy & Mobility Limited.\n1. For each company, give capital work-in-progress (CWIP) and property, plant and equipment (PPE) on the same date.\n2. Work out CWIP as a percentage of PPE (for every 100 rupees of plant already running, how many rupees of plant are still being built).\n3. Make one table, sorted from highest to lowest, with the date, the unit the company uses, the document link and the page number for each.\nIf something is not in the documents, write \"not available\". No recommendation, no price talk.",
+   "hi": "In paanch companies mein se har ek ki sabse nayi consolidated balance sheet (31 March 2026 tak ki) khud dhoondhiye. Sirf company ki apni website, BSE ya NSE use kijiye:\nNational Aluminium Company Limited (NALCO), KEI Industries Limited, Waaree Energies Limited, Adani Power Limited, Amara Raja Energy & Mobility Limited.\n1. Har company ka capital work-in-progress (CWIP) aur property, plant and equipment (PPE), ek hi date ka, dijiye.\n2. CWIP ko PPE ke percentage mein nikaliye (chalte plant ke har 100 rupaye par, kitne rupaye ke plant abhi ban rahe hain).\n3. Ek table banaiye, sabse zyada se sabse kam ke order mein, jismein har company ki date, company ki unit, document ka link aur page number ho.\nDocuments mein na ho, toh \"not available\" likhiye. Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+  },
+  {
+   "name": "Task 3 · What changed, and whose money? (UltraTech Cement)",
+   "en": "Find UltraTech Cement Limited's consolidated balance sheet as at 31 March 2026 and as at 31 March 2025 (Annual Report 2025-26) yourself. Use only the company's own website, BSE or NSE.\n1. Compare the two columns. List the three biggest changes on the assets side, with the note number of each line and the amount of the change.\n2. Then tell me whose money paid for the growth: how much the company spent on property, plant and equipment in FY26 (from the cash flow statement), how total borrowings moved, and how much came from the business's own cash.\n3. For every number, give the document link, page number and the exact line name, and say the unit.\nIf something is not in the documents, write \"not available\". No recommendation, no price talk.",
+   "hi": "UltraTech Cement Limited ki consolidated balance sheet, 31 March 2026 aur 31 March 2025 dono ki (Annual Report 2025-26), khud dhoondhiye. Sirf company ki apni website, BSE ya NSE use kijiye.\n1. Dono column milaiye. Assets ki taraf ke teen sabse bade changes likhiye, har line ke note number aur change ke amount ke saath.\n2. Phir bataiye ki is growth ka paisa kiska tha: FY26 mein company ne property, plant and equipment par kitna kharch kiya (cash flow statement se), total borrowings kaise badle, aur kitna business ke apne cash se aaya.\n3. Har number ke saath document ka link, page number aur line ka exact naam dijiye, aur unit bhi bataiye.\nDocuments mein na ho, toh \"not available\" likhiye. Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+  }
+ ],
+ "exercisesTitle": "Balance sheet check sheet",
+ "exercisesSub": "One question per line, for any company",
+ "exercisesNote": "Keep it beside any balance sheet you open, and go line by line.",
+ "extraExercises": [
+  {
+   "title": "Before you start",
+   "task": "Consolidated? Which date (31 March)? Which unit: crore, lakh or million? Look: Top of the page."
+  },
+  {
+   "title": "Total assets = 100",
+   "task": "How many rupees sit in each line? Both sides add to 100. Look: Work it out yourself."
+  },
+  {
+   "title": "Property, plant and equipment (PPE)",
+   "task": "How much sales do the factories and machines bring? Look: PPE note; P&L."
+  },
+  {
+   "title": "Capital work-in-progress (CWIP)",
+   "task": "For every ₹100 of running plant, how much is still being built? Look: CWIP line, PPE note."
+  },
+  {
+   "title": "Goodwill and other intangibles",
+   "task": "Where did they come from? Any write-down (impairment)? Look: Goodwill note."
+  },
+  {
+   "title": "Inventories",
+   "task": "How many days of stock? Rising or falling? Look: Inventories note."
+  },
+  {
+   "title": "Trade receivables",
+   "task": "How many days do customers take to pay? Look: Receivables note."
+  },
+  {
+   "title": "Cash, bank and investments",
+   "task": "Whose money is it? Put it beside borrowings and customer advances. Look: Cash and bank notes."
+  },
+  {
+   "title": "Equity",
+   "task": "The owners' line; any non-controlling interest; is it below zero? Look: Equity side, statement of changes in equity."
+  },
+  {
+   "title": "Borrowings and lease liabilities",
+   "task": "Loan for every ₹1 of owners' money (debt to equity). Leases too. Look: Borrowings and lease notes."
+  },
+  {
+   "title": "Trade payables and customer advances",
+   "task": "How much of the business runs on suppliers' and customers' money? Look: Liabilities side, notes."
+  },
+  {
+   "title": "Contingent liabilities",
+   "task": "Not in the photo: what claims sit in the notes? Any the company cannot estimate? Look: Contingent liabilities note."
+  }
+ ],
+ "homework": [
+  "Run AI Workbench Task 1 on any company you choose and post its ₹100 photo in the comments: what it has, and whose money paid for it.",
+  "Still being built: work out CWIP ÷ PPE for two companies in the same business. Which one is building more?",
+  "Count in days: find inventory days and receivable days. Are they rising or falling from last year?",
+  "Whose cash? Put cash beside borrowings and advances from customers. How much of the cash is really the owners'?",
+  "Not in the photo: find contingent liabilities in the notes. Is there a case the company says it cannot estimate?"
+ ],
+ "challenge": {
+  "question": "Kaynes Technology, FY26 (consolidated): a profit, yet cash from operations was about −₹600 crore. Where did the profit go? Hint: inventory and trade receivables. Comment the numbers and the page.",
+  "answerLesson": 6
+ },
+ "quiz": [
+  {
+   "q": "Your ₹60 lakh flat was bought with a ₹40 lakh home loan and ₹20 lakh of savings. In balance-sheet words, what is the ₹20 lakh?",
+   "options": [
+    "Assets",
+    "Liabilities",
+    "Equity"
+   ],
+   "answer": 2,
+   "why": "The flat is the asset (₹60 lakh), the loan the liability (₹40 lakh), and your own ₹20 lakh the equity: 60 = 40 + 20.",
+   "sec": "s3"
+  },
+  {
+   "q": "The P&L heading says 'for the year ended'. What does the balance sheet's heading say?",
+   "options": [
+    "'For the quarter ended'",
+    "'As at 31st March'",
+    "'Since incorporation'"
+   ],
+   "answer": 1,
+   "why": "The balance sheet is a photo of one day: 'as at' that date. The P&L is a film of the year.",
+   "sec": "s2"
+  },
+  {
+   "q": "Per ₹100 of Asian Paints' assets on 31 March 2026, about how much was the owners' own money?",
+   "options": [
+    "About 7",
+    "About 29",
+    "About 64"
+   ],
+   "answer": 2,
+   "why": "About 64 was equity; loans were about 7. Cash, deposits and investments (29) sit on the other side: what it has.",
+   "sec": "s5"
+  },
+  {
+   "q": "FY26: about ₹1.1 of sales from every ₹1 of factories and machines. Which company?",
+   "options": [
+    "Infosys",
+    "UltraTech Cement",
+    "Asian Paints"
+   ],
+   "answer": 1,
+   "why": "Cement needs big plants: UltraTech about 1.1. Asian Paints was about 5, Infosys about 14.",
+   "sec": "s6"
+  },
+  {
+   "q": "31 March 2026: about ₹130 of plant being built for every ₹100 running. Which company?",
+   "options": [
+    "Premier Energies",
+    "Asian Paints",
+    "NALCO"
+   ],
+   "answer": 0,
+   "why": "Premier Energies' CWIP was about 130% of its PPE (a year earlier about 26%), and about 57% of its FY26 capex came from new borrowing.",
+   "sec": "s7"
+  },
+  {
+   "q": "At which company were goodwill and other intangible assets slightly more than the owners' whole equity on 31 March 2026?",
+   "options": [
+    "Tata Chemicals",
+    "Hindustan Unilever (HUL)",
+    "Dixon"
+   ],
+   "answer": 1,
+   "why": "HUL: about ₹49,246 crore of goodwill and intangibles against about ₹48,739 crore of owners' equity.",
+   "sec": "s8"
+  },
+  {
+   "q": "A customer leaves cloth on Sharma ji's shelf to be stitched. Is it his inventory?",
+   "options": [
+    "Yes, it is on his shelf",
+    "No, inventory is only what he owns",
+    "Only after stitching"
+   ],
+   "answer": 1,
+   "why": "Inventory includes only what the business owns. The customer's cloth is not Sharma ji's asset.",
+   "sec": "s9"
+  },
+  {
+   "q": "About 170 receivable days on 31 March 2026. Which company?",
+   "options": [
+    "Asian Paints",
+    "Titan",
+    "Bharat Electronics (BEL)"
+   ],
+   "answer": 2,
+   "why": "BEL waits about 170 days (about 5.5 months) for its money; Asian Paints about 46. Titan's big number is stock: about 222 inventory days.",
+   "sec": "s9"
+  },
+  {
+   "q": "Screener shows about ₹9,176 crore under 'Borrowings' for Infosys. What is it?",
+   "options": [
+    "Bank loans",
+    "All lease liabilities",
+    "Customer advances"
+   ],
+   "answer": 1,
+   "why": "Infosys's own balance sheet has no borrowings line; the Screener figure is all lease. Debt-free check: borrowings and leases.",
+   "sec": "s9"
+  },
+  {
+   "q": "Where does the P&L's profit that is not paid out land in the balance sheet?",
+   "options": [
+    "Share capital",
+    "Other equity",
+    "Trade payables"
+   ],
+   "answer": 1,
+   "why": "Profit kept in the business adds to other equity (retained earnings) each year: where the film meets the photo.",
+   "sec": "s10"
+  },
+  {
+   "q": "Vodafone Idea's total equity on 31 March 2026 was about…",
+   "options": [
+    "Plus ₹35,758 crore",
+    "Minus ₹35,758 crore",
+    "Zero"
+   ],
+   "answer": 1,
+   "why": "Still below zero, though better than minus ₹70,320 crore a year earlier; FY26's profit came entirely from one exceptional entry.",
+   "sec": "s10"
+  },
+  {
+   "q": "About ₹5 of loan for every ₹1 of owners' money on 31 March 2026. Which company?",
+   "options": [
+    "Adani Green Energy",
+    "Asian Paints",
+    "Infosys"
+   ],
+   "answer": 0,
+   "why": "Adani Green: borrowings about ₹98,373 crore against owners' equity about ₹19,965 crore. Asian Paints: about 0.11.",
+   "sec": "s11"
+  },
+  {
+   "q": "HAL had about ₹46,000 crore of cash and bank balances. What else sat in the same photo?",
+   "options": [
+    "About ₹74,000 crore of customer advances",
+    "No liabilities at all",
+    "A big bank loan"
+   ],
+   "answer": 0,
+   "why": "Advances from customers plus milestone receipts were about ₹73,936 crore: most of the cash is customers' money for work still to deliver.",
+   "sec": "s12"
+  },
+  {
+   "q": "Where do you find contingent liabilities?",
+   "options": [
+    "In the balance sheet total",
+    "In the notes",
+    "Only in the P&L"
+   ],
+   "answer": 1,
+   "why": "They are possible claims, written in the notes. Asian Paints: about ₹565 crore, plus a CCI investigation with no number.",
+   "sec": "s13"
+  }
+ ],
+ "sources": [
+  {
+   "doc": "Asian Paints Ltd, Integrated Annual Report",
+   "period": "FY2025-26",
+   "pages": "Consolidated balance sheet, report p. 460-461; Note 8, report p. 495; Note 32(a), report p. 534-535"
+  },
+  {
+   "doc": "UltraTech Cement Ltd, Integrated Annual Report and Q4 results",
+   "period": "FY2025-26",
+   "pages": "Balance sheet report p. 462-463; cash flow report p. 466; results p. 9-10"
+  },
+  {
+   "doc": "Infosys Ltd, Q4 FY26 results",
+   "period": "Year ended 31 March 2026",
+   "pages": "Consolidated, p. 28"
+  },
+  {
+   "doc": "Premier Energies Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Balance sheet report p. 230; cash flow p. 232-233; Note 29 p. 279"
+  },
+  {
+   "doc": "Hindustan Unilever Ltd, Q4 FY26 results",
+   "period": "Year ended 31 March 2026",
+   "pages": "Consolidated statement of assets and liabilities, p. 10"
+  },
+  {
+   "doc": "Tata Chemicals Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Note 7, report p. 300-301"
+  },
+  {
+   "doc": "Titan Company Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Report p. 372, Note 10"
+  },
+  {
+   "doc": "Bharat Electronics Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Report p. 286-287 (₹ lakh)"
+  },
+  {
+   "doc": "Adani Green Energy Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Consolidated balance sheet, PDF p. 253"
+  },
+  {
+   "doc": "Vodafone Idea Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Consolidated balance sheet report p. 252-253; Note 41"
+  },
+  {
+   "doc": "InterGlobe Aviation Ltd (IndiGo), Annual Report",
+   "period": "FY2025-26",
+   "pages": "Report p. 242 (₹ million)"
+  },
+  {
+   "doc": "Dixon Technologies (India) Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Report p. 408-409 (₹ lakh)"
+  },
+  {
+   "doc": "Hindustan Aeronautics Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Report p. 318-319; Notes 29 and 33 (₹ lakh)"
+  },
+  {
+   "doc": "NALCO, KEI Industries, Waaree Energies, Adani Power, Amara Raja Energy & Mobility: consolidated balance sheets",
+   "period": "31 March 2026",
+   "pages": "As linked by the AI in Task 2"
+  },
+  {
+   "doc": "Oravel Stays Ltd (PRISM), Red Herring Prospectus",
+   "period": "Dated 5 December 2026",
+   "pages": "p. 138 (contingent liabilities); p. 1088 (damages suit)"
+  },
+  {
+   "doc": "Kaynes Technology India Ltd, audited consolidated results",
+   "period": "Year ended 31 March 2026 (13 May 2026)",
+   "pages": "Cash flow statement"
+  },
+  {
+   "doc": "Berkshire Hathaway Inc., chairman's letter",
+   "period": "2001 (dated 28 February 2002)",
+   "pages": "'...who is swimming naked when the tide goes out.'",
+   "link": "https://www.berkshirehathaway.com/2001ar/2001letter.html"
+  },
+  {
+   "doc": "Luca Pacioli, Summa de arithmetica",
+   "period": "Venice, 1494",
+   "pages": "First printed description of double-entry bookkeeping"
+  }
+ ],
+ "closer": {
+  "hi": "Pehle dekhiye, paisa kiska hai.",
+  "en": "First, see whose money it is."
+ },
+ "chapters": [
+  {
+   "t": 0,
+   "label": "Your Home on a Loan: How Much Is Yours?",
+   "pic": "pic01"
+  },
+  {
+   "t": 170,
+   "label": "A Film and a Photo",
+   "pic": "cut57"
+  },
+  {
+   "t": 226,
+   "label": "Owns, Owes, Keeps",
+   "pic": "pho16"
+  },
+  {
+   "t": 344,
+   "label": "Find the Right Page",
+   "pic": "scr03"
+  },
+  {
+   "t": 446,
+   "label": "A Normal Photo: Asian Paints",
+   "pic": "pho25"
+  },
+  {
+   "t": 569,
+   "label": "Factories and Machines (PPE)",
+   "pic": "pho07"
+  },
+  {
+   "t": 692,
+   "label": "Still Being Built (CWIP)",
+   "pic": "pho20"
+  },
+  {
+   "t": 820,
+   "label": "Name and Trust: Goodwill",
+   "pic": "pic38"
+  },
+  {
+   "t": 958,
+   "label": "Stock, Dues and Cash",
+   "pic": "pho01"
+  },
+  {
+   "t": 1187,
+   "label": "Halfway Break",
+   "pic": "pho01"
+  },
+  {
+   "t": 1218,
+   "label": "The Owners' Side: Equity",
+   "pic": "cut09a"
+  },
+  {
+   "t": 1503,
+   "label": "Lenders and Leases",
+   "pic": "cut31"
+  },
+  {
+   "t": 1632,
+   "label": "Suppliers and Customers",
+   "pic": "pho13"
+  },
+  {
+   "t": 1756,
+   "label": "What Is Not in the Photo",
+   "pic": "cut47"
+  },
+  {
+   "t": 1873,
+   "label": "Quick-fire; AI Workbench",
+   "pic": "scr20"
+  },
+  {
+   "t": 2002,
+   "label": "AI Workbench: Tasks 2 and 3",
+   "pic": "scr20"
+  },
+  {
+   "t": 2146,
+   "label": "Your Challenge and What's Next",
+   "pic": "scr20"
+  }
+ ],
+ "pics": {
+  "pic01": {
+   "src": "img/l5/pic01.webp",
+   "small": "img/l5/pic01-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A mid-rise city apartment block on a bright morning"
+  },
+  "pic01b": {
+   "src": "img/l5/pic01b.webp",
+   "small": "img/l5/pic01b-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A young couple at the open door of their new flat, key in hand"
+  },
+  "pic05a": {
+   "src": "img/l5/pic05a.webp",
+   "small": "img/l5/pic05a-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A two-storey house under construction: brick walls, scaffolding, no lights yet"
+  },
+  "pic05b": {
+   "src": "img/l5/pic05b.webp",
+   "small": "img/l5/pic05b-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "The same house, finished, lights on in every window"
+  },
+  "pic06": {
+   "src": "img/l5/pic06.webp",
+   "small": "img/l5/pic06-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "An old general store in a market lane, the owner greeting a regular customer"
+  },
+  "pic07": {
+   "src": "img/l5/pic07.webp",
+   "small": "img/l5/pic07-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Sharma ji the darji at his shelf of cloth, a customer's bundle on the counter"
+  },
+  "pic08b": {
+   "src": "img/l5/pic08b.webp",
+   "small": "img/l5/pic08b-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "The chai stall owner writes a regular customer's udhaar in his notebook"
+  },
+  "pic09b": {
+   "src": "img/l5/pic09b.webp",
+   "small": "img/l5/pic09b-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A glass jar one-third full of coins by a window"
+  },
+  "pic12": {
+   "src": "img/l5/pic12.webp",
+   "small": "img/l5/pic12-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "The milkman hands the chai stall owner his month-end bill"
+  },
+  "pic13a": {
+   "src": "img/l5/pic13a.webp",
+   "small": "img/l5/pic13a-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Sharma ji holds up a finished wedding sherwani; an envelope of advance money on the counter"
+  },
+  "pic15": {
+   "src": "img/l5/pic15.webp",
+   "small": "img/l5/pic15-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Sharma ji, Raju and the chai stall owner wave together"
+  },
+  "pic16": {
+   "src": "img/l5/pic16.webp",
+   "small": "img/l5/pic16-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A wide beach at low tide, the water drawn far back"
+  },
+  "pic19": {
+   "src": "img/l5/pic19.webp",
+   "small": "img/l5/pic19-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A solar module factory line (illustration)"
+  },
+  "pic20": {
+   "src": "img/l5/pic20.webp",
+   "small": "img/l5/pic20-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "An electronics assembly line (illustration)"
+  },
+  "pic21": {
+   "src": "img/l5/pic21.webp",
+   "small": "img/l5/pic21-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A cement plant beside a highway (illustration)"
+  },
+  "pic37": {
+   "src": "img/l5/pic37.webp",
+   "small": "img/l5/pic37-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A shop changes hands: buyer and seller shake hands"
+  },
+  "pic38": {
+   "src": "img/l5/pic38.webp",
+   "small": "img/l5/pic38-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "At a kirana counter, a customer asks for a soap by its name"
+  },
+  "pic58": {
+   "src": "img/l5/pic58.webp",
+   "small": "img/l5/pic58-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A joint family's single account book"
+  },
+  "pic61": {
+   "src": "img/l5/pic61.webp",
+   "small": "img/l5/pic61-s.webp",
+   "w": 1200,
+   "h": 670,
+   "kind": "photo",
+   "alt": "Software engineers at work in an office"
+  },
+  "pho01": {
+   "src": "img/l5/pho01.webp",
+   "small": "img/l5/pho01-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A Tanishq jewellery showroom (Titan Company), Hyderabad",
+   "credit": "Photo: Adbh266 / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "pho03": {
+   "src": "img/l5/pho03.webp",
+   "small": "img/l5/pho03-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Bharat Electronics' main gate, Bengaluru",
+   "credit": "Photo: Psubhashish / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "pho07": {
+   "src": "img/l5/pho07.webp",
+   "small": "img/l5/pho07-s.webp",
+   "w": 1200,
+   "h": 900,
+   "kind": "photo",
+   "alt": "UltraTech Cement's Jafrabad cement works, Gujarat",
+   "credit": "Photo: Gazal world / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "pho11": {
+   "src": "img/l5/pho11.webp",
+   "small": "img/l5/pho11-s.webp",
+   "w": 1200,
+   "h": 674,
+   "kind": "photo",
+   "alt": "An IndiGo Airbus A321neo on the runway",
+   "credit": "Photo: Md Shaifuzzaman Ayon / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "pho13": {
+   "src": "img/l5/pho13.webp",
+   "small": "img/l5/pho13-s.webp",
+   "w": 1200,
+   "h": 800,
+   "kind": "photo",
+   "alt": "A HAL Tejas fresh off the production line",
+   "credit": "Photo: Hindustan Aeronautics Limited / Wikimedia Commons, GODL-India"
+  },
+  "pho15": {
+   "src": "img/l5/pho15.webp",
+   "small": "img/l5/pho15-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Hindustan Unilever's Garden Reach factory gate, Kolkata",
+   "credit": "Photo: Soumava2002 / Wikimedia Commons, CC0"
+  },
+  "pho16": {
+   "src": "img/l5/pho16.webp",
+   "small": "img/l5/pho16-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Portrait of Fra Luca Pacioli, c.1495",
+   "credit": "Painting: attributed to Jacopo de' Barbari, c.1495, Museo di Capodimonte (public domain)"
+  },
+  "pho17": {
+   "src": "img/l5/pho17.webp",
+   "small": "img/l5/pho17-s.webp",
+   "w": 1200,
+   "h": 894,
+   "kind": "photo",
+   "alt": "Warren Buffett, 2015",
+   "credit": "Photo: U.S. International Trade Administration / Wikimedia Commons, public domain"
+  },
+  "pho19": {
+   "src": "img/l5/pho19.webp",
+   "small": "img/l5/pho19-s.webp",
+   "w": 1200,
+   "h": 647,
+   "kind": "photo",
+   "alt": "Premier Energies' module plant from the air",
+   "credit": "Image: Premier Energies Limited, Investor Presentation Q2 FY27"
+  },
+  "pho20": {
+   "src": "img/l5/pho20.webp",
+   "small": "img/l5/pho20-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Premier Energies' cell plant at Naidupeta, being built",
+   "credit": "Image: Premier Energies Limited, Investor Presentation Q4 FY26"
+  },
+  "pho21": {
+   "src": "img/l5/pho21.webp",
+   "small": "img/l5/pho21-s.webp",
+   "w": 1200,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Infosys' head office, Electronic City, Bengaluru",
+   "credit": "Photo: PrasanthR / Wikimedia Commons, CC BY-SA 3.0"
+  },
+  "pho23": {
+   "src": "img/l5/pho23.webp",
+   "small": "img/l5/pho23-s.webp",
+   "w": 1200,
+   "h": 800,
+   "kind": "photo",
+   "alt": "The BSE building, Dalal Street, Mumbai",
+   "credit": "Photo: BSEINDIA / Wikimedia Commons, CC BY-SA 3.0"
+  },
+  "pho25": {
+   "src": "img/l5/pho25.webp",
+   "small": "img/l5/pho25-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Inside Asian Paints' Khandala plant: process reactors",
+   "credit": "Image: Asian Paints Limited, Integrated Annual Report 2020-21"
+  },
+  "pho26": {
+   "src": "img/l5/pho26.webp",
+   "small": "img/l5/pho26-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Tata Chemicals' Mithapur plant at dusk",
+   "credit": "Image: Tata Chemicals Limited, Integrated Annual Report 2023-24"
+  },
+  "pho28": {
+   "src": "img/l5/pho28.webp",
+   "small": "img/l5/pho28-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Adani Green Energy's renewable energy park at Khavda, Gujarat",
+   "credit": "Image: Adani Green Energy Limited, Earnings Presentation FY26"
+  },
+  "pho32": {
+   "src": "img/l5/pho32.webp",
+   "small": "img/l5/pho32-s.webp",
+   "w": 1200,
+   "h": 636,
+   "kind": "photo",
+   "alt": "NALCO's alumina refinery at Damanjodi, Odisha",
+   "credit": "Photo: DRajkhowa / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "pho34": {
+   "src": "img/l5/pho34.webp",
+   "small": "img/l5/pho34-s.webp",
+   "w": 1200,
+   "h": 985,
+   "kind": "photo",
+   "alt": "Kaynes Technology's plant gate",
+   "credit": "Image: Kaynes Technology India Limited, Annual Report 2025-26"
+  },
+  "cut02a": {
+   "src": "img/l5/cut02a.webp",
+   "w": 455,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A home-loan sanction letter"
+  },
+  "cut02b": {
+   "src": "img/l5/cut02b.webp",
+   "w": 600,
+   "h": 399,
+   "kind": "cutout",
+   "alt": "A savings passbook"
+  },
+  "cut03": {
+   "src": "img/l5/cut03.webp",
+   "w": 600,
+   "h": 116,
+   "kind": "cutout",
+   "alt": "A strip of cinema film: one year as a film"
+  },
+  "cut07b": {
+   "src": "img/l5/cut07b.webp",
+   "w": 600,
+   "h": 511,
+   "kind": "cutout",
+   "alt": "A customer's cloth tied with string"
+  },
+  "cut08a": {
+   "src": "img/l5/cut08a.webp",
+   "w": 600,
+   "h": 474,
+   "kind": "cutout",
+   "alt": "A shopkeeper's udhaar notebook"
+  },
+  "cut09a": {
+   "src": "img/l5/cut09a.webp",
+   "w": 369,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A glass jar of coins: savings that keep adding up"
+  },
+  "cut11": {
+   "src": "img/l5/cut11.webp",
+   "w": 430,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A lease agreement"
+  },
+  "cut12b": {
+   "src": "img/l5/cut12b.webp",
+   "w": 467,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "The milkman's bill"
+  },
+  "cut13b": {
+   "src": "img/l5/cut13b.webp",
+   "w": 600,
+   "h": 537,
+   "kind": "cutout",
+   "alt": "An envelope of advance money"
+  },
+  "cut17": {
+   "src": "img/l5/cut17.webp",
+   "w": 547,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A set of new house keys"
+  },
+  "cut18": {
+   "src": "img/l5/cut18.webp",
+   "w": 534,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "Bricks and a hard hat: still being built"
+  },
+  "cut31": {
+   "src": "img/l5/cut31.webp",
+   "w": 227,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A bank officer with a loan file"
+  },
+  "cut47": {
+   "src": "img/l5/cut47.webp",
+   "w": 600,
+   "h": 468,
+   "kind": "cutout",
+   "alt": "A judge's gavel and case files"
+  },
+  "cut53": {
+   "src": "img/l5/cut53.webp",
+   "w": 200,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A man reads his EMI message"
+  },
+  "cut56": {
+   "src": "img/l5/cut56.webp",
+   "w": 600,
+   "h": 529,
+   "kind": "cutout",
+   "alt": "A film projector"
+  },
+  "cut57": {
+   "src": "img/l5/cut57.webp",
+   "w": 600,
+   "h": 439,
+   "kind": "cutout",
+   "alt": "An instant camera: one day as a photo"
+  },
+  "cut63": {
+   "src": "img/l5/cut63.webp",
+   "w": 571,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A student climbing a wooden staircase"
+  },
+  "scn30": {
+   "src": "img/l5/scn30.webp",
+   "w": 1600,
+   "h": 491,
+   "kind": "photo",
+   "alt": "Screener.in, Asian Paints balance sheet, as shown in the lesson",
+   "credit": "Screener.in, Asian Paints balance sheet, as shown in the lesson"
+  },
+  "scn31": {
+   "src": "img/l5/scn31.webp",
+   "w": 1600,
+   "h": 162,
+   "kind": "photo",
+   "alt": "Screener.in, Asian Paints ratios, as shown in the lesson",
+   "credit": "Screener.in, Asian Paints ratios, as shown in the lesson"
+  },
+  "scn32": {
+   "src": "img/l5/scn32.webp",
+   "w": 1600,
+   "h": 261,
+   "kind": "photo",
+   "alt": "Screener.in, Infosys balance sheet, as shown in the lesson",
+   "credit": "Screener.in, Infosys balance sheet, as shown in the lesson"
+  },
+  "scn33": {
+   "src": "img/l5/scn33.webp",
+   "w": 1600,
+   "h": 294,
+   "kind": "photo",
+   "alt": "Screener.in, Asian Paints balance sheet, as shown in the lesson",
+   "credit": "Screener.in, Asian Paints balance sheet, as shown in the lesson"
+  },
+  "scn34": {
+   "src": "img/l5/scn34.webp",
+   "w": 1600,
+   "h": 545,
+   "kind": "photo",
+   "alt": "Screener.in, Titan balance sheet, as shown in the lesson",
+   "credit": "Screener.in, Titan balance sheet, as shown in the lesson"
+  },
+  "scn37": {
+   "src": "img/l5/scn37.webp",
+   "w": 1600,
+   "h": 195,
+   "kind": "photo",
+   "alt": "Screener.in, Asian Paints balance sheet, as shown in the lesson",
+   "credit": "Screener.in, Asian Paints balance sheet, as shown in the lesson"
+  },
+  "scr35": {
+   "src": "img/l5/scr35.webp",
+   "w": 1600,
+   "h": 918,
+   "kind": "photo",
+   "alt": "Asian Paints Integrated Annual Report 2025-26, Note 8, report p. 495",
+   "credit": "Asian Paints Integrated Annual Report 2025-26, Note 8, report p. 495"
+  },
+  "scr36": {
+   "src": "img/l5/scr36.webp",
+   "w": 1600,
+   "h": 523,
+   "kind": "photo",
+   "alt": "KEI Industries, consolidated balance sheet heading",
+   "credit": "KEI Industries, consolidated balance sheet heading"
+  },
+  "scr01": {
+   "src": "img/l5/scr01.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page, as shown in the lesson",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr02": {
+   "src": "img/l5/scr02.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page, as shown in the lesson",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr03": {
+   "src": "img/l5/scr03.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page, as shown in the lesson",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr04": {
+   "src": "img/l5/scr04.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page, as shown in the lesson",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr05": {
+   "src": "img/l5/scr05.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page, as shown in the lesson",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr06": {
+   "src": "img/l5/scr06.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page, as shown in the lesson",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr08": {
+   "src": "img/l5/scr08.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Filing page, as shown in the lesson",
+   "credit": "Filing page, as shown in the lesson"
+  },
+  "scr20": {
+   "src": "img/l5/scr20.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Our AI run, as shown in the lesson",
+   "credit": "Our AI run, as shown in the lesson"
+  },
+  "scr21": {
+   "src": "img/l5/scr21.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Our AI run, as shown in the lesson",
+   "credit": "Our AI run, as shown in the lesson"
+  },
+  "scr23": {
+   "src": "img/l5/scr23.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Our AI run, as shown in the lesson",
+   "credit": "Our AI run, as shown in the lesson"
+  },
+  "scr23b": {
+   "src": "img/l5/scr23b.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Our AI run, as shown in the lesson",
+   "credit": "Our AI run, as shown in the lesson"
+  }
+ },
+ "hero": {
+  "pic": "pic01",
+  "t": 0
+ },
+ "extraPics": {
+  "takeaways": "pic15",
+  "challenge": "pho34",
+  "quiz": "cut57",
+  "exercises": "cut08a",
+  "homework": "cut63",
+  "recap": "cut31"
+ },
+ "extraWatch": {
+  "recap": 137,
+  "workbench": 1873,
+  "prompts": 1978,
+  "challenge": 2151,
+  "exercises": 2199,
+  "homework": 2188,
+  "takeaways": 2224
+ }
+}
