@@ -1,0 +1,3269 @@
+{
+ "id": "l6",
+ "number": 6,
+ "module": 2,
+ "title": "Cash flow: profit is not cash",
+ "hook": "Sharma ji's best wedding season ever: a record ₹1.5 lakh of profit, yet an empty cash box and a loan from the neighbour for the rent. Companies can be the same: a record profit headline, and little cash in the bank.",
+ "bigIdea": "The cash flow statement is the company's bank statement: only the money that really came in or went out, in three boxes. Put profit beside cash, find where it got stuck, and see who filled the gap.",
+ "rule": {
+  "en": "Profit is a calculation; cash is real money.",
+  "hi": "Profit hisaab hai, cash asli paisa."
+ },
+ "recapOfPrev": {
+  "from": 5,
+  "challenge": "Kaynes Technology, FY26 (consolidated): a profit, yet cash from operations was about −₹600 crore. Where did the profit go? Hint: inventory and trade receivables.",
+  "answer": "Mostly into customers' dues. In Kaynes' consolidated cash flow statement (Annual Report 2025-26, printed p. 285, FY26 as first reported on 13 May 2026), trade receivables, the money still to come from customers, rose by ₹1,024 crore in one year: the work was done and billed, but the money had not come. Stock took ₹289 crore and income tax paid was ₹140 crore, while suppliers' bills and other liabilities gave back only ₹318 crore. Cash from operations: about −₹600 crore ((6,004.04) ₹ million). Chapter 6 tells the full story, line by line."
+ },
+ "sections": [
+  {
+   "id": "s1",
+   "chapter": "A Record Season, an Empty Cash Box",
+   "summary": "Sharma ji the darji had his best wedding season ever: about ₹5 lakh of clothes delivered, ₹3.5 lakh spent on cloth and helpers, a record ₹1.5 lakh of profit. Yet at month end the counter's cash box was empty, and he had to borrow from his neighbour to pay the shop's rent. Most customers had said they would pay after the weddings: only ₹1 lakh had come in. A listed company can look the same. Bharat Electronics, FY26 (the year ended 31 March 2026): profit ₹6,062 crore, but cash from the business only ₹1,541 crore. Did the profit reach the bank? That is this lesson's question.",
+   "concepts": [
+    {
+     "term": "Profit in the books, cash in the box",
+     "full": "In the books · in the cash box",
+     "plain": "In the books: ₹5 lakh delivered − ₹3.5 lakh of cloth and helpers = ₹1.5 lakh profit. In the cash box: ₹1 lakh came in − ₹3.5 lakh paid out = −₹2.5 lakh. The other ₹4 lakh is still with the wedding customers.",
+     "hi": "Profit hisaab mein ban gaya. Paisa abhi customers ki jeb mein hai.",
+     "formula": "",
+     "pic": "cut06",
+     "watch": 47
+    },
+    {
+     "term": "The promise",
+     "full": "Three questions for any profit headline",
+     "plain": "Open one page, the cash flow statement, and see for yourself: did profit reach the bank, where did it get stuck on the way, and who filled the gap: a loan, new shareholders, or old savings.",
+     "hi": "Aaj ke baad aisi headline par aap sirf khush nahi honge, ek sawaal poochhenge.",
+     "formula": "",
+     "pic": "cut01",
+     "watch": 79
+    },
+    {
+     "term": "'EBITDA = cash'?",
+     "full": "A WhatsApp claim to check",
+     "plain": "Someone writes on WhatsApp that EBITDA is the real cash. EBITDA, from Lesson 4, is profit before interest, tax and depreciation. It sounds right, so people accept it. By the end of this lesson you can check it yourself (Chapter 11).",
+     "hi": "Aur WhatsApp par koi likhta hai, 'EBITDA hi asli cash hai'.",
+     "formula": "",
+     "pic": "",
+     "watch": 105
+    }
+   ],
+   "cases": [
+    {
+     "company": "Bharat Electronics Limited (BEL): beside the headline",
+     "pic": "pic34",
+     "question": "A big profit. Did the money really come into the bank?",
+     "found": "In FY26, the year ended 31 March 2026, BEL's consolidated profit was ₹6,062 crore, but cash from the business was only ₹1,541 crore. The full reason comes in Chapter 6.",
+     "numbers": [
+      {
+       "label": "Profit",
+       "value": "₹6,062.26 crore",
+       "period": "FY26",
+       "source": "Bharat Electronics Ltd, Annual Report 2025-26, consolidated, printed p. 288-293 (₹ lakh)"
+      },
+      {
+       "label": "Cash from operations",
+       "value": "₹1,541.37 crore",
+       "period": "FY26",
+       "source": "Bharat Electronics Ltd, Annual Report 2025-26, consolidated, printed p. 288-293 (₹ lakh)"
+      }
+     ],
+     "evidence": [],
+     "inference": "Profit made in the books, or money really in the bank? Ask it of every headline.",
+     "watch": 60
+    }
+   ],
+   "notes": [
+    "Sharma ji and his numbers are an illustration, and the 'Record profit!' headline in the lesson is a mock-up with no outlet and no company. BEL's profit is not called a record.",
+    "Every company in this lesson is only an example for learning. Nothing here is a buy or sell recommendation.",
+    "Today's method is for companies that make products or sell services. Banks and NBFCs get their own lesson in this course.",
+    "Came straight here? Every key idea is explained again in this lesson. Watch Lessons 4 and 5 later, and the three pages become one story."
+   ],
+   "pic": "pic01",
+   "thumb": "pic01",
+   "notesPic": "cut03",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Sharma ji's season: the books and the cash box",
+    "views": [
+     {
+      "k": "In the books (₹ lakh)",
+      "rows": [
+       {
+        "label": "Clothes delivered",
+        "v": 5,
+        "show": "₹5 lakh"
+       },
+       {
+        "label": "Cloth and helpers",
+        "v": 3.5,
+        "show": "₹3.5 lakh",
+        "tone": "c"
+       },
+       {
+        "label": "Profit",
+        "v": 1.5,
+        "show": "₹1.5 lakh",
+        "tone": "b"
+       }
+      ]
+     },
+     {
+      "k": "In the cash box (₹ lakh)",
+      "rows": [
+       {
+        "label": "Came in from customers",
+        "v": 1,
+        "show": "₹1 lakh"
+       },
+       {
+        "label": "Paid out for cloth and helpers",
+        "v": -3.5,
+        "show": "−₹3.5 lakh"
+       },
+       {
+        "label": "Left in the box",
+        "v": -2.5,
+        "show": "−₹2.5 lakh",
+        "tone": "b"
+       },
+       {
+        "label": "Still with customers",
+        "v": 4,
+        "show": "₹4 lakh",
+        "tone": "c"
+       }
+      ]
+     },
+     {
+      "k": "BEL, FY26 (₹ crore)",
+      "rows": [
+       {
+        "label": "Profit",
+        "v": 6062.26,
+        "show": "6,062"
+       },
+       {
+        "label": "Cash from the business",
+        "v": 1541.37,
+        "show": "1,541",
+        "tone": "b"
+       }
+      ]
+     }
+    ],
+    "note": "Sharma ji is an illustration from the lesson. BEL: consolidated, FY26 Annual Report, printed p. 288-293."
+   },
+   "watch": 0
+  },
+  {
+   "id": "s2",
+   "chapter": "Chapter 1 · Film, Photo, Bank Statement",
+   "summary": "Three statements in one line each. The P&L (Lesson 4) is a film: a year's sales, expenses and the profit left. The balance sheet (Lesson 5) is a photo of one day, such as 31 March: what the company has, and whose money paid for it. Today's third page, the cash flow statement, is the company's bank statement, just like the one in your phone's bank app: no guesses, only money that really came in or really went out. It matters because salaries, suppliers' bills, loan EMIs and tax are all paid in cash: no bill is paid with profit. In India, SEBI made this page mandatory for listed companies in 1995, long after the balance sheet and the P&L: the newest of the three.",
+   "concepts": [
+    {
+     "term": "Cash flow statement",
+     "full": "Cash flow statement: the company's bank statement",
+     "plain": "Only the money that really came in or really went out. Like your bank statement, it holds no guesses.",
+     "hi": "Ise company ka bank statement samajhiye, bilkul waisa, jaisa aap phone ke bank app mein dekhte hain.",
+     "formula": "",
+     "pic": "cut01",
+     "watch": 242
+    },
+    {
+     "term": "Earnings",
+     "full": "Earnings: profit after all expenses and tax",
+     "plain": "The word in every results headline. The real question of this lesson: did the earnings turn into cash?",
+     "hi": "Toh aaj ka asli sawaal hai: earnings cash mein badli ya nahi.",
+     "formula": "",
+     "pic": "cut43",
+     "watch": 277
+    },
+    {
+     "term": "Every bill is paid in cash",
+     "full": "Salaries · suppliers · loan EMI · tax",
+     "plain": "A company pays salaries, suppliers' bills, loan EMIs and tax in cash. Profit is a calculation; no bill is paid with it.",
+     "hi": "Yaad rakhiye: profit ek hisaab hai, lekin har bill cash se hi dena padta hai.",
+     "formula": "",
+     "pic": "cut42",
+     "watch": 281
+    }
+   ],
+   "cases": [
+    {
+     "company": "SEBI and the cash flow statement",
+     "pic": "pho01",
+     "question": "When did the cash flow statement become a must for listed companies in India?",
+     "found": "In 1995. SEBI, the share market regulator, asked listed companies to give a cash flow statement in the annual report, by a circular of 26 June 1995. The balance sheet and the P&L are much older, so the cash flow statement is the newest of the three pages.",
+     "numbers": [
+      {
+       "label": "SEBI circular",
+       "value": "26 June 1995",
+       "period": "1995",
+       "source": "SEBI circular SMD-I(N)/JJ/2331/95 of 26 June 1995, as quoted in SEBI circular SMD-II/POLICY/CIR-08/2000 (4 February 2000); SEBI Circular 03/SMD/96 (17 May 1996)"
+      }
+     ],
+     "evidence": [],
+     "inference": "The newest of the three pages, and the one that shows the real money.",
+     "watch": 292
+    }
+   ],
+   "notes": [
+    "Film (P&L): one year. Photo (balance sheet): one day. Bank statement (cash flow statement): only the real money in and out.",
+    "The lesson names only the year, 1995; no first financial year is given for the rule."
+   ],
+   "pic": "cut01",
+   "thumb": "cut01",
+   "notesPic": "pho01",
+   "watch": 216
+  },
+  {
+   "id": "s3",
+   "chapter": "Chapter 2 · Three Boxes",
+   "summary": "Think of your own month. The salary came in and went on ration, the electricity bill and petrol: everyday money. You bought a scooter, or put ₹50,000 in an FD (fixed deposit): money put in for the future. And you took a bank loan for the scooter, whose EMI now goes every month: outside money taken and returned. Three boxes. A company's cash flow statement has the same three, with English names: operating, investing and financing. Raju the auto wala: fares and petrol are operating, a second auto would be investing, the auto loan's EMI is financing. Every rupee that comes in or goes out sits in one of the three boxes.",
+   "concepts": [
+    {
+     "term": "Cash flow from operating activities (CFO)",
+     "full": "Operating: the business's everyday work",
+     "plain": "Cash that came in or went out from the business's everyday work. CFO here means cash flow from operations, not the company's Chief Financial Officer.",
+     "hi": "Pehla: cash flow from operating activities, yaani business ke roz ke kaam se aaya ya gaya cash.",
+     "formula": "",
+     "pic": "cut08",
+     "watch": 348
+    },
+    {
+     "term": "Cash flow from investing activities",
+     "full": "Investing: plant, machines, investments",
+     "plain": "Cash for buying and selling factories, machines or investments: money put in for the future, like your scooter or FD.",
+     "hi": "Doosra: cash flow from investing activities, yaani factory, machines ya investments khareedne aur bechne ka cash.",
+     "formula": "",
+     "pic": "cut11",
+     "watch": 360
+    },
+    {
+     "term": "Cash flow from financing activities",
+     "full": "Financing: lenders and shareholders",
+     "plain": "Cash with lenders and shareholders: a loan taken or repaid, new shares sold, or a dividend paid.",
+     "hi": "Teesra: cash flow from financing activities, yaani lenders aur shareholders ke saath len-den: loan liya ya wapas kiya, naye shares beche, ya dividend diya.",
+     "formula": "",
+     "pic": "cut64",
+     "watch": 367
+    },
+    {
+     "term": "Dividend",
+     "full": "Dividend",
+     "plain": "The part of profit a company pays its shareholders in cash.",
+     "hi": "Dividend, yaani profit ka woh hissa, jo company apne shareholders ko cash mein deti hai.",
+     "formula": "",
+     "pic": "cut39",
+     "watch": 377
+    },
+    {
+     "term": "Interest vs loan repaid",
+     "full": "Raju's ₹8,000 EMI",
+     "plain": "Say Raju's EMI is ₹8,000 a month: only ₹2,500 is interest, his P&L expense; the other ₹5,500 is loan paid back, not an expense. The bank statement, that is the cash flow statement, still shows the full ₹8,000 going out. ₹2,500 × 12 = ₹30,000 of interest a year, as in Lesson 4.",
+     "hi": "Yaani 5,500 rupaye P&L mein expense nahi, phir bhi cash gaya.",
+     "formula": "EMI = interest (P&L expense) + loan repaid (not an expense)",
+     "pic": "",
+     "watch": 421
+    },
+    {
+     "term": "The rule",
+     "full": "Profit hisaab hai, cash asli paisa",
+     "plain": "Profit is a calculation; cash is real money. Every rupee that comes in or goes out sits in one of the three boxes.",
+     "hi": "Ise note kar lijiye: company ka har rupaya, jo aaya ya gaya, in teen mein se kisi ek box mein jaata hai. Aur poore lesson ka rule yeh hai. Profit hisaab hai, cash asli paisa.",
+     "formula": "",
+     "pic": "",
+     "watch": 427
+    }
+   ],
+   "notes": [
+    "Operating: the business itself. Investing: plant, machines, investments. Financing: lenders and shareholders.",
+    "Raju (Lesson 4's auto wala, with his ₹3 lakh auto on a loan) and the household month are illustrations."
+   ],
+   "pic": "pic07",
+   "thumb": "pic07",
+   "notesPic": "cut12",
+   "anim": {
+    "type": "stairs",
+    "head": "See it step by step",
+    "title": "Raju's ₹8,000 EMI: cash out, but not all an expense",
+    "views": [
+     {
+      "k": "One month's EMI (₹)",
+      "rows": [
+       {
+        "label": "EMI: cash out in the bank statement",
+        "v": 8000,
+        "show": "₹8,000",
+        "k": "top"
+       },
+       {
+        "label": "Interest: the only P&L expense",
+        "v": 2500,
+        "show": "−₹2,500",
+        "k": "minus"
+       },
+       {
+        "label": "Loan repaid: cash gone, not an expense",
+        "v": 5500,
+        "show": "₹5,500",
+        "k": "end"
+       }
+      ]
+     }
+    ],
+    "note": "Illustration from the lesson. ₹2,500 × 12 = ₹30,000 of interest a year, as in Lesson 4."
+   },
+   "cases": [],
+   "watch": 302
+  },
+  {
+   "id": "s4",
+   "chapter": "Chapter 3 · From Profit to Cash",
+   "summary": "Where to find it: in the annual report, after the balance sheet and the P&L, on the company's site and on BSE and NSE (Bombay Stock Exchange and National Stock Exchange). Listed companies give it twice a year, with the half-year and the full-year results. On the page, check three things: consolidated, the unit, the note number. Then the surprise: the statement starts not from cash but from profit, often profit before tax (PBT), and adjusts it step by step to real cash: the indirect method. Three steps: add back non-cash expenses; move out income that is not the everyday business; and take off what got stuck in working capital. The chai stall: ₹8,000 profit − ₹5,000 udhaar + ₹2,000 unpaid milk bill = ₹5,000 of cash.",
+   "concepts": [
+    {
+     "term": "Three checks",
+     "full": "Consolidated · unit · note number",
+     "plain": "Take the consolidated cash flow statement: the company with its subsidiaries, the companies it controls, like the joint family's whole household from Lesson 4. Check the unit: crore, lakh or million. And see the note number beside each line: the detail is there.",
+     "hi": "Consolidated cash flow statement lijiye, yaani company aur uski subsidiaries mila kar, jaise Lesson 4 wali joint family ka poora hisaab; subsidiary yaani woh company, jiska control is company ke paas hai.",
+     "formula": "",
+     "pic": "cut62",
+     "watch": 475
+    },
+    {
+     "term": "Profit before tax and the indirect method",
+     "full": "Profit before tax (PBT) · indirect method",
+     "plain": "The first line is often profit before tax. The statement then adjusts this profit, step by step, to the real cash. Most companies in India make the statement this way; Asian Paints' report says 'Indirect Method'.",
+     "hi": "Phir is profit ko step by step adjust karte hue, asli cash tak pahunchte hain. Is tareeke ko indirect method kehte hain.",
+     "formula": "",
+     "pic": "",
+     "watch": 509
+    },
+    {
+     "term": "Non-cash expense",
+     "full": "Step 1: add back non-cash expenses",
+     "plain": "Expenses with no cash going out this year, such as the depreciation on Raju's auto, are added back.",
+     "hi": "Pehla step: woh expenses wapas add kijiye, jinmein is saal koi cash gaya hi nahi, jaise Raju ke auto ka depreciation. Inhe non-cash expense kehte hain.",
+     "formula": "",
+     "pic": "",
+     "watch": 541
+    },
+    {
+     "term": "Non-business income",
+     "full": "Step 2: move out what is not the everyday business",
+     "plain": "Income that is not from the everyday business, such as interest earned on an FD, is moved out of the operating box.",
+     "hi": "Doosra step: jo income roz ke business ki nahi, jaise FD par mila interest, use operating box se alag kijiye.",
+     "formula": "",
+     "pic": "cut12",
+     "watch": 553
+    },
+    {
+     "term": "Working capital",
+     "full": "Step 3: change in working capital",
+     "plain": "Working capital is the money used to run the business every day: stock and customers' udhaar, minus suppliers' unpaid bills. Its change shows how much cash got stuck in stock and customer dues in the year, and how much stayed because suppliers' bills were still unpaid.",
+     "hi": "Ise working capital mein change kehte hain. Working capital, yaani roz ka business chalane mein laga paisa: stock aur customers ka udhaar, minus suppliers ke baaki bills.",
+     "formula": "Working capital = stock + customer dues − suppliers' unpaid bills",
+     "pic": "cut31",
+     "watch": 570
+    },
+    {
+     "term": "The sign rule",
+     "full": "Asset up → cash out · liability up → cash kept",
+     "plain": "Customers' udhaar is the stall's asset, money it will get: when it rises, less cash came in. The milkman's unpaid bill is a liability, money the stall must pay: when it rises, cash stays in the stall.",
+     "hi": "Ise note kar lijiye: asset badha, toh cash gaya. Liability badhi, toh cash bacha.",
+     "formula": "",
+     "pic": "",
+     "watch": 658
+    },
+    {
+     "term": "Income tax paid",
+     "full": "Income tax paid: the tax really paid",
+     "plain": "The operating box ends with its own tax line: the tax actually paid in the year. That is why the statement starts from profit before tax. The P&L's tax is a calculation; for cash, read the 'income tax paid' line.",
+     "hi": "P&L ka tax hisaab hai; cash ke liye hamesha 'income tax paid' wali line padhiye.",
+     "formula": "",
+     "pic": "cut42",
+     "watch": 681
+    }
+   ],
+   "cases": [
+    {
+     "company": "The chai stall: one month, profit to cash",
+     "pic": "cut31",
+     "question": "₹8,000 of profit this month. How much cash came in?",
+     "found": "The stall sold ₹50,000 of chai and made ₹8,000 of profit after all expenses. Some regular customers had ₹5,000 written in the udhaar khata, the notebook of who owes how much: take it off. The milkman's ₹2,000 bill was counted in expenses but will be paid next month: add it back. Cash this month: ₹8,000 − ₹5,000 + ₹2,000 = ₹5,000.",
+     "numbers": [
+      {
+       "label": "Cash this month",
+       "value": "₹8,000 − ₹5,000 + ₹2,000 = ₹5,000",
+       "period": "One month (illustration)",
+       "source": "Illustration from the lesson"
+      }
+     ],
+     "evidence": [],
+     "inference": "Udhaar up: cash out. Unpaid bill up: cash kept.",
+     "watch": 593
+    },
+    {
+     "company": "Asian Paints Limited: the page itself",
+     "pic": "pho17",
+     "question": "Where does the statement start, and what does its tax line say?",
+     "found": "In the Integrated Annual Report 2025-26, the Consolidated Statement of Cash Flows (report p. 466-467, ₹ in crores) opens box (A) with profit before tax of ₹6,003.44 crore, and its note (a) says it is prepared under the 'Indirect Method'. Income tax paid (net of refund) was ₹1,573.82 crore, while the P&L's total tax expense was ₹1,608.75 crore (report p. 462-463).",
+     "numbers": [
+      {
+       "label": "Profit before tax (first line)",
+       "value": "₹6,003.44 crore",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Cash Flows, report p. 466-467"
+      },
+      {
+       "label": "Income tax paid (net of refund)",
+       "value": "(₹1,573.82 crore)",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Cash Flows, report p. 466-467"
+      },
+      {
+       "label": "Total tax expense in the P&L",
+       "value": "₹1,608.75 crore",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, consolidated P&L, report p. 462-463"
+      }
+     ],
+     "evidence": [],
+     "inference": "P&L tax: a calculation. Income tax paid: cash.",
+     "watch": 521
+    }
+   ],
+   "notes": [
+    "Listed companies give a cash flow statement twice a year: with the half-year results (SEBI LODR Regulation 33(3)(g), from 1 April 2019) and with the full-year results.",
+    "The plus and minus can confuse at first; that is normal. Keep the chai stall in mind.",
+    "Three steps: add back what never went out as cash · move out what is not the business · take off what got stuck."
+   ],
+   "pic": "pho17",
+   "thumb": "cut31",
+   "notesPic": "cut62",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "From profit to cash",
+    "views": [
+     {
+      "k": "Chai stall, one month (₹)",
+      "rows": [
+       {
+        "label": "Profit",
+        "v": 8000,
+        "show": "₹8,000"
+       },
+       {
+        "label": "Udhaar written in the khata",
+        "v": -5000,
+        "show": "−₹5,000"
+       },
+       {
+        "label": "Milk bill still unpaid",
+        "v": 2000,
+        "show": "+₹2,000",
+        "tone": "c"
+       },
+       {
+        "label": "Cash that came in",
+        "v": 5000,
+        "show": "₹5,000",
+        "tone": "b"
+       }
+      ]
+     },
+     {
+      "k": "Asian Paints tax, FY26 (₹ crore)",
+      "rows": [
+       {
+        "label": "Total tax expense (P&L)",
+        "v": 1608.75,
+        "show": "1,608.75"
+       },
+       {
+        "label": "Income tax paid (cash)",
+        "v": 1573.82,
+        "show": "1,573.82",
+        "tone": "b"
+       }
+      ]
+     }
+    ],
+    "note": "The chai stall is an illustration from the lesson. Asian Paints: consolidated, report p. 462-467."
+   },
+   "watch": 447
+  },
+  {
+   "id": "s5",
+   "chapter": "Chapter 4 · A Normal Cash Flow",
+   "summary": "A plain, normal cash flow statement: Asian Paints, the paint company whose P&L was the film in Lesson 4 and whose balance sheet was the photo in Lesson 5. FY26, consolidated: profit after tax ₹4,395 crore (PAT, the same as earnings), cash from operations ₹7,088 crore. So for every ₹100 of profit, the business brought in ₹161 of cash: CFO to PAT, 161%. Why cash ran ahead of profit: depreciation and amortisation of ₹1,229 crore (an expense with no cash going out that year), and stock that fell, releasing ₹976 crore from the shelves as cash. A year earlier, in FY25, it was ₹119 per ₹100. In a normal company cash often runs equal to or ahead of profit, but not the same every year.",
+   "concepts": [
+    {
+     "term": "Profit after tax (PAT)",
+     "full": "Profit after tax (PAT) = earnings",
+     "plain": "Profit after all expenses and tax. Asian Paints FY26: ₹4,394.69 crore.",
+     "hi": "Short mein PAT, yaani wahi earnings.",
+     "formula": "",
+     "pic": "",
+     "watch": 721
+    },
+    {
+     "term": "CFO to PAT",
+     "full": "CFO to PAT: cash for every ₹100 of profit",
+     "plain": "Cash from operations divided by profit after tax. Asian Paints FY26: ₹7,088.18 crore ÷ ₹4,394.69 crore = 161%: ₹161 of cash for every ₹100 of profit.",
+     "hi": "Ise CFO to PAT kehte hain: operating cash, profit ka 161%.",
+     "formula": "CFO to PAT = cash from operations ÷ profit after tax",
+     "pic": "pho02",
+     "watch": 732
+    }
+   ],
+   "cases": [
+    {
+     "company": "Asian Paints Limited",
+     "pic": "pho02",
+     "question": "For every ₹100 of profit in FY26, how much cash came from the business, and why?",
+     "found": "Profit after tax ₹4,394.69 crore; cash from operations ₹7,088.18 crore: ₹161 of cash per ₹100 of profit. Two reasons: depreciation and amortisation of ₹1,228.85 crore was added back, and inventories fell, releasing ₹975.58 crore. In FY25 the same number was ₹119 (profit ₹3,709.71 crore, cash from operations ₹4,423.96 crore).",
+     "numbers": [
+      {
+       "label": "Profit after tax",
+       "value": "₹4,394.69 crore (FY25 ₹3,709.71 crore)",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, consolidated P&L (report p. 462-463) and Consolidated Statement of Cash Flows (report p. 466-467)"
+      },
+      {
+       "label": "Cash from operations",
+       "value": "₹7,088.18 crore (FY25 ₹4,423.96 crore)",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Cash Flows, report p. 466-467"
+      },
+      {
+       "label": "CFO to PAT",
+       "value": "161% (FY25 119%)",
+       "period": "FY26",
+       "source": "Derived: 7,088.18 ÷ 4,394.69"
+      },
+      {
+       "label": "Depreciation and amortisation · inventories released",
+       "value": "+₹1,228.85 crore · +₹975.58 crore",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Cash Flows, report p. 466-467"
+      }
+     ],
+     "evidence": [],
+     "inference": "A normal year: cash ahead of profit. But FY26's stock release does not happen every year.",
+     "watch": 702
+    }
+   ],
+   "notes": [
+    "In a normal company, cash often runs equal to or ahead of profit, but not the same every year: FY25 ₹119, FY26 ₹161 per ₹100 of profit.",
+    "Asian Paints is the course's base case: its P&L in Lesson 4, its balance sheet in Lesson 5, its cash flow here."
+   ],
+   "pic": "pho02",
+   "thumb": "pho02",
+   "notesPic": "pic16",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Asian Paints: profit to cash, FY26 (consolidated)",
+    "views": [
+     {
+      "k": "FY26 (₹ crore)",
+      "rows": [
+       {
+        "label": "Profit after tax",
+        "v": 4394.69,
+        "show": "4,395"
+       },
+       {
+        "label": "Depreciation and amortisation added back",
+        "v": 1228.85,
+        "show": "+1,229",
+        "tone": "c"
+       },
+       {
+        "label": "Inventories released",
+        "v": 975.58,
+        "show": "+976",
+        "tone": "c"
+       },
+       {
+        "label": "Cash from operations",
+        "v": 7088.18,
+        "show": "7,088",
+        "tone": "b"
+       }
+      ]
+     },
+     {
+      "k": "Cash per ₹100 of profit",
+      "rows": [
+       {
+        "label": "FY25",
+        "v": 119,
+        "show": "₹119"
+       },
+       {
+        "label": "FY26",
+        "v": 161,
+        "show": "₹161",
+        "tone": "b"
+       }
+      ]
+     }
+    ],
+    "note": "Consolidated, Integrated Annual Report 2025-26, report p. 462-467. The two add-backs are the biggest reasons; other lines make up the rest."
+   },
+   "watch": 694
+  },
+  {
+   "id": "s6",
+   "chapter": "Chapter 5 · Costs with No Cash Going Out",
+   "summary": "Raju's ₹3 lakh auto runs 6 years, so ₹50,000 a year is counted as depreciation (Lesson 4). But did ₹50,000 leave his pocket this year? No: the auto was paid for when he bought it, and the loan's EMI sits apart, in the financing box. That is why depreciation is added back in the cash flow statement. A common mistake: people think depreciation brings in cash. Wrong: not one rupee. It was taken off to get profit, so it is added back to reach cash. Shree Cement, FY26 standalone: profit ₹1,706 crore, cash from operations ₹3,493 crore, a little over double, mostly because of ₹2,332 crore of depreciation. Its plants were paid for years ago; one day they must be replaced.",
+   "concepts": [
+    {
+     "term": "Depreciation added back",
+     "full": "Depreciation: an expense with no cash out this year",
+     "plain": "Raju's auto: ₹3 lakh, 6 years, ₹50,000 a year of depreciation, but no cash leaves his pocket this year. So the cash flow statement adds it back.",
+     "hi": "Isi liye cash flow statement mein depreciation wapas add hota hai.",
+     "formula": "",
+     "pic": "cut44",
+     "watch": 813
+    },
+    {
+     "term": "Depreciation brings no cash",
+     "full": "A common mistake",
+     "plain": "Depreciation does not bring in a single rupee. It was taken off to get profit, so it is added back to reach cash.",
+     "hi": "Galat. Depreciation se ek rupaya bhi nahi aata.",
+     "formula": "",
+     "pic": "",
+     "watch": 828
+    },
+    {
+     "term": "Amortisation",
+     "full": "Amortisation",
+     "plain": "Depreciation of things you cannot touch, such as software or a brand. It is added back the same way.",
+     "hi": "Amortisation ke saath bhi yahi hota hai; amortisation yaani software ya brand jaisi, haath se na chhoo sakne wali cheezon ka depreciation.",
+     "formula": "",
+     "pic": "cut30",
+     "watch": 838
+    },
+    {
+     "term": "Standalone",
+     "full": "Standalone: the company alone",
+     "plain": "The company's own numbers, without its subsidiaries.",
+     "hi": "FY26 mein Shree Cement ke standalone numbers mein, yaani bina subsidiaries ke, sirf company ke apne numbers mein, profit tha kareeb 1,700 crore.",
+     "formula": "",
+     "pic": "",
+     "watch": 860
+    },
+    {
+     "term": "Today's add-back, tomorrow's capex",
+     "full": "Old plants must be replaced one day",
+     "plain": "The plant money was spent years ago, and the plants now bring cash. But one day they must be replaced, and then a big cash amount goes out again.",
+     "hi": "Yeh baat aage bahut kaam aayegi: depreciation ka cash aaj nahi jaata, lekin kal naye plant par zaroor jaata hai.",
+     "formula": "",
+     "pic": "cut15",
+     "watch": 899
+    }
+   ],
+   "cases": [
+    {
+     "company": "Shree Cement Limited",
+     "pic": "pho10",
+     "question": "Why was Shree Cement's cash about double its profit in FY26?",
+     "found": "Standalone FY26: profit ₹1,706.25 crore, cash from operations ₹3,492.88 crore, 2.05 times. The biggest reason: depreciation of ₹2,331.92 crore. In FY25 depreciation (₹2,807.99 crore) was more than double that year's profit (₹1,196.23 crore). Cement plants are huge, so depreciation is huge.",
+     "numbers": [
+      {
+       "label": "Profit · cash from operations",
+       "value": "₹1,706.25 crore · ₹3,492.88 crore (2.05X)",
+       "period": "FY26",
+       "source": "Shree Cement Ltd, Annual Report 2025-26, standalone, printed p. 261 and 264"
+      },
+      {
+       "label": "Depreciation",
+       "value": "₹2,331.92 crore",
+       "period": "FY26",
+       "source": "Shree Cement Ltd, Annual Report 2025-26, standalone, printed p. 261 and 264"
+      },
+      {
+       "label": "Depreciation vs profit",
+       "value": "₹2,807.99 crore vs ₹1,196.23 crore (2.35X)",
+       "period": "FY25",
+       "source": "Shree Cement Ltd, Annual Report 2025-26, standalone, printed p. 261 and 264"
+      }
+     ],
+     "evidence": [],
+     "inference": "Good today, because the plants were paid for years ago. Tomorrow, new plants will need big cash again.",
+     "watch": 852
+    }
+   ],
+   "notes": [
+    "The question: when cash runs ahead of profit, is the reason one that comes every year, like depreciation? Or a one-year reason, like Asian Paints' stock falling in FY26?",
+    "Raju's auto is the Lesson 4 illustration: ₹3 lakh, 6 years, ₹50,000 a year."
+   ],
+   "pic": "pho11",
+   "thumb": "pho10",
+   "notesPic": "cut30",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Costs with no cash going out",
+    "views": [
+     {
+      "k": "Raju's auto (book value)",
+      "rows": [
+       {
+        "label": "New",
+        "v": 3,
+        "show": "₹3 lakh"
+       },
+       {
+        "label": "After 1 year (₹50,000 depreciation)",
+        "v": 2.5,
+        "show": "₹2.5 lakh"
+       }
+      ]
+     },
+     {
+      "k": "Shree Cement FY26 (₹ crore)",
+      "rows": [
+       {
+        "label": "Profit",
+        "v": 1706.25,
+        "show": "1,706"
+       },
+       {
+        "label": "Depreciation",
+        "v": 2331.92,
+        "show": "2,332",
+        "tone": "c"
+       },
+       {
+        "label": "Cash from operations",
+        "v": 3492.88,
+        "show": "3,493 (2.05X)",
+        "tone": "b"
+       }
+      ]
+     },
+     {
+      "k": "Shree Cement FY25 (₹ crore)",
+      "rows": [
+       {
+        "label": "Profit",
+        "v": 1196.23,
+        "show": "1,196"
+       },
+       {
+        "label": "Depreciation",
+        "v": 2807.99,
+        "show": "2,808 (2.35X profit)",
+        "tone": "c"
+       }
+      ]
+     }
+    ],
+    "note": "Raju is an illustration. Shree Cement: standalone, Annual Report 2025-26, printed p. 261 and 264."
+   },
+   "watch": 778
+  },
+  {
+   "id": "s7",
+   "chapter": "Chapter 6 · Where the Profit Gets Stuck",
+   "summary": "The line where profit gets stuck most. The chai stall, three things. Some customers drank chai and will pay tomorrow: trade receivables, cash not yet in the box. The stall bought big packets of sugar and tea leaves ahead: inventory, paid for but still on the shelf. And the milkman's bill is not yet paid: trade payables, cash that stays with the stall for now. Kaynes Technology, FY26 consolidated: trade receivables rose by ₹1,024 crore; stock took cash too and tax was paid; suppliers' bills and other liabilities kept a little cash, not enough. Cash from operations: about −₹600 crore, after a minus in FY25 too: two years in a row. Bharat Electronics: ₹25 of cash for every ₹100 of profit in FY26.",
+   "concepts": [
+    {
+     "term": "Trade receivables",
+     "full": "Trade receivables: money customers still owe",
+     "plain": "The sale is made and counted in profit, but the money has not come into the cash box yet.",
+     "hi": "Ise trade receivables kehte hain, yaani customers se jo paisa abhi aana hai.",
+     "formula": "",
+     "pic": "",
+     "watch": 951
+    },
+    {
+     "term": "Inventory",
+     "full": "Inventory: stock",
+     "plain": "The money has gone, but the goods are still on the shelf.",
+     "hi": "Yeh inventory hai, yaani stock.",
+     "formula": "",
+     "pic": "cut31",
+     "watch": 966
+    },
+    {
+     "term": "Trade payables",
+     "full": "Trade payables: money owed to suppliers",
+     "plain": "The milk has come, and the money is still with the stall: cash stays for now.",
+     "hi": "Ise trade payables kehte hain, yaani suppliers ko jo paisa abhi dena hai.",
+     "formula": "",
+     "pic": "",
+     "watch": 978
+    },
+    {
+     "term": "Receivable days",
+     "full": "Receivable days: how long customers take to pay",
+     "plain": "BEL on 31 March 2026: about 170 days, as seen in Lesson 5's photo.",
+     "hi": "Isi ko receivable days kehte hain.",
+     "formula": "",
+     "pic": "",
+     "watch": 1095
+    },
+    {
+     "term": "Milestone payment",
+     "full": "Milestone payment",
+     "plain": "In a project business, money comes when one stage of the work is done.",
+     "hi": "Project wale business mein paisa milestone par aata hai, yaani kaam ka ek hissa poora hone par.",
+     "formula": "",
+     "pic": "pic33",
+     "watch": 1106
+    },
+    {
+     "term": "Context first",
+     "full": "A gap is not a verdict",
+     "plain": "Less cash does not always mean something is wrong. A fast-growing company needs more stock; projects pay at milestones; government customers often pay late. See the gap? First understand the business and find the real reason. Then ask how many years it has gone on, and who filled the gap.",
+     "hi": "Ise note kar lijiye: gap dikhe, toh pehle business ka context samajhiye aur iski asli wajah dhoondhiye.",
+     "formula": "",
+     "pic": "pic32",
+     "watch": 1118
+    }
+   ],
+   "cases": [
+    {
+     "company": "Kaynes Technology India Limited: the Lesson 5 challenge, in full",
+     "pic": "pho27",
+     "question": "FY26: a profit, yet cash from the business was minus. Why?",
+     "found": "The answer is in its consolidated cash flow statement, page 285 of the annual report (₹ million, FY26 as first reported). Profit before tax at the top, non-cash expenses added back, then working capital. The biggest line: trade receivables rose by ₹1,024 crore in FY26. Stock took ₹289 crore and income tax paid was ₹140 crore; trade payables and other liabilities gave back ₹318 crore, not enough. Result: cash from operations about −₹600 crore. FY25 was minus too. The company's own reason: in its smart-meter business the money comes after the meter is installed, installation was delayed, and the business was growing fast. The real question is when this udhaar turns into cash.",
+     "numbers": [
+      {
+       "label": "(Increase)/Decrease in trade receivables",
+       "value": "(10,238.66) ₹ million = −₹1,024 crore",
+       "period": "FY26",
+       "source": "Kaynes Technology India Ltd, Annual Report 2025-26, Consolidated Statement of Cash Flows, printed p. 285 (₹ million; FY26 as first reported, 13 May 2026)"
+      },
+      {
+       "label": "Inventories · income tax paid",
+       "value": "(2,888.04) · (1,398.75) ₹ million = −₹289 crore · −₹140 crore",
+       "period": "FY26",
+       "source": "Kaynes Technology India Ltd, Annual Report 2025-26, Consolidated Statement of Cash Flows, printed p. 285 (₹ million; FY26 as first reported, 13 May 2026)"
+      },
+      {
+       "label": "Trade payable and other liabilities",
+       "value": "3,178.04 ₹ million = +₹318 crore",
+       "period": "FY26",
+       "source": "Kaynes Technology India Ltd, Annual Report 2025-26, Consolidated Statement of Cash Flows, printed p. 285 (₹ million; FY26 as first reported, 13 May 2026)"
+      },
+      {
+       "label": "Net cash from operating activities",
+       "value": "(6,004.04) ₹ million = about −₹600 crore (FY25: (823.16) = −₹82 crore)",
+       "period": "FY26",
+       "source": "Kaynes Technology India Ltd, Annual Report 2025-26, Consolidated Statement of Cash Flows, printed p. 285 (₹ million; FY26 as first reported, 13 May 2026)"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "The CFO's letter: an 'extended receivables cycle in the metering business'.",
+       "source": "Kaynes Technology India Ltd, Annual Report 2025-26, CFO's letter, PDF p. 8",
+       "img": "img/l6/scr08.webp",
+       "w": 1600,
+       "h": 1591
+      },
+      {
+       "caption": "The Q4 FY26 earnings call: 'the payment comes based on the installation' (N. Muthukumar, MD).",
+       "source": "Kaynes Technology India Ltd, Q4 FY26 earnings call, 14 May 2026",
+       "img": "img/l6/scr09.webp",
+       "w": 1600,
+       "h": 923
+      }
+     ],
+     "inference": "The company's own reason is installation delays in smart meters. The question for an investor: when does this udhaar become cash?",
+     "watch": 995
+    },
+    {
+     "company": "Bharat Electronics Limited (BEL)",
+     "pic": "pic34",
+     "question": "BEL makes radars for defence. How much cash for every ₹100 of profit?",
+     "found": "FY26 consolidated: profit ₹6,062.26 crore, cash from operations ₹1,541.37 crore: about ₹25 of cash per ₹100 of profit; in FY25 only about ₹11. The same line: customers' dues rose by about ₹3,759 crore in FY26. Lesson 5's photo showed it too: on 31 March 2026 BEL's customers took about 170 days to pay. Most of BEL's customers are in defence, and government customers often pay late.",
+     "numbers": [
+      {
+       "label": "Cash per ₹100 of profit",
+       "value": "about ₹25 (FY25 about ₹11)",
+       "period": "FY26",
+       "source": "Derived: 1,541.37 ÷ 6,062.26; Bharat Electronics Ltd, Annual Report 2025-26, consolidated, printed p. 288-293 (₹ lakh)"
+      },
+      {
+       "label": "Trade receivables in the cash flow",
+       "value": "(3,75,939) ₹ lakh = −₹3,759 crore",
+       "period": "FY26",
+       "source": "Bharat Electronics Ltd, Annual Report 2025-26, consolidated, printed p. 288-293 (₹ lakh)"
+      },
+      {
+       "label": "Receivable days",
+       "value": "about 170",
+       "period": "31 March 2026",
+       "source": "Lesson 5"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "BEL's consolidated cash flow: the trade receivables line (₹ lakh).",
+       "source": "Bharat Electronics Ltd, Annual Report 2025-26, consolidated cash flow, printed p. 292",
+       "img": "img/l6/scr10.webp",
+       "w": 1600,
+       "h": 1606
+      }
+     ],
+     "inference": "Understand the business first. Then ask: how many years, and who filled the gap?",
+     "watch": 1066
+    }
+   ],
+   "notes": [
+    "The question: where is the profit stuck, in stock or with customers, and for how many years?",
+    "The longer money stays stuck, the more outside money the business needs. Lesson 8, working capital and the cash conversion cycle, counts this gap in days.",
+    "Kaynes' FY26 numbers are as first reported on 13 May 2026. The company restated some FY26 numbers in November 2026, so no FY26 profit figure is used here.",
+    "Kaynes also has a full episode on our channel (EP30)."
+   ],
+   "pic": "pho14",
+   "thumb": "pho27",
+   "notesPic": "pic32",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Kaynes FY26: where the cash went (consolidated, as first reported)",
+    "views": [
+     {
+      "k": "Kaynes FY26 (₹ crore)",
+      "rows": [
+       {
+        "label": "Trade receivables up",
+        "v": -1023.9,
+        "show": "−1,024",
+        "tone": "b"
+       },
+       {
+        "label": "Inventories up",
+        "v": -288.8,
+        "show": "−289"
+       },
+       {
+        "label": "Payables and other liabilities",
+        "v": 317.8,
+        "show": "+318",
+        "tone": "c"
+       },
+       {
+        "label": "Income tax paid",
+        "v": -139.9,
+        "show": "−140"
+       },
+       {
+        "label": "Cash from operations",
+        "v": -600.4,
+        "show": "about −600",
+        "tone": "b"
+       }
+      ]
+     },
+     {
+      "k": "Cash per ₹100 of profit",
+      "rows": [
+       {
+        "label": "Asian Paints FY26",
+        "v": 161,
+        "show": "₹161"
+       },
+       {
+        "label": "BEL FY25",
+        "v": 11,
+        "show": "₹11"
+       },
+       {
+        "label": "BEL FY26",
+        "v": 25,
+        "show": "₹25",
+        "tone": "b"
+       }
+      ]
+     }
+    ],
+    "note": "Kaynes: ₹ million ÷ 10 = ₹ crore, from the consolidated cash flow, printed p. 285. BEL and Asian Paints: consolidated FY26 filings."
+   },
+   "watch": 931
+  },
+  {
+   "id": "s8",
+   "chapter": "Chapter 7 · The Customer's Money",
+   "summary": "Now the opposite. Sharma ji's wedding order from Lesson 5: the customer paid ₹20,000 in advance and the stitching has not even started. Cash first, profit later, when the clothes are delivered: a customer advance, in reports often called contract liabilities. Hindustan Aeronautics (HAL), FY26 standalone: profit ₹9,076 crore, cash from operations ₹10,920 crore. Its customers' advances rose in a year from about ₹52,000 crore to about ₹74,000 crore (31 March 2026), and the ₹9,180 crore rise in its stock was paid mostly from those advances. Without them, its operating cash would have been minus. Mazagon Dock is the flip side: profit ₹2,578 crore, but cash from operations −₹2,654 crore, as customers' earlier money got used in the year's work.",
+   "concepts": [
+    {
+     "term": "Customer advances",
+     "full": "Customer advances (contract liabilities)",
+     "plain": "Money customers paid before the work is delivered. The cash comes first; the profit is made later, on delivery.",
+     "hi": "Aise paise ko customer advance kehte hain. Report mein iska naam aksar contract liabilities hota hai, yaani customer ka woh paisa, jiske badle kaam abhi dena hai.",
+     "formula": "",
+     "pic": "cut70",
+     "watch": 1174
+    },
+    {
+     "term": "Earned, or advanced?",
+     "full": "Big cash: whose is it?",
+     "plain": "See big cash? First check: did the business earn it, or is it the customer's advance for work still to do? An advance's cash comes today and is used later, with the work.",
+     "hi": "Yaad rakhiye: advance ka cash aaj aata hai, aur kaam ke saath aage use hota hai.",
+     "formula": "",
+     "pic": "cut45",
+     "watch": 1274
+    }
+   ],
+   "cases": [
+    {
+     "company": "Hindustan Aeronautics Limited (HAL)",
+     "pic": "pho15",
+     "question": "HAL makes fighter jets and helicopters. How much of its cash is customers' money?",
+     "found": "Standalone FY26: profit ₹9,075.67 crore, cash from operations ₹10,919.53 crore. Advances from customers plus milestone receipts rose from ₹52,218.87 crore to ₹73,935.93 crore on 31 March 2026. Its stock (inventories) rose by ₹9,180.39 crore, and that stock too was paid mostly from customers' advances. Had the advances not risen, HAL's FY26 operating cash would have been minus.",
+     "numbers": [
+      {
+       "label": "Profit · cash from operations",
+       "value": "₹9,075.67 crore · ₹10,919.53 crore",
+       "period": "FY26",
+       "source": "Hindustan Aeronautics Ltd, Annual Report 2025-26, standalone (₹ lakh): PDF p. 183 and 187; Notes 29 and 33, PDF p. 223 and 225"
+      },
+      {
+       "label": "Advances from customers + milestone receipt",
+       "value": "₹52,218.87 crore → ₹73,935.93 crore (₹44,689.09 + ₹29,246.84)",
+       "period": "31 March 2025 → 31 March 2026",
+       "source": "Hindustan Aeronautics Ltd, Annual Report 2025-26, standalone (₹ lakh): PDF p. 183 and 187; Notes 29 and 33, PDF p. 223 and 225"
+      },
+      {
+       "label": "Inventories",
+       "value": "(₹9,180.39 crore)",
+       "period": "FY26",
+       "source": "Hindustan Aeronautics Ltd, Annual Report 2025-26, standalone (₹ lakh): PDF p. 183 and 187; Notes 29 and 33, PDF p. 223 and 225"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Note 29: advances and milestone receipts.",
+       "source": "Hindustan Aeronautics Ltd, Annual Report 2025-26, Note 29",
+       "img": "img/l6/scr11.webp",
+       "w": 1600,
+       "h": 622
+      },
+      {
+       "caption": "Note 33: advances from customers.",
+       "source": "Hindustan Aeronautics Ltd, Annual Report 2025-26, Note 33",
+       "img": "img/l6/scr12.webp",
+       "w": 1600,
+       "h": 654
+      }
+     ],
+     "inference": "HAL's big cash is largely customers' money, for work still to be delivered.",
+     "watch": 1189
+    },
+    {
+     "company": "Mazagon Dock Shipbuilders Limited",
+     "pic": "pho16",
+     "question": "Mazagon builds ships and submarines for the Navy. Profit, yet operating cash minus: why?",
+     "found": "Consolidated FY26: profit ₹2,578.36 crore, cash from operations −₹2,653.88 crore (FY25: +₹2,102.05 crore). The biggest reason is not customers' udhaar; it is HAL's opposite: money customers paid earlier was used in this year's work. A liabilities line that is mostly customer advances fell by ₹5,069 crore, and the balance sheet's contract liability went from ₹15,494 crore to ₹10,303 crore. Customers' dues (−₹1,408 crore) were also a drag.",
+     "numbers": [
+      {
+       "label": "Profit · cash from operations",
+       "value": "₹2,578.36 crore · (₹2,653.88 crore)",
+       "period": "FY26",
+       "source": "Mazagon Dock Shipbuilders Ltd, Annual Report 2025-26, consolidated (₹ lakh): cash flow printed p. 244; balance sheet printed p. 242"
+      },
+      {
+       "label": "(Decrease)/Increase in other current and non-current liabilities",
+       "value": "(5,06,916) ₹ lakh = −₹5,069 crore",
+       "period": "FY26",
+       "source": "Mazagon Dock Shipbuilders Ltd, Annual Report 2025-26, consolidated (₹ lakh): cash flow printed p. 244; balance sheet printed p. 242"
+      },
+      {
+       "label": "Contract liability (balance sheet)",
+       "value": "₹15,494 crore → ₹10,303 crore",
+       "period": "31 March 2025 → 31 March 2026",
+       "source": "Mazagon Dock Shipbuilders Ltd, Annual Report 2025-26, consolidated (₹ lakh): cash flow printed p. 244; balance sheet printed p. 242"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Consolidated cash flow: the other liabilities line and the receivables line (₹ lakh).",
+       "source": "Mazagon Dock Shipbuilders Ltd, Annual Report 2025-26, consolidated cash flow, p. 244",
+       "img": "img/l6/scr13.webp",
+       "w": 1600,
+       "h": 1493
+      },
+      {
+       "caption": "Consolidated balance sheet: contract liability, 31 March 2026 and 2025 (₹ lakh).",
+       "source": "Mazagon Dock Shipbuilders Ltd, Annual Report 2025-26, consolidated balance sheet, p. 242",
+       "img": "img/l6/scr14.webp",
+       "w": 1600,
+       "h": 473
+      }
+     ],
+     "inference": "The flip side of advances: cash that came earlier is now being used on the work.",
+     "watch": 1234
+    }
+   ],
+   "notes": [
+    "The question: big cash, earned by the business, or a customer's advance for work still to do?",
+    "HAL's customer advances also came up in Lesson 5 and in our channel's defence sector episode.",
+    "Sharma ji's ₹20,000 advance is an illustration.",
+    "Halfway: a good place for a break. So far, the operating box: how profit becomes cash, which costs carry no cash, and where profit gets stuck. Next: where the company puts money, and who fills the gap."
+   ],
+   "pic": "pho15",
+   "thumb": "pho16",
+   "notesPic": "cut37",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Customer advances: coming in, and being used",
+    "views": [
+     {
+      "k": "HAL, standalone (₹ crore)",
+      "rows": [
+       {
+        "label": "Advances, 31 Mar 2025",
+        "v": 52218.87,
+        "show": "52,219"
+       },
+       {
+        "label": "Advances, 31 Mar 2026",
+        "v": 73935.93,
+        "show": "73,936",
+        "tone": "b"
+       },
+       {
+        "label": "Profit, FY26",
+        "v": 9075.67,
+        "show": "9,076"
+       },
+       {
+        "label": "Cash from operations, FY26",
+        "v": 10919.53,
+        "show": "10,920"
+       }
+      ]
+     },
+     {
+      "k": "Mazagon Dock, consolidated (₹ crore)",
+      "rows": [
+       {
+        "label": "Profit, FY26",
+        "v": 2578.36,
+        "show": "2,578"
+       },
+       {
+        "label": "Cash from operations, FY26",
+        "v": -2653.88,
+        "show": "−2,654",
+        "tone": "b"
+       },
+       {
+        "label": "Contract liability, 31 Mar 2025",
+        "v": 15494,
+        "show": "15,494"
+       },
+       {
+        "label": "Contract liability, 31 Mar 2026",
+        "v": 10303,
+        "show": "10,303",
+        "tone": "c"
+       }
+      ]
+     }
+    ],
+    "note": "HAL and Mazagon Dock: FY26 annual reports, converted from ₹ lakh."
+   },
+   "watch": 1156
+  },
+  {
+   "id": "s9",
+   "chapter": "Chapter 8 · Investing: Spending on the Future",
+   "summary": "The second box: investing. The scooter from the opening month is not counted in the household's monthly spending: it is money put in for the future, used for years. A company does the same, spending on new plant, machines and software: capital expenditure, or capex. In the cash flow statement it is usually the investing box's biggest line, written in minus because money went out. Asian Paints FY26: about ₹1,467 crore of capex, only 21% of the year's cash from the business. Premier Energies (solar cells and modules) FY26, consolidated: ₹2,998 crore on new plant against ₹1,261 crore of cash from the business: ₹238 on plant for every ₹100 of operating cash. The rest came from new loans: net ₹1,723 crore, Lesson 5's same 57%.",
+   "concepts": [
+    {
+     "term": "Capex",
+     "full": "Capital expenditure (capex)",
+     "plain": "Money spent on new plant, machines and software. It is usually the biggest line of the investing box, in minus because the money went out.",
+     "hi": "Ise capital expenditure kehte hain, short mein capex.",
+     "formula": "",
+     "pic": "cut15",
+     "watch": 1330
+    },
+    {
+     "term": "CWIP",
+     "full": "Capital work-in-progress (CWIP)",
+     "plain": "Plants that are paid for but not yet running (Lesson 5).",
+     "hi": "Lesson 5 mein iska CWIP, yaani capital work-in-progress, dekha tha: woh plant, jinka paisa lag chuka, lekin jo abhi chalu nahi hue.",
+     "formula": "",
+     "pic": "pic46",
+     "watch": 1376
+    },
+    {
+     "term": "A minus in investing",
+     "full": "Investing minus is not bad",
+     "plain": "A minus in the investing box is not bad in itself. See what the money is spent on, and whose money it is.",
+     "hi": "Yaad rakhiye: investing box ka minus bura nahi hota. Dekhiye ki paisa kis cheez par lag raha hai, aur kiske paise se.",
+     "formula": "",
+     "pic": "",
+     "watch": 1428
+    }
+   ],
+   "cases": [
+    {
+     "company": "Asian Paints Limited",
+     "pic": "pho20",
+     "question": "How much did Asian Paints spend on its future in FY26?",
+     "found": "Purchase of property, plant and equipment and other intangible assets: ₹1,467.02 crore, only about 21% of the ₹7,088.18 crore that came from the business. Plants were built, and plenty of cash was left too.",
+     "numbers": [
+      {
+       "label": "Purchase of PPE and other intangible assets",
+       "value": "(₹1,467.02 crore)",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Cash Flows, report p. 466-467"
+      },
+      {
+       "label": "Capex per ₹100 of operating cash",
+       "value": "about ₹21 (20.7%)",
+       "period": "FY26",
+       "source": "Derived: 1,467.02 ÷ 7,088.18"
+      }
+     ],
+     "evidence": [],
+     "inference": "Investing in the future, paid from its own cash, with cash to spare.",
+     "watch": 1345
+    },
+    {
+     "company": "Premier Energies Limited",
+     "pic": "pho18",
+     "question": "Premier is building solar plants. Who pays when capex runs past the business's cash?",
+     "found": "Consolidated FY26: about ₹2,998 crore on new plant, against ₹1,261 crore of cash from the business: ₹238 on plant for every ₹100 of operating cash. The rest of the gap came from new loans: net ₹1,723 crore, 57% of capex, the same figure as in Lesson 5. In the years of building a factory, capex above the business's cash can be normal: management sees demand ahead. The real test comes later: how much cash the new plants bring, and whether the loan's interest and EMI are paid without strain.",
+     "numbers": [
+      {
+       "label": "Capex (purchases of PPE incl. CWIP and capital advances)",
+       "value": "₹2,997.74 crore",
+       "period": "FY26",
+       "source": "Premier Energies Ltd, Annual Report 2025-26, consolidated cash flow, printed p. 232-233 (₹ million)"
+      },
+      {
+       "label": "Cash from operations",
+       "value": "₹1,261.06 crore",
+       "period": "FY26",
+       "source": "Premier Energies Ltd, Annual Report 2025-26, consolidated cash flow, printed p. 232-233 (₹ million)"
+      },
+      {
+       "label": "Capex per ₹100 of operating cash",
+       "value": "₹238",
+       "period": "FY26",
+       "source": "Derived: 29,977.42 ÷ 12,610.56 (₹ million)"
+      },
+      {
+       "label": "Net new borrowing",
+       "value": "₹1,723.3 crore (57% of capex)",
+       "period": "FY26",
+       "source": "Premier Energies Ltd, Annual Report 2025-26, as in Lesson 5"
+      }
+     ],
+     "evidence": [],
+     "inference": "Not a verdict. The test comes later: cash from the new plants, and loans paid without strain.",
+     "watch": 1370
+    }
+   ],
+   "notes": [
+    "The question: how much is the company putting into its future, and is that money coming from its own business or from loans?",
+    "Premier was also covered on our channel (EP10, Waaree vs Premier).",
+    "How much return the money earns: Lesson 18, ROE, ROCE and incremental returns.",
+    "Other investing lines exist too, such as buying or selling investments and interest or dividends received. Read the capex line first."
+   ],
+   "pic": "pic46",
+   "thumb": "pho18",
+   "notesPic": "cut11",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Capex for every ₹100 of operating cash, FY26",
+    "views": [
+     {
+      "k": "Per ₹100 of operating cash",
+      "rows": [
+       {
+        "label": "Asian Paints",
+        "v": 20.7,
+        "show": "₹21"
+       },
+       {
+        "label": "Premier Energies",
+        "v": 237.7,
+        "show": "₹238",
+        "tone": "b"
+       }
+      ]
+     },
+     {
+      "k": "Premier FY26 (₹ crore)",
+      "rows": [
+       {
+        "label": "Capex",
+        "v": 2997.74,
+        "show": "2,998"
+       },
+       {
+        "label": "Cash from operations",
+        "v": 1261.06,
+        "show": "1,261"
+       },
+       {
+        "label": "Net new borrowing",
+        "v": 1723.3,
+        "show": "1,723 (57% of capex)",
+        "tone": "c"
+       }
+      ]
+     }
+    ],
+    "note": "Consolidated FY26 filings (Premier: converted from ₹ million)."
+   },
+   "watch": 1309
+  },
+  {
+   "id": "s10",
+   "chapter": "Chapter 9 · Financing: Who Filled the Gap",
+   "summary": "The third box: financing, the account between the company and the people who give it money. Money comes in from a new bank loan or from selling new shares; money goes out as loan repayments, loan interest, lease rent and dividends. When operating cash falls short, the gap is often filled from this box. Kaynes: FY26 cash from the business was minus, and in June 2025 it raised about ₹1,600 crore by a QIP, selling new shares to big institutional investors. The money did not come from the business, so it came from new shareholders. Inox Wind sold new shares two years running: about ₹935 crore in FY25 and ₹1,619 crore in FY26, while its FY26 profit was ₹449 crore but cash from the business −₹598 crore.",
+   "concepts": [
+    {
+     "term": "Financing: in and out",
+     "full": "Money in · money out",
+     "plain": "In: new loans, new shares. Out: loan repayments, loan interest, lease rent, dividends. When operating cash falls short, the gap is often filled here.",
+     "hi": "Jab operating cash kam padta hai, toh gap aksar isi box se fill hota hai.",
+     "formula": "",
+     "pic": "cut63",
+     "watch": 1479
+    },
+    {
+     "term": "QIP",
+     "full": "Qualified institutional placement (QIP)",
+     "plain": "Selling new shares to big institutional investors, such as mutual funds and insurance companies.",
+     "hi": "QIP, yaani Qualified Institutional Placement: bade institutional investors, jaise mutual funds aur insurance companies, ko naye shares bechna.",
+     "formula": "",
+     "pic": "cut40",
+     "watch": 1496
+    },
+    {
+     "term": "Dilution",
+     "full": "Dilution",
+     "plain": "New shares come in, so each old share's slice gets smaller (Lessons 1 and 2).",
+     "hi": "Lesson 1 aur 2 mein dilution dekha tha: naye shares aaye, toh har purane share ka hissa chhota.",
+     "formula": "",
+     "pic": "cut39",
+     "watch": 1505
+    },
+    {
+     "term": "A gap every year",
+     "full": "One or two years, or every year?",
+     "plain": "Is outside money, loans or new shares, filling the business's gap every year? A gap for a year or two can be normal; a gap every year is a big question.",
+     "hi": "Aaj ke liye yaad rakhiye: ek do saal ka gap normal ho sakta hai, har saal ka gap ek bada sawaal hai.",
+     "formula": "",
+     "pic": "",
+     "watch": 1568
+    }
+   ],
+   "cases": [
+    {
+     "company": "Kaynes Technology India Limited: the QIP",
+     "pic": "pho14",
+     "question": "FY26's business cash was minus. Who filled the gap?",
+     "found": "New shareholders. In June 2025 Kaynes allotted 28,72,788 new shares at ₹5,569.50 each to institutional investors in a QIP: about ₹1,600 crore. In the same FY26, cash from operations was about −₹600 crore (consolidated, as first reported).",
+     "numbers": [
+      {
+       "label": "QIP: shares × price",
+       "value": "28,72,788 × ₹5,569.50 = about ₹1,601.6 crore",
+       "period": "Allotted 24 June 2025",
+       "source": "Kaynes Technology India Ltd, QIP allotment filing, 24 June 2025"
+      },
+      {
+       "label": "Cash from operations",
+       "value": "about −₹600 crore",
+       "period": "FY26, as first reported",
+       "source": "Kaynes Technology India Ltd, Annual Report 2025-26, Consolidated Statement of Cash Flows, printed p. 285 (₹ million; FY26 as first reported, 13 May 2026)"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "The QIP allotment filing, 24 June 2025.",
+       "source": "Kaynes Technology India Ltd, QIP allotment filing, 24 June 2025",
+       "img": "img/l6/scr15.webp",
+       "w": 1600,
+       "h": 1615
+      }
+     ],
+     "inference": "The money did not come from the business, so it came from new shareholders.",
+     "watch": 1486
+    },
+    {
+     "company": "Inox Wind Limited",
+     "pic": "pho19",
+     "question": "Inox Wind makes wind turbines. How has it filled its gap?",
+     "found": "Consolidated: it raised money by selling new shares two years in a row, ₹934.6 crore in FY25 and ₹1,619.1 crore in FY26. In FY26 the whole group's profit was ₹449.10 crore, but cash from the business was −₹598.12 crore. In FY25, cash from the business was only ₹137.96 crore. The business's shortfall was filled with shareholders' money.",
+     "numbers": [
+      {
+       "label": "Equity raised",
+       "value": "₹934.6 crore (FY25) · ₹1,619.1 crore (FY26)",
+       "period": "FY25 · FY26",
+       "source": "Inox Wind Ltd, Annual Report 2025-26, consolidated, printed p. 315-316 (₹ lakh)"
+      },
+      {
+       "label": "Cash from operations",
+       "value": "+₹137.96 crore (FY25) · −₹598.12 crore (FY26)",
+       "period": "FY25 · FY26",
+       "source": "Inox Wind Ltd, Annual Report 2025-26, consolidated, printed p. 315-316 (₹ lakh)"
+      },
+      {
+       "label": "Profit (whole group)",
+       "value": "₹449.10 crore (owners' share ₹405.04 crore)",
+       "period": "FY26",
+       "source": "Inox Wind Ltd, Annual Report 2025-26, consolidated, printed p. 315-316 (₹ lakh)"
+      }
+     ],
+     "evidence": [],
+     "inference": "Not a verdict, just the cash flow statement's story.",
+     "watch": 1516
+    }
+   ],
+   "notes": [
+    "The question: is outside money, loans or new shares, filling the business's gap every year?",
+    "Where a company gets its money and where it puts it: Lesson 16, capital allocation. How much loan is too much: Lesson 19, debt and financial resilience."
+   ],
+   "pic": "pho23",
+   "thumb": "pho19",
+   "notesPic": "cut64",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Who filled the gap? (₹ crore)",
+    "views": [
+     {
+      "k": "Inox Wind, consolidated",
+      "rows": [
+       {
+        "label": "FY25: new shares",
+        "v": 934.6,
+        "show": "935"
+       },
+       {
+        "label": "FY25: cash from operations",
+        "v": 137.96,
+        "show": "+138"
+       },
+       {
+        "label": "FY26: new shares",
+        "v": 1619.1,
+        "show": "1,619",
+        "tone": "b"
+       },
+       {
+        "label": "FY26: cash from operations",
+        "v": -598.12,
+        "show": "−598"
+       }
+      ]
+     },
+     {
+      "k": "Kaynes, FY26",
+      "rows": [
+       {
+        "label": "QIP, June 2025",
+        "v": 1601.6,
+        "show": "about 1,600",
+        "tone": "b"
+       },
+       {
+        "label": "Cash from operations (as first reported)",
+        "v": -600.4,
+        "show": "about −600"
+       }
+      ]
+     }
+    ],
+    "note": "Inox Wind: Annual Report 2025-26, printed p. 315-316 (₹ lakh). Kaynes: QIP allotment filing and consolidated cash flow."
+   },
+   "watch": 1455
+  },
+  {
+   "id": "s11",
+   "chapter": "Chapter 10 · Free Cash Flow",
+   "summary": "The number said most in the market, and misunderstood most. The scooter month again: salary in, household expenses out, money on the scooter too. What is left is your real savings, to put anywhere you like. For a company, that is free cash flow (FCF): cash from the business minus the money for new plant and machines. Asian Paints FY26: ₹7,088 − ₹1,467 = ₹5,621 crore; dividends of ₹2,425 crore took 43% of it. In FY25, dividends were 120% of free cash flow, the extra coming from old investments and deposits. Coal India FY26: free cash flow ₹30,715 crore, 53% paid as dividends. Cochin Shipyard paid a ₹257 crore dividend in FY26 while its operating cash was −₹1,253 crore. Negative free cash flow can be fine while building, but ask three questions.",
+   "concepts": [
+    {
+     "term": "Free cash flow",
+     "full": "Free cash flow (FCF)",
+     "plain": "Cash from the business, minus the money for new plant and machines. What is left is free cash flow: the company's real savings.",
+     "hi": "Ise note kar lijiye: free cash flow is equal to operating cash minus capex.",
+     "formula": "Free cash flow = cash from operations − capex",
+     "pic": "pic07",
+     "watch": 1628
+    },
+    {
+     "term": "One definition",
+     "full": "One simple definition in this course",
+     "plain": "Many versions of free cash flow float around the market, and that confuses at first. This course keeps one: cash from operations minus purchase of property, plant and equipment and intangibles.",
+     "hi": "Chinta mat kijiye, is course mein hum ek hi seedhi definition rakhenge.",
+     "formula": "",
+     "pic": "",
+     "watch": 1617
+    },
+    {
+     "term": "Dividend: from where?",
+     "full": "From free cash flow, or from loans and savings?",
+     "plain": "A dividend feels good. First check whether it came from free cash flow, or from loans and savings.",
+     "hi": "Dividend aaye, toh achha lagta hai; par pehle dekhiye, woh free cash flow se aaya, ya loan aur savings se.",
+     "formula": "",
+     "pic": "cut43",
+     "watch": 1723
+    },
+    {
+     "term": "Negative free cash flow",
+     "full": "Three questions for a minus",
+     "plain": "A company building big plants can have negative free cash flow for some years. The real questions: how many years does the minus last, who filled the gap meanwhile, and will the demand management is building for really last?",
+     "hi": "Asli sawaal teen hain: minus kitne saal chalta hai, us beech gap kisne fill kiya, aur jis demand ko dekh kar management naye plant bana rahi hai, kya woh demand tikegi?",
+     "formula": "",
+     "pic": "",
+     "watch": 1754
+    }
+   ],
+   "cases": [
+    {
+     "company": "Asian Paints Limited",
+     "pic": "pho17",
+     "question": "How much was really left in FY26, and how much went as dividends?",
+     "found": "₹7,088.18 crore − ₹1,467.02 crore = free cash flow of ₹5,621.16 crore. Dividends of ₹2,425.38 crore took 43% of it. A year earlier, in FY25, dividends (₹3,140.21 crore) were 120% of free cash flow (₹2,618.64 crore); the extra came from current investments sold and deposits drawn. One year says one thing, the next year another.",
+     "numbers": [
+      {
+       "label": "Free cash flow",
+       "value": "₹5,621.16 crore (FY25 ₹2,618.64 crore)",
+       "period": "FY26",
+       "source": "Derived: 7,088.18 − 1,467.02; Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Cash Flows, report p. 466-467"
+      },
+      {
+       "label": "Dividends paid",
+       "value": "₹2,425.38 crore = 43% of FCF",
+       "period": "FY26",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Cash Flows, report p. 466-467"
+      },
+      {
+       "label": "Dividends paid",
+       "value": "₹3,140.21 crore = 120% of FCF (current investments sold ₹420.65 crore, deposits ₹196.80 crore)",
+       "period": "FY25",
+       "source": "Asian Paints Ltd, Integrated Annual Report 2025-26, Consolidated Statement of Cash Flows, report p. 466-467"
+      }
+     ],
+     "evidence": [],
+     "inference": "One year is not the story: compare more than one year.",
+     "watch": 1635
+    },
+    {
+     "company": "Coal India Limited",
+     "pic": "pho21",
+     "question": "Coal India mines coal and supplies power plants. How much of its free cash flow comes back to shareholders?",
+     "found": "Consolidated FY26: free cash flow of about ₹30,715 crore (cash from operations ₹43,214.60 crore minus capex of ₹12,499.64 crore). Of it, ₹16,197 crore went as dividends, 53%. Much of the rest was kept in bank deposits.",
+     "numbers": [
+      {
+       "label": "Free cash flow",
+       "value": "₹30,714.96 crore = ₹43,214.60 − (₹12,092.13 + ₹407.51)",
+       "period": "FY26",
+       "source": "Coal India Ltd, Annual Report 2025-26, consolidated cash flow, printed p. 458-459"
+      },
+      {
+       "label": "Dividends paid",
+       "value": "₹16,197.13 crore (53% of FCF)",
+       "period": "FY26",
+       "source": "Coal India Ltd, Annual Report 2025-26, consolidated cash flow, printed p. 458-459"
+      },
+      {
+       "label": "Deposits with banks",
+       "value": "(₹23,627.60 crore)",
+       "period": "FY26",
+       "source": "Coal India Ltd, Annual Report 2025-26, consolidated cash flow, printed p. 458-459"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "Consolidated cash flow: deposits with banks.",
+       "source": "Coal India Ltd, Annual Report 2025-26, consolidated cash flow, p. 458",
+       "img": "img/l6/scr16.webp",
+       "w": 1600,
+       "h": 1478
+      }
+     ],
+     "inference": "Free cash flow big enough for a good part to come back to shareholders.",
+     "watch": 1674
+    },
+    {
+     "company": "Cochin Shipyard Limited",
+     "pic": "pho22",
+     "question": "Operating cash minus, yet a dividend. Where did the money come from?",
+     "found": "Standalone FY26: cash from operations about −₹1,253 crore, yet a dividend of ₹257 crore; in FY25 too, with operating cash minus (−₹260 crore), the dividend was the same. In FY26 the year's gap was filled by short-term loans (net +₹992 crore), bank deposits drawn (+₹440 crore) and cash run down (₹311 crore → ₹7 crore). This makes no verdict. But check whether a dividend came from free cash flow, or from loans and savings.",
+     "numbers": [
+      {
+       "label": "Cash from operations",
+       "value": "−₹260.3 crore (FY25) · (1,25,283.90) ₹ lakh = −₹1,252.8 crore (FY26)",
+       "period": "FY25 · FY26",
+       "source": "Cochin Shipyard Ltd, Annual Report 2025-26, standalone cash flow, printed p. 198 (₹ lakh)"
+      },
+      {
+       "label": "Dividend paid",
+       "value": "₹256.50 crore each year",
+       "period": "FY25 · FY26",
+       "source": "Cochin Shipyard Ltd, Annual Report 2025-26, standalone cash flow, printed p. 198 (₹ lakh)"
+      },
+      {
+       "label": "The year's gap filled by",
+       "value": "short-term loans net +₹992.5 crore · bank deposits +₹440.1 crore · cash ₹310.83 crore → ₹6.79 crore",
+       "period": "FY26",
+       "source": "Cochin Shipyard Ltd, Annual Report 2025-26, standalone cash flow, printed p. 198 (₹ lakh)"
+      }
+     ],
+     "evidence": [],
+     "inference": "No verdict. Ask where the dividend came from.",
+     "watch": 1697
+    },
+    {
+     "company": "Inox Wind and Premier Energies: free cash flow below zero",
+     "pic": "pho18",
+     "question": "Is negative free cash flow always bad?",
+     "found": "Inox Wind's free cash flow was minus in both FY25 and FY26 (consolidated). Premier Energies' was about −₹1,737 crore in FY26, because new plants were being built. A company building big plants can have negative free cash flow for some years. Ask: how many years, who filled the gap, and will the demand last?",
+     "numbers": [
+      {
+       "label": "Inox Wind, free cash flow",
+       "value": "−₹482.53 crore (FY25) · −₹1,247.45 crore (FY26)",
+       "period": "FY25 · FY26",
+       "source": "Inox Wind Ltd, Annual Report 2025-26, consolidated, printed p. 315-316 (₹ lakh)"
+      },
+      {
+       "label": "Premier Energies, free cash flow",
+       "value": "−₹1,736.69 crore (FY25 +₹727.87 crore)",
+       "period": "FY26",
+       "source": "Premier Energies Ltd, Annual Report 2025-26, consolidated cash flow, printed p. 232-233 (₹ million)"
+      }
+     ],
+     "evidence": [],
+     "inference": "No. But a minus needs three answers: how long, who paid, and will demand last.",
+     "watch": 1732
+    }
+   ],
+   "notes": [
+    "The question: is anything left after the business and its new plant, and do dividends come from that money or from somewhere else?",
+    "Our method: cash from operations minus purchase of property, plant and equipment and intangibles. A company's own 'free cash flow' figure may use another basis.",
+    "Lesson 4's film, Lesson 5's photo and today's cash flow statement: only together do they show the company's whole story. Lesson 8 (working capital), Lesson 19 (debt) and Lesson 20 (red flags) all stand on these three pages."
+   ],
+   "pic": "pic07",
+   "thumb": "pho26",
+   "notesPic": "pho22",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Free cash flow, and where the dividend came from (₹ crore)",
+    "views": [
+     {
+      "k": "Asian Paints FY26",
+      "rows": [
+       {
+        "label": "Cash from operations",
+        "v": 7088.18,
+        "show": "7,088"
+       },
+       {
+        "label": "Capex",
+        "v": 1467.02,
+        "show": "1,467",
+        "tone": "c"
+       },
+       {
+        "label": "Free cash flow",
+        "v": 5621.16,
+        "show": "5,621",
+        "tone": "b"
+       },
+       {
+        "label": "Dividends",
+        "v": 2425.38,
+        "show": "2,425 (43%)"
+       }
+      ]
+     },
+     {
+      "k": "Coal India FY26",
+      "rows": [
+       {
+        "label": "Free cash flow",
+        "v": 30714.96,
+        "show": "30,715",
+        "tone": "b"
+       },
+       {
+        "label": "Dividends",
+        "v": 16197.13,
+        "show": "16,197 (53%)"
+       }
+      ]
+     },
+     {
+      "k": "Cochin Shipyard",
+      "rows": [
+       {
+        "label": "FY25: cash from operations",
+        "v": -260.3,
+        "show": "−260"
+       },
+       {
+        "label": "FY25: dividend",
+        "v": 256.5,
+        "show": "257"
+       },
+       {
+        "label": "FY26: cash from operations",
+        "v": -1252.8,
+        "show": "−1,253",
+        "tone": "b"
+       },
+       {
+        "label": "FY26: dividend",
+        "v": 256.5,
+        "show": "257"
+       }
+      ]
+     },
+     {
+      "k": "Below zero",
+      "rows": [
+       {
+        "label": "Inox Wind FY25",
+        "v": -482.53,
+        "show": "−483"
+       },
+       {
+        "label": "Inox Wind FY26",
+        "v": -1247.45,
+        "show": "−1,247"
+       },
+       {
+        "label": "Premier Energies FY26",
+        "v": -1736.69,
+        "show": "−1,737",
+        "tone": "b"
+       }
+      ]
+     }
+    ],
+    "note": "FY26 filings: Asian Paints, Coal India, Inox Wind and Premier consolidated; Cochin Shipyard standalone (from ₹ lakh)."
+   },
+   "watch": 1583
+  },
+  {
+   "id": "s12",
+   "chapter": "Chapter 11 · One Year or a Pattern?",
+   "summary": "The most useful habit: one year's cash flow is a question, not an answer. A minus can come from one big order, so take three to five years: add up all the years' profit, and separately all the years' operating cash. Close? The business is turning profit into cash. Far behind? That is a pattern, and a pattern is worth questioning. Which statement: Kaynes FY26 standalone operating cash was about +₹247 crore, consolidated about −₹600 crore: both right, showing different things. Numbers can change later: Kaynes restated some FY26 numbers in November 2026. Banks, NBFCs and insurers need another reading. Three popular myths, all wrong. And Sharma ji: after the weddings the customers paid, and he returned his neighbour's money.",
+   "concepts": [
+    {
+     "term": "One year or a pattern",
+     "full": "3-5 years, added up",
+     "plain": "Add up 3-5 years of profit, and separately 3-5 years of operating cash. If the totals are close, profit is turning into cash. If cash is far behind, it is a pattern to question.",
+     "hi": "Yaad rakhiye: ek saal sawaal hai, teen se paanch saal pattern.",
+     "formula": "Total operating cash (3-5 years) vs total profit (3-5 years)",
+     "pic": "",
+     "watch": 1872
+    },
+    {
+     "term": "Consolidated or standalone",
+     "full": "Which statement?",
+     "plain": "To understand the group's business, take the consolidated statement. Where standalone and consolidated go in opposite directions, look at the subsidiaries.",
+     "hi": "Dono sahi hain, bas alag cheez dikha rahe hain.",
+     "formula": "",
+     "pic": "cut62",
+     "watch": 1893
+    },
+    {
+     "term": "Restated",
+     "full": "Restated: numbers changed and filed again",
+     "plain": "A company can change earlier numbers and file them again. That is why the lesson does not say Kaynes' FY26 profit, and uses the −₹600 crore operating cash as first reported in May 2026.",
+     "hi": "November 2026 mein Kaynes ne FY26 ke kuch numbers restate kiye, yaani badal kar dobara diye.",
+     "formula": "",
+     "pic": "",
+     "watch": 1908
+    },
+    {
+     "term": "Not for banks and NBFCs",
+     "full": "Banks · NBFCs · insurance companies",
+     "plain": "This check does not work the same way for banks, NBFCs (non-bank finance companies that lend money) and insurers: taking and giving money is their everyday business. Banks and NBFCs get a bonus lesson after Lesson 7 on all three statements.",
+     "hi": "Banks, NBFCs, yaani loan dene wali non-bank finance companies, aur insurance companies par yeh check isi tarah kaam nahi karta.",
+     "formula": "",
+     "pic": "cut63",
+     "watch": 1928
+    },
+    {
+     "term": "EBITDA is not cash",
+     "full": "EBITDA: earnings before interest, tax, depreciation and amortisation",
+     "plain": "Myth one, the opening's WhatsApp message: 'EBITDA is the real cash'. Wrong. Tax is not taken off in EBITDA, and money stuck in working capital is not counted. Put EBITDA beside cash from operations: at Kaynes, profit was plus and cash minus.",
+     "hi": "EBITDA, yaani earnings before interest, tax, depreciation and amortisation, mein na tax ghata hai, na working capital mein atka paisa.",
+     "formula": "",
+     "pic": "",
+     "watch": 1959
+    },
+    {
+     "term": "Factoring / bill discounting",
+     "full": "Cash can be dressed up for a year",
+     "plain": "Myth two: 'cash can't be faked'. Also wrong. Paying suppliers late, or selling customers' dues to a bank (factoring or bill discounting), can make one year's operating cash look good.",
+     "hi": "Suppliers ko der se paisa dekar, ya customers ka udhaar bank ko bech kar, jise factoring ya bill discounting kehte hain, ek saal ka operating cash achha dikhaya ja sakta hai.",
+     "formula": "",
+     "pic": "",
+     "watch": 1977
+    },
+    {
+     "term": "A gap is a question",
+     "full": "Profit-cash gap ≠ fraud",
+     "plain": "Myth three: any gap between profit and cash means something is wrong. Wrong. In defence businesses like BEL and Mazagon Dock the gap can be the nature of the business: customers' advances come first and are used in the work later.",
+     "hi": "Difference ek sawaal hai, faisla nahi.",
+     "formula": "",
+     "pic": "",
+     "watch": 2012
+    },
+    {
+     "term": "Myth and reality",
+     "full": "Sharma ji, after the weddings",
+     "plain": "After the weddings the customers paid, and only then did Sharma ji return his neighbour's money. The profit was real; the cash just came late. If customers never pay, that profit never becomes cash. And if that happens again and again, a company can go bankrupt with profit in its books.",
+     "hi": "Profit sach tha, bas cash der se aaya.",
+     "formula": "",
+     "pic": "pic67",
+     "watch": 2048
+    }
+   ],
+   "cases": [
+    {
+     "company": "Kaynes Technology India Limited: two statements, and a restatement",
+     "pic": "cut62",
+     "question": "Standalone plus, consolidated minus. Which is right?",
+     "found": "Both. In FY26, the parent company alone (standalone) had operating cash of about +₹247 crore; the whole group (consolidated) about −₹600 crore. To understand the group's business, take the consolidated statement, and where the two go opposite ways, look at the subsidiaries. Then, on 14 November 2026, Kaynes restated some FY26 numbers, changing them and filing them again. So the lesson uses the −₹600 crore as first reported in May 2026, and says no FY26 profit.",
+     "numbers": [
+      {
+       "label": "Operating cash, standalone",
+       "value": "+2,466.46 ₹ million = about +₹247 crore",
+       "period": "FY26",
+       "source": "Kaynes Technology India Ltd, Annual Report 2025-26, standalone cash flow statement, printed p. 217 (₹ million)"
+      },
+      {
+       "label": "Operating cash, consolidated",
+       "value": "(6,004.04) ₹ million = about −₹600 crore",
+       "period": "FY26, as first reported",
+       "source": "Kaynes Technology India Ltd, Annual Report 2025-26, Consolidated Statement of Cash Flows, printed p. 285 (₹ million; FY26 as first reported, 13 May 2026)"
+      },
+      {
+       "label": "Restatement",
+       "value": "Some FY26 numbers restated",
+       "period": "14 November 2026",
+       "source": "Kaynes Technology India Ltd, filing on the restatement and Q2 FY27 results, 14 November 2026"
+      }
+     ],
+     "evidence": [
+      {
+       "caption": "The standalone cash flow statement: operating cash in plus.",
+       "source": "Kaynes Technology India Ltd, Annual Report 2025-26, standalone cash flow statement, printed p. 217 (₹ million)",
+       "img": "img/l6/scr17.webp",
+       "w": 1600,
+       "h": 1554
+      },
+      {
+       "caption": "The filing on the restatement, 14 November 2026.",
+       "source": "Kaynes Technology India Ltd, filing on the restatement and Q2 FY27 results, 14 November 2026",
+       "img": "img/l6/scr18.webp",
+       "w": 1600,
+       "h": 2015
+      },
+      {
+       "caption": "Q2 FY27 results: the 'Restated' columns.",
+       "source": "Kaynes Technology India Ltd, filing on the restatement and Q2 FY27 results, 14 November 2026",
+       "img": "img/l6/scr18b.webp",
+       "w": 1600,
+       "h": 338
+      }
+     ],
+     "inference": "Read the same statement every year, and check whether earlier numbers were restated.",
+     "watch": 1879
+    },
+    {
+     "company": "Satyam Computer Services Limited",
+     "pic": "pho24",
+     "question": "Can cash be faked?",
+     "found": "Yes. In India the Satyam Computer Services case came out in 2009: about ₹5,000 crore of bank cash shown in the books did not exist. In April 2015 a special CBI court in Hyderabad convicted B. Ramalinga Raju and nine others.",
+     "numbers": [
+      {
+       "label": "Bank cash in the books that did not exist",
+       "value": "about ₹5,000 crore",
+       "period": "Came out in January 2009",
+       "source": "Special CBI court, Hyderabad, convicted B. Ramalinga Raju and nine others, 9 April 2015"
+      }
+     ],
+     "evidence": [],
+     "inference": "Cash is not proof by itself. Put profit, cash and the balance sheet side by side.",
+     "watch": 1988
+    },
+    {
+     "company": "A business saying: 'cash is king'",
+     "pic": "cut66",
+     "question": "Sales, profit or cash: which matters most?",
+     "found": "An old business saying puts it in one line: 'Revenue is vanity, profit is sanity, but cash is king.' Sales are for show, profit is for understanding, and the king is cash. The saying's origin is unclear, so it is not credited to anyone.",
+     "numbers": [],
+     "evidence": [],
+     "inference": "Profit is a calculation; cash is real money.",
+     "watch": 2034
+    }
+   ],
+   "notes": [
+    "One year is a question; 3-5 years a pattern. Read the same statement every year: consolidated or standalone.",
+    "This check is for companies that make or sell things. Banks and NBFCs: all three statements in a bonus lesson after Lesson 7.",
+    "The rule again: profit tells how much the business earned by the books; cash tells whether that profit came into hand."
+   ],
+   "pic": "pic67",
+   "thumb": "cut66",
+   "notesPic": "pho24",
+   "anim": {
+    "type": "bars",
+    "head": "See it",
+    "title": "Kaynes FY26: the same company, two statements (₹ crore)",
+    "views": [
+     {
+      "k": "Cash from operations",
+      "rows": [
+       {
+        "label": "Standalone: the parent company alone",
+        "v": 246.6,
+        "show": "about +247"
+       },
+       {
+        "label": "Consolidated: the whole group (as first reported)",
+        "v": -600.4,
+        "show": "about −600",
+        "tone": "b"
+       }
+      ]
+     }
+    ],
+    "note": "Kaynes Annual Report 2025-26: standalone printed p. 217, consolidated printed p. 285 (₹ million ÷ 10)."
+   },
+   "watch": 1841
+  },
+  {
+   "id": "s13",
+   "chapter": "Chapter 12 · Your Turn: AI Workbench, The Checklist Prompt",
+   "summary": "Where today's work moves to your own laptop. AI will often open the report, pick the lines and lay out the table. But which number to stop at, and what to do about it, you decide: AI is your helper, not your brain. Someone who can read a cash flow statement asks, even after the AI's answer: where did this cash come from? That habit is second-level thinking. This check used to take hours; now it takes minutes, so there is no excuse left not to do it. Lesson 5 promised that the AI would write the prompt next time: Task 1 keeps that promise. Ask the AI to write a checklist prompt that can check the cash flow of any listed company, and say what must be in it.",
+   "concepts": [
+    {
+     "term": "AI helps, you decide",
+     "full": "AI is your helper, not your brain",
+     "plain": "AI may open the report, pick the lines and lay out the table. Which number to stop at, and what to do about it, is your call.",
+     "hi": "Ise note kar lijiye: AI aapka helper hai, aapka dimaag nahi.",
+     "formula": "",
+     "pic": "",
+     "watch": 2090
+    },
+    {
+     "term": "Second-level thinking",
+     "full": "Second-level thinking: the next question behind the number",
+     "plain": "After the AI's answer, still asking: where did this cash come from?",
+     "hi": "Isi aadat ko second-level thinking kehte hain.",
+     "formula": "",
+     "pic": "",
+     "watch": 2103
+    },
+    {
+     "term": "The checklist prompt",
+     "full": "Task 1: the AI writes your checklist prompt",
+     "plain": "Tell the AI what it must contain. Which statement: consolidated cash flow. How many years: at least three. Which lines: profit, operating cash, customer dues, stock, capex, free cash flow, new loans or new shares, and dividends. With every number, its link, page number and line; 'not available' where it can't find one. Then for any new company, just change the name.",
+     "hi": "Ek minute mein aapke paas apna checklist prompt hoga: kal koi nayi company dikhe, bas naam badliye, aur wahi check dobara chalaiye.",
+     "formula": "",
+     "pic": "cut61",
+     "watch": 2153
+    }
+   ],
+   "cases": [
+    {
+     "company": "Task 1: the AI writes the checklist prompt",
+     "pic": "cut61",
+     "question": "Can the AI write a checklist prompt you can reuse for any company?",
+     "found": "Yes, in both our runs. It wrote a clean prompt in six sections: official sources only and consolidated statements; 14 figures to pull; the calculations (capex, free cash flow, cash per ₹100 of profit); one table with link, page, line name and unit; a plain-language explanation; and strict rules ('never invent', write 'not available'). It is long, so it is not read out in the lesson: copy it from the Prompts screen.",
+     "numbers": [
+      {
+       "label": "Runs that gave a six-section prompt",
+       "value": "2 of 2",
+       "period": "20 Dec 2026",
+       "source": "Our ChatGPT runs, 20 Dec 2026 (ChatGPT temporary chat)"
+      }
+     ],
+     "evidence": [],
+     "inference": "Keep the prompt. For any new company, change the name and run the same check.",
+     "watch": 2123
+    }
+   ],
+   "notes": [
+    "All prompts are on the Prompts screen and in the Prompt Book (English and Hindi).",
+    "Use an AI tool that can search the web, and start a new chat for each task."
+   ],
+   "pic": "cut61",
+   "thumb": "cut61",
+   "notesPic": "cut60",
+   "watch": 2068
+  },
+  {
+   "id": "s14",
+   "chapter": "Chapter 13 · AI Workbench: Four Companies and the Page",
+   "summary": "Task 2: the AI's own prompt, now on four companies at once: Asian Paints, Kaynes, Bharat Electronics and HAL, three years (FY24 to FY26), one table, with the page for every number. In our run, Asian Paints came back at about ₹161 of cash per ₹100 of profit in FY26, and Kaynes minus: both FY26 numbers match our own check. For BEL and HAL the AI wrote 'not available': the report files did not open, so it said so instead of making up a number. That is the honesty we wanted. Some lines got the PDF file's page, not the page printed on the report. Our check gives BEL ₹25 and HAL ₹120 (standalone): open those pages yourself. Task 3: open the page the AI names and read one line with your own eyes.",
+   "concepts": [
+    {
+     "term": "PDF page vs printed page",
+     "full": "Two page numbers",
+     "plain": "The page of the PDF file and the page printed on the report are often different. Check which one the AI gave.",
+     "hi": "Kuch lines ke aage PDF file ka page aaya, report par chhapa hua page nahi; dono aksar alag hote hain.",
+     "formula": "",
+     "pic": "",
+     "watch": 2207
+    },
+    {
+     "term": "Unit · basis · year",
+     "full": "Task 3: open the page, three checks",
+     "plain": "Unit: Kaynes reports in million; 10 million is 1 crore, so FY26 operating cash of minus 6,004 million is about minus ₹600 crore. Basis: consolidated or standalone? Year: the FY26 column, or FY25?",
+     "hi": "Ise note kar lijiye: AI ka har number tab tak sirf ek claim hai, jab tak aap use page par dekh na lein.",
+     "formula": "10 million = 1 crore",
+     "pic": "pho27",
+     "watch": 2260
+    }
+   ],
+   "cases": [
+    {
+     "company": "Task 2: four companies, three years",
+     "pic": "pho02",
+     "question": "Did the AI's own prompt work on four companies at once?",
+     "found": "Partly, and honestly. In the run shown, Asian Paints came through in full (cash per ₹100 of profit 109.82, 119.25 and 161.29 for FY24 to FY26) and Kaynes in minus (FY25 and FY26; FY24 'not available'). For Bharat Electronics and HAL the files did not open and the AI wrote 'not available' instead of making up numbers. It also slipped twice: Kaynes' FY25 operating cash came back as −₹87.3 crore where the filing says −₹82.3 crore, and Asian Paints' borrowings came back 'not available' though the statement shows 'Proceeds from long term borrowings'. In our first run BEL did come through, at ₹25.43, and HAL never did. So only the FY26 numbers for Asian Paints and Kaynes are said to match.",
+     "numbers": [
+      {
+       "label": "Cash per ₹100 of profit, the AI's table",
+       "value": "Asian Paints 109.82 · 119.25 · 161.29 (FY24-FY26) · Kaynes −29.76 · −164.99 (FY25-FY26)",
+       "period": "FY24-FY26",
+       "source": "Our ChatGPT runs, 20 Dec 2026, run 2"
+      },
+      {
+       "label": "Not available in the run",
+       "value": "Bharat Electronics, HAL",
+       "period": "FY24-FY26",
+       "source": "Our ChatGPT runs, 20 Dec 2026, run 2"
+      },
+      {
+       "label": "Our checked FY26",
+       "value": "Asian Paints ₹161 · Kaynes negative · BEL ₹25 · HAL ₹120 (standalone)",
+       "period": "FY26",
+       "source": "Each company's FY26 annual report"
+      }
+     ],
+     "evidence": [],
+     "inference": "'Not available' is honest. Every number the AI gives is still a claim until you open the page.",
+     "watch": 2166
+    },
+    {
+     "company": "Task 3: open the Kaynes page yourself",
+     "pic": "pho27",
+     "question": "What do you check on the page the AI names?",
+     "found": "Open Kaynes' Consolidated Statement of Cash Flows, printed p. 285 of the Annual Report 2025-26 (the AI gave only a results-PDF page). Unit: '(All amounts are in ₹ Mn)', and 10 million is 1 crore. FY26 operating cash (6,004.04) million: about −₹600 crore. Basis: 'Consolidated' in the heading. Year: the FY26 column. Open the BEL and HAL pages the same way.",
+     "numbers": [
+      {
+       "label": "Net Cash from Operating Activities (A)",
+       "value": "(6,004.04) ₹ million ÷ 10 = about −₹600 crore",
+       "period": "FY26, consolidated, as first reported",
+       "source": "Kaynes Technology India Ltd, Annual Report 2025-26, Consolidated Statement of Cash Flows, printed p. 285 (₹ million; FY26 as first reported, 13 May 2026)"
+      }
+     ],
+     "evidence": [],
+     "inference": "Open the page. Check unit, basis and year.",
+     "watch": 2222
+    }
+   ],
+   "notes": [
+    "Try the same page check on the two the AI could not open: Bharat Electronics and HAL.",
+    "Asian Paints' FY24 figure (109.82) is from the AI's table as shown in the lesson."
+   ],
+   "pic": "pho27",
+   "thumb": "pho02",
+   "notesPic": "cut61",
+   "anim": {
+    "type": "bars",
+    "head": "The answer",
+    "title": "Task 2: cash for every ₹100 of profit, FY26",
+    "views": [
+     {
+      "k": "FY26",
+      "rows": [
+       {
+        "label": "Asian Paints (AI matched our check)",
+        "v": 161.29,
+        "show": "₹161 ✓"
+       },
+       {
+        "label": "Kaynes (AI: minus, matched)",
+        "v": -164.99,
+        "show": "minus ✓"
+       },
+       {
+        "label": "BEL (AI: not available; our check)",
+        "v": 25,
+        "show": "₹25",
+        "tone": "c"
+       },
+       {
+        "label": "HAL, standalone (AI: not available; our check)",
+        "v": 120,
+        "show": "₹120",
+        "tone": "c"
+       }
+      ]
+     }
+    ],
+    "note": "Our ChatGPT run of 20 Dec 2026, checked against each company's FY26 filing. BEL and HAL: open the pages yourself."
+   },
+   "watch": 2162
+  },
+  {
+   "id": "s15",
+   "chapter": "Chapter 14 · Challenge and Close",
+   "summary": "Your turn: Titan, the jewellery and watch company. Lesson 5 showed that about ₹70 of every ₹100 of Titan's assets was stock, mostly jewellery. Open Titan's FY26 annual report, consolidated statements: find its inventory in the balance sheet, then see in the cash flow statement what the rise or fall of that inventory did to FY26 operating cash. One item, two statements; the answer comes at the start of Lesson 7. The whole lesson in three lines: the cash flow statement is the company's bank statement, in three boxes; always match profit with cash, and if there is a gap, find the business reason first, then who filled it; free cash flow, operating cash minus capex, tells what was really left. Five new companies join the course wall, and Kaynes' card from Lesson 3 gets its full story.",
+   "concepts": [
+    {
+     "term": "The lesson in three lines",
+     "full": "Bank statement · profit vs cash · free cash flow",
+     "plain": "One: the cash flow statement is the company's bank statement, in three boxes: operating, investing and financing. Two: always match profit with cash; if there is a gap, first find the business's real reason, then see who filled the gap. Three: free cash flow, operating cash minus capex, tells how much was really left.",
+     "hi": "Ek: cash flow statement company ka bank statement hai, teen box mein: operating, investing aur financing.",
+     "formula": "Free cash flow = cash from operations − capex",
+     "pic": "cut01",
+     "watch": 2351
+    },
+    {
+     "term": "One rupee, three pages",
+     "full": "Film · photo · cash flow statement",
+     "plain": "The same rupee becomes profit in the film, gets stuck somewhere in the photo, and the cash flow statement tells whether it really came in. In Lesson 7 the three pages open together, and AI joins them too.",
+     "hi": "Ek hi rupaya film mein profit banta hai, photo mein kahin rukta hai, aur cash flow statement batata hai ki sach mein aaya ya nahi.",
+     "formula": "",
+     "pic": "",
+     "watch": 2396
+    }
+   ],
+   "notes": [
+    "The course wall: five new companies today (Shree Cement, Mazagon Dock, Inox Wind, Coal India and Cochin Shipyard), and Kaynes' card from Lesson 3 gets its full story. The wall now has 27 cards.",
+    "Next: Lesson 7, how the three statements connect. By the end of Module 2 you can put AI to work on any annual report, with a page for every number, in a few minutes.",
+    "Stuck anywhere? Ask in the comments: every question gets an answer from Apurv Raj himself, under your comment.",
+    "Practice on the website too: every lesson page has exercises to do with AI."
+   ],
+   "pic": "pho25",
+   "thumb": "pho25",
+   "notesPic": "scr31",
+   "cases": [],
+   "watch": 2274
+  }
+ ],
+ "takeaways": [
+  "The cash flow statement is the company's bank statement: only the money that really came in or went out, in three boxes: operating, investing and financing.",
+  "The rule: profit is a calculation; cash is real money. Salaries, suppliers, EMIs and tax are all paid in cash.",
+  "The statement starts from profit before tax (the indirect method): add back non-cash expenses, move out non-business income, take off what got stuck in working capital.",
+  "Asset up, cash out; liability up, cash kept. For tax, read the 'income tax paid' line.",
+  "CFO to PAT: cash for every ₹100 of profit (Asian Paints FY26: ₹161). Ask whether the reason comes every year or only once.",
+  "Depreciation brings in no cash; it is only added back. Today's add-back is tomorrow's new plant.",
+  "Profit gets stuck in customer dues and stock (Kaynes FY26: receivables up ₹1,024 crore, cash from operations about −₹600 crore). Business reason first, then: how many years, and who filled the gap?",
+  "Big cash can be customers' money: put cash beside customer advances (HAL, Mazagon Dock).",
+  "Free cash flow = cash from operations − capex. Check whether dividends come from it, or from loans and savings.",
+  "One year is a question; 3-5 years a pattern. Same statement every year, watch for restated numbers, and EBITDA is not cash.",
+  "With AI: let it write your checklist prompt, then open the page it names and check the unit, basis and year."
+ ],
+ "aiWorkbench": {
+  "title": "AI Workbench 6 (AI level 5)",
+  "steps": [
+   "Use an AI tool that can search the web, and start a new chat for each task.",
+   "Task 1, the AI writes your checklist prompt: say what it must contain (consolidated cash flow statement, at least three years, the lines, link + page + line for every number, 'not available' where missing). Keep the prompt it writes.",
+   "Task 2, the same prompt on four companies (Asian Paints, Kaynes, Bharat Electronics, HAL): change only the company line, for FY24 to FY26, one table.",
+   "Task 3, open the page the AI names and read one line yourself: the unit (10 million = 1 crore), the basis (consolidated or standalone), the year (FY26 or FY25 column).",
+   "Every number the AI gives is only a claim until you see it on the page. Where it says 'not available', open that page yourself."
+  ],
+  "prompt": "I am learning to read a company's cash flow statement. Write me a reusable prompt that I can paste into an AI chat to check the cash flow of any Indian listed company. I will only change the company name.\nThe prompt you write must ask the AI to:\n1. Find the company's consolidated cash flow statement itself, from the company's own website, BSE or NSE only, for at least the last three financial years.\n2. Pull these lines for each year: profit (profit before tax and net profit), net cash from operating activities, the change in trade receivables, the change in inventories, capex (purchase of property, plant and equipment and intangibles), free cash flow (operating cash minus capex), money raised (new borrowings and new shares) and dividends paid.\n3. Work out, for each year, how much operating cash came in for every 100 rupees of net profit.\n4. Give one table, and for every number the document link, page number and the exact line name, the unit, and whether it is consolidated.\n5. Write \"not available\" for anything it cannot find. No recommendation, no price talk.\nShow the finished prompt with Kaynes Technology India Limited as the example company, in one copyable block.",
+  "tasks": [
+   {
+    "name": "Task 1 · The AI writes your checklist prompt",
+    "en": "I am learning to read a company's cash flow statement. Write me a reusable prompt that I can paste into an AI chat to check the cash flow of any Indian listed company. I will only change the company name.\nThe prompt you write must ask the AI to:\n1. Find the company's consolidated cash flow statement itself, from the company's own website, BSE or NSE only, for at least the last three financial years.\n2. Pull these lines for each year: profit (profit before tax and net profit), net cash from operating activities, the change in trade receivables, the change in inventories, capex (purchase of property, plant and equipment and intangibles), free cash flow (operating cash minus capex), money raised (new borrowings and new shares) and dividends paid.\n3. Work out, for each year, how much operating cash came in for every 100 rupees of net profit.\n4. Give one table, and for every number the document link, page number and the exact line name, the unit, and whether it is consolidated.\n5. Write \"not available\" for anything it cannot find. No recommendation, no price talk.\nShow the finished prompt with Kaynes Technology India Limited as the example company, in one copyable block.",
+    "hi": "Mujhe company ka cash flow statement padhna seekhna hai. Mere liye ek aisa prompt likhiye, jo main baar baar kisi bhi AI chat mein paste karke kisi bhi Indian listed company ka cash flow check kar sakoon. Main sirf company ka naam badlunga.\nAapka likha prompt AI se yeh kaam karwaye:\n1. Company ka consolidated cash flow statement khud dhoondhe, sirf company ki apni website, BSE ya NSE se, kam se kam pichhle teen financial years ka.\n2. Har saal ki yeh lines nikaale: profit (profit before tax aur net profit), net cash from operating activities, trade receivables mein change, inventories mein change, capex (property, plant and equipment aur intangibles ki purchase), free cash flow (operating cash minus capex), bahar se aaya paisa (naye borrowings aur naye shares) aur diye gaye dividends.\n3. Har saal ke liye bataye ki net profit ke har 100 rupaye par kitna operating cash aaya.\n4. Ek table de, aur har number ke saath document ka link, page number, line ka exact naam, unit, aur yeh ki number consolidated hai ya nahi.\n5. Jo na mile, wahan \"not available\" likhe. Koi recommendation nahi, share price ki koi baat nahi.\nTaiyaar prompt Kaynes Technology India Limited ko example company rakh kar, ek hi copy karne layak block mein dikhaiye. Prompt ke end mein yeh line bhi jodiye: \"Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye.\""
+   },
+   {
+    "name": "The checklist prompt the AI wrote for us (Kaynes as the example)",
+    "en": "Act as a financial statement analyst and help me understand the cash flow of the following Indian listed company. I am learning to read cash flow statements, so keep the analysis factual, transparent and beginner-friendly.\n\nCompany Name: Kaynes Technology India Limited\n\n1. Source and verify the financial statements\n- Independently find the consolidated cash flow statements for at least the latest three completed financial years.\n- Use only official sources: the company's own website, BSE (bseindia.com) or NSE (nseindia.com).\n- Prefer audited annual reports and audited annual financial statements.\n- Do not use Screener, Moneycontrol, Trendlyne, financial aggregators or other third-party websites.\n- Verify that the statements are consolidated, not standalone.\n- Use full financial years, not quarterly or partial-year figures.\n- If figures have been restated, use the latest audited restated figures and clearly disclose this.\n\n2. Extract the following figures for each financial year\n1. Profit before tax (PBT).\n2. Net profit after tax (PAT) for the entire consolidated group, including non-controlling interests.\n3. Net cash from operating activities (CFO).\n4. Change in trade receivables.\n5. Change in inventories.\n6. Purchase of property, plant and equipment (PPE).\n7. Purchase of intangible assets.\n8. Total capital expenditure (Capex).\n9. Free cash flow (FCF).\n10. Proceeds from new borrowings.\n11. Proceeds from the issuance of new equity shares.\n12. Total money raised through borrowings and share issuance.\n13. Dividends actually paid during the financial year.\n14. Operating cash generated for every ₹100 of net profit.\nIf net profit is not shown in the cash flow statement, obtain it from the consolidated statement of profit and loss in the same official financial report.\n\n3. Perform the following calculations\n- Total Capex = Cash spent on purchasing PPE + Cash spent on purchasing intangible assets.\n- Free Cash Flow = Net cash from operating activities − Total Capex.\n- Total money raised = Gross proceeds from new borrowings + Proceeds from issuing new equity shares.\n- Operating cash generated per ₹100 of net profit = (Net cash from operating activities ÷ Net profit after tax) × 100.\n- Treat Capex as a positive expenditure amount when calculating free cash flow, even if it appears as a negative figure in the cash flow statement.\n- Do not confuse gross borrowing proceeds with net borrowings after repayments.\n- Preserve the original cash flow signs for changes in trade receivables and inventories. Explain whether each represents cash released or cash absorbed.\n- If net profit is zero, report the cash conversion calculation as not applicable. If net profit is negative, show the mathematical result but explain why the ratio may be misleading.\n\n4. Present everything in one comparative table\nRows: Profit before tax · Net profit after tax · Net cash from operating activities · Change in trade receivables · Change in inventories · Purchase of PPE · Purchase of intangible assets · Total Capex · Free cash flow · Proceeds from new borrowings · Proceeds from new equity shares · Total money raised · Dividends paid · Operating cash per ₹100 of net profit. Columns: Financial Year 1, 2, 3.\nReplace the financial year placeholders with the actual financial years, arranged from oldest to newest. Add columns if more years are covered.\nFor every individual figure in the table, provide:\n- The numerical value.\n- A direct clickable link to the official source document.\n- The exact printed page number and PDF page number, where they differ.\n- The exact line-item name as written in the original financial statement.\n- The original reporting unit (₹ lakhs, ₹ millions, ₹ crores, etc.).\n- Confirmation that the figure is consolidated.\nPresent all monetary figures in ₹ crores for easy comparison, while retaining the original reporting unit in the source details.\nFor calculated figures, clearly label them as calculated, show the arithmetic and provide source details for every underlying input.\n\n5. Explain the results in simple language\nAfter the table, briefly explain:\n- Whether reported profits are being converted into operating cash.\n- How trade receivables and inventories are affecting cash flow.\n- Whether operating cash is sufficient to cover capital expenditure.\n- Whether free cash flow is positive or negative.\n- How much external funding the company has raised through borrowings and equity.\n- How operating cash generated per ₹100 of net profit has changed over the years.\nSupport every observation with the figures extracted from the official documents. Distinguish verified facts from interpretations.\n\n6. Strict accuracy rules\n- Never invent, estimate, assume or fabricate any financial figure, document link, page number or line-item name.\n- Write exactly \"not available\" wherever information cannot be located or verified from the permitted official sources.\n- Do not treat missing information as zero.\n- If any required input for a calculation is unavailable, report the calculated result as \"not available\".\n- If PPE and intangible asset purchases are reported together, use the combined figure for total Capex without double-counting. Do not invent a breakdown.\n- Do not substitute balance sheet movements for cash flow statement movements in receivables or inventories.\n- Do not mix consolidated and standalone figures.\n- Check all calculations, signs and unit conversions before presenting the final answer.\n- Do not provide investment recommendations, buy/sell/hold opinions, stock prices, price targets, valuations or future return predictions.\nThe objective is strictly to understand the company's historical cash flow, cash conversion, capital expenditure and external funding using verifiable official financial statements.",
+    "hi": "Act as a financial statement analyst and help me understand the cash flow of the following Indian listed company. I am learning to read cash flow statements, so keep the analysis factual, transparent and beginner-friendly.\n\nCompany Name: Kaynes Technology India Limited\n\n1. Source and verify the financial statements\n- Independently find the consolidated cash flow statements for at least the latest three completed financial years.\n- Use only official sources: the company's own website, BSE (bseindia.com) or NSE (nseindia.com).\n- Prefer audited annual reports and audited annual financial statements.\n- Do not use Screener, Moneycontrol, Trendlyne, financial aggregators or other third-party websites.\n- Verify that the statements are consolidated, not standalone.\n- Use full financial years, not quarterly or partial-year figures.\n- If figures have been restated, use the latest audited restated figures and clearly disclose this.\n\n2. Extract the following figures for each financial year\n1. Profit before tax (PBT).\n2. Net profit after tax (PAT) for the entire consolidated group, including non-controlling interests.\n3. Net cash from operating activities (CFO).\n4. Change in trade receivables.\n5. Change in inventories.\n6. Purchase of property, plant and equipment (PPE).\n7. Purchase of intangible assets.\n8. Total capital expenditure (Capex).\n9. Free cash flow (FCF).\n10. Proceeds from new borrowings.\n11. Proceeds from the issuance of new equity shares.\n12. Total money raised through borrowings and share issuance.\n13. Dividends actually paid during the financial year.\n14. Operating cash generated for every ₹100 of net profit.\nIf net profit is not shown in the cash flow statement, obtain it from the consolidated statement of profit and loss in the same official financial report.\n\n3. Perform the following calculations\n- Total Capex = Cash spent on purchasing PPE + Cash spent on purchasing intangible assets.\n- Free Cash Flow = Net cash from operating activities − Total Capex.\n- Total money raised = Gross proceeds from new borrowings + Proceeds from issuing new equity shares.\n- Operating cash generated per ₹100 of net profit = (Net cash from operating activities ÷ Net profit after tax) × 100.\n- Treat Capex as a positive expenditure amount when calculating free cash flow, even if it appears as a negative figure in the cash flow statement.\n- Do not confuse gross borrowing proceeds with net borrowings after repayments.\n- Preserve the original cash flow signs for changes in trade receivables and inventories. Explain whether each represents cash released or cash absorbed.\n- If net profit is zero, report the cash conversion calculation as not applicable. If net profit is negative, show the mathematical result but explain why the ratio may be misleading.\n\n4. Present everything in one comparative table\nRows: Profit before tax · Net profit after tax · Net cash from operating activities · Change in trade receivables · Change in inventories · Purchase of PPE · Purchase of intangible assets · Total Capex · Free cash flow · Proceeds from new borrowings · Proceeds from new equity shares · Total money raised · Dividends paid · Operating cash per ₹100 of net profit. Columns: Financial Year 1, 2, 3.\nReplace the financial year placeholders with the actual financial years, arranged from oldest to newest. Add columns if more years are covered.\nFor every individual figure in the table, provide:\n- The numerical value.\n- A direct clickable link to the official source document.\n- The exact printed page number and PDF page number, where they differ.\n- The exact line-item name as written in the original financial statement.\n- The original reporting unit (₹ lakhs, ₹ millions, ₹ crores, etc.).\n- Confirmation that the figure is consolidated.\nPresent all monetary figures in ₹ crores for easy comparison, while retaining the original reporting unit in the source details.\nFor calculated figures, clearly label them as calculated, show the arithmetic and provide source details for every underlying input.\n\n5. Explain the results in simple language\nAfter the table, briefly explain:\n- Whether reported profits are being converted into operating cash.\n- How trade receivables and inventories are affecting cash flow.\n- Whether operating cash is sufficient to cover capital expenditure.\n- Whether free cash flow is positive or negative.\n- How much external funding the company has raised through borrowings and equity.\n- How operating cash generated per ₹100 of net profit has changed over the years.\nSupport every observation with the figures extracted from the official documents. Distinguish verified facts from interpretations.\n\n6. Strict accuracy rules\n- Never invent, estimate, assume or fabricate any financial figure, document link, page number or line-item name.\n- Write exactly \"not available\" wherever information cannot be located or verified from the permitted official sources.\n- Do not treat missing information as zero.\n- If any required input for a calculation is unavailable, report the calculated result as \"not available\".\n- If PPE and intangible asset purchases are reported together, use the combined figure for total Capex without double-counting. Do not invent a breakdown.\n- Do not substitute balance sheet movements for cash flow statement movements in receivables or inventories.\n- Do not mix consolidated and standalone figures.\n- Check all calculations, signs and unit conversions before presenting the final answer.\n- Do not provide investment recommendations, buy/sell/hold opinions, stock prices, price targets, valuations or future return predictions.\nThe objective is strictly to understand the company's historical cash flow, cash conversion, capital expenditure and external funding using verifiable official financial statements.\nJawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+   },
+   {
+    "name": "Task 2 · The same prompt on four companies (Asian Paints, Kaynes, BEL, HAL)",
+    "en": "Act as a financial statement analyst and help me understand the cash flow of the following Indian listed companies. I am learning to read cash flow statements, so keep the analysis factual, transparent and beginner-friendly.\n\nCompany Names: Asian Paints Limited, Kaynes Technology India Limited, Bharat Electronics Limited and Hindustan Aeronautics Limited, for FY24, FY25 and FY26 (years ended 31 March). One table for all four.\n\n1. Source and verify the financial statements\n- Independently find the consolidated cash flow statements for at least the latest three completed financial years.\n- Use only official sources: the company's own website, BSE (bseindia.com) or NSE (nseindia.com).\n- Prefer audited annual reports and audited annual financial statements.\n- Do not use Screener, Moneycontrol, Trendlyne, financial aggregators or other third-party websites.\n- Verify that the statements are consolidated, not standalone.\n- Use full financial years, not quarterly or partial-year figures.\n- If figures have been restated, use the latest audited restated figures and clearly disclose this.\n\n2. Extract the following figures for each financial year\n1. Profit before tax (PBT).\n2. Net profit after tax (PAT) for the entire consolidated group, including non-controlling interests.\n3. Net cash from operating activities (CFO).\n4. Change in trade receivables.\n5. Change in inventories.\n6. Purchase of property, plant and equipment (PPE).\n7. Purchase of intangible assets.\n8. Total capital expenditure (Capex).\n9. Free cash flow (FCF).\n10. Proceeds from new borrowings.\n11. Proceeds from the issuance of new equity shares.\n12. Total money raised through borrowings and share issuance.\n13. Dividends actually paid during the financial year.\n14. Operating cash generated for every ₹100 of net profit.\nIf net profit is not shown in the cash flow statement, obtain it from the consolidated statement of profit and loss in the same official financial report.\n\n3. Perform the following calculations\n- Total Capex = Cash spent on purchasing PPE + Cash spent on purchasing intangible assets.\n- Free Cash Flow = Net cash from operating activities − Total Capex.\n- Total money raised = Gross proceeds from new borrowings + Proceeds from issuing new equity shares.\n- Operating cash generated per ₹100 of net profit = (Net cash from operating activities ÷ Net profit after tax) × 100.\n- Treat Capex as a positive expenditure amount when calculating free cash flow, even if it appears as a negative figure in the cash flow statement.\n- Do not confuse gross borrowing proceeds with net borrowings after repayments.\n- Preserve the original cash flow signs for changes in trade receivables and inventories. Explain whether each represents cash released or cash absorbed.\n- If net profit is zero, report the cash conversion calculation as not applicable. If net profit is negative, show the mathematical result but explain why the ratio may be misleading.\n\n4. Present everything in one comparative table\nRows: Profit before tax · Net profit after tax · Net cash from operating activities · Change in trade receivables · Change in inventories · Purchase of PPE · Purchase of intangible assets · Total Capex · Free cash flow · Proceeds from new borrowings · Proceeds from new equity shares · Total money raised · Dividends paid · Operating cash per ₹100 of net profit. Columns: Financial Year 1, 2, 3.\nReplace the financial year placeholders with the actual financial years, arranged from oldest to newest. Add columns if more years are covered.\nFor every individual figure in the table, provide:\n- The numerical value.\n- A direct clickable link to the official source document.\n- The exact printed page number and PDF page number, where they differ.\n- The exact line-item name as written in the original financial statement.\n- The original reporting unit (₹ lakhs, ₹ millions, ₹ crores, etc.).\n- Confirmation that the figure is consolidated.\nPresent all monetary figures in ₹ crores for easy comparison, while retaining the original reporting unit in the source details.\nFor calculated figures, clearly label them as calculated, show the arithmetic and provide source details for every underlying input.\n\n5. Explain the results in simple language\nAfter the table, briefly explain:\n- Whether reported profits are being converted into operating cash.\n- How trade receivables and inventories are affecting cash flow.\n- Whether operating cash is sufficient to cover capital expenditure.\n- Whether free cash flow is positive or negative.\n- How much external funding the company has raised through borrowings and equity.\n- How operating cash generated per ₹100 of net profit has changed over the years.\nSupport every observation with the figures extracted from the official documents. Distinguish verified facts from interpretations.\n\n6. Strict accuracy rules\n- Never invent, estimate, assume or fabricate any financial figure, document link, page number or line-item name.\n- Write exactly \"not available\" wherever information cannot be located or verified from the permitted official sources.\n- Do not treat missing information as zero.\n- If any required input for a calculation is unavailable, report the calculated result as \"not available\".\n- If PPE and intangible asset purchases are reported together, use the combined figure for total Capex without double-counting. Do not invent a breakdown.\n- Do not substitute balance sheet movements for cash flow statement movements in receivables or inventories.\n- Do not mix consolidated and standalone figures.\n- Check all calculations, signs and unit conversions before presenting the final answer.\n- Do not provide investment recommendations, buy/sell/hold opinions, stock prices, price targets, valuations or future return predictions.\nThe objective is strictly to understand the company's historical cash flow, cash conversion, capital expenditure and external funding using verifiable official financial statements.",
+    "hi": "Act as a financial statement analyst and help me understand the cash flow of the following Indian listed companies. I am learning to read cash flow statements, so keep the analysis factual, transparent and beginner-friendly.\n\nCompany Names: Asian Paints Limited, Kaynes Technology India Limited, Bharat Electronics Limited and Hindustan Aeronautics Limited, for FY24, FY25 and FY26 (years ended 31 March). One table for all four.\n\n1. Source and verify the financial statements\n- Independently find the consolidated cash flow statements for at least the latest three completed financial years.\n- Use only official sources: the company's own website, BSE (bseindia.com) or NSE (nseindia.com).\n- Prefer audited annual reports and audited annual financial statements.\n- Do not use Screener, Moneycontrol, Trendlyne, financial aggregators or other third-party websites.\n- Verify that the statements are consolidated, not standalone.\n- Use full financial years, not quarterly or partial-year figures.\n- If figures have been restated, use the latest audited restated figures and clearly disclose this.\n\n2. Extract the following figures for each financial year\n1. Profit before tax (PBT).\n2. Net profit after tax (PAT) for the entire consolidated group, including non-controlling interests.\n3. Net cash from operating activities (CFO).\n4. Change in trade receivables.\n5. Change in inventories.\n6. Purchase of property, plant and equipment (PPE).\n7. Purchase of intangible assets.\n8. Total capital expenditure (Capex).\n9. Free cash flow (FCF).\n10. Proceeds from new borrowings.\n11. Proceeds from the issuance of new equity shares.\n12. Total money raised through borrowings and share issuance.\n13. Dividends actually paid during the financial year.\n14. Operating cash generated for every ₹100 of net profit.\nIf net profit is not shown in the cash flow statement, obtain it from the consolidated statement of profit and loss in the same official financial report.\n\n3. Perform the following calculations\n- Total Capex = Cash spent on purchasing PPE + Cash spent on purchasing intangible assets.\n- Free Cash Flow = Net cash from operating activities − Total Capex.\n- Total money raised = Gross proceeds from new borrowings + Proceeds from issuing new equity shares.\n- Operating cash generated per ₹100 of net profit = (Net cash from operating activities ÷ Net profit after tax) × 100.\n- Treat Capex as a positive expenditure amount when calculating free cash flow, even if it appears as a negative figure in the cash flow statement.\n- Do not confuse gross borrowing proceeds with net borrowings after repayments.\n- Preserve the original cash flow signs for changes in trade receivables and inventories. Explain whether each represents cash released or cash absorbed.\n- If net profit is zero, report the cash conversion calculation as not applicable. If net profit is negative, show the mathematical result but explain why the ratio may be misleading.\n\n4. Present everything in one comparative table\nRows: Profit before tax · Net profit after tax · Net cash from operating activities · Change in trade receivables · Change in inventories · Purchase of PPE · Purchase of intangible assets · Total Capex · Free cash flow · Proceeds from new borrowings · Proceeds from new equity shares · Total money raised · Dividends paid · Operating cash per ₹100 of net profit. Columns: Financial Year 1, 2, 3.\nReplace the financial year placeholders with the actual financial years, arranged from oldest to newest. Add columns if more years are covered.\nFor every individual figure in the table, provide:\n- The numerical value.\n- A direct clickable link to the official source document.\n- The exact printed page number and PDF page number, where they differ.\n- The exact line-item name as written in the original financial statement.\n- The original reporting unit (₹ lakhs, ₹ millions, ₹ crores, etc.).\n- Confirmation that the figure is consolidated.\nPresent all monetary figures in ₹ crores for easy comparison, while retaining the original reporting unit in the source details.\nFor calculated figures, clearly label them as calculated, show the arithmetic and provide source details for every underlying input.\n\n5. Explain the results in simple language\nAfter the table, briefly explain:\n- Whether reported profits are being converted into operating cash.\n- How trade receivables and inventories are affecting cash flow.\n- Whether operating cash is sufficient to cover capital expenditure.\n- Whether free cash flow is positive or negative.\n- How much external funding the company has raised through borrowings and equity.\n- How operating cash generated per ₹100 of net profit has changed over the years.\nSupport every observation with the figures extracted from the official documents. Distinguish verified facts from interpretations.\n\n6. Strict accuracy rules\n- Never invent, estimate, assume or fabricate any financial figure, document link, page number or line-item name.\n- Write exactly \"not available\" wherever information cannot be located or verified from the permitted official sources.\n- Do not treat missing information as zero.\n- If any required input for a calculation is unavailable, report the calculated result as \"not available\".\n- If PPE and intangible asset purchases are reported together, use the combined figure for total Capex without double-counting. Do not invent a breakdown.\n- Do not substitute balance sheet movements for cash flow statement movements in receivables or inventories.\n- Do not mix consolidated and standalone figures.\n- Check all calculations, signs and unit conversions before presenting the final answer.\n- Do not provide investment recommendations, buy/sell/hold opinions, stock prices, price targets, valuations or future return predictions.\nThe objective is strictly to understand the company's historical cash flow, cash conversion, capital expenditure and external funding using verifiable official financial statements.\nJawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+   }
+  ],
+  "ourResult": "Our runs, 20 Dec 2026 (ChatGPT temporary chat, each task twice, nothing staged). Task 1 worked both times: a clean, reusable checklist prompt in six sections; it is long, so it is held on screen in the lesson, not read out. Task 2 worked only partly. In the run shown, Asian Paints came through in full (cash per ₹100 of profit 109.82, 119.25 and 161.29 for FY24 to FY26) and Kaynes in minus, and both FY26 numbers match our own check; for Bharat Electronics and HAL the files did not open and the AI wrote 'not available' instead of inventing numbers. It gave PDF page numbers for some lines, never printed page numbers, and said so. It also slipped: Kaynes' FY25 operating cash came back as −₹87.3 crore where the filing says −₹82.3 crore, and Asian Paints' borrowings came back 'not available' though the statement shows 'Proceeds from long term borrowings'. In our first run BEL came through (about ₹25 per ₹100 of profit, matching our check), and HAL never did (our check: about ₹120, standalone). Task 3: we opened Kaynes' page ourselves, printed p. 285: '(All amounts are in ₹ Mn)', (6,004.04) million = about −₹600 crore, consolidated, FY26 column."
+ },
+ "prompts": [
+  {
+   "name": "Task 1 · The AI writes your checklist prompt",
+   "en": "I am learning to read a company's cash flow statement. Write me a reusable prompt that I can paste into an AI chat to check the cash flow of any Indian listed company. I will only change the company name.\nThe prompt you write must ask the AI to:\n1. Find the company's consolidated cash flow statement itself, from the company's own website, BSE or NSE only, for at least the last three financial years.\n2. Pull these lines for each year: profit (profit before tax and net profit), net cash from operating activities, the change in trade receivables, the change in inventories, capex (purchase of property, plant and equipment and intangibles), free cash flow (operating cash minus capex), money raised (new borrowings and new shares) and dividends paid.\n3. Work out, for each year, how much operating cash came in for every 100 rupees of net profit.\n4. Give one table, and for every number the document link, page number and the exact line name, the unit, and whether it is consolidated.\n5. Write \"not available\" for anything it cannot find. No recommendation, no price talk.\nShow the finished prompt with Kaynes Technology India Limited as the example company, in one copyable block.",
+   "hi": "Mujhe company ka cash flow statement padhna seekhna hai. Mere liye ek aisa prompt likhiye, jo main baar baar kisi bhi AI chat mein paste karke kisi bhi Indian listed company ka cash flow check kar sakoon. Main sirf company ka naam badlunga.\nAapka likha prompt AI se yeh kaam karwaye:\n1. Company ka consolidated cash flow statement khud dhoondhe, sirf company ki apni website, BSE ya NSE se, kam se kam pichhle teen financial years ka.\n2. Har saal ki yeh lines nikaale: profit (profit before tax aur net profit), net cash from operating activities, trade receivables mein change, inventories mein change, capex (property, plant and equipment aur intangibles ki purchase), free cash flow (operating cash minus capex), bahar se aaya paisa (naye borrowings aur naye shares) aur diye gaye dividends.\n3. Har saal ke liye bataye ki net profit ke har 100 rupaye par kitna operating cash aaya.\n4. Ek table de, aur har number ke saath document ka link, page number, line ka exact naam, unit, aur yeh ki number consolidated hai ya nahi.\n5. Jo na mile, wahan \"not available\" likhe. Koi recommendation nahi, share price ki koi baat nahi.\nTaiyaar prompt Kaynes Technology India Limited ko example company rakh kar, ek hi copy karne layak block mein dikhaiye. Prompt ke end mein yeh line bhi jodiye: \"Jawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye.\""
+  },
+  {
+   "name": "The checklist prompt the AI wrote for us (Kaynes as the example)",
+   "en": "Act as a financial statement analyst and help me understand the cash flow of the following Indian listed company. I am learning to read cash flow statements, so keep the analysis factual, transparent and beginner-friendly.\n\nCompany Name: Kaynes Technology India Limited\n\n1. Source and verify the financial statements\n- Independently find the consolidated cash flow statements for at least the latest three completed financial years.\n- Use only official sources: the company's own website, BSE (bseindia.com) or NSE (nseindia.com).\n- Prefer audited annual reports and audited annual financial statements.\n- Do not use Screener, Moneycontrol, Trendlyne, financial aggregators or other third-party websites.\n- Verify that the statements are consolidated, not standalone.\n- Use full financial years, not quarterly or partial-year figures.\n- If figures have been restated, use the latest audited restated figures and clearly disclose this.\n\n2. Extract the following figures for each financial year\n1. Profit before tax (PBT).\n2. Net profit after tax (PAT) for the entire consolidated group, including non-controlling interests.\n3. Net cash from operating activities (CFO).\n4. Change in trade receivables.\n5. Change in inventories.\n6. Purchase of property, plant and equipment (PPE).\n7. Purchase of intangible assets.\n8. Total capital expenditure (Capex).\n9. Free cash flow (FCF).\n10. Proceeds from new borrowings.\n11. Proceeds from the issuance of new equity shares.\n12. Total money raised through borrowings and share issuance.\n13. Dividends actually paid during the financial year.\n14. Operating cash generated for every ₹100 of net profit.\nIf net profit is not shown in the cash flow statement, obtain it from the consolidated statement of profit and loss in the same official financial report.\n\n3. Perform the following calculations\n- Total Capex = Cash spent on purchasing PPE + Cash spent on purchasing intangible assets.\n- Free Cash Flow = Net cash from operating activities − Total Capex.\n- Total money raised = Gross proceeds from new borrowings + Proceeds from issuing new equity shares.\n- Operating cash generated per ₹100 of net profit = (Net cash from operating activities ÷ Net profit after tax) × 100.\n- Treat Capex as a positive expenditure amount when calculating free cash flow, even if it appears as a negative figure in the cash flow statement.\n- Do not confuse gross borrowing proceeds with net borrowings after repayments.\n- Preserve the original cash flow signs for changes in trade receivables and inventories. Explain whether each represents cash released or cash absorbed.\n- If net profit is zero, report the cash conversion calculation as not applicable. If net profit is negative, show the mathematical result but explain why the ratio may be misleading.\n\n4. Present everything in one comparative table\nRows: Profit before tax · Net profit after tax · Net cash from operating activities · Change in trade receivables · Change in inventories · Purchase of PPE · Purchase of intangible assets · Total Capex · Free cash flow · Proceeds from new borrowings · Proceeds from new equity shares · Total money raised · Dividends paid · Operating cash per ₹100 of net profit. Columns: Financial Year 1, 2, 3.\nReplace the financial year placeholders with the actual financial years, arranged from oldest to newest. Add columns if more years are covered.\nFor every individual figure in the table, provide:\n- The numerical value.\n- A direct clickable link to the official source document.\n- The exact printed page number and PDF page number, where they differ.\n- The exact line-item name as written in the original financial statement.\n- The original reporting unit (₹ lakhs, ₹ millions, ₹ crores, etc.).\n- Confirmation that the figure is consolidated.\nPresent all monetary figures in ₹ crores for easy comparison, while retaining the original reporting unit in the source details.\nFor calculated figures, clearly label them as calculated, show the arithmetic and provide source details for every underlying input.\n\n5. Explain the results in simple language\nAfter the table, briefly explain:\n- Whether reported profits are being converted into operating cash.\n- How trade receivables and inventories are affecting cash flow.\n- Whether operating cash is sufficient to cover capital expenditure.\n- Whether free cash flow is positive or negative.\n- How much external funding the company has raised through borrowings and equity.\n- How operating cash generated per ₹100 of net profit has changed over the years.\nSupport every observation with the figures extracted from the official documents. Distinguish verified facts from interpretations.\n\n6. Strict accuracy rules\n- Never invent, estimate, assume or fabricate any financial figure, document link, page number or line-item name.\n- Write exactly \"not available\" wherever information cannot be located or verified from the permitted official sources.\n- Do not treat missing information as zero.\n- If any required input for a calculation is unavailable, report the calculated result as \"not available\".\n- If PPE and intangible asset purchases are reported together, use the combined figure for total Capex without double-counting. Do not invent a breakdown.\n- Do not substitute balance sheet movements for cash flow statement movements in receivables or inventories.\n- Do not mix consolidated and standalone figures.\n- Check all calculations, signs and unit conversions before presenting the final answer.\n- Do not provide investment recommendations, buy/sell/hold opinions, stock prices, price targets, valuations or future return predictions.\nThe objective is strictly to understand the company's historical cash flow, cash conversion, capital expenditure and external funding using verifiable official financial statements.",
+   "hi": "Act as a financial statement analyst and help me understand the cash flow of the following Indian listed company. I am learning to read cash flow statements, so keep the analysis factual, transparent and beginner-friendly.\n\nCompany Name: Kaynes Technology India Limited\n\n1. Source and verify the financial statements\n- Independently find the consolidated cash flow statements for at least the latest three completed financial years.\n- Use only official sources: the company's own website, BSE (bseindia.com) or NSE (nseindia.com).\n- Prefer audited annual reports and audited annual financial statements.\n- Do not use Screener, Moneycontrol, Trendlyne, financial aggregators or other third-party websites.\n- Verify that the statements are consolidated, not standalone.\n- Use full financial years, not quarterly or partial-year figures.\n- If figures have been restated, use the latest audited restated figures and clearly disclose this.\n\n2. Extract the following figures for each financial year\n1. Profit before tax (PBT).\n2. Net profit after tax (PAT) for the entire consolidated group, including non-controlling interests.\n3. Net cash from operating activities (CFO).\n4. Change in trade receivables.\n5. Change in inventories.\n6. Purchase of property, plant and equipment (PPE).\n7. Purchase of intangible assets.\n8. Total capital expenditure (Capex).\n9. Free cash flow (FCF).\n10. Proceeds from new borrowings.\n11. Proceeds from the issuance of new equity shares.\n12. Total money raised through borrowings and share issuance.\n13. Dividends actually paid during the financial year.\n14. Operating cash generated for every ₹100 of net profit.\nIf net profit is not shown in the cash flow statement, obtain it from the consolidated statement of profit and loss in the same official financial report.\n\n3. Perform the following calculations\n- Total Capex = Cash spent on purchasing PPE + Cash spent on purchasing intangible assets.\n- Free Cash Flow = Net cash from operating activities − Total Capex.\n- Total money raised = Gross proceeds from new borrowings + Proceeds from issuing new equity shares.\n- Operating cash generated per ₹100 of net profit = (Net cash from operating activities ÷ Net profit after tax) × 100.\n- Treat Capex as a positive expenditure amount when calculating free cash flow, even if it appears as a negative figure in the cash flow statement.\n- Do not confuse gross borrowing proceeds with net borrowings after repayments.\n- Preserve the original cash flow signs for changes in trade receivables and inventories. Explain whether each represents cash released or cash absorbed.\n- If net profit is zero, report the cash conversion calculation as not applicable. If net profit is negative, show the mathematical result but explain why the ratio may be misleading.\n\n4. Present everything in one comparative table\nRows: Profit before tax · Net profit after tax · Net cash from operating activities · Change in trade receivables · Change in inventories · Purchase of PPE · Purchase of intangible assets · Total Capex · Free cash flow · Proceeds from new borrowings · Proceeds from new equity shares · Total money raised · Dividends paid · Operating cash per ₹100 of net profit. Columns: Financial Year 1, 2, 3.\nReplace the financial year placeholders with the actual financial years, arranged from oldest to newest. Add columns if more years are covered.\nFor every individual figure in the table, provide:\n- The numerical value.\n- A direct clickable link to the official source document.\n- The exact printed page number and PDF page number, where they differ.\n- The exact line-item name as written in the original financial statement.\n- The original reporting unit (₹ lakhs, ₹ millions, ₹ crores, etc.).\n- Confirmation that the figure is consolidated.\nPresent all monetary figures in ₹ crores for easy comparison, while retaining the original reporting unit in the source details.\nFor calculated figures, clearly label them as calculated, show the arithmetic and provide source details for every underlying input.\n\n5. Explain the results in simple language\nAfter the table, briefly explain:\n- Whether reported profits are being converted into operating cash.\n- How trade receivables and inventories are affecting cash flow.\n- Whether operating cash is sufficient to cover capital expenditure.\n- Whether free cash flow is positive or negative.\n- How much external funding the company has raised through borrowings and equity.\n- How operating cash generated per ₹100 of net profit has changed over the years.\nSupport every observation with the figures extracted from the official documents. Distinguish verified facts from interpretations.\n\n6. Strict accuracy rules\n- Never invent, estimate, assume or fabricate any financial figure, document link, page number or line-item name.\n- Write exactly \"not available\" wherever information cannot be located or verified from the permitted official sources.\n- Do not treat missing information as zero.\n- If any required input for a calculation is unavailable, report the calculated result as \"not available\".\n- If PPE and intangible asset purchases are reported together, use the combined figure for total Capex without double-counting. Do not invent a breakdown.\n- Do not substitute balance sheet movements for cash flow statement movements in receivables or inventories.\n- Do not mix consolidated and standalone figures.\n- Check all calculations, signs and unit conversions before presenting the final answer.\n- Do not provide investment recommendations, buy/sell/hold opinions, stock prices, price targets, valuations or future return predictions.\nThe objective is strictly to understand the company's historical cash flow, cash conversion, capital expenditure and external funding using verifiable official financial statements.\nJawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+  },
+  {
+   "name": "Task 2 · The same prompt on four companies (Asian Paints, Kaynes, BEL, HAL)",
+   "en": "Act as a financial statement analyst and help me understand the cash flow of the following Indian listed companies. I am learning to read cash flow statements, so keep the analysis factual, transparent and beginner-friendly.\n\nCompany Names: Asian Paints Limited, Kaynes Technology India Limited, Bharat Electronics Limited and Hindustan Aeronautics Limited, for FY24, FY25 and FY26 (years ended 31 March). One table for all four.\n\n1. Source and verify the financial statements\n- Independently find the consolidated cash flow statements for at least the latest three completed financial years.\n- Use only official sources: the company's own website, BSE (bseindia.com) or NSE (nseindia.com).\n- Prefer audited annual reports and audited annual financial statements.\n- Do not use Screener, Moneycontrol, Trendlyne, financial aggregators or other third-party websites.\n- Verify that the statements are consolidated, not standalone.\n- Use full financial years, not quarterly or partial-year figures.\n- If figures have been restated, use the latest audited restated figures and clearly disclose this.\n\n2. Extract the following figures for each financial year\n1. Profit before tax (PBT).\n2. Net profit after tax (PAT) for the entire consolidated group, including non-controlling interests.\n3. Net cash from operating activities (CFO).\n4. Change in trade receivables.\n5. Change in inventories.\n6. Purchase of property, plant and equipment (PPE).\n7. Purchase of intangible assets.\n8. Total capital expenditure (Capex).\n9. Free cash flow (FCF).\n10. Proceeds from new borrowings.\n11. Proceeds from the issuance of new equity shares.\n12. Total money raised through borrowings and share issuance.\n13. Dividends actually paid during the financial year.\n14. Operating cash generated for every ₹100 of net profit.\nIf net profit is not shown in the cash flow statement, obtain it from the consolidated statement of profit and loss in the same official financial report.\n\n3. Perform the following calculations\n- Total Capex = Cash spent on purchasing PPE + Cash spent on purchasing intangible assets.\n- Free Cash Flow = Net cash from operating activities − Total Capex.\n- Total money raised = Gross proceeds from new borrowings + Proceeds from issuing new equity shares.\n- Operating cash generated per ₹100 of net profit = (Net cash from operating activities ÷ Net profit after tax) × 100.\n- Treat Capex as a positive expenditure amount when calculating free cash flow, even if it appears as a negative figure in the cash flow statement.\n- Do not confuse gross borrowing proceeds with net borrowings after repayments.\n- Preserve the original cash flow signs for changes in trade receivables and inventories. Explain whether each represents cash released or cash absorbed.\n- If net profit is zero, report the cash conversion calculation as not applicable. If net profit is negative, show the mathematical result but explain why the ratio may be misleading.\n\n4. Present everything in one comparative table\nRows: Profit before tax · Net profit after tax · Net cash from operating activities · Change in trade receivables · Change in inventories · Purchase of PPE · Purchase of intangible assets · Total Capex · Free cash flow · Proceeds from new borrowings · Proceeds from new equity shares · Total money raised · Dividends paid · Operating cash per ₹100 of net profit. Columns: Financial Year 1, 2, 3.\nReplace the financial year placeholders with the actual financial years, arranged from oldest to newest. Add columns if more years are covered.\nFor every individual figure in the table, provide:\n- The numerical value.\n- A direct clickable link to the official source document.\n- The exact printed page number and PDF page number, where they differ.\n- The exact line-item name as written in the original financial statement.\n- The original reporting unit (₹ lakhs, ₹ millions, ₹ crores, etc.).\n- Confirmation that the figure is consolidated.\nPresent all monetary figures in ₹ crores for easy comparison, while retaining the original reporting unit in the source details.\nFor calculated figures, clearly label them as calculated, show the arithmetic and provide source details for every underlying input.\n\n5. Explain the results in simple language\nAfter the table, briefly explain:\n- Whether reported profits are being converted into operating cash.\n- How trade receivables and inventories are affecting cash flow.\n- Whether operating cash is sufficient to cover capital expenditure.\n- Whether free cash flow is positive or negative.\n- How much external funding the company has raised through borrowings and equity.\n- How operating cash generated per ₹100 of net profit has changed over the years.\nSupport every observation with the figures extracted from the official documents. Distinguish verified facts from interpretations.\n\n6. Strict accuracy rules\n- Never invent, estimate, assume or fabricate any financial figure, document link, page number or line-item name.\n- Write exactly \"not available\" wherever information cannot be located or verified from the permitted official sources.\n- Do not treat missing information as zero.\n- If any required input for a calculation is unavailable, report the calculated result as \"not available\".\n- If PPE and intangible asset purchases are reported together, use the combined figure for total Capex without double-counting. Do not invent a breakdown.\n- Do not substitute balance sheet movements for cash flow statement movements in receivables or inventories.\n- Do not mix consolidated and standalone figures.\n- Check all calculations, signs and unit conversions before presenting the final answer.\n- Do not provide investment recommendations, buy/sell/hold opinions, stock prices, price targets, valuations or future return predictions.\nThe objective is strictly to understand the company's historical cash flow, cash conversion, capital expenditure and external funding using verifiable official financial statements.",
+   "hi": "Act as a financial statement analyst and help me understand the cash flow of the following Indian listed companies. I am learning to read cash flow statements, so keep the analysis factual, transparent and beginner-friendly.\n\nCompany Names: Asian Paints Limited, Kaynes Technology India Limited, Bharat Electronics Limited and Hindustan Aeronautics Limited, for FY24, FY25 and FY26 (years ended 31 March). One table for all four.\n\n1. Source and verify the financial statements\n- Independently find the consolidated cash flow statements for at least the latest three completed financial years.\n- Use only official sources: the company's own website, BSE (bseindia.com) or NSE (nseindia.com).\n- Prefer audited annual reports and audited annual financial statements.\n- Do not use Screener, Moneycontrol, Trendlyne, financial aggregators or other third-party websites.\n- Verify that the statements are consolidated, not standalone.\n- Use full financial years, not quarterly or partial-year figures.\n- If figures have been restated, use the latest audited restated figures and clearly disclose this.\n\n2. Extract the following figures for each financial year\n1. Profit before tax (PBT).\n2. Net profit after tax (PAT) for the entire consolidated group, including non-controlling interests.\n3. Net cash from operating activities (CFO).\n4. Change in trade receivables.\n5. Change in inventories.\n6. Purchase of property, plant and equipment (PPE).\n7. Purchase of intangible assets.\n8. Total capital expenditure (Capex).\n9. Free cash flow (FCF).\n10. Proceeds from new borrowings.\n11. Proceeds from the issuance of new equity shares.\n12. Total money raised through borrowings and share issuance.\n13. Dividends actually paid during the financial year.\n14. Operating cash generated for every ₹100 of net profit.\nIf net profit is not shown in the cash flow statement, obtain it from the consolidated statement of profit and loss in the same official financial report.\n\n3. Perform the following calculations\n- Total Capex = Cash spent on purchasing PPE + Cash spent on purchasing intangible assets.\n- Free Cash Flow = Net cash from operating activities − Total Capex.\n- Total money raised = Gross proceeds from new borrowings + Proceeds from issuing new equity shares.\n- Operating cash generated per ₹100 of net profit = (Net cash from operating activities ÷ Net profit after tax) × 100.\n- Treat Capex as a positive expenditure amount when calculating free cash flow, even if it appears as a negative figure in the cash flow statement.\n- Do not confuse gross borrowing proceeds with net borrowings after repayments.\n- Preserve the original cash flow signs for changes in trade receivables and inventories. Explain whether each represents cash released or cash absorbed.\n- If net profit is zero, report the cash conversion calculation as not applicable. If net profit is negative, show the mathematical result but explain why the ratio may be misleading.\n\n4. Present everything in one comparative table\nRows: Profit before tax · Net profit after tax · Net cash from operating activities · Change in trade receivables · Change in inventories · Purchase of PPE · Purchase of intangible assets · Total Capex · Free cash flow · Proceeds from new borrowings · Proceeds from new equity shares · Total money raised · Dividends paid · Operating cash per ₹100 of net profit. Columns: Financial Year 1, 2, 3.\nReplace the financial year placeholders with the actual financial years, arranged from oldest to newest. Add columns if more years are covered.\nFor every individual figure in the table, provide:\n- The numerical value.\n- A direct clickable link to the official source document.\n- The exact printed page number and PDF page number, where they differ.\n- The exact line-item name as written in the original financial statement.\n- The original reporting unit (₹ lakhs, ₹ millions, ₹ crores, etc.).\n- Confirmation that the figure is consolidated.\nPresent all monetary figures in ₹ crores for easy comparison, while retaining the original reporting unit in the source details.\nFor calculated figures, clearly label them as calculated, show the arithmetic and provide source details for every underlying input.\n\n5. Explain the results in simple language\nAfter the table, briefly explain:\n- Whether reported profits are being converted into operating cash.\n- How trade receivables and inventories are affecting cash flow.\n- Whether operating cash is sufficient to cover capital expenditure.\n- Whether free cash flow is positive or negative.\n- How much external funding the company has raised through borrowings and equity.\n- How operating cash generated per ₹100 of net profit has changed over the years.\nSupport every observation with the figures extracted from the official documents. Distinguish verified facts from interpretations.\n\n6. Strict accuracy rules\n- Never invent, estimate, assume or fabricate any financial figure, document link, page number or line-item name.\n- Write exactly \"not available\" wherever information cannot be located or verified from the permitted official sources.\n- Do not treat missing information as zero.\n- If any required input for a calculation is unavailable, report the calculated result as \"not available\".\n- If PPE and intangible asset purchases are reported together, use the combined figure for total Capex without double-counting. Do not invent a breakdown.\n- Do not substitute balance sheet movements for cash flow statement movements in receivables or inventories.\n- Do not mix consolidated and standalone figures.\n- Check all calculations, signs and unit conversions before presenting the final answer.\n- Do not provide investment recommendations, buy/sell/hold opinions, stock prices, price targets, valuations or future return predictions.\nThe objective is strictly to understand the company's historical cash flow, cash conversion, capital expenditure and external funding using verifiable official financial statements.\nJawab Roman Hindi (Hinglish) mein dijiye, lekin quote ki gayi line document jaisi hi rakhiye. Koi recommendation mat dijiye."
+  }
+ ],
+ "exercisesTitle": "Cash flow check sheet",
+ "exercisesSub": "One question per line, for any company",
+ "exercisesNote": "Open the cash flow statement and answer one question per line.",
+ "extraExercises": [
+  {
+   "title": "Operating cash · Profit vs cash",
+   "task": "Did profit reach the bank? Put profit beside cash from operating activities."
+  },
+  {
+   "title": "Operating cash · Basis",
+   "task": "Same basis every year: consolidated or standalone?"
+  },
+  {
+   "title": "Operating cash · Where it got stuck",
+   "task": "Where did cash get stuck: receivables, inventory, or payables?"
+  },
+  {
+   "title": "Operating cash · Cash ahead of profit",
+   "task": "Cash ahead of profit: a yearly reason (depreciation) or a one-off?"
+  },
+  {
+   "title": "Operating cash · Receivables",
+   "task": "Receivables jumped? What reason does the company give, and when does it become cash?"
+  },
+  {
+   "title": "Operating cash · Customer advances",
+   "task": "Customer advances: is this cash the company's own, or customers' money for work still to do?"
+  },
+  {
+   "title": "Investing and financing · Capex",
+   "task": "Capex: how much goes into the future, and is it paid from business cash or loans?"
+  },
+  {
+   "title": "Investing and financing · Free cash flow",
+   "task": "Free cash flow (operating cash minus capex): is anything left?"
+  },
+  {
+   "title": "Investing and financing · Who filled the gap",
+   "task": "Are loans or new shares filling the gap every year?"
+  },
+  {
+   "title": "Investing and financing · Dividend",
+   "task": "Is the dividend paid from free cash flow, or from somewhere else?"
+  },
+  {
+   "title": "Reading it right · Pattern",
+   "task": "Take 3 to 5 years: is total operating cash close to total profit?"
+  },
+  {
+   "title": "Reading it right · EBITDA",
+   "task": "EBITDA is not cash: put it beside cash from operations."
+  },
+  {
+   "title": "Reading it right · Sources",
+   "task": "Every number with its link, page and line; 'not available' if it is not there."
+  }
+ ],
+ "homework": [
+  "Get the AI to write a checklist prompt for any company you choose, and run it. Then post that company's cash for every ₹100 of profit in the comments.",
+  "One year or a pattern? For the same company, add up three to five years of profit and of operating cash. Are the totals close?",
+  "Where did it get stuck? In the working-capital lines, find which moved most: receivables, inventory or payables.",
+  "Who filled the gap? In the financing box, see whether new loans or new shares came in, and whether it happened every year.",
+  "Free cash flow: work out operating cash minus capex, and put the dividend beside it. Did the dividend come from free cash flow?"
+ ],
+ "challenge": {
+  "question": "Titan Company, FY26 (consolidated statements): find the inventory in the balance sheet. Then, in the cash flow statement, see what the rise or fall of that inventory did to FY26 cash from operations. One item, two statements. Comment the numbers and the page.",
+  "answerLesson": 7
+ },
+ "quiz": [
+  {
+   "q": "Sharma ji made a record ₹1.5 lakh of profit, yet his cash box was empty. Why?",
+   "options": [
+    "He made a loss",
+    "Most customers had not paid yet",
+    "He bought a new shop"
+   ],
+   "answer": 1,
+   "why": "Only ₹1 lakh of the ₹5 lakh had come in, while ₹3.5 lakh had already gone on cloth and helpers. Profit was in the books; the money was with the customers.",
+   "sec": "s1"
+  },
+  {
+   "q": "In your own month, a ₹50,000 FD or a new scooter is which box?",
+   "options": [
+    "Everyday (operating)",
+    "For the future (investing)",
+    "Outside money (financing)"
+   ],
+   "answer": 1,
+   "why": "Money put in for the future is the investing box. The scooter loan and its EMI are financing.",
+   "sec": "s3"
+  },
+  {
+   "q": "Raju's EMI is ₹8,000 a month: ₹2,500 interest and ₹5,500 loan repaid. How much is a P&L expense?",
+   "options": [
+    "₹8,000",
+    "₹5,500",
+    "₹2,500"
+   ],
+   "answer": 2,
+   "why": "Only the interest is an expense. The bank statement, the cash flow statement, still shows the full ₹8,000 going out.",
+   "sec": "s3"
+  },
+  {
+   "q": "The chai stall made ₹8,000 of profit; ₹5,000 went into the udhaar khata, and a ₹2,000 milk bill is still unpaid. How much cash came in?",
+   "options": [
+    "₹15,000",
+    "₹5,000",
+    "₹1,000"
+   ],
+   "answer": 1,
+   "why": "₹8,000 − ₹5,000 (udhaar: asset up, cash out) + ₹2,000 (unpaid bill: liability up, cash kept) = ₹5,000.",
+   "sec": "s4"
+  },
+  {
+   "q": "Asian Paints, FY26: how much cash came from the business for every ₹100 of profit?",
+   "options": [
+    "₹25",
+    "₹119",
+    "₹161"
+   ],
+   "answer": 2,
+   "why": "₹7,088 crore of operating cash on ₹4,395 crore of profit: CFO to PAT 161%. FY25 was ₹119.",
+   "sec": "s5"
+  },
+  {
+   "q": "Depreciation is added back in the cash flow statement. Does depreciation bring in cash?",
+   "options": [
+    "Yes, that is why it is added back",
+    "No: it was taken off to get profit, so it is added back",
+    "Only in cement companies"
+   ],
+   "answer": 1,
+   "why": "Not one rupee comes in from depreciation. It is added back only because it was subtracted to reach profit.",
+   "sec": "s6"
+  },
+  {
+   "q": "Kaynes, FY26 (consolidated, as first reported): which line pulled operating cash furthest below zero?",
+   "options": [
+    "Trade receivables up ₹1,024 crore",
+    "A big dividend",
+    "New plant and machines"
+   ],
+   "answer": 0,
+   "why": "Customers' dues rose ₹1,024 crore: the work was done and billed, but the money had not come. Operating cash: about −₹600 crore.",
+   "sec": "s7"
+  },
+  {
+   "q": "HAL, FY26: what kept its operating cash above zero?",
+   "options": [
+    "Customer advances, up to about ₹74,000 crore",
+    "Selling a factory",
+    "A QIP"
+   ],
+   "answer": 0,
+   "why": "Advances and milestone receipts rose from about ₹52,000 crore to ₹74,000 crore. Without that rise, HAL's FY26 operating cash would have been minus.",
+   "sec": "s8"
+  },
+  {
+   "q": "Mazagon Dock made a profit in FY26, yet operating cash was about −₹2,654 crore. Main reason?",
+   "options": [
+    "Customers paid very late",
+    "Customer money received earlier got used in the year's work",
+    "It paid a huge tax bill"
+   ],
+   "answer": 1,
+   "why": "The flip side of advances: a liabilities line, mostly customer advances, fell by ₹5,069 crore.",
+   "sec": "s8"
+  },
+  {
+   "q": "Premier Energies, FY26: how much did it spend on plant for every ₹100 of operating cash?",
+   "options": [
+    "₹21",
+    "₹57",
+    "₹238"
+   ],
+   "answer": 2,
+   "why": "About ₹2,998 crore of capex against ₹1,261 crore of operating cash. Net new borrowing of ₹1,723 crore (57% of capex) filled most of the gap.",
+   "sec": "s9"
+  },
+  {
+   "q": "Kaynes' June 2025 QIP was…",
+   "options": [
+    "A new bank loan",
+    "New shares sold to big institutional investors",
+    "A dividend"
+   ],
+   "answer": 1,
+   "why": "About ₹1,600 crore from qualified institutional placement: the gap was filled by new shareholders, not the business.",
+   "sec": "s10"
+  },
+  {
+   "q": "In this course, free cash flow is…",
+   "options": [
+    "Profit + depreciation",
+    "Cash from operations − capex",
+    "EBITDA − tax"
+   ],
+   "answer": 1,
+   "why": "One simple definition: operating cash minus the money for new plant and machines. Asian Paints FY26: ₹7,088 − ₹1,467 = ₹5,621 crore.",
+   "sec": "s11"
+  },
+  {
+   "q": "Cochin Shipyard paid a ₹257 crore dividend in FY26 with operating cash about −₹1,253 crore. How was the year's gap filled?",
+   "options": [
+    "From free cash flow",
+    "Short-term loans, bank deposits drawn and cash run down",
+    "A QIP"
+   ],
+   "answer": 1,
+   "why": "Short-term loans net +₹992 crore, deposits drawn +₹440 crore, cash ₹311 crore → ₹7 crore. Ask where a dividend comes from.",
+   "sec": "s11"
+  },
+  {
+   "q": "Kaynes FY26: standalone operating cash about +₹247 crore, consolidated about −₹600 crore. Which is right?",
+   "options": [
+    "Only standalone",
+    "Only consolidated",
+    "Both: they show different things"
+   ],
+   "answer": 2,
+   "why": "Both are correct. For the group's business, take consolidated; where they go opposite ways, look at the subsidiaries.",
+   "sec": "s12"
+  }
+ ],
+ "sources": [
+  {
+   "doc": "Asian Paints Ltd, Integrated Annual Report",
+   "period": "FY2025-26",
+   "pages": "Consolidated P&L, report p. 462-463; Consolidated Statement of Cash Flows, report p. 466-467"
+  },
+  {
+   "doc": "Kaynes Technology India Ltd, Annual Report",
+   "period": "FY2025-26 (as first reported, 13 May 2026)",
+   "pages": "Consolidated cash flow, printed p. 285 (₹ million); standalone cash flow, printed p. 217; CFO's letter, PDF p. 8"
+  },
+  {
+   "doc": "Kaynes Technology India Ltd, Q4 FY26 earnings call",
+   "period": "14 May 2026",
+   "pages": "N. Muthukumar (MD): 'the payment comes based on the installation'"
+  },
+  {
+   "doc": "Kaynes Technology India Ltd, QIP allotment filing",
+   "period": "24 June 2025",
+   "pages": "28,72,788 shares at ₹5,569.50"
+  },
+  {
+   "doc": "Kaynes Technology India Ltd, restatement filing and Q2 FY27 results",
+   "period": "14 November 2026",
+   "pages": "Restated FY26 columns and reconciliation"
+  },
+  {
+   "doc": "Bharat Electronics Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Consolidated, printed p. 288-293 (₹ lakh)"
+  },
+  {
+   "doc": "Shree Cement Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Standalone, printed p. 261 and 264"
+  },
+  {
+   "doc": "Hindustan Aeronautics Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Standalone, PDF p. 183 and 187; Notes 29 and 33, PDF p. 223 and 225 (₹ lakh)"
+  },
+  {
+   "doc": "Mazagon Dock Shipbuilders Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Consolidated cash flow, printed p. 244; balance sheet, printed p. 242 (₹ lakh)"
+  },
+  {
+   "doc": "Premier Energies Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Consolidated cash flow, printed p. 232-233 (₹ million)"
+  },
+  {
+   "doc": "Inox Wind Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Consolidated, printed p. 315-316 (₹ lakh)"
+  },
+  {
+   "doc": "Coal India Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Consolidated cash flow, printed p. 458-459"
+  },
+  {
+   "doc": "Cochin Shipyard Ltd, Annual Report",
+   "period": "FY2025-26",
+   "pages": "Standalone cash flow, printed p. 198 (₹ lakh)"
+  },
+  {
+   "doc": "SEBI circulars on the cash flow statement",
+   "period": "26 June 1995",
+   "pages": "Circular SMD-I(N)/JJ/2331/95, as quoted in SMD-II/POLICY/CIR-08/2000 (4 February 2000); Circular 03/SMD/96 (17 May 1996)"
+  },
+  {
+   "doc": "SEBI (LODR) Regulations, Regulation 33(3)(g)",
+   "period": "In force from 1 April 2019",
+   "pages": "Cash flow statement with the half-year results"
+  },
+  {
+   "doc": "Satyam Computer Services: special CBI court, Hyderabad",
+   "period": "Judgment of 9 April 2015",
+   "pages": "B. Ramalinga Raju and nine others convicted"
+  },
+  {
+   "doc": "Titan Company Ltd, Annual Report (your challenge)",
+   "period": "FY2025-26",
+   "pages": "Consolidated balance sheet and cash flow statement: answer in Lesson 7"
+  },
+  {
+   "doc": "Lesson documents: homework and AI research kit, cash flow check sheet, source list and the filings (Google Drive)",
+   "link": "https://drive.google.com/drive/folders/1Y5yXfxQsOhMRFYGrvLuevT2f5SOXQl_f"
+  }
+ ],
+ "closer": {
+  "hi": "Profit dekhiye. Phir cash dhoondhiye.",
+  "en": "See the profit. Then look for the cash."
+ },
+ "chapters": [
+  {
+   "label": "A Record Season, an Empty Cash Box",
+   "pic": "pic01",
+   "t": 0
+  },
+  {
+   "label": "Film, Photo, Bank Statement",
+   "pic": "cut01",
+   "t": 216
+  },
+  {
+   "label": "Three Boxes",
+   "pic": "pic07",
+   "t": 302
+  },
+  {
+   "label": "From Profit to Cash",
+   "pic": "cut31",
+   "t": 447
+  },
+  {
+   "label": "A Normal Cash Flow: Asian Paints",
+   "pic": "pho02",
+   "t": 694
+  },
+  {
+   "label": "Costs with No Cash Going Out",
+   "pic": "pho10",
+   "t": 778
+  },
+  {
+   "label": "Where the Profit Gets Stuck",
+   "pic": "pho27",
+   "t": 931
+  },
+  {
+   "label": "The Customer's Money",
+   "pic": "pho16",
+   "t": 1156
+  },
+  {
+   "label": "Investing: Spending on the Future",
+   "pic": "pho18",
+   "t": 1309
+  },
+  {
+   "label": "Financing: Who Filled the Gap?",
+   "pic": "pho19",
+   "t": 1455
+  },
+  {
+   "label": "Free Cash Flow",
+   "pic": "pho26",
+   "t": 1583
+  },
+  {
+   "label": "One Year or a Pattern?",
+   "pic": "cut66",
+   "t": 1841
+  },
+  {
+   "label": "AI Workbench: The Checklist Prompt",
+   "pic": "cut61",
+   "t": 2068
+  },
+  {
+   "label": "AI Workbench: Four Companies and the Page",
+   "pic": "pho02",
+   "t": 2162
+  },
+  {
+   "label": "Your Challenge and What's Next",
+   "pic": "pho25",
+   "t": 2274
+  }
+ ],
+ "pics": {
+  "pic01": {
+   "src": "img/l6/pic01.webp",
+   "small": "img/l6/pic01-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Sharma ji the darji in his shop at wedding season, finished outfits ready for delivery"
+  },
+  "pic02": {
+   "src": "img/l6/pic02.webp",
+   "small": "img/l6/pic02-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A shop's cash box on the counter"
+  },
+  "pic04": {
+   "src": "img/l6/pic04.webp",
+   "small": "img/l6/pic04-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Sharma ji borrows money from his neighbour"
+  },
+  "pic07": {
+   "src": "img/l6/pic07.webp",
+   "small": "img/l6/pic07-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A family sits at the table with the month's budget"
+  },
+  "pic16": {
+   "src": "img/l6/pic16.webp",
+   "small": "img/l6/pic16-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A paint warehouse stacked with tins"
+  },
+  "pic32": {
+   "src": "img/l6/pic32.webp",
+   "small": "img/l6/pic32-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A forklift moves stock in a big warehouse"
+  },
+  "pic33": {
+   "src": "img/l6/pic33.webp",
+   "small": "img/l6/pic33-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A project site with work in progress"
+  },
+  "pic34": {
+   "src": "img/l6/pic34.webp",
+   "small": "img/l6/pic34-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A government office, files waiting for payment"
+  },
+  "pic35": {
+   "src": "img/l6/pic35.webp",
+   "small": "img/l6/pic35-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A store of aircraft parts"
+  },
+  "pic36": {
+   "src": "img/l6/pic36.webp",
+   "small": "img/l6/pic36-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Welders at work in a shipyard"
+  },
+  "pic46": {
+   "src": "img/l6/pic46.webp",
+   "small": "img/l6/pic46-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A solar factory floor before the shift starts"
+  },
+  "pic67": {
+   "src": "img/l6/pic67.webp",
+   "small": "img/l6/pic67-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Sharma ji pays his neighbour back"
+  },
+  "pho01": {
+   "src": "img/l6/pho01.webp",
+   "small": "img/l6/pho01-s.webp",
+   "w": 1200,
+   "h": 900,
+   "kind": "photo",
+   "alt": "SEBI Bhavan, SEBI's head office in Mumbai",
+   "credit": "Photo: Jimmy vikas / Wikimedia Commons, CC BY-SA 3.0"
+  },
+  "pho02": {
+   "src": "img/l6/pho02.webp",
+   "small": "img/l6/pho02-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Asian Paints' Mysuru plant, Karnataka, from the air",
+   "credit": "Image: Asian Paints Limited, Annual Report 2018-19"
+  },
+  "pho10": {
+   "src": "img/l6/pho10.webp",
+   "small": "img/l6/pho10-s.webp",
+   "w": 1137,
+   "h": 640,
+   "kind": "photo",
+   "alt": "A Shree Cement plant",
+   "credit": "Image: Shree Cement Limited, Annual Report 2025-26"
+  },
+  "pho11": {
+   "src": "img/l6/pho11.webp",
+   "small": "img/l6/pho11-s.webp",
+   "w": 1200,
+   "h": 745,
+   "kind": "photo",
+   "alt": "Kiln towers at a Shree Cement plant",
+   "credit": "Image: Shree Cement Limited, Annual Report 2025-26"
+  },
+  "pho12": {
+   "src": "img/l6/pho12.webp",
+   "small": "img/l6/pho12-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "A digital electricity meter on a wall",
+   "credit": "Photo: Aliva Sahoo / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "pho13": {
+   "src": "img/l6/pho13.webp",
+   "small": "img/l6/pho13-s.webp",
+   "w": 1200,
+   "h": 676,
+   "kind": "photo",
+   "alt": "Dr. Muthukumar Narayanaswamy, Managing Director, Kaynes Technology",
+   "credit": "Image: Kaynes Technology India Limited, Annual Report 2025-26"
+  },
+  "pho14": {
+   "src": "img/l6/pho14.webp",
+   "small": "img/l6/pho14-s.webp",
+   "w": 1140,
+   "h": 641,
+   "kind": "photo",
+   "alt": "Kaynes Circuits' PCB plant near Chennai",
+   "credit": "Image: Kaynes Technology India Limited, Investor Presentation Q2 FY27"
+  },
+  "pho15": {
+   "src": "img/l6/pho15.webp",
+   "small": "img/l6/pho15-s.webp",
+   "w": 1200,
+   "h": 800,
+   "kind": "photo",
+   "alt": "A HAL Dhruv helicopter at Aero India 2023",
+   "credit": "Photo: Shanze1 / Wikimedia Commons, CC BY-SA 4.0"
+  },
+  "pho16": {
+   "src": "img/l6/pho16.webp",
+   "small": "img/l6/pho16-s.webp",
+   "w": 1196,
+   "h": 712,
+   "kind": "photo",
+   "alt": "A Scorpene submarine dressed for launch at Mazagon Dock",
+   "credit": "Photo: Mazagon Dock Shipbuilders Ltd, Annual Report 2025-26"
+  },
+  "pho17": {
+   "src": "img/l6/pho17.webp",
+   "small": "img/l6/pho17-s.webp",
+   "w": 1200,
+   "h": 929,
+   "kind": "photo",
+   "alt": "Asian Paints' Visakhapatnam plant",
+   "credit": "Image: Asian Paints Limited, Annual Report 2018-19"
+  },
+  "pho18": {
+   "src": "img/l6/pho18.webp",
+   "small": "img/l6/pho18-s.webp",
+   "w": 977,
+   "h": 572,
+   "kind": "photo",
+   "alt": "Premier Energies' solar cell plant at Naidupeta",
+   "credit": "Image: Premier Energies Limited, Investor Presentation Q1 FY27"
+  },
+  "pho19": {
+   "src": "img/l6/pho19.webp",
+   "small": "img/l6/pho19-s.webp",
+   "w": 1196,
+   "h": 673,
+   "kind": "photo",
+   "alt": "An Inox Wind turbine",
+   "credit": "Photo: Inox Wind Ltd, Annual Report 2023-24"
+  },
+  "pho20": {
+   "src": "img/l6/pho20.webp",
+   "small": "img/l6/pho20-s.webp",
+   "w": 1200,
+   "h": 643,
+   "kind": "photo",
+   "alt": "Asian Paints' VAE plant at Dahej",
+   "credit": "Image: Asian Paints Limited, Investor Presentation Q2 FY27"
+  },
+  "pho21": {
+   "src": "img/l6/pho21.webp",
+   "small": "img/l6/pho21-s.webp",
+   "w": 1200,
+   "h": 849,
+   "kind": "photo",
+   "alt": "A shovel loads a dumper at a Coal India mine",
+   "credit": "Photo: Coal India Ltd, Integrated Annual Report 2025-26"
+  },
+  "pho22": {
+   "src": "img/l6/pho22.webp",
+   "small": "img/l6/pho22-s.webp",
+   "w": 1200,
+   "h": 764,
+   "kind": "photo",
+   "alt": "Cochin Shipyard's goliath crane with INS Vikrant alongside",
+   "credit": "Photo: Cochin Shipyard Ltd / Wikimedia Commons, GODL-India"
+  },
+  "pho23": {
+   "src": "img/l6/pho23.webp",
+   "small": "img/l6/pho23-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Nacelles on the floor of Inox Wind's plant",
+   "credit": "Photo: Inox Wind Ltd, Annual Report 2023-24"
+  },
+  "pho24": {
+   "src": "img/l6/pho24.webp",
+   "small": "img/l6/pho24-s.webp",
+   "w": 1200,
+   "h": 985,
+   "kind": "photo",
+   "alt": "The Satyam Computer Services campus, Hyderabad",
+   "credit": "Photo: Cephas 405 / Wikimedia Commons, CC BY-SA 3.0"
+  },
+  "pho25": {
+   "src": "img/l6/pho25.webp",
+   "small": "img/l6/pho25-s.webp",
+   "w": 1200,
+   "h": 674,
+   "kind": "photo",
+   "alt": "Inside a new-format Titan World store",
+   "credit": "Photo: Titan Company Ltd, investor presentation (June 2026)"
+  },
+  "pho26": {
+   "src": "img/l6/pho26.webp",
+   "small": "img/l6/pho26-s.webp",
+   "w": 1200,
+   "h": 675,
+   "kind": "photo",
+   "alt": "Loaded coal rakes at a Coal India mine",
+   "credit": "Photo: Coal India Ltd, Annual Report 2021-22"
+  },
+  "pho27": {
+   "src": "img/l6/pho27.webp",
+   "small": "img/l6/pho27-s.webp",
+   "w": 969,
+   "h": 660,
+   "kind": "photo",
+   "alt": "Kaynes Technology's plant gate, Telangana",
+   "credit": "Image: Kaynes Technology India Limited, Annual Report 2025-26"
+  },
+  "cut01": {
+   "src": "img/l6/cut01.webp",
+   "w": 393,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A phone showing a bank statement"
+  },
+  "cut03": {
+   "src": "img/l6/cut03.webp",
+   "w": 553,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "An empty cash box"
+  },
+  "cut05": {
+   "src": "img/l6/cut05.webp",
+   "w": 597,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "Guests at a wedding"
+  },
+  "cut06": {
+   "src": "img/l6/cut06.webp",
+   "w": 453,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A blank slate"
+  },
+  "cut08": {
+   "src": "img/l6/cut08.webp",
+   "w": 494,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A bag of groceries"
+  },
+  "cut09": {
+   "src": "img/l6/cut09.webp",
+   "w": 600,
+   "h": 573,
+   "kind": "cutout",
+   "alt": "An electricity bill"
+  },
+  "cut10": {
+   "src": "img/l6/cut10.webp",
+   "w": 600,
+   "h": 493,
+   "kind": "cutout",
+   "alt": "A fuel receipt"
+  },
+  "cut11": {
+   "src": "img/l6/cut11.webp",
+   "w": 581,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A new scooter"
+  },
+  "cut12": {
+   "src": "img/l6/cut12.webp",
+   "w": 599,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A fixed deposit receipt"
+  },
+  "cut13": {
+   "src": "img/l6/cut13.webp",
+   "w": 600,
+   "h": 410,
+   "kind": "cutout",
+   "alt": "An open carton of stock"
+  },
+  "cut14": {
+   "src": "img/l6/cut14.webp",
+   "w": 323,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A company executive"
+  },
+  "cut15": {
+   "src": "img/l6/cut15.webp",
+   "w": 600,
+   "h": 592,
+   "kind": "cutout",
+   "alt": "A CNC machine"
+  },
+  "cut30": {
+   "src": "img/l6/cut30.webp",
+   "w": 600,
+   "h": 598,
+   "kind": "cutout",
+   "alt": "A brand badge"
+  },
+  "cut31": {
+   "src": "img/l6/cut31.webp",
+   "w": 600,
+   "h": 374,
+   "kind": "cutout",
+   "alt": "Sugar and tea stock for the chai stall"
+  },
+  "cut37": {
+   "src": "img/l6/cut37.webp",
+   "w": 419,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A glass of water"
+  },
+  "cut38": {
+   "src": "img/l6/cut38.webp",
+   "w": 523,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A compact CNC machine"
+  },
+  "cut39": {
+   "src": "img/l6/cut39.webp",
+   "w": 600,
+   "h": 452,
+   "kind": "cutout",
+   "alt": "A share certificate"
+  },
+  "cut40": {
+   "src": "img/l6/cut40.webp",
+   "w": 529,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "Fund managers"
+  },
+  "cut41": {
+   "src": "img/l6/cut41.webp",
+   "w": 399,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "An insurance officer"
+  },
+  "cut42": {
+   "src": "img/l6/cut42.webp",
+   "w": 556,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A tax challan"
+  },
+  "cut43": {
+   "src": "img/l6/cut43.webp",
+   "w": 600,
+   "h": 299,
+   "kind": "cutout",
+   "alt": "A banknote"
+  },
+  "cut44": {
+   "src": "img/l6/cut44.webp",
+   "w": 600,
+   "h": 462,
+   "kind": "cutout",
+   "alt": "A leather wallet"
+  },
+  "cut45": {
+   "src": "img/l6/cut45.webp",
+   "w": 600,
+   "h": 503,
+   "kind": "cutout",
+   "alt": "A sewing machine standing idle"
+  },
+  "cut60": {
+   "src": "img/l6/cut60.webp",
+   "w": 359,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "An investor holding an envelope"
+  },
+  "cut61": {
+   "src": "img/l6/cut61.webp",
+   "w": 600,
+   "h": 599,
+   "kind": "cutout",
+   "alt": "A desk lamp over a pile of annual reports"
+  },
+  "cut62": {
+   "src": "img/l6/cut62.webp",
+   "w": 600,
+   "h": 398,
+   "kind": "cutout",
+   "alt": "A joint family's house"
+  },
+  "cut63": {
+   "src": "img/l6/cut63.webp",
+   "w": 600,
+   "h": 482,
+   "kind": "cutout",
+   "alt": "A bank branch"
+  },
+  "cut64": {
+   "src": "img/l6/cut64.webp",
+   "w": 600,
+   "h": 503,
+   "kind": "cutout",
+   "alt": "A loan officer and a borrower"
+  },
+  "cut65": {
+   "src": "img/l6/cut65.webp",
+   "w": 600,
+   "h": 493,
+   "kind": "cutout",
+   "alt": "An insurance policy folder"
+  },
+  "cut66": {
+   "src": "img/l6/cut66.webp",
+   "w": 600,
+   "h": 436,
+   "kind": "cutout",
+   "alt": "A gold crown"
+  },
+  "cut68": {
+   "src": "img/l6/cut68.webp",
+   "w": 317,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "Sharma ji with a garment bag"
+  },
+  "cut69": {
+   "src": "img/l6/cut69.webp",
+   "w": 600,
+   "h": 534,
+   "kind": "cutout",
+   "alt": "Paper shopping bags"
+  },
+  "cut70": {
+   "src": "img/l6/cut70.webp",
+   "w": 380,
+   "h": 600,
+   "kind": "cutout",
+   "alt": "A customer pays Sharma ji"
+  },
+  "scr08": {
+   "src": "img/l6/scr08.webp",
+   "w": 1600,
+   "h": 1591,
+   "kind": "photo",
+   "alt": "Kaynes Technology Annual Report 2025-26, p. 8",
+   "credit": "Kaynes Technology Annual Report 2025-26, p. 8"
+  },
+  "scr09": {
+   "src": "img/l6/scr09.webp",
+   "w": 1600,
+   "h": 923,
+   "kind": "photo",
+   "alt": "Kaynes Technology Q4 FY26 earnings call, 14 May 2026",
+   "credit": "Kaynes Technology Q4 FY26 earnings call, 14 May 2026"
+  },
+  "scr10": {
+   "src": "img/l6/scr10.webp",
+   "w": 1600,
+   "h": 1606,
+   "kind": "photo",
+   "alt": "Bharat Electronics Annual Report 2025-26, consolidated cash flow, p. 292",
+   "credit": "Bharat Electronics Annual Report 2025-26, consolidated cash flow, p. 292"
+  },
+  "scr11": {
+   "src": "img/l6/scr11.webp",
+   "w": 1600,
+   "h": 622,
+   "kind": "photo",
+   "alt": "Hindustan Aeronautics Annual Report 2025-26, Note 29",
+   "credit": "Hindustan Aeronautics Annual Report 2025-26, Note 29"
+  },
+  "scr12": {
+   "src": "img/l6/scr12.webp",
+   "w": 1600,
+   "h": 654,
+   "kind": "photo",
+   "alt": "Hindustan Aeronautics Annual Report 2025-26, Note 33",
+   "credit": "Hindustan Aeronautics Annual Report 2025-26, Note 33"
+  },
+  "scr13": {
+   "src": "img/l6/scr13.webp",
+   "w": 1600,
+   "h": 1493,
+   "kind": "photo",
+   "alt": "Mazagon Dock Shipbuilders Annual Report 2025-26, consolidated cash flow, p. 244",
+   "credit": "Mazagon Dock Shipbuilders Annual Report 2025-26, consolidated cash flow, p. 244"
+  },
+  "scr14": {
+   "src": "img/l6/scr14.webp",
+   "w": 1600,
+   "h": 473,
+   "kind": "photo",
+   "alt": "Mazagon Dock Shipbuilders Annual Report 2025-26, consolidated balance sheet, p. 242",
+   "credit": "Mazagon Dock Shipbuilders Annual Report 2025-26, consolidated balance sheet, p. 242"
+  },
+  "scr15": {
+   "src": "img/l6/scr15.webp",
+   "w": 1600,
+   "h": 1615,
+   "kind": "photo",
+   "alt": "Kaynes Technology QIP allotment filing, 24 June 2025",
+   "credit": "Kaynes Technology QIP allotment filing, 24 June 2025"
+  },
+  "scr16": {
+   "src": "img/l6/scr16.webp",
+   "w": 1600,
+   "h": 1478,
+   "kind": "photo",
+   "alt": "Coal India Annual Report 2025-26, consolidated cash flow, p. 458",
+   "credit": "Coal India Annual Report 2025-26, consolidated cash flow, p. 458"
+  },
+  "scr17": {
+   "src": "img/l6/scr17.webp",
+   "w": 1600,
+   "h": 1554,
+   "kind": "photo",
+   "alt": "Kaynes Technology Annual Report 2025-26, standalone cash flow, p. 217",
+   "credit": "Kaynes Technology Annual Report 2025-26, standalone cash flow, p. 217"
+  },
+  "scr18": {
+   "src": "img/l6/scr18.webp",
+   "w": 1600,
+   "h": 2015,
+   "kind": "photo",
+   "alt": "Kaynes Technology filing on the restatement, 14 November 2026",
+   "credit": "Kaynes Technology filing on the restatement, 14 November 2026"
+  },
+  "scr18b": {
+   "src": "img/l6/scr18b.webp",
+   "w": 1600,
+   "h": 338,
+   "kind": "photo",
+   "alt": "Kaynes Technology Q2 FY27 results, 14 November 2026, restated columns",
+   "credit": "Kaynes Technology Q2 FY27 results, 14 November 2026, restated columns"
+  },
+  "scr18c": {
+   "src": "img/l6/scr18c.webp",
+   "w": 1600,
+   "h": 289,
+   "kind": "photo",
+   "alt": "Kaynes Technology Q2 FY27 results, 14 November 2026, restatement reconciliation",
+   "credit": "Kaynes Technology Q2 FY27 results, 14 November 2026, restatement reconciliation"
+  },
+  "scr31": {
+   "src": "img/l6/scr31.webp",
+   "w": 1600,
+   "h": 900,
+   "kind": "photo",
+   "alt": "Prompt 2 Profit, cash flow check sheet",
+   "credit": "Prompt 2 Profit, cash flow check sheet"
+  }
+ },
+ "hero": {
+  "pic": "pic01",
+  "t": 0
+ },
+ "extraPics": {
+  "takeaways": "cut01",
+  "challenge": "pho25",
+  "quiz": "cut06",
+  "exercises": "scr31",
+  "homework": "cut61",
+  "recap": "pho27"
+ },
+ "extraWatch": {
+  "recap": 179,
+  "workbench": 2068,
+  "prompts": 2068,
+  "challenge": 2280,
+  "exercises": 2334,
+  "homework": 2317,
+  "takeaways": 2350
+ },
+ "video": "https://youtu.be/HhvXbktIaGM",
+ "duration": 2437
+}
