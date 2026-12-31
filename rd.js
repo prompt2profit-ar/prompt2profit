@@ -1,5 +1,6 @@
 /* Prompt 2 Profit · fresh design preview. One small scroll engine, no libraries:
-   - .pin sections are data-len screens tall; their .stage sticks while p goes 0 -> 1;
+   - nothing is pinned (31 Dec 2026): every section scrolls at the reader's own speed. A .pin picture scene is one
+     screen tall and its p goes 0 -> 1 while it scrolls out at the top, so its layers drift apart (depth);
    - [data-t="a,b,c,d"] fades in over a..b and out over c..d of its pin's p (-1 = already in, 2 = never out);
    - [data-v="a,b"] veils fade to the ground colour over a..b;
    - .scene stages are layered pictures (back / headline / subject / front) with the headline fitted to end
@@ -108,7 +109,8 @@
       st.addEventListener("pointerleave", function () { tx = ty = 0; loop(); });
     }
     new MutationObserver(function () { requestAnimationFrame(layout); }).observe(h1, {childList: true, characterData: true, subtree: true});
-    requestAnimationFrame(function () { requestAnimationFrame(function () { st.classList.add("on"); }); });
+    var seen = new IntersectionObserver(function (es) { if (es[0].isIntersecting) { st.classList.add("on"); seen.disconnect(); } }, {threshold: 0.2});
+    seen.observe(st);
     return {layout: layout, paint: paint, moving: function () { return Math.abs(tx - mx) > 0.002 || Math.abs(ty - my) > 0.002; }};
   }
   var scenes = {};
@@ -130,48 +132,59 @@
     n.style.pointerEvents = vis > 0.5 ? "" : "none";
   }
 
-  /* method helpers */
-  var typed = $("#typed"), tText = typed.dataset.text, mBig = $("#mBig"), mStep = 0;
-  var docImg = $("#docImg"), x30 = $("#x30"), mbs = [$("#mb1"), $("#mb2"), $("#mb3")], ansBub = $("#ansBub");
-  var rail = $("#rail"), rProg = $("#rProg"), railMax = 0;
-  var scL = $$("#scale .sc-row b"), scC = $$("#scale .sc-cap span"), scI = -1;
-
-  var hooks = {
-    method: function (p) {
-      var s = p < 0.35 ? 1 : p < 0.69 ? 2 : 3;
-      if (s !== mStep) { mStep = s; mBig.innerHTML = "<span>0" + s + "</span>"; mBig.firstChild.animate && mBig.firstChild.animate([{transform: "translateY(60%)", opacity: 0}, {transform: "none", opacity: 1}], {duration: 500, easing: "cubic-bezier(.2,.7,.2,1)"}); }
-      var seg = [[0, 0.34], [0.36, 0.68], [0.7, 1]];
-      mbs.forEach(function (b, i) { b.style.transform = "scaleX(" + clamp((p - seg[i][0]) / (seg[i][1] - seg[i][0]), 0, 1) + ")"; });
-      var d = clamp(p / 0.3, 0, 1);                                   // the page tilts flat, then zooms to the number
-      $("#vDoc .doc").style.transform = "rotateX(" + (22 * (1 - ease(d * 1.6))) + "deg) rotateY(" + (-14 * (1 - ease(d * 1.6))) + "deg) translateZ(0)";
-      docImg.style.transform = "scale(" + (1 + ease(clamp((d - 0.45) / 0.55, 0, 1)) * 0.9) + ")";
-      var k = Math.round(clamp((p - 0.4) / 0.14, 0, 1) * tText.length);    // the question types itself
-      typed.innerHTML = esc(tText.slice(0, k)) + (k < tText.length ? '<span class="cur"></span>' : "");
-      var aIn = clamp((p - 0.55) / 0.06, 0, 1); ansBub.style.opacity = aIn; ansBub.style.transform = "translateY(" + (1 - aIn) * 24 + "px)";
-      x30.textContent = Math.max(1, Math.round(ease(clamp((p - 0.72) / 0.16, 0, 1)) * 30));
-    },
-    latest: function (p) {
-      var q = clamp((p - 0.06) / 0.88, 0, 1); rail.style.transform = "translate3d(" + (-railMax * q * q * (3 - 2 * q)) + "px,0,0)";
-      rProg.style.transform = "scaleX(" + p + ")";
-    },
-    scale: function (p) {
-      var i = Math.min(4, Math.floor(clamp((p - 0.06) / 0.86, 0, 0.999) * 5));
-      if (i === scI) return; scI = i;
-      scL.forEach(function (b, j) { b.classList.toggle("lit", j < i); b.classList.toggle("cur", j === i); });
-      scC.forEach(function (c, j) { c.classList.toggle("cur", j === i); });
+  /* method rows, latest strip, SCALE letters (not pinned: each follows its own place on the screen) */
+  var typed = $("#typed"), tText = typed.dataset.text, doc = $("#vDoc"), docImg = $("#docImg"), x30 = $("#x30"), ansBub = $("#ansBub");
+  var mr = [$("#mr1"), $("#mr2"), $("#mr3")];
+  var rail = $("#rail"), rProg = $("#rProg"), rPrev = $("#rPrev"), rNext = $("#rNext");
+  var scRow = $("#scale .sc-row"), scL = $$("#scale .sc-row b"), scC = $$("#scale .sc-cap span"), scI = -1;
+  function into(el, a, b) {                     // 0 when el's top is at a·H, 1 when it reaches b·H (a > b)
+    var t = el.getBoundingClientRect().top; return clamp((a * H - t) / ((a - b) * H), 0, 1);
+  }
+  var lastTyped = -1;
+  function flow() {
+    var q = into(mr[0], 0.95, 0.05), d = ease(q / 0.55);              // the page tilts flat, then zooms to the number
+    doc.style.transform = "rotateX(" + (22 * (1 - d)) + "deg) rotateY(" + (-14 * (1 - d)) + "deg) translateZ(0)";
+    docImg.style.transform = "scale(" + (1 + ease(clamp((q - 0.55) / 0.45, 0, 1)) * 0.6) + ")";
+    q = into(mr[1], 0.9, 0.25);                                     // the question types itself, then the answer
+    var k = Math.round(clamp(q / 0.6, 0, 1) * tText.length);
+    if (k !== lastTyped) { lastTyped = k; typed.innerHTML = esc(tText.slice(0, k)) + (k < tText.length ? '<span class="cur"></span>' : ""); }
+    var aIn = clamp((q - 0.65) / 0.2, 0, 1); ansBub.style.opacity = aIn; ansBub.style.transform = "translateY(" + (1 - aIn) * 24 + "px)";
+    q = into(mr[2], 0.9, 0.35);                                     // the 30X counts up
+    x30.textContent = Math.max(1, Math.round(ease(q) * 30));
+    var i = Math.min(5, Math.floor(into(scRow, 0.85, 0.2) * 6));    // S, C, A, L, E light one by one
+    if (i !== scI) {
+      scI = i;
+      scL.forEach(function (b, j) { b.classList.toggle("lit", j < i); b.classList.toggle("cur", j === i - 1 && i < 5); });
+      scC.forEach(function (c, j) { c.classList.toggle("on", j < i); c.classList.toggle("cur", j === i - 1 && i < 5); });
     }
-  };
+  }
+  var cards = [];
+  function railPaint() {                         // progress bar, arrows, and a slight 3D turn for cards near the edges
+    var max = rail.scrollWidth - rail.clientWidth, x = rail.scrollLeft;
+    rProg.style.transform = "scaleX(" + (max > 0 ? clamp(x / max, 0, 1) : 1) + ")";
+    if (rPrev) { rPrev.disabled = x < 4; rNext.disabled = x > max - 4; }
+    if (still) return;
+    var rw = rail.clientWidth;
+    cards.forEach(function (c) {
+      var r = c.getBoundingClientRect(), mid = r.left + r.width / 2, f = clamp((mid - rw / 2) / rw, -1, 1);
+      var off = Math.max(0, Math.abs(f) - 0.25);
+      c.style.transform = "perspective(1100px) rotateY(" + (-f * off * 26) + "deg) scale(" + (1 - off * 0.08) + ")";
+    });
+  }
+  if (rail) {
+    cards = $$(".card", rail);
+    var rr = 0; rail.addEventListener("scroll", function () { if (!rr) rr = requestAnimationFrame(function () { rr = 0; railPaint(); }); }, {passive: true});
+    var step = function (dir) { var c = cards[0]; rail.scrollBy({left: dir * (c ? c.getBoundingClientRect().width + 20 : 400) * (W < 1000 ? 1 : 2), behavior: "smooth"}); };
+    if (rPrev) { rPrev.addEventListener("click", function () { step(-1); }); rNext.addEventListener("click", function () { step(1); }); }
+  }
 
   function measure() {
     H = innerHeight; W = innerWidth;
     pins.forEach(function (pn) {
-      if (!still) {
-        if (pn.id === "latest") { railMax = Math.max(0, rail.scrollWidth - W); pn.el.style.height = (H + railMax * 1.15 + H * 0.4) + "px"; }
-        else pn.el.style.height = pn.len * H + "px";
-      }
-      var r = pn.el.getBoundingClientRect(); pn.top = r.top + scrollY; pn.span = Math.max(1, pn.el.offsetHeight - H); pn.p = -1;
+      var r = pn.el.getBoundingClientRect(); pn.top = r.top + scrollY; pn.span = Math.max(1, pn.el.offsetHeight); pn.p = -1;
     });
     Object.keys(scenes).forEach(function (k) { scenes[k].layout(); });
+    if (rail) railPaint();
     frame();
   }
 
@@ -190,9 +203,9 @@
       pn.p = p;
       pn.t.forEach(function (o) { fade(o.n, o.r, p); });
       pn.v.forEach(function (o) { o.n.style.opacity = clamp((p - o.r[0]) / (o.r[1] - o.r[0]), 0, 1); });
-      if (hooks[pn.id]) hooks[pn.id](p);
       if (scenes[pn.id]) scenes[pn.id].paint(p);
     });
+    if (!still) flow();
     if (!still) {
       var ra = about.getBoundingClientRect(), q = clamp(1 - ra.bottom / (H + ra.height), 0, 1);
       aName.style.transform = "translate3d(" + ((0.5 - q) * 10) + "vw," + (q * 30) + "px,0)";
@@ -215,5 +228,9 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
   addEventListener("load", measure);
   measure();
-  if (still) { pins.forEach(function (pn) { pn.t.forEach(function (o) { o.n.style.opacity = 1; }); }); hooks.scale(0.99); x30.textContent = "30"; typed.textContent = tText; }
+  if (still) {
+    pins.forEach(function (pn) { pn.t.forEach(function (o) { o.n.style.opacity = 1; }); });
+    scL.forEach(function (b) { b.classList.add("lit"); }); scC.forEach(function (c) { c.classList.add("on"); });
+    x30.textContent = "30"; typed.textContent = tText; ansBub.style.opacity = 1;
+  }
 })();

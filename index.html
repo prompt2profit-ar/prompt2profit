@@ -92,39 +92,31 @@
   </div>
 </section>
 
-<!-- 03 METHOD: pinned three-step story -->
-<section class="pin" id="method" data-len="3.4" data-label="Method">
-  <div class="stage">
-    <div class="m-left">
-      <p class="mono m-kick">How an episode is made</p>
-      <div class="m-num"><span class="big disp" id="mBig"><span>01</span></span><span class="of">/ 03</span></div>
-      <div class="m-steps">
-        <div class="m-step" data-t="-1,-1,.28,.34">
-          <h3>The filing comes first</h3>
+<!-- 03 METHOD: three steps, each with its own moving example -->
+<section id="method" data-label="Method" aria-label="A real example from Lesson 2 of Fundamental Analysis with AI">
+  <p class="mono m-kick">How an episode is made</p>
+    <div class="m-row" id="mr1">
+      <div class="m-txt rv">
+        <div class="m-num"><span class="big disp">01</span><span class="of">/ 03</span></div>
+        <h3>The filing comes first</h3>
           <p>Every key number starts on the company's own page. Here: how many shares Vodafone Idea has.</p>
           <p class="src">Vodafone Idea · Annual Report FY26 · Note 21 · p.195</p>
-        </div>
-        <div class="m-step" data-t=".36,.42,.62,.68">
-          <h3>AI does the heavy lifting</h3>
-          <p>You ask the question; AI finds both counts in the reports and names the note and page for each.</p>
-          <p class="src">Checked against page 195 before it goes on screen.</p>
-        </div>
-        <div class="m-step" data-t=".7,.76,2,2">
-          <h3>You make the call</h3>
-          <p>More shares, the same one company. Each old share now owns a far smaller slice. Is the business worth owning at today's price?</p>
-          <p class="src"><a href="https://youtu.be/VetqxBSQ_Rk" target="_blank" rel="noopener" data-tu>Watch Lesson 2 of <b class="cname" translate="no">Fundamental Analysis with AI</b> <span class="arrow">→</span></a></p>
-        </div>
       </div>
-      <div class="m-bar" aria-hidden="true"><i><b id="mb1"></b></i><i><b id="mb2"></b></i><i><b id="mb3"></b></i></div>
-    </div>
-    <div class="m-right" aria-label="A real example from Lesson 2 of Fundamental Analysis with AI">
-      <div class="vis" id="vDoc" data-t="-1,-1,.28,.34">
-        <figure class="doc" style="margin:0">
+      <div class="m-vis">
+        <figure class="doc" id="vDoc" style="margin:0">
           <div class="cap"><span>Vodafone Idea · Annual Report FY26</span><b>Note 21 · p.195</b></div>
           <div class="pg"><img id="docImg" src="img/evidence.webp" width="1600" height="900" alt="Note 21 of Vodafone Idea's FY26 annual report: 1,08,34,30,35,001 equity shares of Rs 10 each fully paid up, highlighted"></div>
         </figure>
       </div>
-      <div class="vis" data-t=".36,.42,.62,.68">
+    </div>
+    <div class="m-row" id="mr2">
+      <div class="m-txt rv">
+        <div class="m-num"><span class="big disp">02</span><span class="of">/ 03</span></div>
+        <h3>AI does the heavy lifting</h3>
+          <p>You ask the question; AI finds both counts in the reports and names the note and page for each.</p>
+          <p class="src">Checked against page 195 before it goes on screen.</p>
+      </div>
+      <div class="m-vis">
         <div class="chat">
           <div class="bub q"><div class="who">You ask AI</div><div class="typed" id="typed" data-text="How many shares did Vodafone Idea have on 31 March 2016 and 31 March 2026? Give the note and page number."></div></div>
           <div class="bub" id="ansBub"><div class="who">AI answers · with sources</div>
@@ -135,7 +127,15 @@
           </div>
         </div>
       </div>
-      <div class="vis" data-t=".7,.76,2,2">
+    </div>
+    <div class="m-row" id="mr3">
+      <div class="m-txt rv">
+        <div class="m-num"><span class="big disp">03</span><span class="of">/ 03</span></div>
+        <h3>You make the call</h3>
+          <p>More shares, the same one company. Each old share now owns a far smaller slice. Is the business worth owning at today's price?</p>
+          <p class="src"><a href="https://youtu.be/VetqxBSQ_Rk" target="_blank" rel="noopener" data-tu>Watch Lesson 2 of <b class="cname" translate="no">Fundamental Analysis with AI</b> <span class="arrow">→</span></a></p>
+      </div>
+      <div class="m-vis">
         <div class="x30">
           <div class="n"><small>~</small><span id="x30">30</span>X</div>
           <p class="u">more shares in ten years, FY16 → FY26</p>
@@ -145,15 +145,18 @@
         </div>
       </div>
     </div>
-  </div>
 </section>
 
-<!-- 03 LATEST: pinned horizontal rail -->
-<section class="pin" id="latest" data-len="2.6" data-label="Latest">
-  <div class="stage">
+<!-- 03 LATEST: swipe strip -->
+<section id="latest" data-label="Latest">
+  <div class="r-wrap">
     <div class="r-head">
       <h2 data-tu><em>Fresh from the channel</em>Latest episodes</h2>
-      <a class="btn b-ink" href="https://www.youtube.com/@Prompt2Profit-AR/videos" target="_blank" rel="noopener">All videos <span class="arrow">→</span></a>
+      <div class="r-act">
+        <button class="r-arr" id="rPrev" type="button" aria-label="Earlier in the list">←</button>
+        <button class="r-arr" id="rNext" type="button" aria-label="Later in the list">→</button>
+        <a class="btn b-ink" href="https://www.youtube.com/@Prompt2Profit-AR/videos" target="_blank" rel="noopener">All videos <span class="arrow">→</span></a>
+      </div>
     </div>
     <div class="rail" id="rail"></div>
     <div class="r-prog"><b id="rProg"></b></div>
@@ -169,18 +172,18 @@
   <div class="panels" id="panels"></div>
 </section>
 
-<!-- 05 SCALE: pinned letters -->
-<section class="pin" id="scale" data-len="2.6" data-label="SCALE">
-  <div class="stage">
+<!-- 05 SCALE: letters light up as you scroll -->
+<section id="scale" data-label="SCALE">
+  <div class="sc-wrap">
     <p class="mono sc-k">The SCALE test</p>
     <p class="sc-t">Every company deep dive runs the same five checks, with the filing evidence for each one on screen.</p>
     <div class="sc-row" aria-hidden="true"><b>S</b><b>C</b><b>A</b><b>L</b><b>E</b></div>
     <div class="sc-cap">
-      <span>Small but Seasoned<small>Is the company small, but experienced and capable?</small></span>
-      <span>Category Tailwind<small>Is the sector or industry growing?</small></span>
-      <span>Addressable Opportunity<small>Is there enough future growth runway?</small></span>
-      <span>Leadership Quality<small>Is management credible and execution-focused?</small></span>
-      <span>Economics and Entry<small>Do the numbers, cash flow, margins, risks and valuation make sense?</small></span>
+      <span data-l="S">Small but Seasoned<small>Is the company small, but experienced and capable?</small></span>
+      <span data-l="C">Category Tailwind<small>Is the sector or industry growing?</small></span>
+      <span data-l="A">Addressable Opportunity<small>Is there enough future growth runway?</small></span>
+      <span data-l="L">Leadership Quality<small>Is management credible and execution-focused?</small></span>
+      <span data-l="E">Economics and Entry<small>Do the numbers, cash flow, margins, risks and valuation make sense?</small></span>
     </div>
   </div>
 </section>
